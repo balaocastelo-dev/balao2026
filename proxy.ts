@@ -1,4 +1,5 @@
 import { NextResponse, type NextRequest } from 'next/server'
+import { appForaDoSoubots, arquivoInexistente } from './lib/arquivo-estatico'
 import { ehHostSoubots } from './lib/soubots'
 import { slugReservado } from './lib/vendedor-slug'
 
@@ -250,52 +251,17 @@ function redirecionarCaixa(request: NextRequest) {
   return NextResponse.redirect(destino, 301)
 }
 
-/**
- * Caminhos que a Vercel só repassa (rewrite) e que têm arquivo com ponto
- * no nome: JS, CSS, manifest. Se o 404 novo pegar antes, a tela fica branca.
- * /sistema é o MEU BLING na VPS. /mybots e /app são o Hub. /3d, /chacara3d
- * e /convite são páginas prontas com o próprio JS.
- */
-const PREFIXOS_REPASSADOS = ['/sistema', '/mybots', '/app', '/3d', '/chacara3d', '/convite', '/downloads']
-
-function ehRepassado(pathname: string) {
-  const p = pathname.toLowerCase()
-  return PREFIXOS_REPASSADOS.some((prefixo) => p === prefixo || p.startsWith(`${prefixo}/`))
-}
-
-/**
- * Extensões de arquivo estático que moram em public/ (vídeo do banner, áudio,
- * fonte, pdf, apk, imagem). A mesma lista está no matcher, em texto fixo:
- * o Next só aceita matcher constante. .html, .json e .txt soltos NÃO entram
- * — um caminho desses que não existe continua 404. Manifesto (.webmanifest
- * ou manifest.json) e o sitemap passam à parte.
- *
- * O proxy não lê o disco (não roda no Node). Por isso a decisão é pela
- * extensão, não por existsSync.
- */
-const EXTENSAO_ESTATICA =
-  /\.(?:svg|png|jpe?g|gif|webp|avif|ico|mp4|webm|mov|mp3|wav|pdf|apk|woff2?|ttf|otf)$/i
-
-/**
- * Arquivo que não existe (.html, .json, .txt solto, .php) não pode responder 200.
- * robots, sitemap e llms.txt são de verdade e passam.
- */
-function arquivoInexistente(pathname: string) {
-  if (!pathname.includes('.')) return false
-  if (ehRepassado(pathname)) return false
-  const p = pathname.toLowerCase().replace(/\/+$/, '')
-  if (p === '/robots.txt' || p === '/sitemap.xml' || p === '/llms.txt') return false
-  if (p.startsWith('/sitemap/')) return false
-  if (p === '/google1b28e73344ff3a8c.html') return false
-  if (p.startsWith('/api/') || p.startsWith('/_next/') || p.startsWith('/painel')) return false
-  if (p === '/manifest.json' || p.endsWith('/manifest.json') || p.endsWith('.webmanifest')) return false
-  if (EXTENSAO_ESTATICA.test(p)) return false
-  return true
+function pagina404(request: NextRequest) {
+  const destino = request.nextUrl.clone()
+  destino.pathname = '/404/pagina'
+  destino.search = ''
+  return NextResponse.rewrite(destino)
 }
 
 export async function proxy(request: NextRequest) {
   const { pathname } = request.nextUrl
   const metodo = request.method.toUpperCase()
+  const soubots = pedidoEhSoubots(request)
 
   // Artigo que saiu do ar (reprovado na régua: link para página que não existe).
   // notFound() dentro do blog responde 200; aqui o status é 404 de verdade.
@@ -303,10 +269,7 @@ export async function proxy(request: NextRequest) {
     (metodo === 'GET' || metodo === 'HEAD') &&
     pathname === '/blog/avell-storm-480-notebook-gamer-i9-rtx-4080'
   ) {
-    const destino = request.nextUrl.clone()
-    destino.pathname = '/404/pagina'
-    destino.search = ''
-    return NextResponse.rewrite(destino)
+    return pagina404(request)
   }
 
   // /sitemap.xml é o índice. O Next só gera /sitemap/<id>.xml.
@@ -320,11 +283,20 @@ export async function proxy(request: NextRequest) {
   if (host) return host
   const caixa = redirecionarCaixa(request)
   if (caixa) return caixa
-  if ((metodo === 'GET' || metodo === 'HEAD') && arquivoInexistente(pathname)) {
-    const destino = request.nextUrl.clone()
-    destino.pathname = '/404/pagina'
-    destino.search = ''
-    return NextResponse.rewrite(destino)
+  // /app só é o Hub no soubots. No www (e no preview) a isenção não vale:
+  // sem isto o [slug] reservado responde 200 "Página não encontrada".
+  if (appForaDoSoubots(pathname, soubots)) {
+    if (metodo === 'GET' || metodo === 'HEAD') return pagina404(request)
+    return new NextResponse(null, {
+      status: 404,
+      headers: { 'x-robots-tag': 'noindex, nofollow' },
+    })
+  }
+  // Arquivo com extensão conhecida que não está em public/ nem é rota
+  // (feed, sitemap, robots). Imagem e vídeo que não existem entram aqui:
+  // o matcher não pula mais essas extensões, senão o Next devolve 200 em HTML.
+  if ((metodo === 'GET' || metodo === 'HEAD') && arquivoInexistente(pathname, soubots)) {
+    return pagina404(request)
   }
 
   // A consulta "este slug é de vendedor?" não pode voltar para cá, senão
@@ -340,7 +312,7 @@ export async function proxy(request: NextRequest) {
   // na barra continua /. Os arquivos (vídeo, imagens, APK) ficam nos caminhos
   // de sempre e não são reescritos — senão o comercial não carregaria.
   // www.balao.info e o restante dos domínios não passam por aqui.
-  if ((pathname === '/' || pathname === '') && pedidoEhSoubots(request)) {
+  if ((pathname === '/' || pathname === '') && soubots) {
     const destino = request.nextUrl.clone()
     destino.pathname = '/mybots-app'
     return NextResponse.rewrite(destino)
@@ -418,15 +390,14 @@ export const config = {
      */
     // google1b28e73344ff3a8c.html é o arquivo de verificação do Search Console
     // na raiz. Fica fora da tranca para ninguém reescrever nem redirecionar.
-    // Imagem, vídeo, áudio, fonte, pdf e apk também: são arquivo de public/.
-    // Sem o mp4 aqui, /banner-home.mp4 (banner do iPhone) caía no 404.
-    // .html, .json e .txt continuam entrando, para o 404 de arquivo solto.
-    // /sistema não está nesta exclusão: o prefixo ehRepassado cuida dele.
-    '/((?!_next/static|_next/image|favicon.ico|google1b28e73344ff3a8c\\.html|.*\\.(?:svg|png|jpg|jpeg|gif|webp|avif|ico|mp4|webm|mov|mp3|wav|pdf|apk|woff|woff2|ttf|otf)$).*)',
-    // A regra de cima pula tudo o que termina em .png, .jpg… — pensada para
-    // os arquivos de imagem do site. Só que ela pulava também uma chamada de
-    // API cujo endereço terminasse assim (DELETE /api/products/qualquer.png),
-    // e a tranca nem chegava a olhar. API e painel passam pela tranca sempre.
+    // favicon.ico é o ícone do app/, não um arquivo de public/.
+    // Imagem, vídeo, js e o restante NÃO ficam de fora: o proxy olha o
+    // manifesto de public/ e só então responde 404. Se o matcher pular
+    // .png e .svg, um arquivo que não existe volta 200 em HTML.
+    // /sistema não está nesta exclusão: ehRepassado (lib/arquivo-estatico.ts) cuida dele.
+    '/((?!_next/static|_next/image|favicon\\.ico|google1b28e73344ff3a8c\\.html).*)',
+    // API e painel passam pela tranca sempre, mesmo quando o endereço
+    // termina em .png (DELETE /api/products/qualquer.png).
     '/api/:path*',
     '/painel/:path*',
   ],

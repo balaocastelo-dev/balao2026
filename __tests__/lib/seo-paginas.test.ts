@@ -56,9 +56,9 @@ describe("PS5 em Campinas", () => {
     expect(config).toContain("statusCode: 301");
     const redirects = config.slice(config.indexOf("async redirects()"));
     expect(redirects).not.toMatch(/source:\s*"\/sistema/);
-    const proxy = fs.readFileSync(path.join(RAIZ, "proxy.ts"), "utf8");
-    expect(proxy).toContain("'/sistema'");
-    expect(proxy).toContain("ehRepassado");
+    const estatico = fs.readFileSync(path.join(RAIZ, "lib/arquivo-estatico.ts"), "utf8");
+    expect(estatico).toContain('"/sistema"');
+    expect(estatico).toContain("ehRepassado");
   });
 });
 
