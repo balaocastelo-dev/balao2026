@@ -14,6 +14,9 @@ Não confundir com:
   solto nessa pasta não cobre o endereço `/mybots` do Hub.
 - `/app` — o mesmo Hub, só nos hosts `soubots.com` e `www.soubots.com` (`rewritesDoPainel` em
   `lib/soubots.ts`, `beforeFiles`). O Hub não recebe o prefixo `/app`. Não redirecionar `/app`.
+  No `www.balao.info` (e em qualquer outro host) o `proxy.ts` responde 404 de verdade
+  (`/404/pagina`). A isenção de `/app` não vale fora do soubots: sem isso o endereço caía
+  no `[slug]` reservado e a página "não encontrada" saía com status 200.
 - `/apk` — outro aplicativo, o da loja. Ver `docs/app-mobile.md`.
 
 A página não leva menu, rodapé nem botão da loja (`isPaginaDeVendas` em

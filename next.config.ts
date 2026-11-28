@@ -1,7 +1,16 @@
+import { execFileSync } from "node:child_process";
+import path from "node:path";
 import type { NextConfig } from "next";
 import { ENDERECOS_ANTIGOS } from "./lib/painel/enderecos-antigos";
 import { URL_INSTALADOR_WINDOWS, URL_RELEASE_WINDOWS } from "./lib/mybots-windows";
 import { rewritesDoPainel, TUNEL_HUB } from "./lib/soubots";
+
+// O proxy não lê o disco. A lista de public/ é gerada aqui, antes do
+// compilador empacotar o proxy. O vercel.json chama `next build` direto,
+// então o gancho tem de morar neste arquivo, não num script do npm.
+execFileSync(process.execPath, [path.join(process.cwd(), "scripts/gerar-manifesto-publico.mjs")], {
+  stdio: "inherit",
+});
 
 const nextConfig: NextConfig = {
   turbopack: {
