@@ -1,6 +1,8 @@
 // @vitest-environment node
 import { describe, it, expect, beforeEach, afterEach, vi } from "vitest";
 import { createHash } from "crypto";
+import fs from "node:fs";
+import path from "node:path";
 import { NextRequest } from "next/server";
 
 // A tranca do administrativo (proxy.ts). O que precisa continuar verdade:
@@ -152,6 +154,34 @@ describe("tranca do painel", () => {
     }
     const falso = await passar("/index.html");
     expect(falso.headers.get("x-middleware-rewrite")).toContain("/404/pagina");
+  });
+
+  it("vídeo e arquivo estático passam; html, json e txt soltos que não existem continuam 404", async () => {
+    const { config } = await import("@/proxy");
+    const regra = String(config.matcher[0]);
+    for (const ext of ["mp4", "webm", "mov", "ico", "woff", "woff2", "ttf", "otf", "pdf", "mp3", "wav", "apk", "avif"]) {
+      expect(regra, ext).toMatch(new RegExp(`\\|${ext}(?:\\||\\))`));
+      expect(seguiu(await passar(`/midia/arquivo.${ext}`)), ext).toBe(true);
+    }
+    expect(seguiu(await passar("/banner-home.mp4"))).toBe(true);
+    expect(seguiu(await passar("/video_avatar_campanha.mp4"))).toBe(true);
+    expect(seguiu(await passar("/overclock/videos/comercial-1-r169-por-dia.mp4"))).toBe(true);
+    expect(seguiu(await passar("/manifest.json"))).toBe(true);
+    // /sistema segue excluído pelo prefixo, não pela extensão. .js não é arquivo estático da loja.
+    expect(seguiu(await passar("/sistema/assets/x.js"))).toBe(true);
+    expect(regra).not.toContain("sistema");
+    for (const caminho of ["/inexistente.html", "/inexistente.json", "/inexistente.txt", "/wp-login.php"]) {
+      expect((await passar(caminho)).headers.get("x-middleware-rewrite"), caminho).toContain("/404/pagina");
+    }
+
+    const raiz = path.resolve(__dirname, "../..");
+    const hero = fs.readFileSync(path.join(raiz, "components/HomeHeroFullWidth.tsx"), "utf8");
+    expect(hero).toContain('poster="/banner-home-poster.jpg"');
+    expect(hero).toContain('aspectRatio: "3840 / 1548"');
+    expect(hero).toContain("min-h-32");
+    const poster = path.join(raiz, "public/banner-home-poster.jpg");
+    expect(fs.existsSync(poster)).toBe(true);
+    expect(fs.statSync(poster).size).toBeGreaterThan(1000);
   });
 
   it("alterar o catálogo continua pedindo a senha", async () => {

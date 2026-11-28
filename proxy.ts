@@ -264,7 +264,20 @@ function ehRepassado(pathname: string) {
 }
 
 /**
- * Arquivo que não existe (.html, .json, .txt solto) não pode responder 200.
+ * Extensões de arquivo estático que moram em public/ (vídeo do banner, áudio,
+ * fonte, pdf, apk, imagem). A mesma lista está no matcher, em texto fixo:
+ * o Next só aceita matcher constante. .html, .json e .txt soltos NÃO entram
+ * — um caminho desses que não existe continua 404. Manifesto (.webmanifest
+ * ou manifest.json) e o sitemap passam à parte.
+ *
+ * O proxy não lê o disco (não roda no Node). Por isso a decisão é pela
+ * extensão, não por existsSync.
+ */
+const EXTENSAO_ESTATICA =
+  /\.(?:svg|png|jpe?g|gif|webp|avif|ico|mp4|webm|mov|mp3|wav|pdf|apk|woff2?|ttf|otf)$/i
+
+/**
+ * Arquivo que não existe (.html, .json, .txt solto, .php) não pode responder 200.
  * robots, sitemap e llms.txt são de verdade e passam.
  */
 function arquivoInexistente(pathname: string) {
@@ -275,6 +288,8 @@ function arquivoInexistente(pathname: string) {
   if (p.startsWith('/sitemap/')) return false
   if (p === '/google1b28e73344ff3a8c.html') return false
   if (p.startsWith('/api/') || p.startsWith('/_next/') || p.startsWith('/painel')) return false
+  if (p === '/manifest.json' || p.endsWith('/manifest.json') || p.endsWith('.webmanifest')) return false
+  if (EXTENSAO_ESTATICA.test(p)) return false
   return true
 }
 
@@ -403,7 +418,11 @@ export const config = {
      */
     // google1b28e73344ff3a8c.html é o arquivo de verificação do Search Console
     // na raiz. Fica fora da tranca para ninguém reescrever nem redirecionar.
-    '/((?!_next/static|_next/image|favicon.ico|google1b28e73344ff3a8c\\.html|.*\\.(?:svg|png|jpg|jpeg|gif|webp)$).*)',
+    // Imagem, vídeo, áudio, fonte, pdf e apk também: são arquivo de public/.
+    // Sem o mp4 aqui, /banner-home.mp4 (banner do iPhone) caía no 404.
+    // .html, .json e .txt continuam entrando, para o 404 de arquivo solto.
+    // /sistema não está nesta exclusão: o prefixo ehRepassado cuida dele.
+    '/((?!_next/static|_next/image|favicon.ico|google1b28e73344ff3a8c\\.html|.*\\.(?:svg|png|jpg|jpeg|gif|webp|avif|ico|mp4|webm|mov|mp3|wav|pdf|apk|woff|woff2|ttf|otf)$).*)',
     // A regra de cima pula tudo o que termina em .png, .jpg… — pensada para
     // os arquivos de imagem do site. Só que ela pulava também uma chamada de
     // API cujo endereço terminasse assim (DELETE /api/products/qualquer.png),
