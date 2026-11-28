@@ -80,7 +80,7 @@ export default function HomeProductShelf({
                     </span>
                   </div>
 
-                  <Link href={href} className="relative mx-auto aspect-square w-full max-w-[160px] block my-2 overflow-hidden rounded-xl bg-white/[0.01]">
+                  <Link href={href} data-track="product" data-track-label={product.name} className="relative mx-auto aspect-square w-full max-w-[160px] block my-2 overflow-hidden rounded-xl bg-white/[0.01]">
                     <Image
                       src={product.image || "/logo.png"}
                       alt={product.name}
@@ -91,7 +91,7 @@ export default function HomeProductShelf({
                     />
                   </Link>
 
-                  <Link href={href} className="block mt-2">
+                  <Link href={href} data-track="product" data-track-label={product.name} className="block mt-2">
                     <h3 className="text-xs sm:text-sm font-bold leading-snug text-[var(--home-text)] line-clamp-3 group-hover:text-[var(--home-accent)] transition-colors">
                       {product.name}
                     </h3>
@@ -111,6 +111,8 @@ export default function HomeProductShelf({
                   <div className="grid grid-cols-2 gap-2 pt-1">
                     <Link
                       href={href}
+                      data-track="product"
+                      data-track-label={product.name}
                       className="inline-flex items-center justify-center gap-1.5 py-2 px-2 rounded-xl bg-[var(--home-accent)] hover:bg-red-700 text-xs font-black text-white transition shadow-md shadow-red-900/30"
                     >
                       <ShoppingCart size={13} />

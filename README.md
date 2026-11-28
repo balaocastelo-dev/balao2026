@@ -46,9 +46,10 @@ Este projeto é um e-commerce desenvolvido com Next.js, Tailwind CSS e TypeScrip
 
 Toda a administração mora em `/painel`, atrás de uma senha só: vendas, produtos
 e preços, CRM, equipe, Arena, conteúdo do site e assistência. Os endereços de
-antes (`/admin`, `/crm`, `/arena/admin`, `/dashboard`, `/gerador`, `/funcoes`)
-continuam valendo e levam para dentro dele. Como funciona e como acrescentar
-uma área: **[docs/painel.md](docs/painel.md)**.
+antes (`/admin`, `/crm`, `/arena/admin`, `/gerador`, `/funcoes`) continuam
+valendo e levam para dentro dele. `/dashboard` é o movimento do site
+(visitantes, páginas e cliques), com a mesma senha. Como funciona e como
+acrescentar uma área: **[docs/painel.md](docs/painel.md)**.
 
 ## Importação de Produtos
 

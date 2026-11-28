@@ -3,6 +3,7 @@
 import React, { createContext, useContext, useState, useEffect, useCallback, useRef } from "react";
 import { Product } from "@/lib/utils";
 import { aplicarPrecos, type PrecoAtual } from "@/lib/carrinho/precos";
+import { trackCartAdd } from "@/lib/tracking";
 
 export interface CartItem extends Product {
   quantity: number;
@@ -51,19 +52,7 @@ export function CartProvider({ children }: { children: React.ReactNode }) {
     }
   }, [items, isMounted]);
 
-  // Expose addToCart to window for Voice Agent
-  useEffect(() => {
-    if (typeof window !== "undefined") {
-        (window as any).balao_addToCart = (product: Product) => {
-            addToCart(product);
-            // Also dispatch a custom event for Toast
-            window.dispatchEvent(new CustomEvent('balao-toast', { detail: { message: `Adicionado: ${product.name}` } }));
-            setIsCartOpen(true); // Open cart to confirm
-        };
-    }
-  }, [items]); // Re-bind if needed, but addToCart is stable-ish. Better depends on nothing or addToCart
-
-  const addToCart = (product: Product) => {
+  const addToCart = useCallback((product: Product) => {
     setItems((prev) => {
       const existing = prev.find((item) => item.id === product.id);
       if (existing) {
@@ -73,9 +62,25 @@ export function CartProvider({ children }: { children: React.ReactNode }) {
       }
       return [...prev, { ...product, quantity: 1 }];
     });
-    // Optional: Open cart drawer on add
-    // setIsCartOpen(true);
-  };
+    trackCartAdd({
+      product_name: product.name,
+      label: product.name,
+      page_path: typeof window !== "undefined" ? window.location.pathname : undefined,
+    });
+  }, []);
+
+  // Expose addToCart to window for Voice Agent
+  useEffect(() => {
+    if (typeof window !== "undefined") {
+        const janela = window as Window & { balao_addToCart?: (product: Product) => void };
+        janela.balao_addToCart = (product: Product) => {
+            addToCart(product);
+            // Also dispatch a custom event for Toast
+            window.dispatchEvent(new CustomEvent('balao-toast', { detail: { message: `Adicionado: ${product.name}` } }));
+            setIsCartOpen(true); // Open cart to confirm
+        };
+    }
+  }, [addToCart]);
 
   const removeFromCart = (productId: string) => {
     setItems((prev) => prev.filter((item) => item.id !== productId));

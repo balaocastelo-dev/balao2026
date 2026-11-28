@@ -12,7 +12,7 @@ navegador.
 | Produtos e preços | Produtos, Categorias, Preços por fonte, Importação em massa, Cupons |
 | CRM e atendimento | Atendimento no WhatsApp, WhatsApp simples*, Números do atendimento, Clientes, Respostas e etiquetas |
 | Equipe | Vendedores, Usuários e acessos, Arena de vendas |
-| Site e conteúdo | Carrossel, Blocos da home, Barra de avisos, Páginas de vitrine, Gerador de páginas, Mapa do site |
+| Site e conteúdo | Movimento do site, Carrossel, Blocos da home, Barra de avisos, Páginas de vitrine, Gerador de páginas, Mapa do site |
 | Assistência técnica | Estoque de peças, Retirada de peças*, Senha de retirada* |
 | Sistema | Assistente de IA, Teste de imagens |
 
@@ -54,9 +54,21 @@ Continuam valendo e levam para dentro do painel
 | `/admin`, `/admin/<tela>` | `/painel`, `/painel/<tela>` |
 | `/crm` | `/painel/crm` |
 | `/arena/admin` | `/painel/arena` |
-| `/dashboard` | `/painel/indicadores` |
 | `/gerador` | `/painel/gerador` |
 | `/funcoes` | `/painel/mapa` |
+
+`/dashboard` **não** é mais atalho dos indicadores. É a tela de movimento do
+site (visitantes únicos, visualizações, pessoas online, páginas mais vistas e
+cliques). Quem procura faturamento e pedidos vai em `/painel/indicadores`. As
+duas usam a mesma senha (`PAINEL_PASSWORD`, cookie `balao_painel_session`).
+
+### Movimento do site (`/dashboard`)
+
+- A página fica `noindex` e o `robots.txt` já barra `/dashboard`. Não entra no sitemap.
+- `GET /api/dashboard/trafego` e `GET /api/dashboard/online` só respondem com a sessão do painel.
+- O rastreador (`VisitorTracker` + `GlobalConversionTracker`) grava visita, presença e clique no MySQL da loja. Presença é um `UPSERT` por visitante, a cada 30 segundos, só com a aba visível.
+- A migração é manual e só adiciona: `node --env-file=.env.local scripts/migrar-trafego-site.mjs` (antes, `--conferir` só mostra o que faria). Sem a tabela `site_presence`, a página abre e os números ficam zerados.
+- Um cron diário (`/api/cron/trafego-limpeza`, 4h de Brasília) apaga visita e clique com mais de 90 dias e presença parada há mais de 24 horas. Não mexe em pedido, produto nem cliente.
 
 ## As três portas
 
@@ -86,8 +98,9 @@ Estavam abertos na internet, para quem tivesse o endereço:
   endereço e CPF dos clientes — e `PATCH`/`DELETE` em `/api/orders/<id>`
   (mudar situação, que dispara e-mail ao cliente, e apagar pedido).
   `/api/orders/status`, que a página de "obrigado" consulta, segue pública.
-- **`/dashboard`** e `/api/dashboard/metrics` — faturamento, pedidos e vendas
-  por vendedor. Hoje é `/painel/indicadores`.
+- **`/api/dashboard/metrics`** — faturamento, pedidos e vendas por vendedor.
+  A tela disso é `/painel/indicadores`. O endereço `/dashboard` voltou a ser
+  página própria: o movimento do site, com a mesma senha.
 - **`/gerador`** — hoje `/painel/gerador`.
 - **`POST /api/arena/vendedores`** — criava competidor na Arena sem senha.
 

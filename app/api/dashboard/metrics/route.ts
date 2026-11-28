@@ -3,7 +3,7 @@ import { getDashboardMetrics } from "@/lib/dashboard-metrics";
 import { isPainelAuthenticated } from "@/lib/painel-auth";
 
 // Faturamento, pedidos e vendas por vendedor: só para quem entrou no painel.
-// (A tela que usava isto, /dashboard, hoje é /painel/indicadores.)
+// A tela disso é /painel/indicadores. /dashboard agora é o movimento do site.
 export async function GET(request: Request) {
   if (!(await isPainelAuthenticated())) {
     return NextResponse.json({ error: "Nao autorizado" }, { status: 401 });

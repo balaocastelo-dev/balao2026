@@ -95,9 +95,9 @@ const EXCECOES_PUBLICAS = ['/api/coupons/validate', '/api/seminovos/lead']
 // `/api/precos` entra aqui inteiro: até a leitura mostra as margens da loja e
 // de onde cada preço vem, e isso não é assunto de quem não tem a senha.
 //
-// `/api/dashboard` também: são o faturamento, os pedidos e as vendas por
-// vendedor da loja. Estavam abertos em /dashboard para quem tivesse o endereço;
-// hoje esses números só existem dentro do painel.
+// `/api/dashboard` também: faturamento e pedidos (`/metrics`) e o movimento
+// do site (`/trafego` e `/online`). A página /dashboard pede a senha no
+// próprio layout; estas APIs não respondem sem o cookie do painel.
 // `/api/entregas/painel`: lista as corridas com nome e endereço de cliente e
 // chama motoboy (custa dinheiro). A cotação do carrinho (/api/entregas/cotar) e
 // o aviso da 99 (/api/entregas/webhook, com segredo próprio) ficam públicos.

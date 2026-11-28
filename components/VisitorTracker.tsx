@@ -1,51 +1,60 @@
 "use client";
 
-import { useEffect, useRef } from "react";
+import { useEffect } from "react";
 import { usePathname } from "next/navigation";
+import { enviarSilencioso, lerOuCriarVisitanteId } from "@/lib/tracking";
+import { ehRotaInterna } from "@/lib/trafego";
+
+const PULSO_MS = 30_000;
 
 export default function VisitorTracker() {
   const pathname = usePathname();
-  const initialized = useRef(false);
 
   useEffect(() => {
-    // Evita chamadas duplicadas em StrictMode ou re-renders rápidos
-    // Mas queremos trackear mudanças de rota, então pathname é dependência
-    
-    const trackVisit = async () => {
-      try {
-        // Gerar um ID de visitante simples armazenado no localStorage
-        let visitorId = localStorage.getItem("visitor_id");
-        if (!visitorId) {
-          visitorId = Math.random().toString(36).substring(2) + Date.now().toString(36);
-          localStorage.setItem("visitor_id", visitorId);
-        }
+    if (!pathname || ehRotaInterna(pathname)) return;
 
-        // Enviar para API
-        // Usamos sendBeacon se possível para não bloquear, ou fetch
-        const data = { page: pathname, visitorId };
-        const blob = new Blob([JSON.stringify(data)], { type: 'application/json' });
-        
-        if (navigator.sendBeacon) {
-          navigator.sendBeacon('/api/track-visit', blob);
-        } else {
-          fetch('/api/track-visit', {
-            method: 'POST',
-            body: JSON.stringify(data),
-            headers: { 'Content-Type': 'application/json' },
-            keepalive: true
-          });
-        }
-      } catch (e) {
-        // Silently fail
-      }
+    let timer: number | null = null;
+
+    const visitante = () => lerOuCriarVisitanteId();
+
+    const registrarVisita = () => {
+      const visitorId = visitante();
+      if (!visitorId) return;
+      enviarSilencioso("/api/track-visit", { page: pathname, visitorId });
     };
 
-    // Debounce ou check se já trackeou essa pagina recentemente?
-    // Para simplificar, trackeamos cada mudança de rota como um pageview
-    // Mas para "Visitantes Únicos", o backend ou a query SQL filtra por visitorId
-    
-    trackVisit();
-    
+    const pulsar = () => {
+      if (document.visibilityState !== "visible") return;
+      const visitorId = visitante();
+      if (!visitorId) return;
+      enviarSilencioso("/api/track-heartbeat", { page: pathname, visitorId });
+    };
+
+    const parar = () => {
+      if (timer !== null) window.clearInterval(timer);
+      timer = null;
+    };
+
+    const ligar = () => {
+      parar();
+      if (document.visibilityState !== "visible") return;
+      pulsar();
+      timer = window.setInterval(pulsar, PULSO_MS);
+    };
+
+    registrarVisita();
+    ligar();
+
+    const aoMudarAba = () => {
+      if (document.visibilityState === "visible") ligar();
+      else parar();
+    };
+
+    document.addEventListener("visibilitychange", aoMudarAba);
+    return () => {
+      parar();
+      document.removeEventListener("visibilitychange", aoMudarAba);
+    };
   }, [pathname]);
 
   return null;

@@ -17,7 +17,18 @@ function cleanPayload(payload: TrackingPayload) {
   );
 }
 
-function getOrCreateVisitorId() {
+let conversaoMarcadaEm = 0;
+
+/** O clique já chamou trackWhatsAppClick / telefone / e-mail neste instante. */
+export function conversaoMarcadaNestaInteracao() {
+  return Date.now() - conversaoMarcadaEm < 120;
+}
+
+function marcarConversaoPropria() {
+  conversaoMarcadaEm = Date.now();
+}
+
+export function lerOuCriarVisitanteId() {
   if (typeof window === "undefined") return undefined;
 
   try {
@@ -32,29 +43,38 @@ function getOrCreateVisitorId() {
   }
 }
 
+function getOrCreateVisitorId() {
+  return lerOuCriarVisitanteId();
+}
+
+export function enviarSilencioso(url: string, body: unknown) {
+  try {
+    const payload = JSON.stringify(body);
+    if (navigator.sendBeacon) {
+      navigator.sendBeacon(url, new Blob([payload], { type: "application/json" }));
+      return;
+    }
+    void fetch(url, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: payload,
+      keepalive: true,
+    });
+  } catch {
+    // A navegação segue mesmo se o rastreio falhar.
+  }
+}
+
 function persistTrackingEvent(event: string, payload: TrackingPayload = {}) {
   if (typeof window === "undefined") return;
 
   try {
-    const body = JSON.stringify({
+    enviarSilencioso(TRACKING_ENDPOINT, {
       event,
       payload: {
         ...payload,
         visitor_id: payload.visitor_id || getOrCreateVisitorId(),
       },
-    });
-
-    if (navigator.sendBeacon) {
-      const blob = new Blob([body], { type: "application/json" });
-      navigator.sendBeacon(TRACKING_ENDPOINT, blob);
-      return;
-    }
-
-    void fetch(TRACKING_ENDPOINT, {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body,
-      keepalive: true,
     });
   } catch {
     // Silently fail to avoid affecting user actions.
@@ -130,7 +150,21 @@ export function trackLeadEvent(
   persistTrackingEvent(event, cleanPayload(eventPayload));
 }
 
+export function trackClique(event: string, payload: TrackingPayload = {}) {
+  const clean = cleanPayload(payload);
+  trackEvent(event, clean);
+  persistTrackingEvent(event, clean);
+}
+
+export function trackCartAdd(payload: TrackingPayload = {}) {
+  trackClique("cart_add", {
+    channel: "cart",
+    ...payload,
+  });
+}
+
 export function trackWhatsAppClick(payload: TrackingPayload = {}) {
+  marcarConversaoPropria();
   trackLeadEvent("whatsapp_click", {
     channel: "whatsapp",
     ...payload,
@@ -138,6 +172,7 @@ export function trackWhatsAppClick(payload: TrackingPayload = {}) {
 }
 
 export function trackPhoneClick(payload: TrackingPayload = {}) {
+  marcarConversaoPropria();
   trackLeadEvent("phone_click", {
     channel: "phone",
     ...payload,
@@ -145,6 +180,7 @@ export function trackPhoneClick(payload: TrackingPayload = {}) {
 }
 
 export function trackMailClick(payload: TrackingPayload = {}) {
+  marcarConversaoPropria();
   trackLeadEvent("email_click", {
     channel: "email",
     ...payload,

@@ -31,7 +31,7 @@ export default function ProductCard({ product, variant = "grid" }: { product: Pr
   if (variant === "list") {
     return (
       <div className="site-surface-soft rounded-2xl shadow-lg hover:-translate-y-0.5 hover:border-[var(--site-accent-soft)] hover:shadow-2xl transition-all duration-300 overflow-hidden flex flex-col md:flex-row h-full group">
-        <Link href={productHref} className="flex-1 flex flex-col md:flex-row">
+        <Link href={productHref} data-track="product" data-track-label={product.name} className="flex-1 flex flex-col md:flex-row">
           <div
             ref={imageRef}
             className="relative w-full md:w-32 pt-[100%] md:pt-0 md:h-auto md:min-h-[8rem] overflow-hidden shrink-0 bg-[var(--site-panel-muted)]"
@@ -87,8 +87,10 @@ export default function ProductCard({ product, variant = "grid" }: { product: Pr
         </Link>
         
         <div className="p-3 md:w-40 flex items-center justify-center border-t md:border-t-0 md:border-l border-[var(--site-border)] bg-[var(--site-panel-muted)]/80 md:bg-transparent">
-          <button 
+          <button
               onClick={handleAddToCart}
+              data-track="product"
+              data-track-label={product.name}
               className="w-full bg-[#E60012] hover:bg-[#cc0010] active:scale-95 transform text-white font-bold py-2 px-3 rounded text-sm transition-all flex items-center justify-center gap-2 shadow-lg shadow-red-950/20"
           >
               <ShoppingCart size={16} />
@@ -101,7 +103,7 @@ export default function ProductCard({ product, variant = "grid" }: { product: Pr
 
   return (
     <div className="site-surface-soft rounded-2xl shadow-lg hover:-translate-y-0.5 hover:border-[var(--site-accent-soft)] hover:shadow-2xl transition-all duration-300 overflow-hidden flex flex-col h-full group">
-      <Link href={productHref} className="flex-1">
+      <Link href={productHref} data-track="product" data-track-label={product.name} className="flex-1">
         <div ref={imageRef} className="relative pt-[100%] overflow-hidden bg-[var(--site-panel-muted)]">
              <SeloProntaEntrega availability={product.availability} />
              <AvisoImagemIlustrativa url={product.image} />
@@ -154,8 +156,10 @@ export default function ProductCard({ product, variant = "grid" }: { product: Pr
       </Link>
       
       <div className="p-3 md:p-4 pt-0 mt-auto">
-        <button 
+        <button
             onClick={handleAddToCart}
+            data-track="product"
+            data-track-label={product.name}
             className="w-full bg-[#E60012] hover:bg-[#cc0010] active:scale-95 transform text-white font-bold py-2 px-3 md:px-4 rounded transition-all flex items-center justify-center gap-2 text-sm sm:text-base shadow-lg shadow-red-950/20"
         >
             <ShoppingCart size={18} />
