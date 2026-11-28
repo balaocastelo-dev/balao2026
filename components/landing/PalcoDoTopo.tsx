@@ -111,6 +111,8 @@ export default function PalcoDoTopo({
                 href={linkDoWhats}
                 target="_blank"
                 rel="noopener noreferrer"
+                data-track="banner"
+                data-track-label={`banner-${origem}`}
                 className="cpt-botao cpt-botao--acao"
                 onClick={() =>
                   trackWhatsAppClick({ page_path: `/${origem}`, source: `topo_${origem}`, label: botao })

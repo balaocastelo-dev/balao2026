@@ -13,6 +13,7 @@ import {
   KeyRound,
   LayoutGrid,
   ListChecks,
+  Activity,
   Map as MapIcon,
   MessageCircle,
   MessageSquareText,
@@ -68,7 +69,8 @@ export type ItemDoPainel = {
    * Tela que fica fora do /painel e abre em outra aba. São as telas de balcão,
    * usadas por quem não tem a senha do painel — cada uma com o endereço e a
    * entrada que já tinha (a senha do dia na assistência; o caixa, hoje, abre
-   * sem senha) — e a tela antiga do WhatsApp.
+   * sem senha) — a tela antiga do WhatsApp e o movimento do site (/dashboard),
+   * que usa a mesma senha do painel.
    */
   fora?: boolean;
 };
@@ -96,7 +98,7 @@ export const MENU_DO_PAINEL: GrupoDoPainel[] = [
         href: "/painel/indicadores",
         palavras: "dashboard faturamento relatório métricas vendas visitas leads",
         rotulo: "Indicadores",
-        descricao: "Faturamento, pedidos, visitas e contatos por período.",
+        descricao: "Faturamento, pedidos e contatos por período.",
         icone: BarChart3,
         moldura: "livre",
       },
@@ -270,6 +272,15 @@ export const MENU_DO_PAINEL: GrupoDoPainel[] = [
     chave: "site",
     rotulo: "Site e conteúdo",
     itens: [
+      {
+        href: "/dashboard",
+        palavras: "dashboard movimento visitantes online pageviews cliques tráfego do site",
+        rotulo: "Movimento do site",
+        descricao: "Quem está no site agora, as páginas mais vistas e os cliques nos botões.",
+        icone: Activity,
+        moldura: "livre",
+        fora: true,
+      },
       {
         href: "/painel/carrossel",
         palavras: "banner carrossel imagem topo",

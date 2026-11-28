@@ -44,6 +44,7 @@ export default function LayoutWrapper({
   // O painel inteiro (/painel e tudo embaixo dele) é tela de trabalho: tem o
   // próprio menu e rola por dentro, sem o rodapé nem o botão da loja.
   const isPainel = pathname === "/painel" || pathname.startsWith("/painel/");
+  const isDashboard = pathname === "/dashboard" || pathname.startsWith("/dashboard/");
   const isFullscreenPanel =
     isCrmPage ||
     isPaginaVendedor ||
@@ -55,7 +56,8 @@ export default function LayoutWrapper({
     // O caixa (PDV) é tela de balcão: ocupa a tela toda e rola por dentro.
     pathname === "/pdv" ||
     pathname.startsWith("/pdv/") ||
-    isPainel;
+    isPainel ||
+    isDashboard;
 
   return (
     <SidebarProvider>
@@ -85,7 +87,7 @@ export default function LayoutWrapper({
               // no celular, 100vh inclui o trecho escondido atrás da barra do
               // navegador, e o fim do menu ficava fora de alcance.
               `flex h-screen w-full max-w-full flex-col overflow-hidden print:h-auto print:overflow-visible ${
-                (isPainel && pathname !== "/painel/crm") || pathname === "/whatsapp"
+                (isPainel && pathname !== "/painel/crm") || pathname === "/whatsapp" || isDashboard
                   ? "supports-[height:100dvh]:h-dvh"
                   : ""
               }`

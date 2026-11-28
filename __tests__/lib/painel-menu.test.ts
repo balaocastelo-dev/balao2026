@@ -58,12 +58,20 @@ describe("mapa do painel", () => {
     }
   });
 
-  it("toda tela de balcão fica fora do /painel e existe", () => {
+  it("tela fora do /painel abre em outro endereço e a página existe", () => {
     expect(deFora.length).toBeGreaterThan(0);
     for (const item of deFora) {
       expect(item.href.startsWith("/painel"), item.href).toBe(false);
       expect(existsSync(join(RAIZ, "app", item.href, "page.tsx")), `${item.href} sem página`).toBe(true);
     }
+  });
+
+  it("o movimento do site fica em /dashboard, fora do /painel, com a mesma senha", () => {
+    const item = itens.find((i) => i.href === "/dashboard");
+    expect(item?.fora).toBe(true);
+    expect(item?.rotulo).toBe("Movimento do site");
+    expect(existsSync(join(RAIZ, "app", "dashboard", "page.tsx"))).toBe(true);
+    expect(existsSync(join(RAIZ, "app", "dashboard", "layout.tsx"))).toBe(true);
   });
 
   it("nenhuma área do painel fica fora do menu", () => {
@@ -115,6 +123,10 @@ describe("mapa do painel", () => {
 });
 
 describe("endereços antigos da administração", () => {
+  it("o movimento do site não é mais um atalho dos indicadores", () => {
+    expect(ENDERECOS_ANTIGOS.some((e) => e.de === "/dashboard" || e.para === "/dashboard")).toBe(false);
+  });
+
   it("todos levam para dentro do /painel", () => {
     for (const { de, para } of ENDERECOS_ANTIGOS) {
       expect(de.startsWith("/painel"), de).toBe(false);

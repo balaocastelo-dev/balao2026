@@ -17,7 +17,8 @@
 export const ENDERECOS_ANTIGOS: { de: string; para: string }[] = [
   { de: "/admin", para: "/painel" },
   { de: "/admin/:caminho*", para: "/painel/:caminho*" },
-  { de: "/dashboard", para: "/painel/indicadores" },
+  // /dashboard deixou de ser atalho dos indicadores. Agora é o movimento do
+  // site (visitantes, páginas e cliques). Indicadores seguem em /painel/indicadores.
   { de: "/crm", para: "/painel/crm" },
   { de: "/arena/admin", para: "/painel/arena" },
   { de: "/gerador", para: "/painel/gerador" },

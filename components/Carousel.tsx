@@ -78,21 +78,35 @@ export default function Carousel({ images }: { images: CarouselImage[] }) {
           className="flex h-full transition-transform duration-500 ease-out"
           style={{ transform: `translateX(-${currentIndex * 100}%)` }}
         >
-          {images.map((image) => (
-            <div key={image.id} className="relative h-full min-w-full bg-transparent">
-               <Image
-                  src={image.image_url}
-                  alt={image.title || "Banner"}
-                  fill
-                  className="h-full w-full"
-                  style={{ objectFit: "fill" }}
-                  priority={currentIndex === 0}
-                  sizes="(max-width: 768px) 100vw, (max-width: 1200px) 100vw, 100vw"
-                  unoptimized
-               />
-               {/* Title removed as requested */}
-            </div>
-          ))}
+          {images.map((image, index) => {
+            const rotulo = image.title?.trim() || `banner-${index + 1}`;
+            const link = typeof image.link === "string" ? image.link.trim() : "";
+            const classe = "relative block h-full min-w-full bg-transparent";
+            const foto = (
+              <Image
+                src={image.image_url}
+                alt={image.title || "Banner"}
+                fill
+                className="h-full w-full"
+                style={{ objectFit: "fill" }}
+                priority={currentIndex === 0}
+                sizes="(max-width: 768px) 100vw, (max-width: 1200px) 100vw, 100vw"
+                unoptimized
+              />
+            );
+            if (link.startsWith("/") || link.startsWith("http")) {
+              return (
+                <a key={image.id} href={link} className={classe} data-track="banner" data-track-label={rotulo}>
+                  {foto}
+                </a>
+              );
+            }
+            return (
+              <div key={image.id} className={classe} data-track="banner" data-track-label={rotulo}>
+                {foto}
+              </div>
+            );
+          })}
         </div>
 
         {/* Navigation Buttons (visible on hover) */}

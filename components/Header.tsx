@@ -280,7 +280,7 @@ export default function Header() {
           </Link>
           
           <div className="relative" onMouseEnter={handleCartMouseEnter} onMouseLeave={handleCartMouseLeave}>
-            <Link href="/cart" id="cart-icon-container" className="relative group flex items-center gap-2 active:scale-95 transition-transform">
+            <Link href="/cart" id="cart-icon-container" data-track="cart" data-track-label="Ícone do carrinho" className="relative group flex items-center gap-2 active:scale-95 transition-transform">
                <div className={`rounded-full p-2 shadow-sm transition-colors ${actionIconClassName}`}>
                   <ShoppingCart size={18} className="md:h-5 md:w-5" strokeWidth={2.5} />
                </div>

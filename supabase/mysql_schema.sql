@@ -270,7 +270,7 @@ CREATE TABLE IF NOT EXISTS products (
 
 CREATE TABLE IF NOT EXISTS site_conversion_events (
   id VARCHAR(255) PRIMARY KEY,
-  created_at TEXT,
+  created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
   event_name TEXT NOT NULL,
   event_category TEXT,
   channel TEXT,
@@ -288,9 +288,20 @@ CREATE TABLE IF NOT EXISTS site_conversion_events (
 
 CREATE TABLE IF NOT EXISTS site_visits (
   id VARCHAR(255) PRIMARY KEY,
-  created_at TEXT,
+  created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
   page TEXT,
   visitor_id TEXT
+) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+
+-- Presença ao vivo: uma linha por visitante. O script
+-- scripts/migrar-trafego-site.mjs cria isto no banco que já está no ar
+-- e ajusta created_at das tabelas acima, sem apagar linha.
+CREATE TABLE IF NOT EXISTS site_presence (
+  visitor_id VARCHAR(64) NOT NULL PRIMARY KEY,
+  last_seen DATETIME(3) NOT NULL,
+  page VARCHAR(512) NULL,
+  updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
+  KEY idx_site_presence_last_seen (last_seen)
 ) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
 
 CREATE TABLE IF NOT EXISTS topbar_messages (

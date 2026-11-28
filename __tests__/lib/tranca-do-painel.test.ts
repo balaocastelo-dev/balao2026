@@ -111,9 +111,17 @@ describe("tranca do painel", () => {
     expect(seguiu(await passar("/api/orders/status?orderId=abc123"))).toBe(true);
   });
 
-  it("os números de faturamento só saem com a senha", async () => {
-    expect((await passar("/api/dashboard/metrics")).status).toBe(401);
-    expect(seguiu(await passar("/api/dashboard/metrics", { cookie: tokenDe(SENHA) }))).toBe(true);
+  it("os números de faturamento e o movimento do site só saem com a senha", async () => {
+    for (const caminho of ["/api/dashboard/metrics", "/api/dashboard/trafego", "/api/dashboard/online"]) {
+      expect((await passar(caminho)).status, caminho).toBe(401);
+      expect(seguiu(await passar(caminho, { cookie: tokenDe(SENHA) })), caminho).toBe(true);
+    }
+  });
+
+  it("a página /dashboard não cai no 404 de arquivo inexistente", async () => {
+    expect(seguiu(await passar("/dashboard"))).toBe(true);
+    expect(seguiu(await passar("/dashboard/"))).toBe(true);
+    expect(seguiu(await passar("/dashboard/relatorio.json"))).toBe(true);
   });
 
   it("a loja continua aberta: catálogo, busca, carrinho e compra não pedem senha", async () => {

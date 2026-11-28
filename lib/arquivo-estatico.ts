@@ -139,7 +139,18 @@ export function arquivoPublico(pathname: string) {
 export function arquivoInexistente(pathname: string, soubots: boolean) {
   if (ehRepassado(pathname, soubots)) return false;
   const p = semBarra(pathname).toLowerCase();
-  if (p === "/api" || p.startsWith("/api/") || p.startsWith("/_next/") || p === "/painel" || p.startsWith("/painel/")) {
+  // /dashboard é a tela de movimento do site. Sem esta isenção, um endereço
+  // com ponto embaixo dela (e o próprio caminho, se um dia ganhar extensão)
+  // cairia no 404 de arquivo antes da página.
+  if (
+    p === "/api" ||
+    p.startsWith("/api/") ||
+    p.startsWith("/_next/") ||
+    p === "/painel" ||
+    p.startsWith("/painel/") ||
+    p === "/dashboard" ||
+    p.startsWith("/dashboard/")
+  ) {
     return false;
   }
   if (rotaRealComPonto(pathname)) return false;

@@ -4,7 +4,11 @@ import React from "react";
 
 export default function HomeHeroFullWidth() {
   return (
-    <section className="w-full relative overflow-hidden rounded-[2.5rem] border border-slate-700/80 bg-black shadow-2xl">
+    <section
+      data-track="banner"
+      data-track-label="banner-iphone"
+      className="w-full relative overflow-hidden rounded-[2.5rem] border border-slate-700/80 bg-black shadow-2xl"
+    >
       <video
         autoPlay
         muted

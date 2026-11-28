@@ -1,4 +1,5 @@
 ﻿import { turso, isTursoActive } from "@/lib/turso";
+import { instanteParaMysql } from "@/lib/trafego";
 
 type OrderItemRow = {
   product_name: string | null;
@@ -174,11 +175,11 @@ async function getDashboardMetricsTurso(opts: {
     let visitsWhere = "1=1";
     if (startDate) {
       visitsWhere += " AND created_at >= ?";
-      visitsWhereArgs.push(startDate);
+      visitsWhereArgs.push(instanteParaMysql(startDate));
     }
     if (endDate) {
       visitsWhere += " AND created_at <= ?";
-      visitsWhereArgs.push(endDate);
+      visitsWhereArgs.push(instanteParaMysql(endDate));
     }
     const totalVisitsRes = await turso.execute({
       sql: `SELECT COUNT(*) as c FROM site_visits WHERE ${visitsWhere}`,
@@ -188,7 +189,7 @@ async function getDashboardMetricsTurso(opts: {
 
     const visits24hRes = await turso.execute({
       sql: `SELECT COUNT(*) as c FROM site_visits WHERE created_at >= ?`,
-      args: [oneDayAgo],
+      args: [instanteParaMysql(oneDayAgo)],
     });
     visits24h = Number((visits24hRes.rows[0] as any)?.c || 0);
   } catch (e) {
