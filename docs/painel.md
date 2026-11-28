@@ -68,7 +68,7 @@ duas usam a mesma senha (`PAINEL_PASSWORD`, cookie `balao_painel_session`).
 - `GET /api/dashboard/trafego` e `GET /api/dashboard/online` só respondem com a sessão do painel.
 - O rastreador (`VisitorTracker` + `GlobalConversionTracker`) grava visita, presença e clique no MySQL da loja. Presença é um `UPSERT` por visitante, a cada 30 segundos, só com a aba visível.
 - A migração é manual e só adiciona: `node --env-file=.env.local scripts/migrar-trafego-site.mjs` (antes, `--conferir` só mostra o que faria). Sem a tabela `site_presence`, a página abre e os números ficam zerados.
-- Um cron diário (`/api/cron/trafego-limpeza`, 4h de Brasília) apaga visita e clique com mais de 90 dias e presença parada há mais de 24 horas. Não mexe em pedido, produto nem cliente.
+- Um cron diário (`/api/cron/trafego-limpeza`, 4h de Brasília) apaga só a presença parada há mais de 24 horas. Visitas e cliques ficam guardados. Não mexe em pedido, produto nem cliente.
 
 ## As três portas
 

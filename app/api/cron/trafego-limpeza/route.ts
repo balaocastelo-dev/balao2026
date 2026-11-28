@@ -23,8 +23,9 @@ function tabelaNaoExiste(erro: unknown) {
   return mensagem.includes("doesn't exist") || mensagem.includes("does not exist") || mensagem.includes("no such table");
 }
 
-async function apagarEmLotes(sql: string, limite: string) {
+async function apagarPresencaParada(limite: string) {
   let apagados = 0;
+  const sql = `DELETE FROM site_presence WHERE last_seen < ? LIMIT ${LOTE}`;
   for (let i = 0; i < LOTES; i += 1) {
     const res = await turso.execute({ sql, args: [limite] });
     const n = res.rowsAffected || 0;
@@ -36,8 +37,8 @@ async function apagarEmLotes(sql: string, limite: string) {
 
 /**
  * Uma vez por dia (vercel.json, 7h UTC = 4h em Brasília).
- * Só tráfego antigo: visitas e cliques com mais de 90 dias, presença parada
- * há mais de 24 horas. Não mexe em pedido, produto nem cliente.
+ * Apaga só a presença parada há mais de 24 horas. Visitas e cliques
+ * ficam guardados. Não mexe em pedido, produto nem cliente.
  */
 export async function GET(req: Request) {
   if (!(await autorizado(req))) {
@@ -47,40 +48,15 @@ export async function GET(req: Request) {
     return NextResponse.json({ ok: true, pulado: true });
   }
 
-  const limiteVisita = dataUtcMysql(new Date(Date.now() - 90 * DIA_MS));
   const limitePresenca = dataUtcMysql(new Date(Date.now() - DIA_MS));
-  const resultado: Record<string, number | string> = {};
-
-  const passos: Array<{ chave: string; sql: string; limite: string }> = [
-    {
-      chave: "visitas",
-      sql: `DELETE FROM site_visits WHERE created_at IS NOT NULL AND created_at <> '' AND created_at < ? LIMIT ${LOTE}`,
-      limite: limiteVisita,
-    },
-    {
-      chave: "cliques",
-      sql: `DELETE FROM site_conversion_events WHERE created_at IS NOT NULL AND created_at <> '' AND created_at < ? LIMIT ${LOTE}`,
-      limite: limiteVisita,
-    },
-    {
-      chave: "presenca",
-      sql: `DELETE FROM site_presence WHERE last_seen < ? LIMIT ${LOTE}`,
-      limite: limitePresenca,
-    },
-  ];
-
-  for (const passo of passos) {
-    try {
-      resultado[passo.chave] = await apagarEmLotes(passo.sql, passo.limite);
-    } catch (erro) {
-      if (tabelaNaoExiste(erro)) {
-        resultado[passo.chave] = "tabela ainda não existe";
-        continue;
-      }
-      console.error(`[trafego] limpeza de ${passo.chave} falhou`);
-      return NextResponse.json({ ok: false, resultado }, { status: 500 });
+  try {
+    const presenca = await apagarPresencaParada(limitePresenca);
+    return NextResponse.json({ ok: true, resultado: { presenca } });
+  } catch (erro) {
+    if (tabelaNaoExiste(erro)) {
+      return NextResponse.json({ ok: true, resultado: { presenca: "tabela ainda não existe" } });
     }
+    console.error("[trafego] limpeza da presença falhou");
+    return NextResponse.json({ ok: false }, { status: 500 });
   }
-
-  return NextResponse.json({ ok: true, resultado });
 }

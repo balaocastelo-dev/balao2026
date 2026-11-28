@@ -297,5 +297,10 @@ describe("o que a migração pode fazer", () => {
 
     const vercel = readFileSync(new URL("../../vercel.json", import.meta.url), "utf8");
     expect(vercel).toContain("/api/cron/trafego-limpeza");
+
+    const cron = readFileSync(new URL("../../app/api/cron/trafego-limpeza/route.ts", import.meta.url), "utf8");
+    expect(cron).toMatch(/DELETE\s+FROM\s+site_presence/i);
+    expect(cron).not.toMatch(/DELETE\s+FROM\s+site_visits/i);
+    expect(cron).not.toMatch(/DELETE\s+FROM\s+site_conversion_events/i);
   });
 });

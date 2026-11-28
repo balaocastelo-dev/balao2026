@@ -121,6 +121,7 @@ describe("tranca do painel", () => {
   it("a página /dashboard não cai no 404 de arquivo inexistente", async () => {
     expect(seguiu(await passar("/dashboard"))).toBe(true);
     expect(seguiu(await passar("/dashboard/"))).toBe(true);
+    expect(seguiu(await passar("/dashboard/relatorio.json"))).toBe(true);
   });
 
   it("a loja continua aberta: catálogo, busca, carrinho e compra não pedem senha", async () => {
