@@ -86,6 +86,8 @@ A propriedade `https://www.balao.info/` já tem as duas provas no código:
 - meta `google-site-verification` no layout (`app/layout.tsx`), então entra no `<head>` de todas as páginas do Next; as páginas HTML soltas em `public/` levam a mesma meta;
 - arquivo `public/google1b28e73344ff3a8c.html`, servido em `/google1b28e73344ff3a8c.html`. O `proxy.ts` não casa esse caminho, e não há rewrite nem redirect para ele.
 
+Arquivo estático que não existe (imagem, fonte, js, css, mídia, html, xml solto) responde 404. A lista do que existe em `public/` é gerada no build (`scripts/gerar-manifesto-publico.mjs`, chamado pelo `next.config.ts`) e o proxy só olha essa lista — ele não lê o disco. Rota de verdade com ponto no endereço continua valendo: `/blog/rss.xml`, `/blog/feed.xml`, `/sitemap.xml`, `/robots.txt`, `/llms.txt`. Slug de produto com ponto numérico (`15.6`, como o fallback de `lib/db.ts` grava) não é arquivo e não vira 404. `/captura-fornecedor.js` e o `particles.min.js` de `/softwares` (e das páginas irmãs) estão em `public/` e carregam. `/sistema` não entra nessa regra.
+
 O nome da unidade no site é Balão da Informática Anchieta (antes, Castelo). CNPJ e endereço continuam 34.397.947/0001-08 e Av. Anchieta, 789, Cambuí. O Instagram oficial é https://www.instagram.com/balaoanchieta/ . O e-mail balaocastelo@balaodainformatica.com.br continua o mesmo. A página de toner responde em /toner; /tonner devolve 301.
 
 Assim que publicar:

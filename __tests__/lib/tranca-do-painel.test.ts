@@ -18,7 +18,7 @@ function tokenDe(senha: string) {
 
 async function passar(
   caminho: string,
-  opcoes: { metodo?: string; cookie?: string; cookieBalcao?: string } = {}
+  opcoes: { metodo?: string; cookie?: string; cookieBalcao?: string; origem?: string } = {}
 ) {
   const { proxy } = await import("@/proxy");
   const headers = new Headers();
@@ -26,7 +26,7 @@ async function passar(
   if (opcoes.cookie) cookies.push(`${COOKIE}=${opcoes.cookie}`);
   if (opcoes.cookieBalcao) cookies.push(`controle_admin_auth=${opcoes.cookieBalcao}`);
   if (cookies.length) headers.set("cookie", cookies.join("; "));
-  const request = new NextRequest(new URL(caminho, "https://www.balao.info"), {
+  const request = new NextRequest(new URL(caminho, opcoes.origem || "https://www.balao.info"), {
     method: opcoes.metodo || "GET",
     headers,
   });
@@ -141,36 +141,45 @@ describe("tranca do painel", () => {
     expect((await passar("/api/products/qualquer.png", { metodo: "DELETE" })).status).toBe(401);
     expect((await passar("/painel/produtos.png")).status).toBe(307);
     // MEU BLING, Hub e páginas prontas: o .js/.css/.webmanifest segue para o rewrite.
+    // /app no www não entra: a isenção é só no host do soubots.
     for (const caminho of [
       "/sistema/assets/index-C00Ho9ho.js",
       "/sistema/assets/index-CUz4bmgM.css",
       "/sistema/manifest.webmanifest",
       "/sistema/api/v1/saude",
       "/mybots/assets/app.js",
-      "/app/assets/app.js",
       "/3d/engine.91f7523ff7.js",
     ]) {
       expect(seguiu(await passar(caminho)), caminho).toBe(true);
     }
+    expect((await passar("/app/assets/app.js")).headers.get("x-middleware-rewrite")).toContain("/404/pagina");
+    expect(
+      seguiu(await passar("/app/assets/app.js", { origem: "https://www.soubots.com" }))
+    ).toBe(true);
     const falso = await passar("/index.html");
     expect(falso.headers.get("x-middleware-rewrite")).toContain("/404/pagina");
   });
 
-  it("vídeo e arquivo estático passam; html, json e txt soltos que não existem continuam 404", async () => {
+  it("arquivo que existe em public/ passa; o que não existe, com extensão conhecida, dá 404", async () => {
     const { config } = await import("@/proxy");
     const regra = String(config.matcher[0]);
-    for (const ext of ["mp4", "webm", "mov", "ico", "woff", "woff2", "ttf", "otf", "pdf", "mp3", "wav", "apk", "avif"]) {
-      expect(regra, ext).toMatch(new RegExp(`\\|${ext}(?:\\||\\))`));
-      expect(seguiu(await passar(`/midia/arquivo.${ext}`)), ext).toBe(true);
+    // O matcher não pula mais .png/.mp4. Se pulasse, /icon.png voltaria 200 em HTML.
+    expect(regra).not.toMatch(/png\|jpg/);
+    expect(regra).not.toContain("sistema");
+    for (const ext of ["mp4", "webm", "svg", "png", "js", "html"]) {
+      expect((await passar(`/midia/arquivo.${ext}`)).headers.get("x-middleware-rewrite"), ext).toContain(
+        "/404/pagina"
+      );
     }
     expect(seguiu(await passar("/banner-home.mp4"))).toBe(true);
+    expect(seguiu(await passar("/banner-home-poster.jpg"))).toBe(true);
     expect(seguiu(await passar("/video_avatar_campanha.mp4"))).toBe(true);
     expect(seguiu(await passar("/overclock/videos/comercial-1-r169-por-dia.mp4"))).toBe(true);
-    expect(seguiu(await passar("/manifest.json"))).toBe(true);
-    // /sistema segue excluído pelo prefixo, não pela extensão. .js não é arquivo estático da loja.
+    expect(seguiu(await passar("/captura-fornecedor.js"))).toBe(true);
+    expect((await passar("/manifest.json")).headers.get("x-middleware-rewrite")).toContain("/404/pagina");
+    // /sistema segue excluído pelo prefixo, não pela extensão.
     expect(seguiu(await passar("/sistema/assets/x.js"))).toBe(true);
-    expect(regra).not.toContain("sistema");
-    for (const caminho of ["/inexistente.html", "/inexistente.json", "/inexistente.txt", "/wp-login.php"]) {
+    for (const caminho of ["/inexistente.html", "/inexistente.json", "/inexistente.txt", "/wp-login.php", "/icon.png"]) {
       expect((await passar(caminho)).headers.get("x-middleware-rewrite"), caminho).toContain("/404/pagina");
     }
 
