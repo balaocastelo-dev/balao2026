@@ -1,5 +1,6 @@
 import { NextResponse } from "next/server";
 import { gravarEvento } from "@/lib/trafego-gravar";
+import { lerCorpoDoRastreio } from "@/lib/trafego";
 
 export const dynamic = "force-dynamic";
 
@@ -12,7 +13,7 @@ export async function POST(request: Request) {
     const texto = await request.text();
     if (texto.length > CORPO_MAX) return new NextResponse(null, { status: 413 });
 
-    const corpo = JSON.parse(texto) as { event?: unknown; payload?: unknown };
+    const corpo = lerCorpoDoRastreio(texto) as { event?: unknown; payload?: unknown };
     const resultado = await gravarEvento(request.headers, corpo);
     if (resultado.status === 204) return new NextResponse(null, { status: 204 });
     if (resultado.status === 400) return NextResponse.json({ success: false }, { status: 400 });

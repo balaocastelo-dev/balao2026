@@ -1,5 +1,6 @@
 import { DashboardMetrics, getDashboardMetrics } from "@/lib/dashboard-metrics";
 import { turso, isTursoActive } from "@/lib/turso";
+import { dataUtcMysql, filtroDeInstante, instanteComparavel } from "@/lib/trafego";
 
 type ConversionEventRow = {
   created_at: string;
@@ -56,16 +57,14 @@ export async function getPainelMetrics(params: {
   }
 
   const { startDate, endDate } = params;
-  const where: string[] = [];
-  const args: string[] = [];
-  if (startDate) {
-    where.push("created_at >= ?");
-    args.push(startDate);
-  }
-  if (endDate) {
-    where.push("created_at <= ?");
-    args.push(endDate);
-  }
+  const instanteDe = (valor: string | null | undefined) => {
+    if (!valor) return null;
+    const data = new Date(valor);
+    return Number.isNaN(data.getTime()) ? null : data;
+  };
+  const periodo = filtroDeInstante("created_at", instanteDe(startDate), instanteDe(endDate));
+  const where = periodo.sql === "1=1" ? [] : [periodo.sql];
+  const args = periodo.args;
 
   let rows: ConversionEventRow[] = [];
   try {
@@ -100,9 +99,11 @@ export async function getPainelMetrics(params: {
   const events = rows;
   const leadEvents = events.filter((event) => LEAD_EVENT_NAMES.has(event.event_name));
   const oneDayAgo = new Date(Date.now() - 24 * 60 * 60 * 1000);
-  const leadEvents24h = leadEvents.filter(
-    (event) => new Date(event.created_at).getTime() >= oneDayAgo.getTime()
-  ).length;
+  const corte24h = dataUtcMysql(oneDayAgo).slice(0, 19);
+  const leadEvents24h = leadEvents.filter((event) => {
+    const texto = instanteComparavel(String(event.created_at || ""));
+    return texto !== null && texto >= corte24h;
+  }).length;
 
   const eventBreakdownMap = countBy(events, (event) => EVENT_LABELS[event.event_name] || event.event_name);
   const sourceMap = countBy(leadEvents, (event) => event.source || "Sem origem");

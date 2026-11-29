@@ -14,6 +14,10 @@ export async function GET() {
     return NextResponse.json(online);
   } catch {
     console.error("[trafego] online indisponível");
-    return NextResponse.json({ onlineAgora: 0, atualizadoEm: new Date().toISOString() });
+    return NextResponse.json({
+      onlineAgora: 0,
+      atualizadoEm: new Date().toISOString(),
+      aviso: "Não foi possível ler quem está online agora.",
+    });
   }
 }

@@ -7,7 +7,9 @@
 
 import { randomUUID } from "crypto";
 import { turso, isTursoActive } from "@/lib/turso";
+import { garantirEsquemaDoTrafego, limparGarantiaDoEsquema } from "@/lib/trafego-esquema";
 import {
+  codigoDoErroSql,
   dataUtcMysql,
   destinoPublico,
   ehBot,
@@ -33,6 +35,7 @@ export function limparEstadoDoTrafego() {
   pausaAte.clear();
   vistoEm.clear();
   contagem.clear();
+  limparGarantiaDoEsquema();
 }
 
 function agoraMs() {
@@ -93,7 +96,8 @@ async function executar(chave: string, sql: string, args: unknown[]) {
     await turso.execute({ sql, args });
     return true;
   } catch (erro) {
-    console.error(`[trafego] falha ao gravar ${chave}`);
+    const codigo = codigoDoErroSql(erro);
+    console.error(`[trafego] falha ao gravar ${chave}${codigo ? ` (${codigo})` : ""}`);
     if (tabelaNaoExiste(erro)) pausarBanco(chave);
     return false;
   }
@@ -209,6 +213,7 @@ export async function gravarPresenca(
     return { status: 200 as const, body: { ok: true } };
   }
   lembrar(chave);
+  await garantirEsquemaDoTrafego();
 
   await executar(
     "site_presence",
