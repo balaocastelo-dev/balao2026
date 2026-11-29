@@ -1,6 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { Suspense } from "react";
-import { Bangers } from "next/font/google";
+import { bangers } from "@/lib/fontes/locais";
 import Script from "next/script";
 import "./globals.css";
 import { CartProvider } from "@/context/CartContext";
@@ -13,12 +13,6 @@ import { VENDEDORES } from "@/lib/vendedores";
 import type { Category } from "@/lib/utils";
 import { HORARIO_SCHEMA, SITE_CONFIG } from "@/lib/config";
 import { getCachedCategories } from "@/lib/cache";
-
-const bangers = Bangers({
-  weight: "400",
-  subsets: ["latin"],
-  variable: "--font-bangers",
-});
 
 export const viewport: Viewport = {
   width: "device-width",

@@ -1,7 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { existsSync } from "node:fs";
 import path from "node:path";
-import { Archivo, Lexend } from "next/font/google";
+import { archivoOverclock as fonteTitulo, lexend as fonteTexto } from "@/lib/fontes/locais";
 import {
   BadgeDollarSign,
   Bot,
@@ -53,19 +53,6 @@ import {
 // A página é toda estática: o botão do PDF aparece só se o arquivo existir na
 // hora do build (public/overclock/overclock-apresentacao.pdf).
 export const dynamic = "force-static";
-
-const fonteTitulo = Archivo({
-  subsets: ["latin"],
-  axes: ["wdth"],
-  variable: "--fonte-oc-titulo",
-  display: "swap",
-});
-
-const fonteTexto = Lexend({
-  subsets: ["latin"],
-  variable: "--fonte-oc-texto",
-  display: "swap",
-});
 
 const URL_PAGINA = "https://www.balao.info/overclock";
 const TITULO = "Overclock: o sistema que acelera sua loja de informática";

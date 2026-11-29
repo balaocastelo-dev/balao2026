@@ -1,5 +1,5 @@
 import Image from "next/image";
-import { Barlow_Condensed } from "next/font/google";
+import { barlowCondensada as display } from "@/lib/fontes/locais";
 import { ArrowRight, BadgeCheck, Cpu, Gpu, HardDrive, MemoryStick, Monitor, ShieldCheck } from "lucide-react";
 import JsonLd from "@/components/JsonLd";
 import { SITE_CONFIG } from "@/lib/config";
@@ -17,12 +17,6 @@ import { SITE_CONFIG } from "@/lib/config";
  * o bloco não ficar preto liso. Fonte:
  * https://news.acer.com/acer-announces-predator-triton-300-predator-helios-300-and-nitro-5-gaming-notebooks-with-new-11th-gen-intel-core-mobile-h-series-processors
  */
-
-const display = Barlow_Condensed({
-  subsets: ["latin"],
-  weight: ["600", "700", "800"],
-  style: ["italic"],
-});
 
 const MENSAGEM =
   "Olá! Quero o Notebook Acer Predator Helios 300 seminovo (i7-11800H, 16GB, SSD 512GB, RTX 3060 6GB), por R$ 4.499 à vista ou 12x de R$ 449.";

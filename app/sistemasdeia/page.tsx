@@ -1,20 +1,8 @@
 import type { Metadata } from "next";
 import Image from "next/image";
-import { Plus_Jakarta_Sans, Sora } from "next/font/google";
+import { jakarta, sora } from "@/lib/fontes/locais";
 import { SITE_CONFIG } from "@/lib/config";
 import styles from "./sistemasdeia.module.css";
-
-const sora = Sora({
-  subsets: ["latin"],
-  weight: ["600", "700", "800"],
-  variable: "--font-sdi-display",
-});
-
-const jakarta = Plus_Jakarta_Sans({
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700", "800"],
-  variable: "--font-sdi-body",
-});
 
 export const metadata: Metadata = {
   title: "18 Sistemas Prontos para a sua Empresa por R$ 97",
