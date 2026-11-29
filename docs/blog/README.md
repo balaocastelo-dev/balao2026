@@ -10,7 +10,7 @@ essa pessoa até a loja.
 |---|---|---|
 | **Soro** (a ferramenta que escreve os guias) | No Soro; cópia de reserva em `content/blog/soro/snapshot.json` e capas em `public/blog/capas` | Sozinho. O site consulta o Soro de hora em hora; artigo novo ganha página em `/blog/<endereço>` sem ninguém publicar nada |
 | **Artigos escritos aqui** (análises, notícias, guias com tabela e gráfico) | `content/blog/artigos/`, um arquivo por artigo | Quando o arquivo é enviado ao repositório |
-| **Rotina diária** (um artigo por dia, escrito e publicado sozinho) | No ramo `claude/blog-conteudo` deste repositório, um arquivo JSON por artigo | Sozinho. O site lê esse ramo a cada 15 minutos; ver [publicacao-diaria.md](publicacao-diaria.md) |
+| **Rotina diária** (cinco publicações por dia, escritas e publicadas sozinhas) | No ramo `claude/blog-conteudo` deste repositório, um arquivo JSON por artigo | Sozinho. O site lê esse ramo a cada 15 minutos; ver [publicacao-diaria.md](publicacao-diaria.md) |
 
 Se o Soro sair do ar, o blog continua abrindo com a cópia de reserva. Para
 atualizar essa cópia: `npm run blog:soro` (uma vez por mês é suficiente).

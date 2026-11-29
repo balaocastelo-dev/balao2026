@@ -1,7 +1,8 @@
 # Publicação diária automática
 
-Três publicações por dia, escritas por tarefas agendadas. Ninguém precisa
-fazer nada.
+Cinco publicações por dia, escritas por tarefas agendadas. Ninguém precisa
+fazer nada. As três de sempre continuam iguais. As duas novas são de alcance
+nacional: quem compra de fora de Campinas.
 
 **Nenhuma publicação sai sem foto** (regra do Thiago, 16/10/2026). Como a
 foto só pode ser feita de noite (de dia a placa de vídeo do computador da loja
@@ -10,18 +11,32 @@ foto só pode ser feita de noite (de dia a placa de vídeo do computador da loja
 aparece na hora marcada, já com a foto. O site esconde qualquer artigo da
 rotina que ainda não tenha foto (`diarioNoAr`, em `lib/blog/repositorio.ts`).
 
-| Escreve (véspera) | Tarefa agendada | Aparece | O que é |
-|---|---|---|---|
-| 19:06 | Blog Balão - artigo do dia | 06:00 | Guia de compra, conserto, hardware, IA ou Apple: o artigo longo, que traz busca do Google |
-| 19:26 | Blog Balão - notícia do dia | 12:00 | Notícia curta de tecnologia, com duas fontes e "o que isso muda para você" |
-| 19:46 | Blog Balão - dica do dia | 18:00 | Dica rápida (450 a 950 palavras), com o **roteiro do vídeo** |
+| Escreve (véspera) | Tarefa agendada | Aparece | O que é | Comando |
+|---|---|---|---|---|
+| 19:06 | Blog Balão - artigo do dia | 06:00 | Guia de compra, conserto, hardware, IA ou Apple: o artigo longo, que traz busca do Google | `publicar artigo.json --amanha` |
+| 19:16 | Blog Balão - Brasil do dia | 09:00 | Compra à distância, envio para outro estado, garantia fora de Campinas. Artigo longo, `"formato": "brasil"` | `publicar artigo.json --amanha --tipo brasil` |
+| 19:26 | Blog Balão - notícia do dia | 12:00 | Notícia curta de tecnologia, com duas fontes e "o que isso muda para você" | `publicar artigo.json --amanha` |
+| 19:36 | Blog Balão - alto desempenho do dia | 15:00 | PC gamer, workstation, PC para IA local. Artigo longo, `"formato": "highend"` | `publicar artigo.json --amanha --tipo highend` |
+| 19:46 | Blog Balão - dica do dia | 18:00 | Dica rápida (450 a 950 palavras), com o **roteiro do vídeo** | `publicar artigo.json --amanha` |
 
 Até 16/10/2026 cada tarefa escrevia e publicava na hora (05:54, 11:54, 17:54)
 e o artigo ficava com a capa desenhada pelo site até a foto chegar.
 
-O comando de publicar aceita uma publicação de cada tipo por dia; o tipo sai
-do próprio artigo (categoria `noticias` é notícia, `"formato": "dica"` é dica,
-o resto é o artigo principal).
+O comando de publicar aceita uma publicação de cada tipo por dia. O tipo sai
+do próprio artigo, e a tarefa confirma com `--tipo` para não ocupar o horário
+de outra:
+
+| Tipo | Como o artigo se identifica | Hora (`--amanha`) | Flag da tarefa |
+|---|---|---|---|
+| principal | sem `formato`, categoria diferente de `noticias` | 06:00 | (nenhuma; `--tipo principal` também serve) |
+| brasil | `"formato": "brasil"` | 09:00 | `--tipo brasil` |
+| noticia | `"categoria": "noticias"` | 12:00 | (nenhuma; `--tipo noticia` também serve) |
+| highend | `"formato": "highend"` | 15:00 | `--tipo highend` |
+| dica | `"formato": "dica"` | 18:00 | (nenhuma; `--tipo dica` também serve) |
+
+`--tipo brasil` e `--tipo highend` gravam o formato se o arquivo ainda não
+trouxe. Se o arquivo disser outro formato, o comando recusa. Os três tipos
+antigos não mudam: a tarefa deles segue só com `--amanha`.
 
 ## O vídeo da dica
 
@@ -164,7 +179,10 @@ vale ler um artigo de vez em quando.
 node scripts/blog-publicar.mjs preparar               # regras, pauta e o que já saiu
 node scripts/blog-publicar.mjs listar                 # só o que já saiu
 node scripts/blog-publicar.mjs conferir artigo.json   # confere, sem publicar
-node scripts/blog-publicar.mjs publicar artigo.json   # confere e publica
+node scripts/blog-publicar.mjs publicar artigo.json --amanha   # confere e agenda (6h, 12h ou 18h, pelo tipo do artigo)
+node scripts/blog-publicar.mjs conferir artigo.json --tipo brasil
+node scripts/blog-publicar.mjs publicar artigo.json --amanha --tipo brasil    # 9h
+node scripts/blog-publicar.mjs publicar artigo.json --amanha --tipo highend   # 15h
 node scripts/blog-publicar.mjs pendentes              # fotos de capa que faltam gerar (JSON)
 node scripts/blog-publicar.mjs capa <endereço> foto.jpg   # prende a foto a um artigo publicado
 node scripts/blog-publicar.mjs capa <endereço> --pedir --alt "…" --pedido "…"   # pede a foto de um artigo sem foto
@@ -188,7 +206,7 @@ Não precisam de `npm install`: só do Node 22.18 ou mais novo e do git.
 ## Limites conhecidos
 
 - A página principal envia a lista inteira de artigos ao navegador (é o que
-  deixa a busca instantânea). Com um artigo por dia, vale paginar no servidor
+  deixa a busca instantânea). Com cinco publicações por dia, vale paginar no servidor
   quando a lista passar de uns 400 artigos.
 - Se o GitHub estiver fora do ar quando o site for refazer uma página, ela
   continua com a versão anterior até a próxima tentativa.

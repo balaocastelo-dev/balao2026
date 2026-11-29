@@ -11,6 +11,7 @@ import { desenharFundo } from "@/lib/blog/fundo";
 import { fundoGerado, jsonLdDoArtigo, metadataDoArtigo } from "@/lib/blog/seo";
 import { hrefSeguro, lerTextoRico, linksDoTexto, minutosDeLeitura, montarSumario, textoPuro } from "@/lib/blog/texto";
 import type { Artigo, Bloco } from "@/lib/blog/tipos";
+import { aplicarTipoPedido, ROTINA, tipoDaRotina, TIPOS_DA_ROTINA } from "@/lib/blog/rotina";
 import { lerArtigo, lerResumo } from "@/lib/blog/validar";
 
 const importados = artigosGuardadosDoSoro();
@@ -508,6 +509,66 @@ describe("rotina diária", () => {
     if (!lido.ok) return lido.erros;
     return avaliarArtigo(lido.valor).erros;
   };
+
+  it("brasil e highend são artigos longos e não ocupam o slot da notícia", () => {
+    expect(reprova((a) => ((a as { formato?: string }).formato = "brasil"))).toEqual([]);
+    expect(reprova((a) => ((a as { formato?: string }).formato = "highend"))).toEqual([]);
+    expect(reprova((a) => Object.assign(a, { formato: "brasil", categoria: "noticias" })).join(" ")).toMatch(/não é notícia/);
+    expect(reprova((a) => Object.assign(a, { formato: "highend", categoria: "analises" })).join(" ")).toMatch(/não publica análise|não é notícia/);
+    const recusado = lerArtigo({ ...artigoBruto(), formato: "serie" });
+    expect(recusado.ok).toBe(false);
+    if (!recusado.ok) expect(recusado.erros.join(" ")).toMatch(/brasil/);
+
+    for (const formato of ["brasil", "highend"] as const) {
+      const lido = lerArtigo({ ...artigoBruto(), slug: `artigo-${formato}`, formato });
+      expect(lido.ok, lido.ok ? "" : lido.erros.join("\n")).toBe(true);
+      if (!lido.ok) return;
+      expect(lido.valor.formato).toBe(formato);
+      expect(jsonLdDoArtigo(lido.valor)[0]["@type"]).toBe("BlogPosting");
+      expect(tipoDaRotina(lido.valor)).toBe(formato);
+    }
+  });
+
+  it("os cinco horários ordenam o dia e o --tipo grava o slot novo", () => {
+    expect(TIPOS_DA_ROTINA.map((tipo) => ROTINA[tipo].hora)).toEqual(["06:00", "09:00", "12:00", "15:00", "18:00"]);
+    const porHora = [...TIPOS_DA_ROTINA].sort((a, b) => {
+      const instante = (tipo: (typeof TIPOS_DA_ROTINA)[number]) => Date.parse(`2026-11-29T${ROTINA[tipo].hora}:00-03:00`);
+      return instante(b) - instante(a);
+    });
+    expect(porHora).toEqual(["dica", "highend", "noticia", "brasil", "principal"]);
+
+    const linha = (formato: string | undefined, hora: string, categoria = "guias") =>
+      lerResumo({
+        slug: `slot-${formato ?? categoria}`,
+        titulo: "Título longo o bastante",
+        resumo: "Resumo",
+        categoria,
+        publicadoEm: `2026-11-29T${hora}:00-03:00`,
+        ...(formato ? { formato } : {}),
+      })!;
+    const lista = [
+      linha(undefined, "06:00"),
+      linha("brasil", "09:00"),
+      linha(undefined, "12:00", "noticias"),
+      linha("highend", "15:00", "hardware"),
+      linha("dica", "18:00", "assistencia"),
+    ].sort((a, b) => Date.parse(b.publicadoEm) - Date.parse(a.publicadoEm));
+    expect(lista.map((a) => a.formato ?? a.categoria)).toEqual(["dica", "highend", "noticias", "brasil", "guias"]);
+    expect(lista.find((a) => a.formato === "highend")?.categoria).toBe("hardware");
+
+    const semFormato = { categoria: "guias", titulo: "Comprar PC de longe" };
+    expect(aplicarTipoPedido(semFormato, "brasil")).toEqual({ ok: true });
+    expect(semFormato).toMatchObject({ formato: "brasil" });
+    expect(aplicarTipoPedido({ formato: "dica", categoria: "guias" }, "brasil").ok).toBe(false);
+    expect(aplicarTipoPedido({ categoria: "noticias" }, "noticia")).toEqual({ ok: true });
+    expect(aplicarTipoPedido({ categoria: "guias" }, "noticia").ok).toBe(false);
+    expect(aplicarTipoPedido({ categoria: "guias" }, "promo").ok).toBe(false);
+    expect(tipoDaRotina({ formato: "brasil", categoria: "noticias" })).toBe("brasil");
+    expect(tipoDaRotina({ formato: "highend", categoria: "hardware" })).toBe("highend");
+    expect(tipoDaRotina({ categoria: "noticias" })).toBe("noticia");
+    expect(tipoDaRotina({ formato: "dica", categoria: "guias" })).toBe("dica");
+    expect(tipoDaRotina({ categoria: "guias" })).toBe("principal");
+  });
 
   it("a dica é curta, tem régua própria e leva o roteiro do vídeo", () => {
     expect(erosDaDica()).toEqual([]);

@@ -19,7 +19,7 @@ import type { Artigo, ArtigoResumido, CategoriaSlug } from "./tipos";
  *   - os da rotina diária, lidos do ramo de conteúdo.
  *
  * As duas primeiras cabem inteiras na memória: são poucas dezenas de artigos.
- * A terceira cresce um artigo por dia, então dela o site lê só a lista (o que
+ * A terceira cresce com as publicações do dia, então dela o site lê só a lista (o que
  * os cartões precisam) e busca o texto de um artigo quando alguém o abre. Por
  * isso tudo que monta lista trabalha com `ArtigoResumido`, e só a página do
  * artigo pede o `Artigo` completo.

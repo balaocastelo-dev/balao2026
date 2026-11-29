@@ -287,6 +287,12 @@ export function avaliarArtigo(artigo: Artigo): Avaliacao {
     if ((artigo.perguntas?.length ?? 0) < 3) avisos.push("Inclua de 3 a 6 perguntas frequentes: elas respondem buscas de cauda longa.");
   }
 
+  // brasil (9h) e highend (15h) são guias longos de alcance nacional. A régua
+  // de tamanho é a da categoria; eles só não podem ocupar o slot da notícia.
+  if ((artigo.formato === "brasil" || artigo.formato === "highend") && (noticia || artigo.categoria === "analises")) {
+    erros.push(`Artigo ${artigo.formato} não é notícia nem análise: use guias, hardware, ia, apple ou assistencia.`);
+  }
+
   // ---- Roteiro do vídeo ----
   if (artigo.roteiro) {
     const r = artigo.roteiro;

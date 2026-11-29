@@ -13,6 +13,14 @@
 
 export type CategoriaSlug = "guias" | "hardware" | "ia" | "apple" | "analises" | "noticias" | "assistencia";
 
+/**
+ * O slot da rotina diária, quando não é o artigo principal nem a notícia.
+ * `dica` é o texto curto das 18h. `brasil` é o guia das 9h para quem compra
+ * de fora de Campinas. `highend` é o guia das 15h de PC gamer, workstation
+ * e computador para IA local.
+ */
+export type FormatoDoArtigo = "dica" | "brasil" | "highend";
+
 /** Texto com a marcação mínima descrita acima. */
 export type TextoRico = string;
 
@@ -219,9 +227,10 @@ export type Artigo = {
   destaque?: number;
   /**
    * `dica` é o texto curto do fim da tarde: uma pergunta, uma resposta direta.
-   * Tem régua própria (menor) e leva o roteiro do vídeo.
+   * Tem régua própria (menor) e leva o roteiro do vídeo. `brasil` e `highend`
+   * são artigos longos, nos horários das 9h e das 15h.
    */
-  formato?: "dica";
+  formato?: FormatoDoArtigo;
   roteiro?: RoteiroDeVideo;
   /** Ainda em escrita: fica fora do site até esta linha sair. */
   rascunho?: boolean;
@@ -248,7 +257,7 @@ export type ArtigoResumido = {
   nota?: number;
   /** Peso na vitrine do topo (só os artigos marcados têm). */
   destaque?: number;
-  formato?: "dica";
+  formato?: FormatoDoArtigo;
 };
 
 export type ItemDoSumario = { id: string; texto: string; nivel: 2 | 3 };

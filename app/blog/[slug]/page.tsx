@@ -9,6 +9,7 @@ import { FontesEMetodo, PerguntasFrequentes, Veredito } from "@/components/blog/
 import { CabecalhoDaLoja, FaixaDaLoja } from "@/components/blog/Moldura";
 import { ProgressoDeLeitura, SumarioLateral, SumarioRecolhivel } from "@/components/blog/Sumario";
 import { nomeDaCategoria } from "@/lib/blog/categorias";
+import { ROTULO_DO_FORMATO } from "@/lib/blog/rotina";
 import { linkDoWhatsApp } from "@/lib/blog/chamadas";
 import { escolherRelacionados, listarArtigosDaCasa, listarResumos, obterArtigo } from "@/lib/blog/repositorio";
 import { jsonLdDoArtigo, metadataDoArtigo } from "@/lib/blog/seo";
@@ -101,6 +102,12 @@ export default async function PaginaDoArtigo({ params }: Props) {
               ) : null}
               <span aria-hidden className="h-3 w-px bg-[var(--b-linha-forte)]" />
               <span>{minutos} min de leitura</span>
+              {artigo.formato ? (
+                <>
+                  <span aria-hidden className="h-3 w-px bg-[var(--b-linha-forte)]" />
+                  <span className="font-semibold text-[var(--b-tinta-2)]">{ROTULO_DO_FORMATO[artigo.formato]}</span>
+                </>
+              ) : null}
             </p>
           </header>
 

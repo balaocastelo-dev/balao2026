@@ -1,6 +1,6 @@
 import { CATEGORIAS } from "./categorias";
 import { hrefSeguro } from "./texto";
-import type { Artigo, ArtigoResumido, Bloco, CategoriaSlug, Fonte, Imagem, RoteiroDeVideo, TemaDeChamada } from "./tipos";
+import type { Artigo, ArtigoResumido, Bloco, CategoriaSlug, Fonte, FormatoDoArtigo, Imagem, RoteiroDeVideo, TemaDeChamada } from "./tipos";
 
 /**
  * Confere o formato de um artigo que chega de fora do código — um arquivo
@@ -15,6 +15,13 @@ import type { Artigo, ArtigoResumido, Bloco, CategoriaSlug, Fonte, Imagem, Rotei
 type Resultado<T> = { ok: true; valor: T } | { ok: false; erros: string[] };
 
 const SLUGS_DE_CATEGORIA = new Set<string>(CATEGORIAS.map((c) => c.slug));
+const FORMATOS = new Set<string>(["dica", "brasil", "highend"]);
+
+function lerFormato(v: unknown): FormatoDoArtigo | null {
+  if (v === undefined) return null;
+  if (v === "dica" || v === "brasil" || v === "highend") return v;
+  return null;
+}
 const TEMAS = new Set<string>([
   "placas-de-video",
   "pc-gamer",
@@ -254,7 +261,10 @@ export function lerArtigo(bruto: unknown): Resultado<Artigo> {
     }
   }
 
-  if (bruto.formato !== undefined && bruto.formato !== "dica") erros.push('formato, quando existe, é "dica".');
+  if (bruto.formato !== undefined && !FORMATOS.has(String(bruto.formato))) {
+    erros.push('formato, quando existe, é "dica", "brasil" ou "highend".');
+  }
+  const formato = FORMATOS.has(String(bruto.formato)) ? lerFormato(bruto.formato) : null;
   const roteiro = bruto.roteiro === undefined ? null : lerRoteiro(bruto.roteiro, erros);
 
   // Veredito com nota fala em nome da loja: só entra em artigo escrito e
@@ -284,7 +294,7 @@ export function lerArtigo(bruto: unknown): Resultado<Artigo> {
       ...(texto(bruto.atualizadoEm) && Number.isFinite(Date.parse(bruto.atualizadoEm)) ? { atualizadoEm: new Date(bruto.atualizadoEm).toISOString() } : {}),
       autor: { nome: "Equipe Balão da Informática", url: "/sobre-nos" },
       origem: "diario",
-      ...(bruto.formato === "dica" ? { formato: "dica" as const } : {}),
+      ...(formato ? { formato } : {}),
       ...(roteiro ? { roteiro } : {}),
       ...(seo ? { seo } : {}),
       blocos,
@@ -302,6 +312,7 @@ export function lerResumo(bruto: unknown): ArtigoResumido | null {
   if (!texto(bruto.titulo) || !texto(bruto.resumo)) return null;
   if (!texto(bruto.categoria) || !SLUGS_DE_CATEGORIA.has(bruto.categoria)) return null;
   if (!texto(bruto.publicadoEm) || !Number.isFinite(Date.parse(bruto.publicadoEm))) return null;
+  const formato = lerFormato(bruto.formato);
   return {
     slug: bruto.slug,
     titulo: bruto.titulo.trim(),
@@ -312,6 +323,6 @@ export function lerResumo(bruto: unknown): ArtigoResumido | null {
     publicadoEm: new Date(bruto.publicadoEm).toISOString(),
     minutos: numero(bruto.minutos) && bruto.minutos > 0 ? Math.round(bruto.minutos) : 5,
     temAnalise: false,
-    ...(bruto.formato === "dica" ? { formato: "dica" as const } : {}),
+    ...(formato ? { formato } : {}),
   };
 }
