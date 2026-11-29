@@ -7,19 +7,14 @@
 // promessa. Usa o pool que o site já tem (lib/turso.ts, 1 conexão):
 // nada aqui abre conexão nova.
 //
-// Ordem fixa: site_presence e o índice dela primeiro, num passo que não
-// olha os índices do histórico. Cada índice de site_visits e
-// site_conversion_events é um passo com try/catch próprio. Se created_at
-// ainda não for DATETIME/TIMESTAMP, o índice usa prefixo de 32 caracteres
-// — a coluna em produção é texto utf8mb4, e o índice inteiro estoura o
-// limite de 3072 bytes (ER_TOO_LONG_KEY). Um índice que falha não marca o
-// esquema inteiro como falho e não impede a leitura. A falha volta a ser
-// tentada depois de alguns minutos; não fica memorizada para sempre.
+// Ordem fixa: site_presence e o índice dela primeiro. As colunas novas
+// (ts e origem) entram com ADD COLUMN, nunca mudando o tipo de created_at.
+// Os índices novos são em ts (DATETIME), não em created_at (texto): índice
+// inteiro em texto utf8mb4 estoura 3072 bytes (ER_TOO_LONG_KEY). Cada
+// índice tem try/catch próprio. Uma falha não marca o esquema inteiro
+// como falho e não impede a leitura. A falha volta depois de alguns minutos.
 //
-// Só acrescenta: CREATE TABLE IF NOT EXISTS e CREATE INDEX do que o
-// information_schema ainda não lista. Não muda created_at para
-// DATETIME(3) — isso continua só no script manual. O código já lê a
-// coluna texto. Não apaga linha e não altera dado.
+// Só acrescenta. Não apaga linha e não altera dado antigo.
 
 import { ehErroDeCota, isTursoActive, turso } from "@/lib/turso";
 
@@ -35,60 +30,114 @@ export const SQL_CRIAR_PRESENCA = `CREATE TABLE IF NOT EXISTS site_presence (
 export const SQL_INDICE_PRESENCA =
   "CREATE INDEX idx_site_presence_last_seen ON site_presence (last_seen)";
 
-/**
- * Prefixo curto o bastante para utf8mb4 (32 × 4 = 128 bytes) e longo o
- * bastante para o texto `YYYY-MM-DD HH:MM:SS.mmm` que o site grava.
- */
-export const PREFIXO_DE_TEXTO = 32;
-
 /** Quanto esperar antes de repetir um passo que falhou. */
 export const ESPERA_PARA_TENTAR_O_ESQUEMA_MS = 5 * 60_000;
+
+/** Acima disto, ADD COLUMN fica para o cron das 4h, não para a primeira visita. */
+export const TETO_DE_LINHAS_PARA_ALTER = 2_000_000;
+
+export const SQL_ADS_DIARIO = `CREATE TABLE IF NOT EXISTS ads_diario (
+  customer_id VARCHAR(12) NOT NULL,
+  campaign_id VARCHAR(20) NOT NULL,
+  data DATE NOT NULL,
+  campanha VARCHAR(160) NOT NULL,
+  status VARCHAR(16) NULL,
+  canal VARCHAR(24) NULL,
+  cliques INT NOT NULL DEFAULT 0,
+  impressoes INT NOT NULL DEFAULT 0,
+  custo_micros BIGINT NOT NULL DEFAULT 0,
+  conversoes DECIMAL(12,2) NOT NULL DEFAULT 0,
+  todas_conversoes DECIMAL(12,2) NOT NULL DEFAULT 0,
+  atualizado_em DATETIME(3) NOT NULL,
+  PRIMARY KEY (customer_id, campaign_id, data),
+  KEY idx_ads_data (data)
+) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci`;
+
+export const SQL_ADS_CONVERSOES = `CREATE TABLE IF NOT EXISTS ads_conversoes_diario (
+  customer_id VARCHAR(12) NOT NULL,
+  data DATE NOT NULL,
+  acao VARCHAR(120) NOT NULL,
+  categoria VARCHAR(40) NULL,
+  conversoes DECIMAL(12,2) NOT NULL DEFAULT 0,
+  todas DECIMAL(12,2) NOT NULL DEFAULT 0,
+  atualizado_em DATETIME(3) NOT NULL,
+  PRIMARY KEY (customer_id, data, acao)
+) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci`;
+
+export const SQL_ADS_PAGINAS = `CREATE TABLE IF NOT EXISTS ads_pagina_diario (
+  customer_id VARCHAR(12) NOT NULL,
+  data DATE NOT NULL,
+  landing VARCHAR(300) NOT NULL,
+  cliques INT NOT NULL DEFAULT 0,
+  impressoes INT NOT NULL DEFAULT 0,
+  atualizado_em DATETIME(3) NOT NULL,
+  PRIMARY KEY (customer_id, data, landing(191))
+) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci`;
+
+type ColunaNova = { tabela: "site_visits" | "site_conversion_events"; nome: string; definicao: string };
+
+export const COLUNAS_NOVAS: readonly ColunaNova[] = [
+  { tabela: "site_visits", nome: "ts", definicao: "DATETIME(3) NULL" },
+  { tabela: "site_visits", nome: "session_id", definicao: "VARCHAR(40) NULL" },
+  { tabela: "site_visits", nome: "nova_sessao", definicao: "TINYINT(1) NOT NULL DEFAULT 0" },
+  { tabela: "site_visits", nome: "origem", definicao: "VARCHAR(24) NULL" },
+  { tabela: "site_visits", nome: "origem_detalhe", definicao: "VARCHAR(120) NULL" },
+  { tabela: "site_visits", nome: "utm_source", definicao: "VARCHAR(80) NULL" },
+  { tabela: "site_visits", nome: "utm_medium", definicao: "VARCHAR(80) NULL" },
+  { tabela: "site_visits", nome: "utm_campaign", definicao: "VARCHAR(80) NULL" },
+  { tabela: "site_visits", nome: "utm_term", definicao: "VARCHAR(120) NULL" },
+  { tabela: "site_visits", nome: "utm_content", definicao: "VARCHAR(80) NULL" },
+  { tabela: "site_visits", nome: "gclid", definicao: "VARCHAR(120) NULL" },
+  { tabela: "site_visits", nome: "click_id_tipo", definicao: "VARCHAR(8) NULL" },
+  { tabela: "site_visits", nome: "landing", definicao: "VARCHAR(512) NULL" },
+  { tabela: "site_visits", nome: "aparelho", definicao: "VARCHAR(8) NULL" },
+  { tabela: "site_conversion_events", nome: "ts", definicao: "DATETIME(3) NULL" },
+  { tabela: "site_conversion_events", nome: "session_id", definicao: "VARCHAR(40) NULL" },
+  { tabela: "site_conversion_events", nome: "origem", definicao: "VARCHAR(24) NULL" },
+  { tabela: "site_conversion_events", nome: "utm_campaign", definicao: "VARCHAR(80) NULL" },
+  { tabela: "site_conversion_events", nome: "click_id_tipo", definicao: "VARCHAR(8) NULL" },
+];
 
 type IndiceHistorico = {
   tabela: "site_visits" | "site_conversion_events";
   nome: string;
-  /** Coluna já é DATETIME/TIMESTAMP: índice inteiro, igual ao script manual. */
-  sqlData: string;
-  /** Coluna ainda é texto: prefixo, para a chave caber em 3072 bytes. */
-  sqlTexto: string;
+  sql: string;
+  colunaData?: "ts";
 };
 
+/** Índices em ts. Nada em created_at: a coluna ainda é texto e a chave inteira não cabe. */
 export const INDICES_DO_HISTORICO: readonly IndiceHistorico[] = [
+  { tabela: "site_visits", nome: "idx_site_visits_ts", sql: "CREATE INDEX idx_site_visits_ts ON site_visits (ts)", colunaData: "ts" },
   {
     tabela: "site_visits",
-    nome: "idx_site_visits_created_at",
-    sqlData: "CREATE INDEX idx_site_visits_created_at ON site_visits (created_at)",
-    sqlTexto: "CREATE INDEX idx_site_visits_created_at ON site_visits (created_at(32))",
+    nome: "idx_site_visits_origem_ts",
+    sql: "CREATE INDEX idx_site_visits_origem_ts ON site_visits (origem, ts)",
+    colunaData: "ts",
   },
+  { tabela: "site_visits", nome: "idx_site_visits_session", sql: "CREATE INDEX idx_site_visits_session ON site_visits (session_id)" },
   {
     tabela: "site_visits",
-    nome: "idx_site_visits_visitor_created",
-    sqlData: "CREATE INDEX idx_site_visits_visitor_created ON site_visits (visitor_id(64), created_at)",
-    sqlTexto: "CREATE INDEX idx_site_visits_visitor_created ON site_visits (visitor_id(64), created_at(32))",
-  },
-  {
-    tabela: "site_visits",
-    nome: "idx_site_visits_page_created",
-    sqlData: "CREATE INDEX idx_site_visits_page_created ON site_visits (page(191), created_at)",
-    sqlTexto: "CREATE INDEX idx_site_visits_page_created ON site_visits (page(191), created_at(32))",
+    nome: "idx_site_visits_visitor_ts",
+    sql: "CREATE INDEX idx_site_visits_visitor_ts ON site_visits (visitor_id(64), ts)",
+    colunaData: "ts",
   },
   {
     tabela: "site_conversion_events",
-    nome: "idx_site_conversion_created",
-    sqlData: "CREATE INDEX idx_site_conversion_created ON site_conversion_events (created_at)",
-    sqlTexto: "CREATE INDEX idx_site_conversion_created ON site_conversion_events (created_at(32))",
+    nome: "idx_site_conversion_ts",
+    sql: "CREATE INDEX idx_site_conversion_ts ON site_conversion_events (ts)",
+    colunaData: "ts",
   },
   {
     tabela: "site_conversion_events",
-    nome: "idx_site_conversion_event_created",
-    sqlData: "CREATE INDEX idx_site_conversion_event_created ON site_conversion_events (event_name(64), created_at)",
-    sqlTexto: "CREATE INDEX idx_site_conversion_event_created ON site_conversion_events (event_name(64), created_at(32))",
+    nome: "idx_site_conversion_event_ts",
+    sql: "CREATE INDEX idx_site_conversion_event_ts ON site_conversion_events (event_name(64), ts)",
+    colunaData: "ts",
   },
   {
     tabela: "site_conversion_events",
-    nome: "idx_site_conversion_visitor",
-    sqlData: "CREATE INDEX idx_site_conversion_visitor ON site_conversion_events (visitor_id(64), created_at)",
-    sqlTexto: "CREATE INDEX idx_site_conversion_visitor ON site_conversion_events (visitor_id(64), created_at(32))",
+    nome: "idx_site_conversion_origem_ts",
+    sql: "CREATE INDEX idx_site_conversion_origem_ts ON site_conversion_events (origem, ts)",
+    colunaData: "ts",
   },
 ];
 
@@ -207,22 +256,105 @@ async function indicesPresentes() {
   return presentes;
 }
 
-async function tiposDeCreatedAt() {
+let forcarAlterGrande = false;
+
+/** O cron das 4h pode acrescentar coluna mesmo em tabela grande. */
+export function liberarAlterEmTabelaGrande() {
+  forcarAlterGrande = true;
+  memoria = null;
+}
+
+async function tiposDasColunas() {
   const res = await turso.execute({
-    sql: `SELECT TABLE_NAME AS tabela, DATA_TYPE AS tipo
+    sql: `SELECT TABLE_NAME AS tabela, COLUMN_NAME AS coluna, DATA_TYPE AS tipo
           FROM INFORMATION_SCHEMA.COLUMNS
           WHERE TABLE_SCHEMA = DATABASE()
-            AND COLUMN_NAME = 'created_at'
             AND TABLE_NAME IN (?, ?)`,
     args: ["site_visits", "site_conversion_events"],
   });
   const tipos = new Map<string, string>();
   for (const linha of res.rows) {
     const tabela = lerCampo(linha, "tabela").toLowerCase();
+    const coluna = lerCampo(linha, "coluna").toLowerCase();
     const tipo = lerCampo(linha, "tipo").toLowerCase();
-    if (tabela && tipo) tipos.set(`${tabela}.created_at`, tipo);
+    if (tabela && coluna && tipo) tipos.set(`${tabela}.${coluna}`, tipo);
   }
   return tipos;
+}
+
+async function linhasEstimadas() {
+  const res = await turso.execute({
+    sql: `SELECT TABLE_NAME AS tabela, TABLE_ROWS AS linhas
+          FROM INFORMATION_SCHEMA.TABLES
+          WHERE TABLE_SCHEMA = DATABASE()
+            AND TABLE_NAME IN (?, ?)`,
+    args: ["site_visits", "site_conversion_events"],
+  });
+  let maior = 0;
+  for (const linha of res.rows) {
+    const n = Number(lerCampo(linha, "linhas") || 0);
+    if (Number.isFinite(n) && n > maior) maior = n;
+  }
+  return maior;
+}
+
+async function passoDasTabelasAds(): Promise<Modo> {
+  let modo: Modo = "pronto";
+  for (const sql of [SQL_ADS_DIARIO, SQL_ADS_CONVERSOES, SQL_ADS_PAGINAS]) {
+    try {
+      await turso.execute(sql);
+    } catch (erro) {
+      console.warn(`[trafego] tabela do Ads não foi criada: ${detalheSeguro(erro)}. A leitura segue.`);
+      modo = pior(modo, modoDoErro(erro));
+      if (modo === "cota") return modo;
+    }
+  }
+  return modo;
+}
+
+async function passoDasColunas(): Promise<{ modo: Modo; tipos: Map<string, string> | null }> {
+  let tipos: Map<string, string> | null = null;
+  try {
+    tipos = await tiposDasColunas();
+  } catch (erro) {
+    console.warn(`[trafego] não consegui ler as colunas do histórico: ${detalheSeguro(erro)}. A leitura segue.`);
+    return { modo: modoDoErro(erro), tipos: null };
+  }
+
+  const faltam = COLUNAS_NOVAS.filter((coluna) => !tipos?.has(`${coluna.tabela}.${coluna.nome}`));
+  if (faltam.length === 0) return { modo: "pronto", tipos };
+
+  let linhas = 0;
+  try {
+    linhas = await linhasEstimadas();
+  } catch (erro) {
+    if (ehErroDeCota(erro)) return { modo: "cota", tipos };
+  }
+  if (linhas > TETO_DE_LINHAS_PARA_ALTER && !forcarAlterGrande) {
+    console.info(
+      `[trafego] histórico com cerca de ${linhas} linhas; colunas novas ficam para o cron das 4h. A leitura segue.`
+    );
+    return { modo: "de novo", tipos };
+  }
+
+  let modo: Modo = "pronto";
+  for (const coluna of faltam) {
+    try {
+      await turso.execute(`ALTER TABLE ${coluna.tabela} ADD COLUMN ${coluna.nome} ${coluna.definicao}`);
+      if (coluna.nome === "ts") tipos?.set(`${coluna.tabela}.ts`, "datetime");
+      else tipos?.set(`${coluna.tabela}.${coluna.nome}`, "varchar");
+    } catch (erro) {
+      const mensagem = String((erro as { message?: string })?.message || "").toLowerCase();
+      if (mensagem.includes("duplicate column")) {
+        tipos?.set(`${coluna.tabela}.${coluna.nome}`, coluna.nome === "ts" ? "datetime" : "varchar");
+        continue;
+      }
+      console.warn(`[trafego] coluna ${coluna.tabela}.${coluna.nome} não foi acrescentada: ${detalheSeguro(erro)}. A leitura segue.`);
+      modo = pior(modo, modoDoErro(erro));
+      if (modo === "cota") return { modo, tipos };
+    }
+  }
+  return { modo, tipos };
 }
 
 /**
@@ -267,10 +399,8 @@ async function executarIndice(sql: string): Promise<unknown | null> {
 }
 
 /**
- * Um índice do histórico. A consulta da coluna acontece antes do CREATE.
- * Coluna que não é DATETIME/TIMESTAMP ganha prefixo. Se a chave inteira
- * não couber (ER_TOO_LONG_KEY), tenta o prefixo uma vez. Falhando, segue
- * para o próximo: este passo não marca o esquema inteiro como falho.
+ * Um índice em ts. Se ts não for DATETIME/TIMESTAMP, o índice é pulado
+ * (não criamos índice em texto). ER_TOO_LONG_KEY não derruba o resto.
  */
 async function passoDeIndiceHistorico(
   indice: IndiceHistorico,
@@ -290,70 +420,40 @@ async function passoDeIndiceHistorico(
   }
   if (contexto.indices?.has(`${indice.tabela}.${indice.nome}`)) return "pronto";
 
-  const tipo = contexto.tipos?.get(`${indice.tabela}.created_at`) || "";
-  if (contexto.tipos && !tipo) {
-    if (!contexto.avisadas.has(`sem-coluna:${indice.tabela}`)) {
-      contexto.avisadas.add(`sem-coluna:${indice.tabela}`);
-      console.info(
-        `[trafego] ${indice.tabela}.created_at não está no banco; os índices dessa coluna não foram criados. A leitura segue.`
-      );
+  if (indice.colunaData) {
+    const tipo = contexto.tipos?.get(`${indice.tabela}.${indice.colunaData}`) || "";
+    if (!tipo || !ehDataOuHora(tipo)) {
+      if (!contexto.avisadas.has(`sem-ts:${indice.tabela}`)) {
+        contexto.avisadas.add(`sem-ts:${indice.tabela}`);
+        console.info(
+          `[trafego] ${indice.tabela}.ts ainda não é data (${tipo || "ausente"}); índice ${indice.nome} fica para a próxima. A leitura segue.`
+        );
+      }
+      return tipo ? "pronto" : "de novo";
     }
-    return "pronto";
   }
 
-  const temporal = Boolean(tipo) && ehDataOuHora(tipo);
-  const sql = temporal ? indice.sqlData : indice.sqlTexto;
-  if (!temporal && !contexto.avisadas.has(`prefixo:${indice.tabela}`)) {
-    contexto.avisadas.add(`prefixo:${indice.tabela}`);
-    console.info(
-      `[trafego] ${indice.tabela}.created_at é ${tipo || "desconhecido"}; os índices dessa coluna usam prefixo de ${PREFIXO_DE_TEXTO}`
-    );
-  }
-
-  let erro = await executarIndice(sql);
+  const erro = await executarIndice(indice.sql);
   if (!erro) return "pronto";
-  if (ehErroDeCota(erro)) {
+  if (chaveLongaDemais(erro)) {
     registrarIndice(indice.nome, erro);
-    return "cota";
+    return "de novo";
   }
-
-  // Tipo veio como data, mas a chave inteira não coube. O prefixo ainda pode.
-  if (chaveLongaDemais(erro) && sql !== indice.sqlTexto) {
-    console.info(
-      `[trafego] índice ${indice.nome} não coube inteiro (${detalheSeguro(erro)}); tentando prefixo de ${PREFIXO_DE_TEXTO}`
-    );
-    erro = await executarIndice(indice.sqlTexto);
-    if (!erro) return "pronto";
-    if (ehErroDeCota(erro)) {
-      registrarIndice(indice.nome, erro);
-      return "cota";
-    }
-  }
-
   registrarIndice(indice.nome, erro);
-  return "de novo";
+  return modoDoErro(erro);
 }
 
-/**
- * Índices do histórico, cada um isolado. Uma falha não interrompe os
- * outros e não volta atrás na presença, que já rodou.
- */
-async function passosDoHistorico(): Promise<Modo> {
+async function passosDoHistorico(tipos: Map<string, string> | null): Promise<Modo> {
   let tabelas: Set<string> | null = null;
   let indices: Set<string> | null = null;
-  let tipos: Map<string, string> | null = null;
   let modo: Modo = "pronto";
-
   try {
     tabelas = await tabelasPresentes();
     indices = await indicesPresentes();
-    tipos = await tiposDeCreatedAt();
   } catch (erro) {
-    console.warn(`[trafego] não consegui ler as colunas do histórico: ${detalheSeguro(erro)}. A leitura segue.`);
+    console.warn(`[trafego] não consegui ler os índices do histórico: ${detalheSeguro(erro)}. A leitura segue.`);
     modo = modoDoErro(erro);
     if (modo === "cota") return modo;
-    // Sem o tipo, o prefixo é o que cabe na coluna texto de produção.
-    tipos = null;
   }
 
   const avisadas = new Set<string>();
@@ -372,16 +472,18 @@ async function passosDoHistorico(): Promise<Modo> {
 }
 
 /**
- * Presença primeiro. O histórico vem depois e não consegue cancelar o que
- * a presença já fez. Devolve "cota" para repetir na hora (o pool pausa a
- * conexão), "de novo" para repetir depois de alguns minutos, "pronto"
- * quando não há o que refazer.
+ * Presença primeiro. Colunas e índices do histórico vêm depois e não
+ * desfazem a presença. "de novo" espera alguns minutos.
  */
 async function aplicarEsquema(): Promise<Modo> {
   const presenca = await passoDaPresenca();
   if (presenca === "cota") return presenca;
-  const historico = await passosDoHistorico();
-  return pior(presenca, historico);
+  const ads = await passoDasTabelasAds();
+  if (ads === "cota") return ads;
+  const colunas = await passoDasColunas();
+  if (colunas.modo === "cota") return "cota";
+  const historico = await passosDoHistorico(colunas.tipos);
+  return pior(pior(presenca, ads), pior(colunas.modo, historico));
 }
 
 function agendar(promessa: Promise<void>, repetirEm: number | null) {

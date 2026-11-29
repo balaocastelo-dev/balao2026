@@ -1,0 +1,16 @@
+{
+  "fonte": "Google Ads, conta 1469182096, coletado em 28/11/2026. Sem segredo.",
+  "campanha_22535399983_so_desktops_por_dia": [
+    {"data":"2026-11-13","cliques":0,"impressoes":3,"custo_brl":0,"conversoes":0},
+    {"data":"2026-11-14","cliques":0,"impressoes":1,"custo_brl":0,"conversoes":0},
+    {"data":"2026-11-16","cliques":45,"impressoes":459,"custo_brl":34.73,"conversoes":3},
+    {"data":"2026-11-17","cliques":74,"impressoes":667,"custo_brl":34.81,"conversoes":5},
+    {"data":"2026-11-18","cliques":65,"impressoes":709,"custo_brl":45.41,"conversoes":4},
+    {"data":"2026-11-19","cliques":103,"impressoes":1594,"custo_brl":106.50,"conversoes":14},
+    {"data":"2026-11-20","cliques":55,"impressoes":959,"custo_brl":63.47,"conversoes":3},
+    {"data":"2026-11-21","cliques":63,"impressoes":1259,"custo_brl":103.48,"conversoes":4},
+    {"data":"2026-11-26","cliques":174,"impressoes":3666,"custo_brl":300.00,"conversoes":6},
+    {"data":"2026-11-27","cliques":140,"impressoes":2174,"custo_brl":154.17,"conversoes":9},
+    {"data":"2026-11-28","cliques":116,"impressoes":2560,"custo_brl":200.96,"conversoes":5,"parcial":true}
+  ]
+}

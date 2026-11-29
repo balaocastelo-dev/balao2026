@@ -57,7 +57,7 @@ export const ROTULO_DO_EVENTO: Record<string, string> = {
   quiz_seminovos_concluido: "Quiz de seminovos",
 };
 
-export type PeriodoTrafego = "hoje" | "7d" | "30d" | "tudo";
+export type PeriodoTrafego = "hoje" | "ontem" | "7d" | "30d" | "tudo";
 
 /** Visitas de antes do registro com data. Não inventamos horário para elas. */
 export const AVISO_VISITAS_SEM_DATA =
@@ -104,13 +104,12 @@ export type ResumoDeTrafego = {
 };
 
 const MARCAS_DE_BOT = [
-  "bot",
   "crawl",
   "spider",
   "slurp",
   "bingpreview",
   "facebookexternalhit",
-  "whatsapp",
+  "whatsapp/",
   "telegram",
   "preview",
   "lighthouse",
@@ -133,11 +132,16 @@ export function rotuloDoEvento(tipo: string) {
   return ROTULO_DO_EVENTO[tipo] || "Outros";
 }
 
-/** User-Agent de robô, pré-visualização e ferramenta. Comparação sem maiúsculas. */
+/**
+ * User-Agent de robô, pré-visualização e ferramenta. Comparação sem maiúsculas.
+ * "bot" sozinho pegava aparelho raro; vale a palavra inteira. "whatsapp/" é o
+ * robô de pré-visualização, não quem abre o site pelo aplicativo.
+ */
 export function ehBot(userAgent: string | null | undefined) {
   if (!userAgent) return false;
   const ua = userAgent.toLowerCase();
-  return MARCAS_DE_BOT.some((marca) => ua.includes(marca));
+  if (MARCAS_DE_BOT.some((marca) => ua.includes(marca))) return true;
+  return /\bbot\b/.test(ua);
 }
 
 export function ehPrefetch(headers: { get(nome: string): string | null }) {
@@ -213,23 +217,33 @@ export function instanteCabeNaJanela(valor: string, desde: Date, ate: Date) {
   return texto >= dataUtcMysql(desde).slice(0, 19) && texto <= dataUtcMysql(ate).slice(0, 19);
 }
 
-/** WHERE que conta o texto novo e o ISO antigo na mesma janela UTC. */
-export function filtroDeInstante(coluna: string, desde: Date | null, ate: Date | null) {
-  const expr = sqlInstanteComparavel(coluna);
+/**
+ * Filtro sargável: a coluna entra crua, sem função. Use em `ts` (DATETIME),
+ * nunca em `created_at` (texto). Sem função, o índice de `ts` pode ser usado.
+ */
+export function filtroSargavel(coluna: string, desde: Date | null, ate: Date | null, ateExclusivo = false) {
+  if (!/^[a-z_][a-z0-9_]*$/i.test(coluna)) {
+    return { sql: "1=0", args: [] as string[] };
+  }
   const partes: string[] = [];
   const args: string[] = [];
   if (desde) {
-    partes.push(`${expr} >= ?`);
-    args.push(dataUtcMysql(desde).slice(0, 19));
+    partes.push(`${coluna} >= ?`);
+    args.push(dataUtcMysql(desde));
   }
   if (ate) {
-    partes.push(`${expr} <= ?`);
-    args.push(dataUtcMysql(ate).slice(0, 19));
+    partes.push(`${coluna} ${ateExclusivo ? "<" : "<="} ?`);
+    args.push(dataUtcMysql(ate));
   }
   return {
     sql: partes.length ? partes.join(" AND ") : "1=1",
     args,
   };
+}
+
+/** @deprecated As leituras do dashboard usam `filtroSargavel` em `ts`. */
+export function filtroDeInstante(coluna: string, desde: Date | null, ate: Date | null) {
+  return filtroSargavel(coluna, desde, ate, false);
 }
 
 function partesCivis(data: Date, fuso: string) {
@@ -278,24 +292,47 @@ export function meiaNoiteNoFuso(ano: number, mes: number, dia: number, fuso = FU
   return instante;
 }
 
+export type Janela = { desde: Date; ate: Date; ateExclusivo: boolean };
+
 /**
- * Janela móvel no fuso da loja.
+ * Janela no fuso da loja.
  * Hoje: meia-noite de hoje até agora.
+ * Ontem: meia-noite de ontem até meia-noite de hoje (o fim não entra).
  * 7 dias: meia-noite de (hoje − 6 dias) até agora — sete dias de calendário.
  * 30 dias: meia-noite de (hoje − 29 dias) até agora.
  */
-export function janelaDoPeriodo(periodo: Exclude<PeriodoTrafego, "tudo">, agora = new Date(), fuso = FUSO_DA_LOJA) {
+export function janelaDoPeriodo(periodo: Exclude<PeriodoTrafego, "tudo">, agora = new Date(), fuso = FUSO_DA_LOJA): Janela {
   const hoje = partesCivis(agora, fuso);
+  if (periodo === "ontem") {
+    const ontem = somarDias(hoje.ano, hoje.mes, hoje.dia, -1);
+    return {
+      desde: meiaNoiteNoFuso(ontem.ano, ontem.mes, ontem.dia, fuso),
+      ate: meiaNoiteNoFuso(hoje.ano, hoje.mes, hoje.dia, fuso),
+      ateExclusivo: true,
+    };
+  }
   const diasParaTras = periodo === "30d" ? 29 : periodo === "7d" ? 6 : 0;
   const inicio = somarDias(hoje.ano, hoje.mes, hoje.dia, -diasParaTras);
   return {
     desde: meiaNoiteNoFuso(inicio.ano, inicio.mes, inicio.dia, fuso),
     ate: agora,
+    ateExclusivo: false,
   };
 }
 
+export function dataCivil(data: Date, fuso = FUSO_DA_LOJA) {
+  const p = partesCivis(data, fuso);
+  const mes = String(p.mes).padStart(2, "0");
+  const dia = String(p.dia).padStart(2, "0");
+  return `${p.ano}-${mes}-${dia}`;
+}
+
+export function horaCivil(data: Date, fuso = FUSO_DA_LOJA) {
+  return partesCivis(data, fuso).hora;
+}
+
 export function periodoValido(valor: string | null | undefined): PeriodoTrafego {
-  if (valor === "7d" || valor === "30d" || valor === "hoje" || valor === "tudo") return valor;
+  if (valor === "7d" || valor === "30d" || valor === "hoje" || valor === "ontem" || valor === "tudo") return valor;
   return "hoje";
 }
 

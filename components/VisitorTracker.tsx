@@ -2,10 +2,11 @@
 
 import { useEffect } from "react";
 import { usePathname } from "next/navigation";
+import { lerSessaoNoNavegador, pacoteDaSessao } from "@/lib/origem";
 import { enviarSilencioso, lerOuCriarVisitanteId } from "@/lib/tracking";
 import { ehRotaInterna } from "@/lib/trafego";
 
-const PULSO_MS = 30_000;
+const PULSO_MS = 60_000;
 
 export default function VisitorTracker() {
   const pathname = usePathname();
@@ -20,7 +21,22 @@ export default function VisitorTracker() {
     const registrarVisita = () => {
       const visitorId = visitante();
       if (!visitorId) return;
-      enviarSilencioso("/api/track-visit", { page: pathname, visitorId });
+      let sessao = {};
+      try {
+        const novoId = () =>
+          typeof crypto !== "undefined" && crypto.randomUUID ? crypto.randomUUID() : `${Date.now().toString(36)}${Math.random().toString(36).slice(2, 8)}`;
+        sessao = pacoteDaSessao(
+          lerSessaoNoNavegador(
+            window.sessionStorage,
+            Date.now(),
+            { search: window.location.search, referrer: document.referrer, host: window.location.host, landing: pathname },
+            novoId
+          )
+        );
+      } catch {
+        sessao = {};
+      }
+      enviarSilencioso("/api/track-visit", { page: pathname, visitorId, ...sessao });
     };
 
     const pulsar = () => {

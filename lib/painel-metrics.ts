@@ -1,6 +1,7 @@
 import { DashboardMetrics, getDashboardMetrics } from "@/lib/dashboard-metrics";
 import { turso, isTursoActive } from "@/lib/turso";
-import { dataUtcMysql, filtroDeInstante, instanteComparavel } from "@/lib/trafego";
+import { garantirEsquemaDoTrafego } from "@/lib/trafego-esquema";
+import { dataUtcMysql, filtroSargavel, instanteComparavel } from "@/lib/trafego";
 
 type ConversionEventRow = {
   created_at: string;
@@ -62,7 +63,8 @@ export async function getPainelMetrics(params: {
     const data = new Date(valor);
     return Number.isNaN(data.getTime()) ? null : data;
   };
-  const periodo = filtroDeInstante("created_at", instanteDe(startDate), instanteDe(endDate));
+  await garantirEsquemaDoTrafego();
+  const periodo = filtroSargavel("ts", instanteDe(startDate), instanteDe(endDate));
   const where = periodo.sql === "1=1" ? [] : [periodo.sql];
   const args = periodo.args;
 

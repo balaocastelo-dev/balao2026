@@ -186,8 +186,9 @@ export default async function RootLayout({
   const gaId = process.env.NEXT_PUBLIC_GA_ID;
   const metaPixelId = process.env.NEXT_PUBLIC_META_PIXEL_ID;
   const googleAdsId = "AW-18292094494";
+  const googleAdsDaCampanha = "AW-304683664";
   const googleTagIds = Array.from(
-    new Set([gaId, googleAdsId].filter((id): id is string => Boolean(id))),
+    new Set([gaId, googleAdsId, googleAdsDaCampanha].filter((id): id is string => Boolean(id))),
   );
   const googleTagPrimaryId = googleTagIds[0];
   const themeInitScript = `
