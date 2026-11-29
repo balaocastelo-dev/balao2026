@@ -61,7 +61,7 @@ const artigo: Artigo = {
     },
     {
       "tipo": "paragrafo",
-      "texto": "A placa de vídeo é o centro do orçamento. Em Full HD, dá para jogar qualidade alta nos lançamentos atuais sem ir ao topo da tabela, desde que a memória de vídeo não seja o menor número da prateleira. A comparação entre 8 GB e 16 GB na mesma família de chip está na análise da RTX 5060 Ti. Use aquilo como exemplo de geração atual, não como modelo obrigatório do GTA 6."
+      "texto": "A placa de vídeo é o centro do orçamento. Em Full HD, dá para jogar qualidade alta nos lançamentos atuais sem ir ao topo da tabela, desde que a memória de vídeo não seja o menor número da prateleira. A comparação entre 8 GB e 16 GB na mesma família de chip está na análise da [RTX 5060 Ti](/blog/rtx-5060-ti-8gb-ou-16gb). Use aquilo como exemplo de geração atual, não como modelo obrigatório do GTA 6."
     },
     {
       "tipo": "imagem",

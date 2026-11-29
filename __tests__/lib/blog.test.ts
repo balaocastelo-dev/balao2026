@@ -225,34 +225,7 @@ describe("régua editorial", () => {
 });
 
 describe("dados estruturados", () => {
-  // A análise publicada saiu do ar. O formato do JSON-LD continua o mesmo.
-  const analise: Artigo = {
-    slug: "analise-de-exemplo",
-    titulo: "Análise de exemplo com nota e critérios",
-    resumo: "Resumo curto da análise de exemplo, só para os dados estruturados.",
-    categoria: "analises",
-    etiquetas: ["teste"],
-    capa: { src: "/blog/capas/exemplo.webp", alt: "Capa de exemplo da análise" },
-    publicadoEm: "2026-10-09T03:10:00.000Z",
-    autor: { nome: "Equipe Balão da Informática", url: "/sobre-nos" },
-    origem: "autoral",
-    seo: { titulo: "Análise de exemplo com nota" },
-    blocos: [{ tipo: "pros-contras", pros: ["Mais memória"], contras: ["Custa mais"] }],
-    analise: {
-      item: { nome: "GeForce RTX 5060 Ti 16 GB", marca: "NVIDIA", categoria: "Placa de vídeo" },
-      nota: 8.3,
-      veredito: "A versão com mais memória dura mais.",
-      criterios: [
-        { nome: "Desempenho em Full HD", nota: 9 },
-        { nome: "Desempenho em 1440p", nota: 8 },
-        { nome: "Memória de vídeo", nota: 9.5 },
-        { nome: "Consumo e fonte", nota: 8.5 },
-        { nome: "Custo", nota: 6.5 },
-      ],
-    },
-    perguntas: [{ pergunta: "Dá para ampliar depois?", resposta: "Não. A memória é soldada." }],
-    fontes: [{ nome: "Ficha", url: "https://www.nvidia.com/exemplo" }],
-  };
+  const analise = ARTIGOS_AUTORAIS.find((a) => a.analise)!;
   const noticia = ARTIGOS_AUTORAIS.find((a) => a.categoria === "noticias")!;
 
   it("análise gera BlogPosting, Review, FAQPage e trilha de navegação", () => {
@@ -271,7 +244,7 @@ describe("dados estruturados", () => {
     expect(post.headline.length).toBeLessThanOrEqual(110);
     expect(post.image[0]).toMatch(/^https:\/\/www\.balao\.info\//);
     expect(post.mainEntityOfPage["@id"]).toBe(`https://www.balao.info/blog/${analise.slug}`);
-    expect(post.wordCount).toBeGreaterThan(0);
+    expect(post.wordCount).toBeGreaterThan(1200);
     expect(post.timeRequired).toMatch(/^PT\d+M$/);
     expect(post.citation.length).toBe(analise.fontes!.length);
 
@@ -324,9 +297,8 @@ describe("vitrine e relacionados", () => {
     .map(resumir);
 
   it("o artigo marcado como destaque abre a vitrine, e ninguém se repete", () => {
-    const marcado = { ...todos[todos.length - 1], slug: "marcado", destaque: 10 };
-    const destaques = escolherDestaques([marcado, ...todos], 4);
-    expect(destaques[0].slug).toBe("marcado");
+    const destaques = escolherDestaques(todos, 4);
+    expect(destaques[0].slug).toBe("rtx-5060-ti-8gb-ou-16gb");
     expect(new Set(destaques.map((d) => d.slug)).size).toBe(4);
   });
 
@@ -488,7 +460,6 @@ describe("rotina diária", () => {
 
   it("o artigo do dia entra na vitrine depois do destaque marcado", () => {
     const daCasa = [...ARTIGOS_AUTORAIS, ...importados].map(resumir);
-    const marcado = { ...daCasa[0], slug: "marcado", destaque: 10 };
     const doDia = lerResumo({
       slug: "artigo-do-dia",
       titulo: "Artigo do dia",
@@ -496,8 +467,8 @@ describe("rotina diária", () => {
       categoria: "guias",
       publicadoEm: "2099-01-01T09:00:00Z",
     })!;
-    const todos = [doDia, marcado, ...daCasa];
-    expect(escolherDestaques(todos, 4).map((d) => d.slug).slice(0, 2)).toEqual(["marcado", "artigo-do-dia"]);
+    const todos = [doDia, ...daCasa];
+    expect(escolherDestaques(todos, 4).map((d) => d.slug).slice(0, 2)).toEqual(["rtx-5060-ti-8gb-ou-16gb", "artigo-do-dia"]);
   });
 
   // ---- A dica do fim da tarde e o roteiro do vídeo ----

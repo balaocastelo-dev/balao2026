@@ -113,7 +113,7 @@ const artigo: Artigo = {
     },
     {
       "tipo": "paragrafo",
-      "texto": "Em Quad HD, textura alta e o navegador aberto ao mesmo tempo apertam os 8 GB. A análise da RTX 5060 Ti de 8 GB ou 16 GB mostra, com teste de terceiros, onde a memória separa as duas versões do mesmo chip. A ficha da família está no site da NVIDIA. Traga esse aprendizado para a faixa intermediária: prefira o modelo com mais VRAM quando o preço não dobra a máquina inteira. O GTA 6 não confirmou esse número. Os jogos que você já tem, em 1440p, confirmam."
+      "texto": "Em Quad HD, textura alta e o navegador aberto ao mesmo tempo apertam os 8 GB. A análise da [RTX 5060 Ti de 8 GB ou 16 GB](/blog/rtx-5060-ti-8gb-ou-16gb) mostra, com teste de terceiros, onde a memória separa as duas versões do mesmo chip. A ficha da família está no site da NVIDIA. Traga esse aprendizado para a faixa intermediária: prefira o modelo com mais VRAM quando o preço não dobra a máquina inteira. O GTA 6 não confirmou esse número. Os jogos que você já tem, em 1440p, confirmam."
     },
     {
       "tipo": "paragrafo",
