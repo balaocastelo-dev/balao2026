@@ -33,7 +33,7 @@ const artigo: Artigo = {
   etiquetas: ["Placa de vídeo", "RTX 5060 Ti", "VRAM", "PC gamer", "Upgrade"],
   capa: {
     src: "/blog/capas/rtx-5060-ti-8gb-ou-16gb.webp",
-    alt: "Grade de chips de memória: uma fileira com 8 apagados e duas fileiras com 16 acesos em vermelho",
+    alt: "Placa de vídeo com duas ventoinhas sobre bancada escura",
     largura: 1536,
     altura: 1024,
     pronta: true,
