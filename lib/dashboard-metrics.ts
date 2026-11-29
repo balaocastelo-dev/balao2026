@@ -1,5 +1,5 @@
 ﻿import { turso, isTursoActive } from "@/lib/turso";
-import { instanteParaMysql } from "@/lib/trafego";
+import { filtroDeInstante } from "@/lib/trafego";
 
 type OrderItemRow = {
   product_name: string | null;
@@ -53,6 +53,8 @@ export type DashboardMetrics = {
   topLeadSources?: { name: string; value: number }[];
   topLeadPages?: { name: string; value: number }[];
   topLeadCities?: { name: string; value: number }[];
+  /** Falha de um bloco. Os outros números continuam. */
+  avisos?: { pedidos?: string; visitas?: string; servicos?: string; vendedores?: string };
 };
 
 const EMPTY_METRICS: DashboardMetrics = {
@@ -107,6 +109,12 @@ async function getDashboardMetricsTurso(opts: {
   oneDayAgo: string;
 }): Promise<DashboardMetrics> {
   const { startDate, endDate, oneDayAgo } = opts;
+  const avisos: NonNullable<DashboardMetrics["avisos"]> = {};
+  const dataDe = (valor: string | null | undefined) => {
+    if (!valor) return null;
+    const data = new Date(valor);
+    return Number.isNaN(data.getTime()) ? null : data;
+  };
   const dateArgs: any[] = [];
   let dateWhere = "1=1";
   if (startDate) {
@@ -125,23 +133,34 @@ async function getDashboardMetricsTurso(opts: {
       AND ${dateWhere}
     ORDER BY o.created_at DESC
   `;
-  const ordersRes = await turso.execute({ sql: ordersSql, args: dateArgs });
+  let ordersRes: { rows: Record<string, unknown>[] } = { rows: [] };
+  try {
+    ordersRes = await turso.execute({ sql: ordersSql, args: dateArgs });
+  } catch (e) {
+    console.warn("[dashboard] pedidos indisponíveis");
+    avisos.pedidos = "Não foi possível ler pedidos e faturamento agora.";
+  }
   const orderIds = ordersRes.rows.map((r: any) => r.id);
 
   let orderItemsByOrder: Record<string, OrderItemRow[]> = {};
   if (orderIds.length > 0) {
-    const placeholders = orderIds.map(() => "?").join(",");
-    const itemsRes = await turso.execute({
-      sql: `SELECT order_id, product_name, quantity FROM order_items WHERE order_id IN (${placeholders})`,
-      args: orderIds,
-    });
-    for (const row of itemsRes.rows as any[]) {
-      const oid = String(row.order_id);
-      if (!orderItemsByOrder[oid]) orderItemsByOrder[oid] = [];
-      orderItemsByOrder[oid].push({
-        product_name: row.product_name ? String(row.product_name) : null,
-        quantity: row.quantity != null ? Number(row.quantity) : null,
+    try {
+      const placeholders = orderIds.map(() => "?").join(",");
+      const itemsRes = await turso.execute({
+        sql: `SELECT order_id, product_name, quantity FROM order_items WHERE order_id IN (${placeholders})`,
+        args: orderIds,
       });
+      for (const row of itemsRes.rows as any[]) {
+        const oid = String(row.order_id);
+        if (!orderItemsByOrder[oid]) orderItemsByOrder[oid] = [];
+        orderItemsByOrder[oid].push({
+          product_name: row.product_name ? String(row.product_name) : null,
+          quantity: row.quantity != null ? Number(row.quantity) : null,
+        });
+      }
+    } catch (e) {
+      console.warn("[dashboard] itens dos pedidos indisponíveis");
+      avisos.pedidos = avisos.pedidos || "Não foi possível ler os itens dos pedidos agora.";
     }
   }
 
@@ -158,42 +177,42 @@ async function getDashboardMetricsTurso(opts: {
   const totalOrders = orders.length;
   const totalRevenue = orders.reduce((sum, o) => sum + (Number(o.total) || 0), 0);
 
-  const recentSql = `
-    SELECT id, total FROM orders
-    WHERE (status IS NULL OR status NOT IN ('cancelled','pending'))
-      AND created_at >= ?
-  `;
-  const recentRes = await turso.execute({ sql: recentSql, args: [oneDayAgo] });
-  const recentOrders = recentRes.rows as unknown as Array<{ id: string; total: any }>;
-  const orders24h = recentOrders.length;
-  const revenue24h = recentOrders.reduce((s, o) => s + (Number(o.total) || 0), 0);
+  let orders24h = 0;
+  let revenue24h = 0;
+  try {
+    const recentSql = `
+      SELECT id, total FROM orders
+      WHERE (status IS NULL OR status NOT IN ('cancelled','pending'))
+        AND created_at >= ?
+    `;
+    const recentRes = await turso.execute({ sql: recentSql, args: [oneDayAgo] });
+    const recentOrders = recentRes.rows as unknown as Array<{ id: string; total: any }>;
+    orders24h = recentOrders.length;
+    revenue24h = recentOrders.reduce((s, o) => s + (Number(o.total) || 0), 0);
+  } catch (e) {
+    console.warn("[dashboard] pedidos das últimas 24h indisponíveis");
+    avisos.pedidos = avisos.pedidos || "Não foi possível ler os pedidos das últimas 24 horas.";
+  }
 
   let totalVisits = 0;
   let visits24h = 0;
   try {
-    const visitsWhereArgs: any[] = [];
-    let visitsWhere = "1=1";
-    if (startDate) {
-      visitsWhere += " AND created_at >= ?";
-      visitsWhereArgs.push(instanteParaMysql(startDate));
-    }
-    if (endDate) {
-      visitsWhere += " AND created_at <= ?";
-      visitsWhereArgs.push(instanteParaMysql(endDate));
-    }
+    const periodo = filtroDeInstante("created_at", dataDe(startDate), dataDe(endDate));
     const totalVisitsRes = await turso.execute({
-      sql: `SELECT COUNT(*) as c FROM site_visits WHERE ${visitsWhere}`,
-      args: visitsWhereArgs,
+      sql: `SELECT COUNT(*) as c FROM site_visits WHERE ${periodo.sql}`,
+      args: periodo.args,
     });
     totalVisits = Number((totalVisitsRes.rows[0] as any)?.c || 0);
 
+    const ultimas = filtroDeInstante("created_at", dataDe(oneDayAgo), new Date());
     const visits24hRes = await turso.execute({
-      sql: `SELECT COUNT(*) as c FROM site_visits WHERE created_at >= ?`,
-      args: [instanteParaMysql(oneDayAgo)],
+      sql: `SELECT COUNT(*) as c FROM site_visits WHERE ${ultimas.sql}`,
+      args: ultimas.args,
     });
     visits24h = Number((visits24hRes.rows[0] as any)?.c || 0);
   } catch (e) {
     console.warn("[dashboard] site_visits table missing or error:", (e as any).message);
+    avisos.visitas = "Não foi possível ler as visitas agora.";
   }
 
   let serviceOrdersTotal = 0;
@@ -218,6 +237,7 @@ async function getDashboardMetricsTurso(opts: {
     }, 0);
   } catch (e) {
     console.warn("[dashboard] weekly_orders missing:", (e as any).message);
+    avisos.servicos = "Não foi possível ler as ordens de serviço agora.";
   }
 
   const productMap = new Map<string, number>();
@@ -250,6 +270,7 @@ async function getDashboardMetricsTurso(opts: {
     }));
   } catch (e) {
     console.warn("[dashboard] arena_vendedores missing:", (e as any).message);
+    avisos.vendedores = "Não foi possível ler os vendedores agora.";
   }
   const salesBySeller = sellersRows
     .map((s) => ({
@@ -298,5 +319,6 @@ async function getDashboardMetricsTurso(opts: {
     paymentMethods,
     salesByHour,
     serviceOrders: { total: serviceOrdersTotal, revenue: serviceOrdersRevenue },
+    ...(Object.keys(avisos).length ? { avisos } : {}),
   };
 }

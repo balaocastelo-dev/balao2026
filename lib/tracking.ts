@@ -47,13 +47,28 @@ function getOrCreateVisitorId() {
   return lerOuCriarVisitanteId();
 }
 
+/**
+ * text/plain é tipo simples. Com application/json o Chrome troca o cabeçalho
+ * para text/plain e, em parte dos envios, o corpo deixa de ser JSON — a rota
+ * respondia 400 (visita rejeitada / presença rejeitada).
+ */
+export const TIPO_DO_ENVIO = "text/plain;charset=UTF-8";
+
+export function pacoteDeEnvio(body: unknown) {
+  return { payload: JSON.stringify(body), tipo: TIPO_DO_ENVIO };
+}
+
 export function enviarSilencioso(url: string, body: unknown) {
+  const { payload, tipo } = pacoteDeEnvio(body);
   try {
-    const payload = JSON.stringify(body);
-    if (navigator.sendBeacon) {
-      navigator.sendBeacon(url, new Blob([payload], { type: "application/json" }));
-      return;
+    if (typeof navigator !== "undefined" && typeof navigator.sendBeacon === "function") {
+      const aceitou = navigator.sendBeacon(url, new Blob([payload], { type: tipo }));
+      if (aceitou) return;
     }
+  } catch {
+    // O fetch abaixo ainda tenta.
+  }
+  try {
     void fetch(url, {
       method: "POST",
       headers: { "Content-Type": "application/json" },

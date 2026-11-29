@@ -10,8 +10,11 @@
 -- As variáveis são as mesmas do site (MYSQL_HOST, MYSQL_PORT, MYSQL_USER,
 -- MYSQL_PASSWORD, MYSQL_DATABASE). Não cole a senha no comando.
 --
--- Sem esta migração a página abre mesmo assim: os números ficam zerados
--- até a tabela site_presence e os índices existirem.
+-- Sem a tabela site_presence a página abre mesmo assim: os números ficam
+-- zerados e a tela mostra o aviso. O site cria essa tabela e os índices
+-- sozinho, na primeira gravação de pulso ou leitura do dashboard, porque o
+-- MySQL de produção só aceita conexão vinda da Vercel. A conversão de
+-- created_at para DATETIME(3) continua só neste script, manual.
 
 CREATE TABLE IF NOT EXISTS site_presence (
   visitor_id VARCHAR(64) NOT NULL PRIMARY KEY,

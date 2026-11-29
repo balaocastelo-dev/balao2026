@@ -1,6 +1,13 @@
 // Migração aditiva do movimento do site.
-// Não apaga tabela e não apaga linha. Rode uma vez, na máquina que já fala
-// com o MySQL da loja:
+// Não apaga tabela e não apaga linha.
+//
+// A tabela site_presence e os índices também são criados pelo próprio site,
+// na primeira gravação de pulso ou leitura do dashboard (lib/trafego-esquema.ts).
+// O MySQL de produção só aceita conexão a partir da Vercel, então este script
+// não roda de uma máquina de fora. Ele continua sendo o único lugar que
+// converte created_at para DATETIME(3). O site não faz esse ALTER.
+//
+// Rode uma vez, numa máquina que já fale com o MySQL da loja:
 //
 //   node --env-file=.env.local scripts/migrar-trafego-site.mjs --conferir
 //   node --env-file=.env.local scripts/migrar-trafego-site.mjs

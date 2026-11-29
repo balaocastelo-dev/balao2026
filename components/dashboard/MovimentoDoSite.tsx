@@ -2,12 +2,13 @@
 
 import { useCallback, useEffect, useState } from "react";
 import Link from "next/link";
-import type { PeriodoTrafego, ResumoDeTrafego } from "@/lib/trafego";
+import { AVISO_VISITAS_SEM_DATA, type AvisosDoTrafego, type PeriodoTrafego, type ResumoDeTrafego } from "@/lib/trafego";
 
 const PERIODOS: { id: PeriodoTrafego; rotulo: string }[] = [
   { id: "hoje", rotulo: "Hoje" },
   { id: "7d", rotulo: "7 dias" },
   { id: "30d", rotulo: "30 dias" },
+  { id: "tudo", rotulo: "Desde o início" },
 ];
 
 const VAZIO: ResumoDeTrafego = {
@@ -22,6 +23,8 @@ const VAZIO: ResumoDeTrafego = {
   paginas: [],
   cliquesPorTipo: [],
   aviso: null,
+  avisos: { resumo: null, online: null, paginas: null, cliques: null },
+  avisoHistorico: null,
 };
 
 function formatar(n: number) {
@@ -83,9 +86,18 @@ export default function MovimentoDoSite() {
       try {
         const resposta = await fetch("/api/dashboard/online", { cache: "no-store" });
         if (!resposta.ok) return;
-        const json = (await resposta.json()) as { onlineAgora?: number; atualizadoEm?: string };
+        const json = (await resposta.json()) as { onlineAgora?: number; atualizadoEm?: string; aviso?: string | null };
         if (typeof json.onlineAgora === "number") {
-          setDados((atual) => ({ ...atual, onlineAgora: json.onlineAgora ?? 0 }));
+          setDados((atual) => ({
+            ...atual,
+            onlineAgora: json.onlineAgora ?? 0,
+            avisos: {
+              resumo: atual.avisos?.resumo ?? null,
+              paginas: atual.avisos?.paginas ?? null,
+              cliques: atual.avisos?.cliques ?? null,
+              online: json.aviso ?? null,
+            },
+          }));
           if (json.atualizadoEm) setOnlineEm(json.atualizadoEm);
         }
       } catch {
@@ -96,7 +108,9 @@ export default function MovimentoDoSite() {
   }, []);
 
   const online = dados.onlineAgora;
-  const semMovimento = !carregando && dados.paginas.length === 0 && dados.cliquesPorTipo.length === 0;
+  const avisos: AvisosDoTrafego = dados.avisos ?? { resumo: null, online: null, paginas: null, cliques: null };
+  const semMovimento =
+    !carregando && dados.pageviews === 0 && dados.cliques === 0 && dados.paginas.length === 0 && dados.cliquesPorTipo.length === 0;
 
   return (
     <div className="mx-auto w-full max-w-6xl px-4 py-6 text-white sm:px-6 sm:py-8">
@@ -127,7 +141,7 @@ export default function MovimentoDoSite() {
         <p className="mt-4 rounded-xl border border-white/10 bg-[#161f32] px-4 py-3 text-sm text-slate-300">{dados.aviso}</p>
       ) : null}
 
-      <div className="mt-5 grid grid-cols-3 gap-2" role="group" aria-label="Período">
+      <div className="mt-5 grid grid-cols-2 gap-2 sm:grid-cols-4" role="group" aria-label="Período">
         {PERIODOS.map((item) => {
           const ativo = periodo === item.id;
           return (
@@ -146,7 +160,7 @@ export default function MovimentoDoSite() {
         })}
       </div>
       <p className="mt-2 text-xs text-slate-500">
-        Hoje começa à meia-noite. 7 e 30 dias contam os dias de calendário até agora.
+        Hoje começa à meia-noite. 7 e 30 dias contam os dias de calendário até agora. {AVISO_VISITAS_SEM_DATA}
       </p>
 
       {erro ? (
@@ -163,8 +177,12 @@ export default function MovimentoDoSite() {
       ) : (
         <>
           <section className="mt-5 grid grid-cols-2 gap-3 lg:grid-cols-4" aria-label="Resumo">
-            <Cartao titulo="Visitantes únicos" valor={formatar(dados.visitantesUnicos)} detalhe="Pessoas diferentes no período" />
-            <Cartao titulo="Visualizações de página" valor={formatar(dados.pageviews)} detalhe="Cada página aberta conta" />
+            <Cartao
+              titulo="Visitantes únicos"
+              valor={formatar(dados.visitantesUnicos)}
+              detalhe={avisos.resumo || "Pessoas diferentes no período"}
+            />
+            <Cartao titulo="Visualizações de página" valor={formatar(dados.pageviews)} detalhe={avisos.resumo || "Cada página aberta conta"} />
             <article className="rounded-2xl border border-white/5 bg-[#161f32] p-4">
               <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wide text-slate-400">
                 <span className="relative flex h-2.5 w-2.5" aria-hidden>
@@ -179,14 +197,18 @@ export default function MovimentoDoSite() {
                 {formatar(online)}
               </p>
               <p className="mt-1 text-xs text-slate-400">
-                {online === 1 ? "pessoa nos últimos 60 segundos" : "pessoas nos últimos 60 segundos"}
-                {onlineEm ? ` · ${horaDeBrasilia(onlineEm)}` : ""}
+                {avisos.online
+                  ? avisos.online
+                  : online === 1
+                    ? "pessoa nos últimos 60 segundos"
+                    : "pessoas nos últimos 60 segundos"}
+                {!avisos.online && onlineEm ? ` · ${horaDeBrasilia(onlineEm)}` : ""}
               </p>
             </article>
             <Cartao
               titulo="Cliques no período"
               valor={formatar(dados.cliques)}
-              detalhe={`${formatar(dados.whatsapp)} no WhatsApp`}
+              detalhe={avisos.cliques || `${formatar(dados.whatsapp)} no WhatsApp`}
               destaque
             />
           </section>
@@ -199,7 +221,7 @@ export default function MovimentoDoSite() {
             <div className="mt-6 grid grid-cols-1 gap-4 lg:grid-cols-2">
               <Lista titulo="Páginas mais visitadas">
                 {dados.paginas.length === 0 ? (
-                  <ItemVazio>Nenhuma página neste período.</ItemVazio>
+                  <ItemVazio>{avisos.paginas || "Nenhuma página neste período."}</ItemVazio>
                 ) : (
                   dados.paginas.map((pagina) => (
                     <li key={pagina.path} className="flex items-center justify-between gap-3 border-b border-white/5 py-3 last:border-0">
@@ -220,7 +242,7 @@ export default function MovimentoDoSite() {
               </Lista>
               <Lista titulo="Cliques nos botões">
                 {dados.cliquesPorTipo.length === 0 ? (
-                  <ItemVazio>Nenhum clique neste período.</ItemVazio>
+                  <ItemVazio>{avisos.cliques || "Nenhum clique neste período."}</ItemVazio>
                 ) : (
                   dados.cliquesPorTipo.map((item) => (
                     <li key={item.tipo} className="flex items-center justify-between gap-3 border-b border-white/5 py-3 last:border-0">

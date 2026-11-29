@@ -57,7 +57,11 @@ export const ROTULO_DO_EVENTO: Record<string, string> = {
   quiz_seminovos_concluido: "Quiz de seminovos",
 };
 
-export type PeriodoTrafego = "hoje" | "7d" | "30d";
+export type PeriodoTrafego = "hoje" | "7d" | "30d" | "tudo";
+
+/** Visitas de antes do registro com data. Não inventamos horário para elas. */
+export const AVISO_VISITAS_SEM_DATA =
+  "Visitas antigas não têm data e só aparecem em Desde o início.";
 
 export type PaginaVista = {
   path: string;
@@ -70,6 +74,13 @@ export type CliquesPorTipo = {
   rotulo: string;
   cliques: number;
   paginaMaisComum: string | null;
+};
+
+export type AvisosDoTrafego = {
+  resumo: string | null;
+  online: string | null;
+  paginas: string | null;
+  cliques: string | null;
 };
 
 export type ResumoDeTrafego = {
@@ -85,7 +96,11 @@ export type ResumoDeTrafego = {
   cliquesPorTipo: CliquesPorTipo[];
   /** Só no print local, quando a resposta foi montada à mão. A API real não manda. */
   exemplo?: boolean;
+  /** Aviso geral. Online sozinho não preenche isto: a tela não parece inteira quebrada. */
   aviso?: string | null;
+  avisos?: AvisosDoTrafego;
+  /** Lembrete discreto: o histórico sem created_at só entra em Desde o início. */
+  avisoHistorico?: string | null;
 };
 
 const MARCAS_DE_BOT = [
@@ -168,6 +183,55 @@ export function instanteParaMysql(valor: string) {
   return dataUtcMysql(data);
 }
 
+/**
+ * O mesmo instante, nos dois textos que já existem na coluna.
+ * Novo: `YYYY-MM-DD HH:MM:SS.mmm` (UTC). Antigo: ISO com `T` e `Z`
+ * (`2026-11-28T14:00:00.000Z`). Comparar os dois como texto puro zera o
+ * "hoje": no 11º caractere `T` ordena depois do espaço, e o limite de
+ * cima do dia ainda é a data de hoje — toda linha ISO fica maior que ele.
+ * O indicadores escapava disso porque o fim do dia cai no dia UTC seguinte.
+ */
+export function sqlInstanteComparavel(coluna: string) {
+  const semT = `REPLACE(${coluna}, 'T', ' ')`;
+  const recorte = `SUBSTRING(${semT}, 1, 26)`;
+  const semFuso = `REPLACE(REPLACE(REPLACE(${recorte}, '+00:00', ''), '+00', ''), 'Z', '')`;
+  return `SUBSTRING(${semFuso}, 1, 19)`;
+}
+
+/** Igual ao SQL: fica `YYYY-MM-DD HH:MM:SS` ou null se não for data. */
+export function instanteComparavel(valor: string) {
+  const semT = valor.trim().replace(/T/g, " ");
+  const recorte = semT.slice(0, 26);
+  const semFuso = recorte.replace(/\+00:00/g, "").replace(/\+00/g, "").replace(/Z/g, "");
+  const segundos = semFuso.slice(0, 19);
+  return /^\d{4}-\d{2}-\d{2} \d{2}:\d{2}:\d{2}$/.test(segundos) ? segundos : null;
+}
+
+export function instanteCabeNaJanela(valor: string, desde: Date, ate: Date) {
+  const texto = instanteComparavel(valor);
+  if (!texto) return false;
+  return texto >= dataUtcMysql(desde).slice(0, 19) && texto <= dataUtcMysql(ate).slice(0, 19);
+}
+
+/** WHERE que conta o texto novo e o ISO antigo na mesma janela UTC. */
+export function filtroDeInstante(coluna: string, desde: Date | null, ate: Date | null) {
+  const expr = sqlInstanteComparavel(coluna);
+  const partes: string[] = [];
+  const args: string[] = [];
+  if (desde) {
+    partes.push(`${expr} >= ?`);
+    args.push(dataUtcMysql(desde).slice(0, 19));
+  }
+  if (ate) {
+    partes.push(`${expr} <= ?`);
+    args.push(dataUtcMysql(ate).slice(0, 19));
+  }
+  return {
+    sql: partes.length ? partes.join(" AND ") : "1=1",
+    args,
+  };
+}
+
 function partesCivis(data: Date, fuso: string) {
   const partes = new Intl.DateTimeFormat("en-US", {
     timeZone: fuso,
@@ -220,7 +284,7 @@ export function meiaNoiteNoFuso(ano: number, mes: number, dia: number, fuso = FU
  * 7 dias: meia-noite de (hoje − 6 dias) até agora — sete dias de calendário.
  * 30 dias: meia-noite de (hoje − 29 dias) até agora.
  */
-export function janelaDoPeriodo(periodo: PeriodoTrafego, agora = new Date(), fuso = FUSO_DA_LOJA) {
+export function janelaDoPeriodo(periodo: Exclude<PeriodoTrafego, "tudo">, agora = new Date(), fuso = FUSO_DA_LOJA) {
   const hoje = partesCivis(agora, fuso);
   const diasParaTras = periodo === "30d" ? 29 : periodo === "7d" ? 6 : 0;
   const inicio = somarDias(hoje.ano, hoje.mes, hoje.dia, -diasParaTras);
@@ -231,8 +295,41 @@ export function janelaDoPeriodo(periodo: PeriodoTrafego, agora = new Date(), fus
 }
 
 export function periodoValido(valor: string | null | undefined): PeriodoTrafego {
-  if (valor === "7d" || valor === "30d" || valor === "hoje") return valor;
+  if (valor === "7d" || valor === "30d" || valor === "hoje" || valor === "tudo") return valor;
   return "hoje";
+}
+
+/** Código do MySQL/MariaDB, sem a mensagem — ela pode trazer usuário ou host. */
+export function codigoDoErroSql(erro: unknown) {
+  const codigo = String((erro as { code?: string })?.code || "");
+  const errno = (erro as { errno?: number })?.errno;
+  const partes = [codigo, typeof errno === "number" && Number.isFinite(errno) ? String(errno) : ""].filter(Boolean);
+  return partes.join("/");
+}
+
+/**
+ * Corpo do rastreador. O sendBeacon sai como text/plain (o Chrome troca
+ * application/json por isso e, às vezes, o JSON deixa de parsear). Aceita
+ * BOM, espaço e um objeto JSON no meio do texto.
+ */
+export function lerCorpoDoRastreio(texto: string): unknown {
+  const limpo = texto.replace(/^\uFEFF/, "").trim();
+  if (!limpo) throw new SyntaxError("corpo vazio");
+  try {
+    return JSON.parse(limpo);
+  } catch (erro) {
+    const inicio = limpo.indexOf("{");
+    const fim = limpo.lastIndexOf("}");
+    if (inicio >= 0 && fim > inicio) {
+      try {
+        return JSON.parse(limpo.slice(inicio, fim + 1));
+      } catch {
+        // cai no erro original
+      }
+    }
+    if (erro instanceof SyntaxError) throw erro;
+    throw new SyntaxError("corpo inválido");
+  }
 }
 
 /** Trecho SQL que tira as rotas de trabalho de uma coluna de caminho. */

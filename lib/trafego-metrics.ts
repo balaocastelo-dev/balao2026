@@ -3,12 +3,17 @@
 // página continua de pé.
 
 import { turso, isTursoActive } from "@/lib/turso";
+import { garantirEsquemaDoTrafego, limparGarantiaDoEsquema } from "@/lib/trafego-esquema";
 import {
+  AVISO_VISITAS_SEM_DATA,
+  codigoDoErroSql,
   dataUtcMysql,
+  filtroDeInstante,
   filtroDePaginaOpcional,
   filtroDePaginaPublica,
   janelaDoPeriodo,
   rotuloDoEvento,
+  type AvisosDoTrafego,
   type CliquesPorTipo,
   type PaginaVista,
   type PeriodoTrafego,
@@ -20,6 +25,7 @@ const pausaAte = new Map<string, number>();
 
 export function limparPausaDasMetricas() {
   pausaAte.clear();
+  limparGarantiaDoEsquema();
 }
 
 function tabelaNaoExiste(erro: unknown) {
@@ -37,15 +43,31 @@ function emPausa(chave: string) {
   return (pausaAte.get(chave) || 0) > Date.now();
 }
 
-async function consultar(chave: string, sql: string, args: unknown[]) {
-  if (emPausa(chave)) return { rows: [] as Record<string, unknown>[], ausente: true };
+const AVISO_VISITAS = "As visitas ainda não estão no banco.";
+const AVISO_CLIQUES = "Os cliques ainda não estão no banco.";
+const AVISO_ONLINE = "A presença ao vivo ainda não está no banco.";
+const AVISO_LEITURA = "Não foi possível ler esta parte agora.";
+
+async function consultar(chave: string, sql: string, args: unknown[], avisoAusente: string) {
+  if (emPausa(chave)) return { rows: [] as Record<string, unknown>[], aviso: avisoAusente };
   try {
     const res = await turso.execute({ sql, args });
-    return { rows: res.rows, ausente: false };
+    return { rows: res.rows, aviso: null as string | null };
   } catch (erro) {
-    console.error(`[trafego] falha ao ler ${chave}`);
+    const codigo = codigoDoErroSql(erro);
+    console.error(`[trafego] falha ao ler ${chave}${codigo ? ` (${codigo})` : ""}`);
     if (tabelaNaoExiste(erro)) pausaAte.set(chave, Date.now() + PAUSA_MS);
-    return { rows: [] as Record<string, unknown>[], ausente: tabelaNaoExiste(erro) };
+    return { rows: [] as Record<string, unknown>[], aviso: tabelaNaoExiste(erro) ? avisoAusente : AVISO_LEITURA };
+  }
+}
+
+/** Um bloco que estoura não derruba os outros. */
+async function emBloco<T>(nome: string, trabalho: () => Promise<T>, vazio: T): Promise<T> {
+  try {
+    return await trabalho();
+  } catch (erro) {
+    console.error(`[trafego] bloco ${nome} falhou`);
+    return vazio;
   }
 }
 
@@ -55,11 +77,11 @@ function numero(valor: unknown) {
 }
 
 const VAZIO = (periodo: PeriodoTrafego, agora: Date): ResumoDeTrafego => {
-  const janela = janelaDoPeriodo(periodo, agora);
+  const janela = periodo === "tudo" ? null : janelaDoPeriodo(periodo, agora);
   return {
     periodo,
-    desde: janela.desde.toISOString(),
-    ate: janela.ate.toISOString(),
+    desde: janela ? janela.desde.toISOString() : "",
+    ate: (janela ? janela.ate : agora).toISOString(),
     visitantesUnicos: 0,
     pageviews: 0,
     onlineAgora: 0,
@@ -68,21 +90,25 @@ const VAZIO = (periodo: PeriodoTrafego, agora: Date): ResumoDeTrafego => {
     paginas: [],
     cliquesPorTipo: [],
     aviso: null,
+    avisos: { resumo: null, online: null, paginas: null, cliques: null },
+    avisoHistorico: AVISO_VISITAS_SEM_DATA,
   };
 };
 
 export async function lerOnlineAgora(agora = new Date()) {
   if (!isTursoActive()) return { onlineAgora: 0, atualizadoEm: agora.toISOString(), aviso: null as string | null };
+  await garantirEsquemaDoTrafego();
   const desde = dataUtcMysql(new Date(agora.getTime() - 60_000));
   const res = await consultar(
     "site_presence",
     "SELECT COUNT(*) AS n FROM site_presence WHERE last_seen >= ?",
-    [desde]
+    [desde],
+    AVISO_ONLINE
   );
   return {
     onlineAgora: numero(res.rows[0]?.n),
     atualizadoEm: agora.toISOString(),
-    aviso: res.ausente ? "A presença ao vivo ainda não está no banco." : null,
+    aviso: res.aviso,
   };
 }
 
@@ -93,32 +119,77 @@ export async function lerTrafego(periodo: PeriodoTrafego, agora = new Date()): P
     return resumo;
   }
 
-  const janela = janelaDoPeriodo(periodo, agora);
-  const de = dataUtcMysql(janela.desde);
-  const ate = dataUtcMysql(janela.ate);
+  await garantirEsquemaDoTrafego();
+
+  // "Desde o início" não filtra data: a linha antiga tem created_at NULL e
+  // some em qualquer >= / <=. Não preenchemos essa data.
+  const janela = periodo === "tudo" ? null : janelaDoPeriodo(periodo, agora);
+  const instante = janela ? filtroDeInstante("created_at", janela.desde, janela.ate) : { sql: "1=1", args: [] as string[] };
   const paginasPublicas = filtroDePaginaPublica("page");
   const cliquesPublicos = filtroDePaginaOpcional("page_path");
 
-  const totais = await consultar(
-    "site_visits",
-    `SELECT COUNT(*) AS pageviews, COUNT(DISTINCT visitor_id) AS visitantes
-     FROM site_visits
-     WHERE created_at >= ? AND created_at <= ? AND ${paginasPublicas.sql}`,
-    [de, ate, ...paginasPublicas.args]
-  );
+  const [totais, lista, contagem, grupos, online] = await Promise.all([
+    emBloco("resumo", () =>
+      consultar(
+        "site_visits",
+        `SELECT COUNT(*) AS pageviews, COUNT(DISTINCT visitor_id) AS visitantes
+         FROM site_visits
+         WHERE ${instante.sql} AND ${paginasPublicas.sql}`,
+        [...instante.args, ...paginasPublicas.args],
+        AVISO_VISITAS
+      ),
+      { rows: [] as Record<string, unknown>[], aviso: AVISO_LEITURA }
+    ),
+    emBloco("paginas", () =>
+      consultar(
+        "site_visits",
+        `SELECT page AS path, COUNT(*) AS pageviews, COUNT(DISTINCT visitor_id) AS visitantes
+         FROM site_visits
+         WHERE ${instante.sql} AND ${paginasPublicas.sql}
+         GROUP BY page
+         ORDER BY pageviews DESC
+         LIMIT 20`,
+        [...instante.args, ...paginasPublicas.args],
+        AVISO_VISITAS
+      ),
+      { rows: [] as Record<string, unknown>[], aviso: AVISO_LEITURA }
+    ),
+    emBloco("cliques", () =>
+      consultar(
+        "site_conversion_events",
+        `SELECT COUNT(*) AS cliques,
+                SUM(CASE WHEN event_name = 'whatsapp_click' THEN 1 ELSE 0 END) AS whatsapp
+         FROM site_conversion_events
+         WHERE ${instante.sql} AND ${cliquesPublicos.sql}`,
+        [...instante.args, ...cliquesPublicos.args],
+        AVISO_CLIQUES
+      ),
+      { rows: [] as Record<string, unknown>[], aviso: AVISO_LEITURA }
+    ),
+    emBloco("cliques", () =>
+      consultar(
+        "site_conversion_events",
+        `SELECT event_name AS tipo, COALESCE(page_path, '') AS pagina, COUNT(*) AS n
+         FROM site_conversion_events
+         WHERE ${instante.sql} AND ${cliquesPublicos.sql}
+         GROUP BY event_name, COALESCE(page_path, '')
+         ORDER BY n DESC
+         LIMIT 500`,
+        [...instante.args, ...cliquesPublicos.args],
+        AVISO_CLIQUES
+      ),
+      { rows: [] as Record<string, unknown>[], aviso: AVISO_LEITURA }
+    ),
+    emBloco("online", () => lerOnlineAgora(agora), {
+      onlineAgora: 0,
+      atualizadoEm: agora.toISOString(),
+      aviso: AVISO_ONLINE,
+    }),
+  ]);
+
   resumo.pageviews = numero(totais.rows[0]?.pageviews);
   resumo.visitantesUnicos = numero(totais.rows[0]?.visitantes);
 
-  const lista = await consultar(
-    "site_visits",
-    `SELECT page AS path, COUNT(*) AS pageviews, COUNT(DISTINCT visitor_id) AS visitantes
-     FROM site_visits
-     WHERE created_at >= ? AND created_at <= ? AND ${paginasPublicas.sql}
-     GROUP BY page
-     ORDER BY pageviews DESC
-     LIMIT 20`,
-    [de, ate, ...paginasPublicas.args]
-  );
   resumo.paginas = lista.rows
     .map((linha): PaginaVista => ({
       path: String(linha.path || ""),
@@ -127,27 +198,8 @@ export async function lerTrafego(periodo: PeriodoTrafego, agora = new Date()): P
     }))
     .filter((linha) => linha.path.startsWith("/"));
 
-  const contagem = await consultar(
-    "site_conversion_events",
-    `SELECT COUNT(*) AS cliques,
-            SUM(CASE WHEN event_name = 'whatsapp_click' THEN 1 ELSE 0 END) AS whatsapp
-     FROM site_conversion_events
-     WHERE created_at >= ? AND created_at <= ? AND ${cliquesPublicos.sql}`,
-    [de, ate, ...cliquesPublicos.args]
-  );
   resumo.cliques = numero(contagem.rows[0]?.cliques);
   resumo.whatsapp = numero(contagem.rows[0]?.whatsapp);
-
-  const grupos = await consultar(
-    "site_conversion_events",
-    `SELECT event_name AS tipo, COALESCE(page_path, '') AS pagina, COUNT(*) AS n
-     FROM site_conversion_events
-     WHERE created_at >= ? AND created_at <= ? AND ${cliquesPublicos.sql}
-     GROUP BY event_name, COALESCE(page_path, '')
-     ORDER BY n DESC
-     LIMIT 500`,
-    [de, ate, ...cliquesPublicos.args]
-  );
 
   const porTipo = new Map<string, { cliques: number; pagina: string | null; maior: number }>();
   for (const linha of grupos.rows) {
@@ -175,11 +227,16 @@ export async function lerTrafego(periodo: PeriodoTrafego, agora = new Date()): P
     .sort((a, b) => b.cliques - a.cliques)
     .slice(0, 20);
 
-  const online = await lerOnlineAgora(agora);
   resumo.onlineAgora = online.onlineAgora;
 
-  if (totais.ausente || contagem.ausente || online.aviso) {
-    resumo.aviso = "Parte do movimento ainda não está no banco. A página segue no ar; os números entram depois da migração.";
-  }
+  const avisos: AvisosDoTrafego = {
+    resumo: totais.aviso,
+    paginas: lista.aviso,
+    cliques: contagem.aviso || grupos.aviso,
+    online: online.aviso,
+  };
+  resumo.avisos = avisos;
+  // Online quebrado não vira aviso da tela inteira: visitas e cliques seguem.
+  resumo.aviso = avisos.resumo || avisos.paginas || avisos.cliques || null;
   return resumo;
 }
