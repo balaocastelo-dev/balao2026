@@ -6,7 +6,9 @@ Google antes de comprar ou de levar o computador para consertar.
 **Como usar:** pegue o primeiro assunto do **seu tipo** que ainda não foi
 publicado (compare com a lista que o comando `preparar` mostra) e que não
 repita o tema de nenhum dos últimos cinco artigos. No artigo principal a ideia
-é alternar: assistência, guia de compra, hardware, IA, Apple. Não precisa seguir a ordem à risca. Quando a fila
+é alternar: assistência, guia de compra, hardware, IA, Apple. Às 9h e às 15h
+a fila é a seção "Brasil todo / High-end", com a rotação do `ROTINA.md`.
+Não precisa seguir a ordem à risca. Quando a fila
 acabar, escolha você mesmo, pelos critérios do `ROTINA.md`.
 
 ## Assistência (o cliente tem um problema agora)
@@ -143,3 +145,55 @@ decisão de quem vai comprar ou consertar. As regras estão no `ROTINA.md`
 (seção "Notícia"). Fontes de origem para começar a busca: salas de imprensa
 e blogs oficiais de Apple, Microsoft, Nvidia, AMD, Intel, Qualcomm, Google e
 dos fabricantes de notebook; boletins de segurança da Microsoft e da Apple.
+
+## Brasil todo / High-end
+
+Assuntos para quem compra fora de Campinas, na Balão da Informática Anchieta.
+A loja é física, no Cambuí, e envia para todo o Brasil. Nenhum título abaixo
+repete artigo já publicado.
+
+Às **9h** (`--tipo brasil`) pegue o próximo de "Compra e envio", na rotação
+compra à distância → envio → garantia → máquina para receber em casa.
+Às **15h** (`--tipo highend`) pegue o próximo de "Alto desempenho", na rotação
+PC gamer → workstation → IA local → streaming. Não repita o mesmo eixo dois
+dias seguidos. Sem preço, sem parcela e sem "frete grátis".
+
+### Compra e envio (9h, formato brasil)
+
+- Comprar PC gamer online com segurança, sem cair em anúncio furado
+- Como funciona o envio de um PC montado para outro estado
+- Comprar notebook à distância: o que perguntar antes de fechar
+- PC montado ou peças avulsas: o que viaja melhor para outra cidade
+- O que conferir na caixa quando o computador chega de outro estado
+- Garantia de quem comprou em Campinas e usa o PC em outro estado
+- Placa de vídeo no PC que viaja: por que a caixa do montado pede cuidado
+- Seminovo enviado para outro estado: fotos e testes para pedir na conversa
+- Montar na loja ou montar em casa quando você não pode buscar
+- O que guardar depois da compra à distância: nota, série e a conversa
+- Monitor junto com o PC: o que combinar no pedido para não faltar cabo
+- Como ler a configuração de um PC pronto sem estar na frente dele
+- Notebook para receber em casa: o que a ficha não mostra
+- Gabinete na compra à distância: fluxo de ar e tamanho sem ver pessoalmente
+- O que perguntar no WhatsApp antes de comprar um computador sem ir à loja
+- Caixa amassada na entrega do computador: o que fotografar antes de ligar
+- Memória e SSD comprados à distância: como conferir o que chegou
+- Computador para uma filial em outra cidade: o que padronizar no pedido
+
+### Alto desempenho (15h, formato highend)
+
+- PC para IA local com RTX: o que a memória da placa decide
+- Workstation para renderização: o que pesa além do processador
+- PC para streaming: o que a transmissão pede além da máquina de jogar
+- PC gamer equilibrado: quando a placa mais cara passa do que o resto aguenta
+- Workstation para edição de vídeo: memória, disco e placa de vídeo
+- Jogar e rodar IA local no mesmo PC: o que os dois usos disputam
+- Fonte e refrigeração num PC de alto desempenho: o que não pode ser o mínimo
+- PC gamer com monitor: o que casar quando a compra é fechada à distância
+- Memória em workstation: quando 32 GB deixa de ser o ponto de partida
+- SSD em PC de render e de IA local: espaço de trabalho, não só o sistema
+- Notebook gamer ou desktop gamer para quem mora longe da assistência
+- Workstation para render de cena: o que muda do PC de escritório
+- PC para estúdio pequeno: streaming, corte de vídeo e jogo no mesmo gabinete
+- Modelo de IA no próprio PC: quando a placa fica curta e o que fazer
+- Dois monitores numa workstation: o que a placa e a mesa precisam aguentar
+- PC gamer silencioso: o que troca quando o gabinete fica na sala

@@ -1,22 +1,26 @@
 # Rotina diária do blog
 
-O blog da Balão da Informática (https://www.balao.info/blog) publica **três
-vezes por dia**, e cada execução da rotina faz **uma** dessas publicações — a
-tarefa que chamou você diz qual:
+O blog da Balão da Informática Anchieta (https://www.balao.info/blog) publica
+**cinco vezes por dia**, e cada execução da rotina faz **uma** dessas
+publicações — a tarefa que chamou você diz qual:
 
-| Hora | Tipo | O que é |
-|---|---|---|
-| manhã | **Artigo principal** | Guia de compra, conserto, hardware, IA ou Apple. O texto longo, que responde a uma busca do Google |
-| meio-dia | **Notícia** | Um fato recente de tecnologia e o que ele muda para quem vai comprar ou consertar |
-| fim da tarde | **Dica** | Uma pergunta, uma resposta direta. Curta. Leva o roteiro do vídeo que o Thiago grava com o avatar |
+| Hora | Tipo | O que é | Flag |
+|---|---|---|---|
+| 6h | **Artigo principal** | Guia de compra, conserto, hardware, IA ou Apple. O texto longo, que responde a uma busca do Google | `--amanha` |
+| 9h | **Brasil todo** | Compra à distância e envio para quem está fora de Campinas. Artigo longo | `--amanha --tipo brasil` |
+| 12h | **Notícia** | Um fato recente de tecnologia e o que ele muda para quem vai comprar ou consertar | `--amanha` |
+| 15h | **Alto desempenho** | PC gamer, workstation e PC para IA local. Artigo longo | `--amanha --tipo highend` |
+| 18h | **Dica** | Uma pergunta, uma resposta direta. Curta. Leva o roteiro do vídeo que o Thiago grava com o avatar | `--amanha` |
 
-Este arquivo é o passo a passo e as regras dos três.
+Este arquivo é o passo a passo e as regras dos cinco. O nome da loja é
+**Balão da Informática Anchieta**. Não escreva "Castelo".
 
-**Você escreve na véspera.** As três execuções rodam de noite (por volta das
-19h) e agendam o artigo para o dia seguinte com `publicar --amanha`: o
-principal aparece às 6h, a notícia às 12h e a dica às 18h. Nesse intervalo o
-computador da loja faz a foto de capa. **Nenhum artigo aparece no site sem a
-foto** (regra do Thiago, 16/10/2026): se ela atrasar, o artigo espera.
+**Você escreve na véspera.** As cinco execuções rodam de noite (por volta das
+19h) e agendam o artigo para o dia seguinte: o principal aparece às 6h, o de
+envio para todo o Brasil às 9h, a notícia às 12h, o de alto desempenho às 15h
+e a dica às 18h. Nesse intervalo o computador da loja faz a foto de capa.
+**Nenhum artigo aparece no site sem a foto** (regra do Thiago, 16/10/2026):
+se ela atrasar, o artigo espera.
 
 Ninguém lê o artigo antes de ele ir ao ar. Por isso a regra que vale mais do
 que todas as outras é: **na dúvida, não afirme**. Um artigo simples e correto
@@ -25,7 +29,8 @@ ajuda a loja; um artigo vistoso com um dado errado prejudica.
 ## O que a rotina pode e o que não pode
 
 **Pode:** pesquisar na internet, escrever um arquivo JSON (que descreve a
-foto de capa) e publicar com `node scripts/blog-publicar.mjs publicar --amanha`.
+foto de capa) e publicar com `node scripts/blog-publicar.mjs publicar --amanha`
+(as tarefas das 9h e das 15h acrescentam `--tipo brasil` ou `--tipo highend`).
 
 **Não pode, em nenhuma hipótese:**
 
@@ -52,17 +57,22 @@ artigo), **pare e relate**. Não improvise outro caminho.
 3. Pesquise. Abra de três a seis páginas boas sobre o assunto e leia de
    verdade; anote o endereço de cada uma que você usar.
 4. Escreva o artigo em `artigo.json`, no formato do modelo.
-5. `node scripts/blog-publicar.mjs conferir artigo.json` — corrija o que ele
-   reprovar e leve os avisos a sério. Repita até passar.
+5. `node scripts/blog-publicar.mjs conferir artigo.json` — nas tarefas das 9h
+   e das 15h, acrescente `--tipo brasil` ou `--tipo highend`. Corrija o que
+   ele reprovar e leve os avisos a sério. Repita até passar.
 6. Releia o texto inteiro uma vez, como leitor. Confira cada número e cada
    nome contra a página de onde saiu.
 7. Descreva a foto de capa no artigo (seção "A foto de capa"). **Você não
    gera imagem nenhuma**: a foto é feita depois, no computador da loja.
-8. `node scripts/blog-publicar.mjs publicar artigo.json --amanha`.
+8. `node scripts/blog-publicar.mjs publicar artigo.json --amanha`. Nas tarefas
+   das 9h e das 15h o comando é
+   `publicar artigo.json --amanha --tipo brasil` ou
+   `publicar artigo.json --amanha --tipo highend`. O `--tipo` grava o formato
+   se o arquivo não trouxe, e recusa se o arquivo disser outro.
 9. Relate em poucas linhas: título, endereço, de onde vieram os dados, a foto
    que você pediu e qualquer dúvida que tenha ficado.
 
-## Os três tipos
+## Os cinco tipos
 
 ### Artigo principal (manhã)
 
@@ -108,14 +118,65 @@ De 450 a 950 palavras, duas seções ou mais.
   artigo principal — deixe para a manhã.
 - **Leva o roteiro do vídeo** (seção "O roteiro do vídeo").
 
+### Brasil todo (9h)
+
+`"formato": "brasil"`. Artigo longo, com a mesma régua do principal: 1.200
+palavras ou mais (1.000 em assistência), quatro seções ou mais. Categorias:
+`guias`, `hardware` ou `assistencia`. Não é notícia e não é análise. Não leva
+roteiro de vídeo.
+
+O leitor mora fora de Campinas e compra sem entrar na loja. O texto ensina a
+comprar com segurança: o que perguntar antes de pagar, como um PC montado
+viaja, o que conferir quando a caixa chega, e o que muda na garantia e na
+assistência quando o uso é em outro estado. Não é anúncio de frete e não cita
+valor, "frete grátis" nem prazo em dias — a régua reprova.
+
+**Rotação.** Um eixo por dia, nesta ordem, e volta ao começo. Não repita o
+mesmo eixo dois dias seguidos:
+
+1. Compra à distância — o que conferir antes de pagar, sem estar na loja.
+2. Envio — como o computador sai de Campinas e o que olhar na chegada.
+3. Garantia e suporte — o que muda quando a pessoa está em outro estado.
+4. A máquina para quem recebe em casa — notebook, desktop ou seminovo, escolhido sem ver pessoalmente.
+
+A fila está na seção "Brasil todo / High-end" de `pauta.md`. Pegue o primeiro
+assunto desse eixo que ainda não foi publicado.
+
+Comando: `node scripts/blog-publicar.mjs publicar artigo.json --amanha --tipo brasil`
+
+### Alto desempenho (15h)
+
+`"formato": "highend"`. Artigo longo, com a mesma régua do principal.
+Categorias: `hardware`, `ia` ou `guias`. Não é notícia e não é análise. Não
+leva roteiro de vídeo — o vídeo com o avatar continua só na dica das 18h.
+
+O assunto é PC gamer, workstation (render, edição, projeto) ou computador
+para IA local. O leitor pode estar em qualquer cidade. O texto ajuda a
+equilibrar a máquina. Não é lista de "melhores" e não tem preço.
+
+**Rotação.** Um eixo por dia, nesta ordem, e volta ao começo. Não repita o
+mesmo eixo dois dias seguidos:
+
+1. PC gamer — equilíbrio da máquina, não a peça mais cara.
+2. Workstation — render, edição ou projeto: o que pesa além do processador.
+3. IA local — o que a memória da placa decide sobre o modelo que cabe.
+4. Streaming e criação — jogar e transmitir, ou cortar vídeo, no mesmo computador.
+
+A fila é a mesma seção de `pauta.md`, nos assuntos de alto desempenho. Pegue
+o primeiro desse eixo que ainda não foi publicado.
+
+Comando: `node scripts/blog-publicar.mjs publicar artigo.json --amanha --tipo highend`
+
 ## Como escolher o assunto
 
 A fila está em `pauta.md`, separada por tipo. Pegue o primeiro assunto do seu
 tipo ainda não publicado que não repita o tema dos últimos artigos.
 
 Um bom assunto é **uma busca que alguém faz antes de comprar ou de consertar**:
-"pc não liga", "quanta memória ram preciso", "nobreak ou estabilizador". O
-leitor que chega por ela pode virar cliente da loja em Campinas.
+"pc não liga", "quanta memória ram preciso", "nobreak ou estabilizador",
+"comprar pc gamer online". No artigo principal o leitor pode virar cliente da
+loja em Campinas. Às 9h e às 15h o leitor está em outra cidade: o texto serve
+para comprar à distância, da Balão da Informática Anchieta.
 
 Quando a fila acabar, escolha pelo mesmo critério. Não serve: assunto que a
 loja não atende (celular Android, console que ela não conserta, software de
@@ -216,9 +277,11 @@ bancada com peças, um gabinete aberto, uma mesa de trabalho.
 
 Só o que está aqui:
 
-- A Balão da Informática é uma loja de informática no Cambuí, em Campinas.
+- O nome é Balão da Informática Anchieta. É uma loja física de informática no Cambuí, em Campinas. Não escreva "Castelo" e não diga que é revenda autorizada de marca nenhuma.
 - Vende computadores, notebooks e peças, novos e seminovos.
 - Monta computador sob medida.
+- Envia computador e notebook para todo o Brasil. O artigo das 9h pode explicar o cuidado do envio e o que conferir na chegada. Não cita valor de frete, "frete grátis" nem prazo em dias.
+- Parcela a compra no cartão. Isso fica fora do texto: a régua reprova "sem juros", "Nx no cartão" e qualquer preço.
 - Tem assistência técnica no mesmo endereço: diagnóstico, limpeza, troca de
   peça, conserto, upgrade, recuperação de dados.
 - A assistência também atende aparelhos Apple (iPhone, iPad e Mac).
@@ -285,7 +348,10 @@ estrutura dele. Os campos:
 - `slug`: minúsculas, números e hífens; as palavras da busca; até 70 caracteres.
 - `categoria`: `guias`, `hardware`, `assistencia`, `ia`, `apple` ou
   `noticias`. (`analises` não: nota e veredito são da loja.)
-- `formato` e `roteiro`: **só na dica**. Nos outros dois tipos, não existem.
+- `formato`: `"dica"` na dica, e aí existe o `roteiro`. `"brasil"` às 9h.
+  `"highend"` às 15h. No principal e na notícia o campo não existe. O
+  `--tipo` da tarefa grava `brasil` ou `highend` se o arquivo não trouxe.
+- `roteiro`: **só na dica**.
 - `publicadoEm` e `autor`: **não preencha**. A data é a da publicação e a
   assinatura é da equipe.
 - `capa`: os campos `alt` e `pedido` (seção "A foto de capa"). Se copiar a
@@ -355,18 +421,19 @@ O comando `conferir` aplica tudo isto; saber antes poupa idas e vindas.
 - Guias, hardware, IA, Apple: 1.200 palavras ou mais, 4 seções ou mais.
   Assistência: 1.000 e 4. Notícia: 350 e 2. Dica: de 450 a 950 palavras, 2
   seções ou mais, com ao menos uma lista, tabela ou prós e contras, e com o
-  roteiro do vídeo.
+  roteiro do vídeo. Brasil e highend seguem o piso do artigo principal
+  (1.200 ou 1.000, 4 seções, sem roteiro).
 - Título de 30 a 80 caracteres, com a palavra da busca no começo.
 - Abre com parágrafo (antes de qualquer título) que já responde à busca.
-- "Em resumo" depois da abertura (menos em notícia); no artigo principal, ao
-  menos dois elementos entre tabela e prós e contras (um de cada, ou duas
-  tabelas).
+- "Em resumo" depois da abertura (menos em notícia); no artigo principal e
+  nos de 9h e 15h, ao menos dois elementos entre tabela e prós e contras
+  (um de cada, ou duas tabelas).
 - De 1 a 3 chamadas, nenhuma no primeiro quarto do texto, nunca duas seguidas.
   O comum: uma no meio, outra no fim.
 - Ao menos 2 links para a loja, da lista acima, dentro do texto.
 - Ao menos 2 fontes.
-- De 3 a 6 perguntas frequentes no artigo principal (2 ou 3 na dica) — as
-  dúvidas que o cliente faria no balcão.
+- De 3 a 6 perguntas frequentes no artigo principal e nos de 9h e 15h (2 ou
+  3 na dica) — as dúvidas que o cliente faria no balcão.
 - Sem preço, parcela, desconto ou frete; sem "testamos".
 - Foto de capa descrita no artigo (`alt` e `pedido`): o `publicar` recusa
   artigo sem a descrição.
