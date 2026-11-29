@@ -131,7 +131,7 @@ export const maquinas = [
       ]),
       h2("PC gamer de entrada para GTA 6: para quem é"),
       p("É para quem está saindo de um computador de escritório ou de um notebook fino e quer jogar de verdade em Full HD. Também é para quem já tem um monitor de 1080p bom e não pretende trocar a tela este ano. Se o plano é um Quad HD de 27 polegadas, esta faixa fica curta e o texto certo é o [PC intermediário](/blog/pc-gamer-intermediario-para-gta-6)."),
-      p("A placa de vídeo é o centro do orçamento. Em Full HD, dá para jogar qualidade alta nos lançamentos atuais sem ir ao topo da tabela, desde que a memória de vídeo não seja o menor número da prateleira. A comparação entre 8 GB e 16 GB na mesma família de chip está na análise da RTX 5060 Ti. Use aquilo como exemplo de geração atual, não como modelo obrigatório do GTA 6."),
+      p("A placa de vídeo é o centro do orçamento. Em Full HD, dá para jogar qualidade alta nos lançamentos atuais sem ir ao topo da tabela, desde que a memória de vídeo não seja o menor número da prateleira. A comparação entre 8 GB e 16 GB na mesma família de chip está na análise da [RTX 5060 Ti](/blog/rtx-5060-ti-8gb-ou-16gb). Use aquilo como exemplo de geração atual, não como modelo obrigatório do GTA 6."),
       img(
         "Mesa escura, monitor e teclado: a entrada bem feita parece setup de quem joga, não sobra de escritório.",
         "Monitor, teclado e mouse numa mesa, PC gamer de entrada para GTA 6 em Full HD.",

@@ -159,9 +159,6 @@ const nextConfig: NextConfig = {
       // O Avell Storm 480 foi vendido e a página dele saiu (10/11). O endereço
       // antigo continua na página do Acer Aspire Go 15, que segue no ar.
       { source: "/avellstorm480", destination: "/acer-aspire-go-15", permanent: true },
-      // A análise da RTX 5060 Ti saiu do ar (sem foto). 308 permanente para o
-      // blog, para o endereço antigo não virar 404 no Google.
-      { source: "/blog/rtx-5060-ti-8gb-ou-16gb", destination: "/blog", permanent: true },
       // A administração inteira mora em /painel. Os endereços de antes
       // (/admin, /crm, /arena/admin…) continuam valendo e levam para lá.
       // Temporário (307) de propósito: são endereços internos, e um 308 fica

@@ -40,7 +40,7 @@ export const maisMaquinas = [
         nota: "Comparação das faixas da loja para jogos atuais. Não é recomendação oficial de Grand Theft Auto VI.",
       }),
       h2("VRAM nesta resolução"),
-      p("Em Quad HD, textura alta e o navegador aberto ao mesmo tempo apertam os 8 GB. A análise da RTX 5060 Ti de 8 GB ou 16 GB mostra, com teste de terceiros, onde a memória separa as duas versões do mesmo chip. A ficha da família está no site da NVIDIA. Traga esse aprendizado para a faixa intermediária: prefira o modelo com mais VRAM quando o preço não dobra a máquina inteira. O GTA 6 não confirmou esse número. Os jogos que você já tem, em 1440p, confirmam."),
+      p("Em Quad HD, textura alta e o navegador aberto ao mesmo tempo apertam os 8 GB. A análise da [RTX 5060 Ti de 8 GB ou 16 GB](/blog/rtx-5060-ti-8gb-ou-16gb) mostra, com teste de terceiros, onde a memória separa as duas versões do mesmo chip. A ficha da família está no site da NVIDIA. Traga esse aprendizado para a faixa intermediária: prefira o modelo com mais VRAM quando o preço não dobra a máquina inteira. O GTA 6 não confirmou esse número. Os jogos que você já tem, em 1440p, confirmam."),
       p("Processador de 6 ou 8 núcleos, recente, segura a rua cheia e ainda deixa espaço se o OBS entrar. Não é obrigatório o topo da linha. É obrigatório não ser um quatro núcleos de plataforma morta. Se a sua máquina atual já tem um chip bom e uma placa fraca, o [upgrade](/blog/upgrade-do-pc-antes-do-gta-6) troca a GPU e para por aí."),
       img(
         "Na vitrine dá para ver a máquina pronta, não só a lista.",

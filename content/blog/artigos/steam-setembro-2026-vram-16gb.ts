@@ -82,7 +82,7 @@ const artigo: Artigo = {
     {
       tipo: "paragrafo",
       texto:
-        "Isso não aposenta as placas de 8 GB. Em Full HD, com jogos competitivos e qualidade média ou alta, elas continuam atendendo bem. O ponto de atenção é para quem joga lançamentos no máximo ou em 1440p: a diferença entre 8 GB e 16 GB aparece nos testes. A escolha se faz na [categoria de placas de vídeo](/categoria/hardware-placa-de-video-vga).",
+        "Isso não aposenta as placas de 8 GB. Em Full HD, com jogos competitivos e qualidade média ou alta, elas continuam atendendo bem. O ponto de atenção é para quem joga lançamentos no máximo ou em 1440p: a diferença aparece nos testes, como mostramos na [comparação entre a RTX 5060 Ti de 8 GB e a de 16 GB](/blog/rtx-5060-ti-8gb-ou-16gb).",
     },
     {
       tipo: "paragrafo",
