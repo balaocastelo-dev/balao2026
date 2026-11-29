@@ -2,12 +2,14 @@
 
 import { useEffect } from "react";
 import { usePathname, useSearchParams } from "next/navigation";
+import { ehLinkDeMapa } from "@/lib/ads-conversoes";
 import {
   conversaoMarcadaNestaInteracao,
   trackClique,
   trackEvent,
   trackMailClick,
   trackPhoneClick,
+  trackRotaClick,
   trackWhatsAppClick,
 } from "@/lib/tracking";
 import { classificarClique, ehRotaInterna } from "@/lib/trafego";
@@ -60,6 +62,8 @@ export default function GlobalConversionTracker() {
         ancora?.getAttribute("data-conversion-product") ||
         el.getAttribute("data-track-label") ||
         null;
+      if (href && ehLinkDeMapa(href)) trackRotaClick({ page_path: pathname });
+
       const eventos = classificarClique({
         href,
         dataTrack: el.getAttribute("data-track") || ancora?.getAttribute("data-track") || null,

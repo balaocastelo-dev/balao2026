@@ -7,6 +7,11 @@
 // não roda de uma máquina de fora. Ele continua sendo o único lugar que
 // converte created_at para DATETIME(3). O site não faz esse ALTER.
 //
+// Enquanto a coluna for texto, o site cria o índice com prefixo
+// created_at(32), no mesmo nome. Este script não remove índice. Se esse
+// prefixo já existir, a mudança de tipo é pulada: o índice com prefixo
+// impede a conversão, e daqui não sai comando que apague índice.
+//
 // Rode uma vez, numa máquina que já fale com o MySQL da loja:
 //
 //   node --env-file=.env.local scripts/migrar-trafego-site.mjs --conferir
@@ -77,6 +82,20 @@ async function indiceExiste(tabela, nome) {
   return linhas.length > 0;
 }
 
+async function indiceComPrefixoEm(tabela, coluna) {
+  const [linhas] = await conn.query(
+    `SELECT INDEX_NAME AS nome
+     FROM INFORMATION_SCHEMA.STATISTICS
+     WHERE TABLE_SCHEMA = DATABASE()
+       AND TABLE_NAME = ?
+       AND COLUMN_NAME = ?
+       AND SUB_PART IS NOT NULL
+     LIMIT 1`,
+    [tabela, coluna]
+  );
+  return linhas[0]?.nome ? String(linhas[0].nome) : null;
+}
+
 async function passo(descricao, sql) {
   if (conferir) {
     console.log(`[conferir] ${descricao}`);
@@ -112,8 +131,13 @@ try {
       console.log(`[aviso] ${tabela}.created_at não existe; nada foi alterado nessa tabela`);
       continue;
     }
+    const indicePrefixado = tipo === "datetime" || tipo === "timestamp" ? null : await indiceComPrefixoEm(tabela, "created_at");
     if (tipo === "datetime" || tipo === "timestamp") {
       console.log(`[ok] ${tabela}.created_at já é ${tipo}`);
+    } else if (indicePrefixado) {
+      console.log(
+        `[aviso] ${tabela}.created_at ainda é ${tipo} e já tem o índice ${indicePrefixado} com prefixo. O tipo não foi mudado: este script não remove índice.`
+      );
     } else {
       await passo(
         `preencher ${tabela}.created_at vazio com 2000-01-01 (não conta como visita de hoje)`,

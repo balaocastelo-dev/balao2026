@@ -1,4 +1,5 @@
 import { NextResponse } from "next/server";
+import { liberarAlterEmTabelaGrande, garantirEsquemaDoTrafego } from "@/lib/trafego-esquema";
 import { turso, isTursoActive } from "@/lib/turso";
 import { isPainelAuthenticated } from "@/lib/painel-auth";
 import { dataUtcMysql } from "@/lib/trafego";
@@ -50,6 +51,8 @@ export async function GET(req: Request) {
 
   const limitePresenca = dataUtcMysql(new Date(Date.now() - DIA_MS));
   try {
+    liberarAlterEmTabelaGrande();
+    await garantirEsquemaDoTrafego();
     const presenca = await apagarPresencaParada(limitePresenca);
     return NextResponse.json({ ok: true, resultado: { presenca } });
   } catch (erro) {

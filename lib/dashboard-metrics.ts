@@ -1,5 +1,6 @@
 ﻿import { turso, isTursoActive } from "@/lib/turso";
-import { filtroDeInstante } from "@/lib/trafego";
+import { garantirEsquemaDoTrafego } from "@/lib/trafego-esquema";
+import { filtroSargavel } from "@/lib/trafego";
 
 type OrderItemRow = {
   product_name: string | null;
@@ -197,14 +198,15 @@ async function getDashboardMetricsTurso(opts: {
   let totalVisits = 0;
   let visits24h = 0;
   try {
-    const periodo = filtroDeInstante("created_at", dataDe(startDate), dataDe(endDate));
+    await garantirEsquemaDoTrafego();
+    const periodo = filtroSargavel("ts", dataDe(startDate), dataDe(endDate));
     const totalVisitsRes = await turso.execute({
       sql: `SELECT COUNT(*) as c FROM site_visits WHERE ${periodo.sql}`,
       args: periodo.args,
     });
     totalVisits = Number((totalVisitsRes.rows[0] as any)?.c || 0);
 
-    const ultimas = filtroDeInstante("created_at", dataDe(oneDayAgo), new Date());
+    const ultimas = filtroSargavel("ts", dataDe(oneDayAgo), new Date());
     const visits24hRes = await turso.execute({
       sql: `SELECT COUNT(*) as c FROM site_visits WHERE ${ultimas.sql}`,
       args: ultimas.args,

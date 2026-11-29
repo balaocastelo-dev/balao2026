@@ -3,9 +3,14 @@
 import { useCallback, useEffect, useState } from "react";
 import Link from "next/link";
 import { AVISO_VISITAS_SEM_DATA, type AvisosDoTrafego, type PeriodoTrafego, type ResumoDeTrafego } from "@/lib/trafego";
+import type { ResumoAds } from "@/lib/ads-metrics";
+import type { ResumoDeOrigem } from "@/lib/trafego-origem-metrics";
+import { BlocoGoogleAds } from "@/components/dashboard/BlocoGoogleAds";
+import { OrigemDoTrafego } from "@/components/dashboard/OrigemDoTrafego";
 
 const PERIODOS: { id: PeriodoTrafego; rotulo: string }[] = [
   { id: "hoje", rotulo: "Hoje" },
+  { id: "ontem", rotulo: "Ontem" },
   { id: "7d", rotulo: "7 dias" },
   { id: "30d", rotulo: "30 dias" },
   { id: "tudo", rotulo: "Desde o início" },
@@ -47,6 +52,8 @@ export default function MovimentoDoSite() {
   const [carregando, setCarregando] = useState(true);
   const [erro, setErro] = useState("");
   const [onlineEm, setOnlineEm] = useState("");
+  const [origem, setOrigem] = useState<ResumoDeOrigem | null>(null);
+  const [ads, setAds] = useState<ResumoAds | null>(null);
 
   const carregar = useCallback(async (proximo: PeriodoTrafego, silencioso = false) => {
     if (!silencioso) setCarregando(true);
@@ -64,6 +71,12 @@ export default function MovimentoDoSite() {
       const json = (await resposta.json()) as ResumoDeTrafego;
       setDados(json);
       setOnlineEm(json.ate);
+      const [origemRes, adsRes] = await Promise.all([
+        fetch(`/api/dashboard/origem?periodo=${proximo}`, { cache: "no-store" }),
+        fetch(`/api/dashboard/ads?periodo=${proximo}`, { cache: "no-store" }),
+      ]);
+      if (origemRes.ok) setOrigem((await origemRes.json()) as ResumoDeOrigem);
+      if (adsRes.ok) setAds((await adsRes.json()) as ResumoAds);
     } catch {
       setErro("Não foi possível carregar o movimento agora.");
     } finally {
@@ -141,7 +154,7 @@ export default function MovimentoDoSite() {
         <p className="mt-4 rounded-xl border border-white/10 bg-[#161f32] px-4 py-3 text-sm text-slate-300">{dados.aviso}</p>
       ) : null}
 
-      <div className="mt-5 grid grid-cols-2 gap-2 sm:grid-cols-4" role="group" aria-label="Período">
+      <div className="mt-5 grid grid-cols-2 gap-2 sm:grid-cols-3 lg:grid-cols-5" role="group" aria-label="Período">
         {PERIODOS.map((item) => {
           const ativo = periodo === item.id;
           return (
@@ -200,8 +213,8 @@ export default function MovimentoDoSite() {
                 {avisos.online
                   ? avisos.online
                   : online === 1
-                    ? "pessoa nos últimos 60 segundos"
-                    : "pessoas nos últimos 60 segundos"}
+                    ? "pessoa nos últimos 2 minutos"
+                    : "pessoas nos últimos 2 minutos"}
                 {!avisos.online && onlineEm ? ` · ${horaDeBrasilia(onlineEm)}` : ""}
               </p>
             </article>
@@ -212,6 +225,9 @@ export default function MovimentoDoSite() {
               destaque
             />
           </section>
+
+          <OrigemDoTrafego dados={origem} />
+          <BlocoGoogleAds ads={ads} origem={origem} />
 
           {semMovimento ? (
             <p className="mt-8 rounded-2xl border border-dashed border-white/10 px-4 py-8 text-center text-sm text-slate-300">

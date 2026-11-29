@@ -1,5 +1,7 @@
 "use client";
 
+import { eventoDeConversao, type ConversaoDeAnuncio } from "@/lib/ads-conversoes";
+
 type TrackingPayload = Record<string, unknown>;
 const TRACKING_ENDPOINT = "/api/track-event";
 
@@ -80,6 +82,36 @@ export function enviarSilencioso(url: string, body: unknown) {
   }
 }
 
+function camposDaSessao() {
+  try {
+    const bruto = sessionStorage.getItem("balao_sessao");
+    if (!bruto) return {};
+    const json = JSON.parse(bruto) as { id?: string; origem?: { tipo?: string; utm?: { campaign?: string }; clickId?: { tipo?: string } } };
+    return {
+      session_id: json.id,
+      origem: json.origem?.tipo ? { tipo: json.origem.tipo } : undefined,
+      utm_campaign: json.origem?.utm?.campaign,
+      click_id_tipo: json.origem?.clickId?.tipo,
+    };
+  } catch {
+    return {};
+  }
+}
+
+function dispararConversao(tipo: ConversaoDeAnuncio) {
+  if (typeof window === "undefined" || typeof window.gtag !== "function") return;
+  window.gtag("event", "conversion", eventoDeConversao(tipo));
+}
+
+/** Dispara a conversão do Ads sem segurar o clique. O transporte é beacon. */
+export function dispararConversaoDeAnuncio(tipo: ConversaoDeAnuncio) {
+  try {
+    dispararConversao(tipo);
+  } catch {
+    // O link abre mesmo assim.
+  }
+}
+
 function persistTrackingEvent(event: string, payload: TrackingPayload = {}) {
   if (typeof window === "undefined") return;
 
@@ -87,6 +119,7 @@ function persistTrackingEvent(event: string, payload: TrackingPayload = {}) {
     enviarSilencioso(TRACKING_ENDPOINT, {
       event,
       payload: {
+        ...camposDaSessao(),
         ...payload,
         visitor_id: payload.visitor_id || getOrCreateVisitorId(),
       },
@@ -180,6 +213,7 @@ export function trackCartAdd(payload: TrackingPayload = {}) {
 
 export function trackWhatsAppClick(payload: TrackingPayload = {}) {
   marcarConversaoPropria();
+  dispararConversaoDeAnuncio("whatsapp");
   trackLeadEvent("whatsapp_click", {
     channel: "whatsapp",
     ...payload,
@@ -188,10 +222,16 @@ export function trackWhatsAppClick(payload: TrackingPayload = {}) {
 
 export function trackPhoneClick(payload: TrackingPayload = {}) {
   marcarConversaoPropria();
+  dispararConversaoDeAnuncio("ligacao");
   trackLeadEvent("phone_click", {
     channel: "phone",
     ...payload,
   });
+}
+
+export function trackRotaClick(payload: TrackingPayload = {}) {
+  dispararConversaoDeAnuncio("rota");
+  trackEvent("ver_rota", payload);
 }
 
 export function trackMailClick(payload: TrackingPayload = {}) {

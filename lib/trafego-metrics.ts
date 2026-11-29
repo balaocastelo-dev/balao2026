@@ -8,7 +8,7 @@ import {
   AVISO_VISITAS_SEM_DATA,
   codigoDoErroSql,
   dataUtcMysql,
-  filtroDeInstante,
+  filtroSargavel,
   filtroDePaginaOpcional,
   filtroDePaginaPublica,
   janelaDoPeriodo,
@@ -98,7 +98,7 @@ const VAZIO = (periodo: PeriodoTrafego, agora: Date): ResumoDeTrafego => {
 export async function lerOnlineAgora(agora = new Date()) {
   if (!isTursoActive()) return { onlineAgora: 0, atualizadoEm: agora.toISOString(), aviso: null as string | null };
   await garantirEsquemaDoTrafego();
-  const desde = dataUtcMysql(new Date(agora.getTime() - 60_000));
+  const desde = dataUtcMysql(new Date(agora.getTime() - 120_000));
   const res = await consultar(
     "site_presence",
     "SELECT COUNT(*) AS n FROM site_presence WHERE last_seen >= ?",
@@ -124,7 +124,9 @@ export async function lerTrafego(periodo: PeriodoTrafego, agora = new Date()): P
   // "Desde o início" não filtra data: a linha antiga tem created_at NULL e
   // some em qualquer >= / <=. Não preenchemos essa data.
   const janela = periodo === "tudo" ? null : janelaDoPeriodo(periodo, agora);
-  const instante = janela ? filtroDeInstante("created_at", janela.desde, janela.ate) : { sql: "1=1", args: [] as string[] };
+  const instante = janela
+    ? filtroSargavel("ts", janela.desde, janela.ate, janela.ateExclusivo)
+    : { sql: "1=1", args: [] as string[] };
   const paginasPublicas = filtroDePaginaPublica("page");
   const cliquesPublicos = filtroDePaginaOpcional("page_path");
 
