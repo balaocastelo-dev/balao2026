@@ -2,6 +2,23 @@
   "versao": 1,
   "artigos": [
     {
+      "slug": "comprar-pc-gamer-online-com-seguranca",
+      "titulo": "Comprar PC gamer online com segurança, sem cair em anúncio furado",
+      "resumo": "Comprar PC gamer online pede CNPJ ativo, nota fiscal e a configuração por escrito. Veja o que perguntar antes de pagar e quais sinais indicam anúncio furado.",
+      "categoria": "guias",
+      "etiquetas": [
+        "pc gamer",
+        "compra online",
+        "segurança",
+        "envio",
+        "garantia"
+      ],
+      "capa": null,
+      "publicadoEm": "2026-11-29T12:00:00.000Z",
+      "minutos": 9,
+      "formato": "brasil"
+    },
+    {
       "slug": "notebook-nao-carrega-carregador-conector-ou-bateria",
       "titulo": "Notebook não carrega: carregador, conector ou bateria?",
       "resumo": "Notebook não carrega? Veja como separar problema de carregador, de conector e de bateria, o que dá para testar em casa com segurança e quando parar.",
@@ -1553,5 +1570,5 @@
       "minutos": 10
     }
   ],
-  "atualizadoEm": "2026-11-29T02:05:20.403Z"
+  "atualizadoEm": "2026-11-29T02:05:21.930Z"
 }

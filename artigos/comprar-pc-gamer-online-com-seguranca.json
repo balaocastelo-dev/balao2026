@@ -1,0 +1,229 @@
+{
+  "slug": "comprar-pc-gamer-online-com-seguranca",
+  "titulo": "Comprar PC gamer online com segurança, sem cair em anúncio furado",
+  "resumo": "Comprar PC gamer online pede CNPJ ativo, nota fiscal e a configuração por escrito. Veja o que perguntar antes de pagar e quais sinais indicam anúncio furado.",
+  "categoria": "guias",
+  "etiquetas": [
+    "pc gamer",
+    "compra online",
+    "segurança",
+    "envio",
+    "garantia"
+  ],
+  "capa": null,
+  "publicadoEm": "2026-11-29T12:00:00.000Z",
+  "formato": "brasil",
+  "seo": {
+    "titulo": "Comprar PC gamer online com segurança, sem anúncio furado"
+  },
+  "blocos": [
+    {
+      "tipo": "paragrafo",
+      "texto": "Comprar PC gamer online é viável quando você confere a loja, a nota e a configuração antes de pagar, mesmo sem entrar no estabelecimento. O risco não está só no transporte: está no anúncio com peça que a máquina não tem, na empresa que some depois do pagamento e na falta de documento para acionar a garantia depois."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O engano comum é fechar negócio só pelo recorte de uma foto ou por uma lista incompleta de peças. O Procon do Rio Grande do Sul recomenda confirmar razão social, CNPJ e endereço, desconfiar de oferta milagrosa e guardar cada passo da compra. Isso vale para quem está em outro estado e conversa com a loja pelo WhatsApp ou pelo site."
+    },
+    {
+      "tipo": "resumo",
+      "itens": [
+        "Antes de pagar, confira **CNPJ ativo**, endereço, telefone e se a loja emite **nota fiscal**.",
+        "Peça a **configuração completa por escrito**: processador, placa de vídeo, memória, disco, fonte e gabinete, com modelo e capacidade.",
+        "Guarde conversa, pedido, comprovante e nota. Esse pacote é o que sustenta garantia e eventual reclamação.",
+        "Desconfie de anúncio sem identificação da empresa, de pagamento só para pessoa física e de peça “equivalente” que muda depois do combinado."
+      ]
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "O que conferir na loja antes de pagar"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O Procon RS orienta procurar loja conhecida ou bem avaliada, fazer contato prévio e verificar se há endereço e telefone. Também pede para confirmar a razão social e o CNPJ no serviço da Receita Federal. Se a situação cadastral vier como baixada, cancelada ou inativa, a orientação é desistir da compra."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O mesmo órgão lembra que o site deve usar conexão segura, com endereço em https e certificado coerente com a página. Antes de fechar, leia como funcionam troca, garantia e assistência. Exigir nota fiscal não é formalidade: o Procon afirma que ela deve ser pedida sempre, inclusive na compra pela internet."
+    },
+    {
+      "tipo": "tabela",
+      "colunas": [
+        "O que pedir",
+        "Por que importa",
+        "Sinal de alerta"
+      ],
+      "linhas": [
+        [
+          "CNPJ, razão social e endereço conferidos na Receita",
+          "Identifica quem é o vendedor e se a empresa está ativa",
+          "Cadastro baixado, só nome de pessoa física, ou dados que não batem com o site"
+        ],
+        [
+          "Nota fiscal com a descrição do computador",
+          "É o documento da compra e da garantia legal",
+          "Promessa de “enviar depois” ou de vender sem nota"
+        ],
+        [
+          "Lista fechada de peças, com modelo e capacidade",
+          "Evita trocar uma placa ou uma fonte na hora do envio",
+          "Texto vago do tipo “placa de vídeo forte” sem modelo"
+        ],
+        [
+          "Fotos ou vídeo da máquina ligada, com o número de série visível",
+          "Mostra que o PC existe e é aquele que será enviado",
+          "Só imagem de catálogo, sem o gabinete real"
+        ]
+      ],
+      "titulo": "Checklist mínimo antes de pagar um PC gamer à distância",
+      "fonte": {
+        "nome": "Fique atento às dicas do PROCON RS sobre compras on-line — Procon RS",
+        "url": "https://procon.rs.gov.br/fique-atento-as-dicas-do-procon-rs-sobre-compras-on-line"
+      },
+      "nota": "Nenhum desses itens substitui o direito previsto em lei; eles só ajudam a não pagar no escuro."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Guarde tudo. O Procon RS recomenda gravar ou imprimir e-mails, pedido, confirmação, ofertas, comprovante de pagamento e a nota fiscal eletrônica. Numa compra pelo WhatsApp, o histórico da conversa com a configuração combinada faz o mesmo papel: é a prova do que foi prometido."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "A configuração do PC gamer: o que perguntar, peça a peça"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Um anúncio de “PC gamer pronto” sem a lista completa é o cenário em que mais cabe peça trocada. Peça, por escrito, o processador, a placa-mãe, a quantidade e a frequência da memória, o modelo e o tamanho do SSD, o modelo da placa de vídeo, a potência e o selo da fonte, e o gabinete. Se houver monitor, mouse ou teclado no pacote, eles também entram na lista."
+    },
+    {
+      "tipo": "lista",
+      "ordenada": true,
+      "itens": [
+        "Confirme se a memória está em dual channel (dois módulos) e qual é o total, não só “memória gamer”.",
+        "Na placa de vídeo, peça o modelo completo, inclusive a quantidade de memória da placa, não um apelido de marketing.",
+        "Na fonte, pergunte a potência e o certificado de eficiência; uma fonte subdimensionada é um dos atalhos mais comuns em anúncio barato.",
+        "Pergunte se o sistema operacional, se houver, vai licenciado e se a máquina será testada ligada, com foto ou vídeo, antes de ir para a caixa.",
+        "Combine por escrito o que acontece se alguma peça estiver em falta no momento do envio: a loja avisa e espera, ou troca por outra? A troca só vale com o seu ok."
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Esse cuidado não é frescura de quem mora longe. Quem compra à distância não pode abrir o gabinete na frente do vendedor. A lista fechada, o vídeo da máquina ligada e a nota com a descrição das peças são o que permite conferir a caixa quando o computador chegar. Se a loja recusa esses pedidos simples, trate isso como um sinal, não como detalhe."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Sinais de anúncio furado, e quando a oferta “boa demais” não é negócio"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O Procon RS é direto: desconfie de ofertas milagrosas e de ganhos fora do comum, porque o produto pode envolver falsificação, mercadoria irregular ou estelionato. Num PC gamer, isso aparece como peça de geração recente a um valor muito abaixo do que o mercado pratica, ou como uma lista de componentes que, somados, não caberiam no preço anunciado."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Outros sinais pedem o mesmo freio: loja que só aceita depósito ou Pix para pessoa física, perfil recém-criado sem endereço, recusa em emitir nota, e a clássica troca de “modelo equivalente” depois que o pagamento já saiu. Também desconfie de quem pressiona para decidir na hora e impede qualquer pergunta sobre garantia ou assistência."
+    },
+    {
+      "tipo": "pros-contras",
+      "pros": [
+        "Você compara a configuração com calma, pede foto e teste e só paga quando a lista está fechada.",
+        "A nota fiscal e o histórico da conversa sustentam a garantia legal e o eventual pedido de troca.",
+        "O Código de Defesa do Consumidor prevê o direito de arrependimento nas compras feitas fora do estabelecimento."
+      ],
+      "contras": [
+        "Você não coloca a mão no gabinete antes de ele viajar; a conferência na chegada precisa ser metódica.",
+        "Anúncio sem empresa identificada ou sem nota deixa você quase sem caminho se a máquina não chegar ou chegar errada.",
+        "Combinar “peça equivalente” por voz, sem registrar no chat, abre espaço para uma configuração diferente da combinada."
+      ],
+      "titulo": "Fechar a compra à distância, com a loja identificada"
+    },
+    {
+      "tipo": "destaque",
+      "tom": "dica",
+      "texto": "Antes de pagar, peça uma mensagem única da loja com CNPJ, a lista final de peças e a confirmação de que a nota fiscal sairá com essa descrição. Se o vendedor não puder mandar isso por escrito, não siga.",
+      "titulo": "Um pedido que vale ouro no chat"
+    },
+    {
+      "tipo": "chamada",
+      "tema": "pc-gamer"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Depois de pagar: o que a lei garante, e o que você deve guardar"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O artigo 49 do Código de Defesa do Consumidor diz que, nas compras feitas fora do estabelecimento — por telefone ou a domicílio, e isso alcança a compra online —, o consumidor pode desistir em sete dias, contados da assinatura ou do recebimento. O parágrafo único determina a devolução dos valores pagos, atualizados. Não é favor da loja: é lei."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O artigo 50 trata da garantia contratual como complemento da legal, e pede termo escrito, claro sobre o que é coberto, onde exercer e quais ônus cabem a você. Guarde esse termo junto com a nota. Se algo der errado, o caminho formal passa pelo próprio fornecedor e, se precisar, pelos órgãos de defesa do consumidor e pelo consumidor.gov.br."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Nada disso substitui a conferência na chegada: fotografe a caixa antes de abrir, anote o número de série e ligue a máquina para ver se as peças da nota são as que o sistema reconhece. O cuidado do envio é assunto de outro texto; aqui o ponto é não chegar nessa etapa sem documento e sem a lista combinada."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Como a Balão da Informática Anchieta conduz essa compra"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A Balão da Informática Anchieta é uma loja física no Cambuí, em Campinas, que monta computador sob medida e envia para todo o Brasil. Quem está em outro estado pode alinhar a configuração pelo WhatsApp, com a equipe da loja, e pedir o PC já testado antes de sair. A conversa sobre [montagem de PC](/montagempc) e sobre [PC gamer](/pcgamer) começa pela lista de peças, não pelo anúncio genérico."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O que a loja não faz neste texto é prometer prazo, valor de envio ou parcela: isso se confirma no atendimento, porque muda. O que não muda é o método: empresa identificada, nota, configuração por escrito e teste antes da caixa. Se esses quatro pontos estiverem firmes, comprar PC gamer online deixa de ser aposta."
+    },
+    {
+      "tipo": "chamada",
+      "tema": "montagem"
+    }
+  ],
+  "perguntas": [
+    {
+      "pergunta": "Como confiro o CNPJ de uma loja de informática?",
+      "resposta": "Peça a razão social e o número do CNPJ e consulte a situação cadastral no serviço da Receita Federal. O Procon RS orienta desistir se o resultado for baixada, cancelada ou inativa. Confira também se o nome e o endereço da consulta batem com os do site ou do anúncio."
+    },
+    {
+      "pergunta": "A loja pode vender um PC gamer sem nota fiscal?",
+      "resposta": "Você deve exigir a nota. O Procon RS recomenda pedi-la sempre, inclusive na compra pela internet. Sem nota, fica muito mais difícil comprovar a compra, acionar garantia e se defender se a configuração entregue for outra."
+    },
+    {
+      "pergunta": "Posso desistir da compra depois que o PC chegar?",
+      "resposta": "Nas compras feitas fora da loja física, o artigo 49 do Código de Defesa do Consumidor prevê o direito de arrependimento em sete dias, a contar do recebimento ou da assinatura. Os valores pagos devem ser devolvidos, atualizados. Guarde a nota e o comprovante para exercer esse direito."
+    },
+    {
+      "pergunta": "O que eu faço se a placa de vídeo for diferente da combinada?",
+      "resposta": "Compare a nota e a conversa com o que o sistema mostra na máquina ligada. Fotografe a tela de especificações e a etiqueta da peça. Acione a loja por escrito, com esses registros. Se não houver solução, use os canais de defesa do consumidor, com o pacote de documentos que você guardou."
+    },
+    {
+      "pergunta": "Vale pedir um vídeo do PC ligado antes do envio?",
+      "resposta": "Sim. O vídeo, com a data e o número de série visíveis, mostra que a máquina existe e que as peças combinadas estão instaladas. Não substitui a nota fiscal, mas reduz o risco de receber um gabinete diferente do que foi anunciado."
+    },
+    {
+      "pergunta": "Pagar só no Pix para uma pessoa física é seguro?",
+      "resposta": "Trate com cautela. Sem empresa identificada e sem nota, você fica com pouca proteção se o produto não chegar ou chegar errado. Prefira loja com CNPJ ativo e documento da compra, e desconfie de quem recusa qualquer identificação formal."
+    }
+  ],
+  "fontes": [
+    {
+      "nome": "Fique atento às dicas do PROCON RS sobre compras on-line — Procon RS",
+      "url": "https://procon.rs.gov.br/fique-atento-as-dicas-do-procon-rs-sobre-compras-on-line",
+      "data": "publicado em 15 de fevereiro de 2018, consultado em novembro de 2026"
+    },
+    {
+      "nome": "Lei nº 8.078, de 11 de setembro de 1990 (Código de Defesa do Consumidor), arts. 49 e 50 — Planalto",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078.htm",
+      "data": "consultado em novembro de 2026"
+    },
+    {
+      "nome": "Comprovante de Inscrição e de Situação Cadastral (CNPJ) — Receita Federal",
+      "url": "https://solucoes.receita.fazenda.gov.br/servicos/cnpjreva/cnpjreva_solicitacao.asp",
+      "data": "consultado em novembro de 2026"
+    }
+  ]
+}
