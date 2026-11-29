@@ -1,0 +1,170 @@
+{
+  "slug": "dois-monitores-no-notebook-qual-cabo-e-porta",
+  "titulo": "Dois monitores no notebook: qual cabo e qual porta usar",
+  "resumo": "Dois monitores no notebook pedem uma porta de vídeo para cada tela, ou uma dock. Veja HDMI, DisplayPort, USB-C e por que um divisor de cabo não estende a imagem.",
+  "categoria": "guias",
+  "etiquetas": [
+    "monitor",
+    "notebook",
+    "hdmi",
+    "usb-c",
+    "displayport"
+  ],
+  "capa": null,
+  "publicadoEm": "2026-11-29T21:00:00.000Z",
+  "formato": "dica",
+  "roteiro": {
+    "fala": "Quer dois monitores no notebook? Cada tela precisa de uma saída de vídeo de verdade. Um cabo divisor só repete a mesma imagem, como a Microsoft explica. Use HDMI, DisplayPort ou USB-C que leve vídeo, um em cada monitor. Se o notebook tem só uma porta, a saída extra vem de uma dock ou de um adaptador compatível. No Windows, aperte a tecla Windows e a tecla P e escolha Estender.",
+    "titulo": "Dois monitores no notebook",
+    "destaques": [
+      "Uma porta por monitor",
+      "Divisor só repete a imagem",
+      "Windows mais P: Estender"
+    ],
+    "legenda": "Dois monitores no notebook pedem uma saída de vídeo para cada tela. Um divisor de cabo não estende a mesa. A dica completa está no blog.",
+    "hashtags": [
+      "notebook",
+      "monitor",
+      "hdmi",
+      "usbc",
+      "informatica",
+      "campinas"
+    ]
+  },
+  "blocos": [
+    {
+      "tipo": "paragrafo",
+      "texto": "Dois monitores no notebook funcionam quando cada tela tem uma saída de vídeo própria, ou quando uma dock ou um adaptador cria essa saída extra. No Windows, depois de ligar os cabos, use a tecla Windows + P e escolha Estender para a mesa ocupar as duas telas, em vez de repetir a mesma imagem."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O engano comum é comprar um divisor de HDMI ou de DisplayPort e esperar duas áreas de trabalho independentes. A Microsoft é clara: o divisor só duplica o mesmo sinal, não cria dois sinais. Se o seu notebook tem uma única porta de vídeo, a segunda tela pede dock ou adaptador compatível, não um cabo em Y."
+    },
+    {
+      "tipo": "resumo",
+      "itens": [
+        "Identifique as portas do notebook: **HDMI**, **DisplayPort** ou **USB-C** com saída de vídeo.",
+        "Ligue **um cabo por monitor**, na porta certa, ou use uma dock quando só houver uma saída.",
+        "No Windows, pressione **Windows + P** e escolha **Estender**; depois arrume a posição das telas em Configurações, Sistema, Tela.",
+        "Um **divisor de cabo não estende** a área de trabalho: ele só repete a mesma imagem."
+      ]
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Qual cabo e qual porta usar"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Comece olhando o que o seu notebook realmente oferece. Muitos modelos têm um HDMI e um USB-C; outros, só o USB-C. A porta USB-C só leva imagem se ela aceitar o modo alternativo de vídeo. Não é toda porta USB-C que faz isso: algumas só levam dados ou carga. O artigo sobre [USB-C, USB4 e Thunderbolt](/blog/usb-c-usb4-e-thunderbolt-diferencas) ajuda a ler essa diferença, e o de [HDMI ou DisplayPort](/blog/hdmi-ou-displayport-qual-cabo-usar) compara os dois cabos de vídeo mais comuns."
+    },
+    {
+      "tipo": "tabela",
+      "colunas": [
+        "Porta no notebook",
+        "O que ligar no monitor",
+        "Observação"
+      ],
+      "linhas": [
+        [
+          "HDMI",
+          "Cabo HDMI direto, ou HDMI para HDMI",
+          "É a ligação mais simples quando os dois lados têm a mesma porta"
+        ],
+        [
+          "DisplayPort",
+          "Cabo DisplayPort, ou adaptador para HDMI se o monitor só tiver HDMI",
+          "Confirme a versão do cabo se a tela for de alta atualização"
+        ],
+        [
+          "USB-C com saída de vídeo",
+          "USB-C para DisplayPort, USB-C para HDMI, ou dock com essas saídas",
+          "A porta precisa aceitar vídeo; um cabo só de dados não gera imagem"
+        ],
+        [
+          "Só uma porta de vídeo",
+          "Dock ou adaptador USB compatível para a segunda tela",
+          "Um divisor de cabo não cria duas telas independentes"
+        ]
+      ],
+      "titulo": "Porta do notebook e o cabo que costuma acompanhar",
+      "fonte": {
+        "nome": "How to use multiple monitors in Windows — Suporte da Microsoft",
+        "url": "https://support.microsoft.com/en-us/windows/hardware/display-graphics/how-to-use-multiple-monitors-in-windows"
+      },
+      "nota": "A combinação exata depende do modelo do notebook e do monitor. Em caso de dúvida, confira o manual dos dois."
+    },
+    {
+      "tipo": "lista",
+      "ordenada": true,
+      "itens": [
+        "Com os monitores ligados e os cabos firmes, pressione Windows + P e escolha Estender, para usar as telas como uma mesa só.",
+        "Abra Configurações, Sistema, Tela. Se uma tela não aparecer, use Detectar, como o suporte da Microsoft indica.",
+        "Clique em Identificar para ver o número de cada monitor e arraste os retângulos até baterem com a posição real na mesa; depois, Aplicar.",
+        "Ajuste resolução e escala por tela. O Windows recomenda valores, mas um monitor pode pedir ajuste fino para o texto não ficar pequeno."
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A Microsoft também lembra de conferir o Windows Update e de manter os cabos bem encaixados no computador ou na dock. Se a imagem não aparece, o guia de solução de problemas sugere trocar o cabo, testar outra porta de vídeo quando houver, e, no extremo, testar o monitor em outro equipamento para saber se a falha é da tela ou do notebook."
+    },
+    {
+      "tipo": "destaque",
+      "tom": "atencao",
+      "texto": "Se você tenta estender a mesa com um divisor de HDMI ou de DisplayPort, a segunda tela só vai repetir a primeira. A Microsoft explica que o divisor duplica o sinal, em vez de criar dois sinais independentes. Para duas áreas de trabalho, use duas saídas de verdade.",
+      "titulo": "O que o divisor de cabo não faz"
+    },
+    {
+      "tipo": "chamada",
+      "tema": "notebooks"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Quando a segunda tela não liga, e onde parar"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Se um monitor funciona e o segundo não, a Microsoft sugere confirmar que a placa de vídeo do notebook aguenta mais de uma tela externa, e avisa que um aparelho com uma única saída, por padrão, só leva um monitor externo. Aí entram a dock indicada pelo fabricante ou um adaptador USB-C compatível. Não é problema de “cabo melhor”: é falta de um segundo sinal de vídeo."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Numa instalação que já funcionava e parou, o suporte da Microsoft sugere Windows + Ctrl + Shift + B para reiniciar o driver de vídeo, ou a volta do driver no Gerenciador de Dispositivos se o problema começou depois de uma atualização. Se mesmo assim a tela não aparece, a [assistência](/manutencao) ou a conversa sobre [monitores](/categoria/computadores-monitores-monitor-gamer) evitam comprar cabo errado de novo. A decisão é esta: uma porta de vídeo por tela, Estender no Windows, e divisor só quando você quiser a mesma imagem nos dois."
+    },
+    {
+      "tipo": "chamada",
+      "tema": "geral"
+    }
+  ],
+  "perguntas": [
+    {
+      "pergunta": "Posso ligar dois monitores num notebook que só tem um HDMI?",
+      "resposta": "O HDMI sozinho leva um monitor. Para o segundo, você precisa de outra saída, em geral um USB-C com vídeo, uma dock ou um adaptador compatível. A Microsoft afirma que, com uma única porta de vídeo, o padrão é um monitor externo, e que um divisor não estende a área de trabalho."
+    },
+    {
+      "pergunta": "Windows + P deve ficar em Duplicar ou em Estender?",
+      "resposta": "Estender é o modo em que a mesa ocupa as duas telas e você arrasta janelas de uma para a outra. Duplicar mostra a mesma imagem nas duas, útil numa apresentação, não no dia a dia com dois monitores. A tecla Windows + P abre essas opções no Windows 10 e no Windows 11."
+    },
+    {
+      "pergunta": "Qualquer cabo USB-C serve para o monitor?",
+      "resposta": "Não. A porta e o cabo precisam levar vídeo, não só dados ou carga. Se o USB-C do notebook não tiver saída de imagem, o cabo certo não inventa essa função. Confirme no manual do modelo ou teste numa porta que o fabricante indique como saída de vídeo."
+    }
+  ],
+  "fontes": [
+    {
+      "nome": "How to use multiple monitors in Windows — Suporte da Microsoft",
+      "url": "https://support.microsoft.com/en-us/windows/hardware/display-graphics/how-to-use-multiple-monitors-in-windows",
+      "data": "consultado em novembro de 2026"
+    },
+    {
+      "nome": "Troubleshoot external monitor connections in Windows — Suporte da Microsoft",
+      "url": "https://support.microsoft.com/en-us/windows/hardware/display-graphics/troubleshoot-external-monitor-connections-in-windows",
+      "data": "consultado em novembro de 2026"
+    },
+    {
+      "nome": "HDMI ou DisplayPort: qual cabo usar no monitor, na TV e no notebook — Blog da Balão da Informática Anchieta",
+      "url": "https://www.balao.info/blog/hdmi-ou-displayport-qual-cabo-usar",
+      "data": "6 de novembro de 2026"
+    }
+  ]
+}

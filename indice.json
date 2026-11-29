@@ -2,6 +2,23 @@
   "versao": 1,
   "artigos": [
     {
+      "slug": "dois-monitores-no-notebook-qual-cabo-e-porta",
+      "titulo": "Dois monitores no notebook: qual cabo e qual porta usar",
+      "resumo": "Dois monitores no notebook pedem uma porta de vídeo para cada tela, ou uma dock. Veja HDMI, DisplayPort, USB-C e por que um divisor de cabo não estende a imagem.",
+      "categoria": "guias",
+      "etiquetas": [
+        "monitor",
+        "notebook",
+        "hdmi",
+        "usb-c",
+        "displayport"
+      ],
+      "capa": null,
+      "publicadoEm": "2026-11-29T21:00:00.000Z",
+      "minutos": 5,
+      "formato": "dica"
+    },
+    {
       "slug": "pc-gamer-equilibrado-quando-a-placa-passa-do-resto",
       "titulo": "PC gamer equilibrado: quando a placa mais cara passa do que o resto aguenta",
       "resumo": "PC gamer equilibrado une processador, placa, memória, disco, fonte e monitor no mesmo patamar. Veja quando a placa mais cara fica ociosa e o que casar.",
@@ -1603,5 +1620,5 @@
       "minutos": 10
     }
   ],
-  "atualizadoEm": "2026-11-29T02:05:24.482Z"
+  "atualizadoEm": "2026-11-29T02:05:25.928Z"
 }
