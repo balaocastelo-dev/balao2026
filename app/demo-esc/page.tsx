@@ -1,10 +1,15 @@
 import type { Metadata } from "next";
-import { Baloo_2 } from "next/font/google";
+import localFont from "next/font/local";
 import Escritorio from "./escritorio";
 
-const fonte = Baloo_2({
-  subsets: ["latin"],
-  weight: ["600", "700", "800"],
+// Arquivo local, não next/font/google. No build da Vercel o Turbopack quebra
+// quando a Baloo 2 chega em vários arquivos (um por peso e por alfabeto):
+// "next/font/google queries have exactly one entry". O woff2 é o recorte
+// latino variável, o mesmo que o Google entrega para 700 e 800. Licença em
+// ./fonte/OFL.txt.
+const fonte = localFont({
+  src: "./fonte/baloo-2-latin.woff2",
+  weight: "700 800",
   display: "swap",
 });
 
