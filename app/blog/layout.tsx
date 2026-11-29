@@ -1,24 +1,7 @@
 import type { Metadata } from "next";
-import { Archivo, Source_Serif_4 } from "next/font/google";
 import { SITE_CONFIG } from "@/lib/config";
+import { archivoBlog as archivo, sourceSerif } from "@/lib/fontes/locais";
 import "./blog.css";
-
-// Títulos e interface. O eixo de largura (wdth) é o que deixa os títulos um
-// pouco expandidos sem carregar uma segunda família.
-const archivo = Archivo({
-  subsets: ["latin"],
-  axes: ["wdth"],
-  variable: "--font-blog-titulo",
-  display: "swap",
-});
-
-// Texto corrido dos artigos.
-const sourceSerif = Source_Serif_4({
-  subsets: ["latin"],
-  style: ["normal", "italic"],
-  variable: "--font-blog-texto",
-  display: "swap",
-});
 
 function baseDoSite() {
   const url = process.env.NEXT_PUBLIC_SITE_URL || "https://www.balao.info";

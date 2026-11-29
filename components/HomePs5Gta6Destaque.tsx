@@ -1,5 +1,5 @@
 import Image from "next/image";
-import { Barlow_Condensed } from "next/font/google";
+import { barlowCondensada as display } from "@/lib/fontes/locais";
 import { ArrowRight, BadgeCheck, Gamepad2, ShieldCheck, Sparkles } from "lucide-react";
 import JsonLd from "@/components/JsonLd";
 import { SITE_CONFIG } from "@/lib/config";
@@ -18,12 +18,6 @@ import { SITE_CONFIG } from "@/lib/config";
  * (public/images/pc-gamer-gta6/fundo-vice-city.webp). A foto do console é
  * public/images/prizes/ps5.jpg. Não há arte oficial do jogo neste bloco.
  */
-
-const display = Barlow_Condensed({
-  subsets: ["latin"],
-  weight: ["600", "700", "800"],
-  style: ["italic"],
-});
 
 const MENSAGEM =
   "Olá! Quero o PlayStation 5 com o jogo GTA 6, por R$ 5.999 à vista ou 12x de R$ 599.";
