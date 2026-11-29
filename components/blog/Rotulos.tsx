@@ -1,4 +1,5 @@
 import { nomeDaCategoria } from "@/lib/blog/categorias";
+import { ROTULO_DO_FORMATO } from "@/lib/blog/rotina";
 import { dataCurta } from "@/lib/blog/texto";
 import type { ArtigoResumido } from "@/lib/blog/tipos";
 
@@ -19,10 +20,10 @@ export function DadosDoArtigo({
       <time dateTime={artigo.publicadoEm}>{dataCurta(artigo.publicadoEm)}</time>
       <span aria-hidden className="h-3 w-px bg-[var(--b-linha-forte)]" />
       <span>{artigo.minutos} min de leitura</span>
-      {artigo.formato === "dica" ? (
+      {artigo.formato ? (
         <>
           <span aria-hidden className="h-3 w-px bg-[var(--b-linha-forte)]" />
-          <span className="font-semibold text-[var(--b-tinta-2)]">Dica rápida</span>
+          <span className="font-semibold text-[var(--b-tinta-2)]">{ROTULO_DO_FORMATO[artigo.formato]}</span>
         </>
       ) : null}
     </p>

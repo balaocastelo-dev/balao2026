@@ -31,7 +31,7 @@ novo o que já foi feito em outra conversa.
 
 - `app/`, `components/`, `lib/` — o site. `lib/blog/` é o motor do blog; `lib/catalogo/` e `lib/precos/` o catálogo.
 - `scripts/blog-publicar.mjs` — único caminho para publicar artigo da rotina (ramo `claude/blog-conteudo`).
-- `docs/blog/publicacao-diaria.md` — as três publicações do dia e o vídeo da dica.
+- `docs/blog/publicacao-diaria.md` — as cinco publicações do dia (6h, 9h Brasil, 12h, 15h alto desempenho, 18h) e o vídeo da dica.
 - `whatsapp-server/` — o servidor do CRM (roda na VPS, não na Vercel).
 - `office3d/` — fonte do Office 3D (`/3d`).
 - `/mybots-app` — landing do app MyBots (APK grátis, vídeo e passo a passo). Doc: `docs/mybots-app.md`.

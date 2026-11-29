@@ -31,8 +31,9 @@
  * Quem já tem a foto em mãos pode publicar direto com `--capa foto.jpg`.
  *
  * Por isso a rotina escreve na véspera e agenda (`--amanha`): o artigo fica
- * marcado para 6h, 12h ou 18h do dia seguinte (conforme o tipo), a foto é
- * feita de noite, e ele aparece na hora marcada já com a foto.
+ * marcado para 6h, 9h, 12h, 15h ou 18h do dia seguinte (conforme o tipo), a
+ * foto é feita de noite, e ele aparece na hora marcada já com a foto.
+ * A tarefa declara o slot com `--tipo` (`brasil` às 9h, `highend` às 15h).
  *
  * Não precisa de `npm install`: usa só o Node (22.18 ou mais novo) e o git.
  */
@@ -72,6 +73,7 @@ const { lerArtigo } = await importar("lib/blog/validar.ts");
 const { avaliarArtigo } = await importar("lib/blog/regua.ts");
 const { minutosDeLeitura, semAcento } = await importar("lib/blog/texto.ts");
 const { RAMO_DE_CONTEUDO: RAMO, arquivoDaCapa, enderecoDaCapa } = await importar("lib/blog/capas.ts");
+const { ROTINA, tipoDaRotina, aplicarTipoPedido } = await importar("lib/blog/rotina.ts");
 
 // ---------------------------------------------------------------- utilidades
 
@@ -89,38 +91,22 @@ function diaEmCampinas(iso) {
 }
 
 /**
- * O blog publica três vezes por dia, e cada vez é de um tipo: o artigo
- * principal (guia, conserto, hardware…) de manhã, a notícia ao meio-dia e a
- * dica no fim da tarde. O tipo sai do próprio artigo — não é opção de comando.
+ * O blog publica cinco vezes por dia. O tipo sai do próprio artigo
+ * (formato `brasil` ou `highend`, categoria `noticias`, formato `dica`,
+ * o resto é o principal). A tarefa noturna confirma o slot com `--tipo`.
+ * Horários e nomes estão em `lib/blog/rotina.ts`.
  */
-const TIPOS = {
-  principal: "artigo principal (manhã)",
-  noticia: "notícia (meio-dia)",
-  dica: "dica (fim da tarde)",
-};
-
-/**
- * A hora em que cada tipo aparece no site quando é agendado (`--amanha`).
- * Campinas não tem horário de verão desde 2019: o fuso é sempre -03:00.
- */
-const HORARIOS = { principal: "06:00", noticia: "12:00", dica: "18:00" };
 
 function amanhaEmCampinas() {
   return diaEmCampinas(new Date(Date.now() + 24 * 3600 * 1000).toISOString());
 }
 
 function agendadoParaAmanha(tipo) {
-  return new Date(`${amanhaEmCampinas()}T${HORARIOS[tipo]}:00-03:00`).toISOString();
+  return new Date(`${amanhaEmCampinas()}T${ROTINA[tipo].hora}:00-03:00`).toISOString();
 }
 
 function quando(iso) {
   return new Intl.DateTimeFormat("pt-BR", { timeZone: FUSO, day: "2-digit", month: "2-digit", hour: "2-digit", minute: "2-digit" }).format(new Date(iso));
-}
-
-function tipoDe(artigo) {
-  if (artigo.categoria === "noticias") return "noticia";
-  if (artigo.formato === "dica") return "dica";
-  return "principal";
 }
 
 /** Os artigos que já existem no código do site: os escritos aqui e os do Soro. */
@@ -307,6 +293,11 @@ function conferir(arquivo, { dataPadrao, arquivoDaFoto }) {
   }
   // A data é a da publicação: quem escreve não precisa preencher.
   if (bruto && typeof bruto === "object" && !bruto.publicadoEm) bruto.publicadoEm = dataPadrao;
+  if (tipoPedido) {
+    if (!bruto || typeof bruto !== "object") sair("O arquivo não contém um artigo.");
+    const aplicado = aplicarTipoPedido(bruto, tipoPedido);
+    if (!aplicado.ok) sair(aplicado.erro);
+  }
 
   // A foto vem em arquivo, ou fica para o computador da loja gerar; o artigo
   // só descreve o que ela mostra.
@@ -336,7 +327,7 @@ function conferir(arquivo, { dataPadrao, arquivoDaFoto }) {
   console.log(`\n${artigo.titulo}`);
   console.log(`/blog/${artigo.slug} · ${artigo.categoria} · ${m.palavras} palavras · ${m.secoes} seções · ${minutosDeLeitura(artigo)} min de leitura`);
   console.log(`${m.tabelas} tabela(s) · ${m.perguntas} pergunta(s) · ${m.linksInternos} link(s) para a loja · ${m.chamadas} chamada(s) · ${artigo.fontes?.length ?? 0} fonte(s)`);
-  console.log(`Tipo: ${TIPOS[tipoDe(artigo)]}`);
+  console.log(`Tipo: ${ROTINA[tipoDaRotina(artigo)].nome}`);
   if (artigo.roteiro) console.log(`Roteiro do vídeo: ${artigo.roteiro.fala.split(/\s+/).length} palavras de fala, ${artigo.roteiro.destaques.length} destaques`);
   if (foto) console.log(`Capa: ${foto.largura} × ${foto.altura}, ${Math.round(foto.bytes.length / 1024)} KB`);
   if (pendente) console.log("Capa: a foto será gerada no computador da loja; o artigo só aparece no site depois que ela chegar.");
@@ -378,9 +369,9 @@ function conferirContraOPublicado(artigo, indice, { atualizar, forcar }) {
   // Um de cada tipo por dia: é o que impede a tarefa de publicar em dobro se rodar duas vezes.
   if (!atualizar && !forcar) {
     const hoje = diaEmCampinas(artigo.publicadoEm);
-    const tipo = tipoDe(artigo);
-    const doDia = indice.artigos.find((a) => diaEmCampinas(a.publicadoEm) === hoje && tipoDe(a) === tipo);
-    if (doDia) erros.push(`A publicação do dia ${hoje} do tipo ${TIPOS[tipo]} já existe: "${doDia.titulo}". Use --forcar para publicar mais uma.`);
+    const tipo = tipoDaRotina(artigo);
+    const doDia = indice.artigos.find((a) => diaEmCampinas(a.publicadoEm) === hoje && tipoDaRotina(a) === tipo);
+    if (doDia) erros.push(`A publicação do dia ${hoje} do tipo ${ROTINA[tipo].nome} já existe: "${doDia.titulo}". Use --forcar para publicar mais uma.`);
   }
 
   if (erros.length > 0) sair(`Não publicado:\n- ${[...new Set(erros)].join("\n- ")}`);
@@ -396,15 +387,16 @@ const forcar = opcoes.has("--forcar");
 const semCapa = opcoes.has("--sem-capa");
 const amanha = opcoes.has("--amanha");
 
-/** `--capa foto.jpg` ou `--capa=foto.jpg`. */
-function valorDaOpcao(nome) {
+/** `--capa foto.jpg` ou `--capa=foto.jpg`. `--tipo brasil` ou `--tipo=brasil`. */
+function valorDaOpcao(nome, aviso) {
   const i = argumentos.findIndex((a) => a === nome || a.startsWith(`${nome}=`));
   if (i < 0) return null;
   const valor = argumentos[i].includes("=") ? argumentos[i].slice(nome.length + 1) : argumentos[i + 1];
-  if (!valor || valor.startsWith("--")) sair(`Diga o arquivo: ${nome} foto.jpg`);
+  if (!valor || valor.startsWith("--")) sair(aviso ?? `Diga o arquivo: ${nome} foto.jpg`);
   return valor;
 }
 const arquivoDaFoto = valorDaOpcao("--capa");
+const tipoPedido = valorDaOpcao("--tipo", "Diga o tipo: --tipo brasil");
 if (arquivoDaFoto && semCapa) sair("Use --capa ou --sem-capa, não os dois.");
 
 /** O que já está no ar — para a rotina não repetir assunto. */
@@ -416,7 +408,7 @@ function mostrarPublicados(indice) {
       Date.parse(a.publicadoEm) > agora ? `agendado para ${quando(a.publicadoEm)}` : "",
       a.capa ? "" : "esperando a foto, fora do site",
     ].filter(Boolean);
-    console.log(`- ${diaEmCampinas(a.publicadoEm)} · ${a.categoria}${a.formato === "dica" ? " (dica)" : ""} · ${a.titulo} · /blog/${a.slug}${marcas.length ? ` (${marcas.join("; ")})` : ""}`);
+    console.log(`- ${diaEmCampinas(a.publicadoEm)} · ${a.categoria}${a.formato ? ` (${a.formato})` : ""} · ${a.titulo} · /blog/${a.slug}${marcas.length ? ` (${marcas.join("; ")})` : ""}`);
   }
   const daCasa = artigosDaCasa();
   console.log(`\nArtigos da casa (${daCasa.length}) — assuntos que também já estão cobertos:`);
@@ -425,9 +417,9 @@ function mostrarPublicados(indice) {
   for (const [rotulo, dia, ja] of [["Hoje", hoje, "JÁ PUBLICADO"], ["Amanhã", amanhaEmCampinas(), "JÁ AGENDADO"]]) {
     if (rotulo === "Amanhã" && !amanha) continue;
     console.log(`\n${rotulo} (${dia}):`);
-    for (const [tipo, nome] of Object.entries(TIPOS)) {
-      const doDia = indice.artigos.find((a) => diaEmCampinas(a.publicadoEm) === dia && tipoDe(a) === tipo);
-      console.log(`- ${nome}: ${doDia ? `${ja} — ${doDia.titulo}` : "ainda não tem"}`);
+    for (const [tipo, slot] of Object.entries(ROTINA)) {
+      const doDia = indice.artigos.find((a) => diaEmCampinas(a.publicadoEm) === dia && tipoDaRotina(a) === tipo);
+      console.log(`- ${slot.nome}: ${doDia ? `${ja} — ${doDia.titulo}` : "ainda não tem"}`);
     }
   }
 }
@@ -454,19 +446,19 @@ if (comando === "listar") {
 
     // Um modelo de cada tipo: o mais longo dos publicados, que usa mais tipos de bloco.
     console.log("\nModelos (copie a estrutura, não o texto):");
-    for (const [tipo, nome] of Object.entries(TIPOS)) {
+    for (const [tipo, slot] of Object.entries(ROTINA)) {
       const modelos = indice.artigos
-        .filter((a) => tipoDe(a) === tipo)
+        .filter((a) => tipoDaRotina(a) === tipo)
         .map((a) => path.join(pasta, "artigos", `${a.slug}.json`))
         .filter((arquivo) => fs.existsSync(arquivo))
         .sort((a, b) => fs.statSync(b).size - fs.statSync(a).size);
       if (!modelos[0]) {
-        console.log(`- ${nome}: ainda não há; siga o formato descrito no ROTINA.md`);
+        console.log(`- ${slot.nome}: ainda não há; siga o formato descrito no ROTINA.md`);
         continue;
       }
       const destino = path.join(os.tmpdir(), `blog-modelo-${tipo}.json`);
       fs.copyFileSync(modelos[0], destino);
-      console.log(`- ${nome}: ${destino}`);
+      console.log(`- ${slot.nome}: ${destino}`);
     }
   } finally {
     fecharRamo(pasta);
@@ -476,13 +468,13 @@ if (comando === "listar") {
   if (!artigo.capa && !pendente) {
     console.log('\nAtenção: o artigo não descreve a foto de capa. O comando publicar exige "capa": { "alt": "…", "pedido": "…" }.');
   }
-  if (amanha) console.log(`Com --amanha, aparece no site em ${quando(agendadoParaAmanha(tipoDe(artigo)))}, já com a foto.`);
+  if (amanha) console.log(`Com --amanha, aparece no site em ${quando(agendadoParaAmanha(tipoDaRotina(artigo)))}, já com a foto.`);
   console.log("\n✓ Aprovado. (Nada foi publicado: use o comando publicar.)");
 } else if (comando === "publicar") {
   // Regra do Thiago (16/10/2026): nenhuma publicação sai sem imagem.
   if (semCapa) sair('Publicar sem foto de capa não é mais permitido: descreva a foto no artigo ("capa": { "alt": "…", "pedido": "…" }).');
   const { artigo, foto, pendente } = conferir(alvo, { dataPadrao: new Date().toISOString(), arquivoDaFoto });
-  if (amanha) artigo.publicadoEm = agendadoParaAmanha(tipoDe(artigo));
+  if (amanha) artigo.publicadoEm = agendadoParaAmanha(tipoDaRotina(artigo));
   else if (Date.parse(artigo.publicadoEm) > Date.now() + 60_000) sair("A data de publicação está no futuro. Para agendar, use --amanha.");
   if (!artigo.capa && !pendente) {
     sair('Falta a foto de capa: descreva-a no artigo ("capa": { "alt": "…", "pedido": "…" }) para o computador da loja gerar, ou passe --capa foto.jpg.');
@@ -644,10 +636,11 @@ if (comando === "listar") {
   console.log(`Uso:
   node scripts/blog-publicar.mjs preparar [--amanha]       as regras, a pauta e o que já foi publicado (e o que já há para amanhã)
   node scripts/blog-publicar.mjs listar                    só o que já foi publicado
-  node scripts/blog-publicar.mjs conferir artigo.json      confere formato e régua, sem publicar   [--capa foto.jpg]
+  node scripts/blog-publicar.mjs conferir artigo.json      confere formato e régua, sem publicar   [--capa foto.jpg] [--tipo brasil]
   node scripts/blog-publicar.mjs publicar artigo.json      confere e publica; a foto descrita no artigo entra na fila
-                                                           [--amanha] [--capa foto.jpg] [--atualizar] [--forcar]
-                                                           --amanha: agenda para 6h, 12h ou 18h de amanhã (conforme o tipo)
+                                                           [--amanha] [--tipo brasil|highend] [--capa foto.jpg] [--atualizar] [--forcar]
+                                                           --amanha: agenda para 6h, 9h, 12h, 15h ou 18h de amanhã (conforme o tipo)
+                                                           --tipo: brasil (9h) ou highend (15h); também principal, noticia e dica
   node scripts/blog-publicar.mjs pendentes                 as fotos de capa que faltam gerar (JSON)
   node scripts/blog-publicar.mjs capa <endereço> foto.jpg  prende a foto a um artigo já publicado   [--trocar] [--alt "…"]
   node scripts/blog-publicar.mjs capa <endereço> --pedir --alt "…" --pedido "…"   põe na fila a foto de um artigo sem foto
