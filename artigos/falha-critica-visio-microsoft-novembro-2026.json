@@ -1,0 +1,127 @@
+{
+  "slug": "falha-critica-visio-microsoft-novembro-2026",
+  "titulo": "Falha crítica no Visio: Microsoft diz que a correção já saiu",
+  "resumo": "Em 24 de novembro de 2026 a Microsoft documentou uma falha crítica do Visio já corrigida nas atualizações do mês. Veja quem precisa conferir o Office.",
+  "categoria": "noticias",
+  "etiquetas": [
+    "segurança",
+    "office",
+    "microsoft",
+    "atualização",
+    "windows"
+  ],
+  "capa": null,
+  "publicadoEm": "2026-11-29T15:00:00.000Z",
+  "blocos": [
+    {
+      "tipo": "paragrafo",
+      "texto": "Em 24 de novembro de 2026, a Microsoft publicou no Guia de Atualizações de Segurança o CVE-2026-112732, uma vulnerabilidade de execução remota de código no Microsoft Office Visio, classificada como crítica, com pontuação CVSS básica 9,8. A causa descrita é uma dupla liberação de memória (double free) que permite a um atacante não autorizado executar código pela rede."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O ponto que muda a leitura do aviso está na revisão 1.1, do mesmo dia: a Microsoft afirma que essa falha já tinha sido tratada nas atualizações de novembro de 2026, mas o identificador CVE foi omitido da lista original do mês. É uma mudança só informativa. Quem já instalou as atualizações de novembro, diz a empresa, não precisa fazer mais nada por causa deste CVE."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "O que a Microsoft publicou"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Segundo o aviso oficial, a falha não estava divulgada publicamente e não havia exploração conhecida na data da publicação. A avaliação de explorabilidade da Microsoft é “Exploitation Less Likely”. Na prática, o registro corrige a documentação do pacote de novembro, e não anuncia um patch novo e separado."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A lista de produtos afetados cita o Microsoft 365 Apps for Enterprise e o Office LTSC 2021 e 2024, nas edições de 32 e de 64 bits. As compilações de referência estão na tabela abaixo. No Microsoft 365 Apps, o guia remete às notas de segurança do Office (aka.ms/OfficeSecurityReleases), sem gravar um número no próprio aviso."
+    },
+    {
+      "tipo": "tabela",
+      "colunas": [
+        "Produto",
+        "O que a Microsoft indica",
+        "Compilação de referência"
+      ],
+      "linhas": [
+        [
+          "Office LTSC 2024 (32 e 64 bits)",
+          "Instalar as atualizações de novembro de 2026",
+          "16.0.17932.21140 ou posterior"
+        ],
+        [
+          "Office LTSC 2021 (32 e 64 bits)",
+          "Instalar as atualizações de novembro de 2026",
+          "16.0.14334.21048 ou posterior"
+        ],
+        [
+          "Microsoft 365 Apps for Enterprise (32 e 64 bits)",
+          "Seguir as notas de segurança do Office",
+          "Consultar aka.ms/OfficeSecurityReleases"
+        ]
+      ],
+      "titulo": "Produtos citados no aviso CVE-2026-112732",
+      "fonte": {
+        "nome": "CVE-2026-112732 — Microsoft Security Update Guide",
+        "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-112732"
+      },
+      "nota": "A Microsoft afirma que clientes que já instalaram as atualizações de novembro não precisam de ação adicional por este CVE."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Nas perguntas do aviso, a Microsoft descreve um cenário em que um atacante não autenticado envia um e-mail com anexo preparado a um servidor Exchange, e a falha dispararia quando o servidor indexa o arquivo, sem o destinatário abrir a mensagem. O painel de visualização, diz a empresa, não é um vetor. A lista de produtos do mesmo aviso nomeia as edições do Office, e não o Exchange Server."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "No dia 25 de novembro, o CERT-FR, da França, publicou o aviso CERTFR-2026-AVI-1620, confirmando o risco de execução remota de código e os mesmos produtos e compilacões, com o boletim da Microsoft como origem. É a segunda fonte oficial, um dia depois do registro no guia da fabricante."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "O que isso muda para você"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "**Se o Office já recebeu as atualizações de novembro:** a Microsoft diz que não há ação extra por este CVE. Ainda assim, confira a compilação, sobretudo no Office LTSC. No Word ou no Excel, abra Arquivo, depois Conta: em Informações do Produto está a versão, e em “Sobre” aparece o número completo da compilação."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "**Se o Office está atrasado ou você não tem certeza:** instale as atualizações de novembro pelo Office ou pelo Microsoft Update e compare o número com a tabela. No Microsoft 365 Apps, use as notas oficiais de segurança. A notícia sobre a [atualização de novembro que corrigiu uma falha do Outlook](/blog/atualizacao-microsoft-novembro-2026-falha-outlook) trata do mesmo pacote mensal: o recado agora é ver se ele chegou nesta máquina."
+    },
+    {
+      "tipo": "chamada",
+      "tema": "manutencao"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "**Se você usa o Visio no trabalho ou recebe arquivos .vsdx de fora:** atualize o Office e evite anexo de origem duvidosa até a compilação estar em dia. A Microsoft não relatou exploração conhecida na publicação, mas a classificação é crítica."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "**O que o aviso não detalha:** a FAQ fala em indexação num servidor Exchange, e a lista de produtos cita o Office e o Microsoft 365 Apps. Em rede com servidor de e-mail próprio, o administrador deve ler o boletim oficial e as notas do Office, em vez de supor o alcance."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Se a atualização não aparece ou o Office não abre depois dela, a [assistência técnica](/manutencao) da Balão da Informática Anchieta, no Cambuí, em Campinas, pode ver o que trava a instalação. Confira se as atualizações de novembro do Office estão nesta máquina; se já estão, a Microsoft considera o caso encerrado neste CVE."
+    },
+    {
+      "tipo": "chamada",
+      "tema": "empresas"
+    }
+  ],
+  "fontes": [
+    {
+      "nome": "CVE-2026-112732, Microsoft Office Visio Remote Code Execution Vulnerability — Microsoft Security Update Guide",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-112732",
+      "data": "24 de novembro de 2026"
+    },
+    {
+      "nome": "Avis CERTFR-2026-AVI-1620, vulnérabilité dans Microsoft Office — CERT-FR",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1620",
+      "data": "25 de novembro de 2026"
+    },
+    {
+      "nome": "CVE Record: CVE-2026-112732 — CVE.org",
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-112732",
+      "data": "atualizado em 24 de novembro de 2026"
+    }
+  ]
+}
