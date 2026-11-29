@@ -355,6 +355,9 @@ describe("o que a migração pode fazer", () => {
     expect(esquema).not.toMatch(/\bTRUNCATE\b/);
     expect(esquema).not.toMatch(/\bALTER\s+TABLE\b/);
     expect(esquema).not.toMatch(/\bUPDATE\s+\w+\s+SET\b/i);
+    expect(esquema).toContain("INFORMATION_SCHEMA.COLUMNS");
+    expect(esquema).toContain("created_at(32)");
+    expect(script).toContain("SUB_PART");
 
     const bloco = (fonte: string) =>
       fonte.match(/CREATE TABLE IF NOT EXISTS site_presence \([\s\S]*?\) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci/)?.[0].replace(/\s+/g, " ").trim();
@@ -391,6 +394,16 @@ describe("esquema criado pela própria instância", () => {
         return {
           rows: [{ nome: "site_presence" }, { nome: "site_visits" }, { nome: "site_conversion_events" }],
           rowsAffected: 3,
+          columns: [],
+        };
+      }
+      if (/INFORMATION_SCHEMA\.COLUMNS/i.test(sql)) {
+        return {
+          rows: [
+            { tabela: "site_visits", coluna: "created_at", tipo: "datetime" },
+            { tabela: "site_conversion_events", coluna: "created_at", tipo: "datetime" },
+          ],
+          rowsAffected: 2,
           columns: [],
         };
       }
@@ -523,6 +536,214 @@ describe("esquema criado pela própria instância", () => {
       expect(log).not.toContain("segredo-nao-logar");
     } finally {
       spy.mockRestore();
+    }
+  });
+
+  it("coluna texto ganha prefixo e a coluna data mantém o índice inteiro", async () => {
+    const tipos = new Map<string, string>([
+      ["site_visits", "text"],
+      ["site_conversion_events", "varchar"],
+    ]);
+    execute.mockImplementation(async (input: unknown) => {
+      const sql = sqlDe(input);
+      if (/INFORMATION_SCHEMA\.COLUMNS/i.test(sql)) {
+        return {
+          rows: [...tipos.entries()].map(([tabela, tipo]) => ({ tabela, coluna: "created_at", tipo })),
+          rowsAffected: tipos.size,
+          columns: [],
+        };
+      }
+      if (/INFORMATION_SCHEMA\.TABLES/i.test(sql)) {
+        return {
+          rows: [{ nome: "site_presence" }, { nome: "site_visits" }, { nome: "site_conversion_events" }],
+          rowsAffected: 3,
+          columns: [],
+        };
+      }
+      if (/INFORMATION_SCHEMA\.STATISTICS/i.test(sql)) {
+        return { rows: [], rowsAffected: 0, columns: [] };
+      }
+      return { rows: [], rowsAffected: 0, columns: [] };
+    });
+    const info = vi.spyOn(console, "info").mockImplementation(() => {});
+    const erro = vi.spyOn(console, "error").mockImplementation(() => {});
+    try {
+      const { garantirEsquemaDoTrafego } = await import("@/lib/trafego-esquema");
+      await garantirEsquemaDoTrafego();
+      const indices = execute.mock.calls.map((c) => sqlDe(c[0])).filter((sql) => /CREATE INDEX/i.test(sql));
+      const historico = indices.filter((sql) => /site_visits|site_conversion_events/i.test(sql));
+      expect(historico).toHaveLength(6);
+      for (const sql of historico) {
+        expect(sql).toContain("created_at(32)");
+        expect(sql).not.toMatch(/created_at\)/);
+      }
+      expect(indices.some((sql) => /idx_site_presence_last_seen/i.test(sql))).toBe(true);
+      expect(erro).not.toHaveBeenCalled();
+      expect(info.mock.calls.flat().join(" ")).not.toContain("ER_TOO_LONG_KEY");
+    } finally {
+      info.mockRestore();
+      erro.mockRestore();
+    }
+  });
+
+  it("ER_TOO_LONG_KEY num índice não derruba site_presence nem a leitura", async () => {
+    const ordem: string[] = [];
+    const chaveLonga = Object.assign(new Error("Specified key was too long; max key length is 3072 bytes"), {
+      code: "ER_TOO_LONG_KEY",
+      errno: 1071,
+    });
+    execute.mockImplementation(async (input: unknown) => {
+      const sql = sqlDe(input);
+      if (/CREATE TABLE/i.test(sql)) {
+        ordem.push("presenca");
+        return { rows: [], rowsAffected: 0, columns: [] };
+      }
+      if (/INFORMATION_SCHEMA\.COLUMNS/i.test(sql)) {
+        return {
+          rows: [
+            { tabela: "site_visits", coluna: "created_at", tipo: "datetime" },
+            { tabela: "site_conversion_events", coluna: "created_at", tipo: "datetime" },
+          ],
+          rowsAffected: 2,
+          columns: [],
+        };
+      }
+      if (/INFORMATION_SCHEMA\.TABLES/i.test(sql)) {
+        return {
+          rows: [{ nome: "site_presence" }, { nome: "site_visits" }, { nome: "site_conversion_events" }],
+          rowsAffected: 3,
+          columns: [],
+        };
+      }
+      if (/INFORMATION_SCHEMA\.STATISTICS/i.test(sql)) {
+        return { rows: [], rowsAffected: 0, columns: [] };
+      }
+      if (/CREATE INDEX/i.test(sql)) {
+        ordem.push(sql);
+        if (/idx_site_visits_created_at/i.test(sql) && !/created_at\(32\)/.test(sql)) throw chaveLonga;
+        return { rows: [], rowsAffected: 0, columns: [] };
+      }
+      if (/COUNT\(DISTINCT visitor_id\)/i.test(sql)) {
+        return { rows: [{ pageviews: 6, visitantes: 2 }], rowsAffected: 0, columns: [] };
+      }
+      if (/GROUP BY page/i.test(sql)) {
+        return { rows: [{ path: "/", pageviews: 6, visitantes: 2 }], rowsAffected: 0, columns: [] };
+      }
+      if (/GROUP BY event_name/i.test(sql)) {
+        return { rows: [{ tipo: "whatsapp_click", pagina: "/", n: 1 }], rowsAffected: 0, columns: [] };
+      }
+      if (/site_conversion_events/i.test(sql)) {
+        return { rows: [{ cliques: 1, whatsapp: 1 }], rowsAffected: 0, columns: [] };
+      }
+      if (/site_presence/i.test(sql)) {
+        return { rows: [{ n: 3 }], rowsAffected: 0, columns: [] };
+      }
+      return { rows: [], rowsAffected: 0, columns: [] };
+    });
+
+    const erro = vi.spyOn(console, "error").mockImplementation(() => {});
+    const info = vi.spyOn(console, "info").mockImplementation(() => {});
+    try {
+      const { lerTrafego } = await import("@/lib/trafego-metrics");
+      const resumo = await lerTrafego("hoje", new Date("2026-11-28T15:00:00.000Z"));
+      expect(ordem[0]).toBe("presenca");
+      expect(ordem.some((sql) => /idx_site_visits_created_at[\s\S]*created_at\(32\)/.test(sql))).toBe(true);
+      expect(ordem.some((sql) => /idx_site_visits_visitor_created/.test(sql))).toBe(true);
+      expect(resumo.pageviews).toBe(6);
+      expect(resumo.visitantesUnicos).toBe(2);
+      expect(resumo.onlineAgora).toBe(3);
+      expect(resumo.cliques).toBe(1);
+      expect(resumo.aviso).toBeNull();
+      const logErro = erro.mock.calls.flat().join(" ");
+      expect(logErro).not.toContain("não consegui criar site_presence");
+      expect(logErro).not.toContain("não consegui preparar o esquema");
+      expect(info.mock.calls.flat().join(" ")).toContain("ER_TOO_LONG_KEY/1071");
+    } finally {
+      erro.mockRestore();
+      info.mockRestore();
+    }
+  });
+
+  it("índice que continua falhando não trava a leitura e é tentado de novo depois de alguns minutos", async () => {
+    const instante = 1_700_000_000_000;
+    const relogio = vi.spyOn(Date, "now").mockReturnValue(instante);
+    let creates = 0;
+    let tentativasDoIndice = 0;
+    const chaveLonga = Object.assign(new Error("Specified key was too long; max key length is 3072 bytes"), {
+      code: "ER_TOO_LONG_KEY",
+      errno: 1071,
+    });
+    execute.mockImplementation(async (input: unknown) => {
+      const sql = sqlDe(input);
+      if (/CREATE TABLE/i.test(sql)) {
+        creates += 1;
+        return { rows: [], rowsAffected: 0, columns: [] };
+      }
+      if (/INFORMATION_SCHEMA\.COLUMNS/i.test(sql)) {
+        return {
+          rows: [
+            { tabela: "site_visits", coluna: "created_at", tipo: "longtext" },
+            { tabela: "site_conversion_events", coluna: "created_at", tipo: "text" },
+          ],
+          rowsAffected: 2,
+          columns: [],
+        };
+      }
+      if (/INFORMATION_SCHEMA\.TABLES/i.test(sql)) {
+        return {
+          rows: [{ nome: "site_presence" }, { nome: "site_visits" }, { nome: "site_conversion_events" }],
+          rowsAffected: 3,
+          columns: [],
+        };
+      }
+      if (/INFORMATION_SCHEMA\.STATISTICS/i.test(sql)) {
+        return { rows: [], rowsAffected: 0, columns: [] };
+      }
+      if (/CREATE INDEX/i.test(sql) && /idx_site_visits_created_at/i.test(sql)) {
+        tentativasDoIndice += 1;
+        throw chaveLonga;
+      }
+      if (/COUNT\(DISTINCT visitor_id\)/i.test(sql)) {
+        return { rows: [{ pageviews: 4, visitantes: 1 }], rowsAffected: 0, columns: [] };
+      }
+      if (/site_presence/i.test(sql) && /COUNT\(\*\)/i.test(sql)) {
+        return { rows: [{ n: 2 }], rowsAffected: 0, columns: [] };
+      }
+      return { rows: [], rowsAffected: 0, columns: [] };
+    });
+
+    const aviso = vi.spyOn(console, "warn").mockImplementation(() => {});
+    const info = vi.spyOn(console, "info").mockImplementation(() => {});
+    const erro = vi.spyOn(console, "error").mockImplementation(() => {});
+    try {
+      const { garantirEsquemaDoTrafego, ESPERA_PARA_TENTAR_O_ESQUEMA_MS } = await import("@/lib/trafego-esquema");
+      const { lerTrafego } = await import("@/lib/trafego-metrics");
+      const resumo = await lerTrafego("hoje", new Date("2026-11-28T15:00:00.000Z"));
+      expect(resumo.pageviews).toBe(4);
+      expect(resumo.visitantesUnicos).toBe(1);
+      expect(resumo.onlineAgora).toBe(2);
+      expect(creates).toBe(1);
+      expect(tentativasDoIndice).toBe(1);
+      expect(erro.mock.calls.flat().join(" ")).not.toContain("site_presence");
+
+      await garantirEsquemaDoTrafego();
+      relogio.mockReturnValue(instante + ESPERA_PARA_TENTAR_O_ESQUEMA_MS - 1);
+      await garantirEsquemaDoTrafego();
+      expect(creates).toBe(1);
+      expect(tentativasDoIndice).toBe(1);
+
+      relogio.mockReturnValue(instante + ESPERA_PARA_TENTAR_O_ESQUEMA_MS);
+      await garantirEsquemaDoTrafego();
+      expect(creates).toBe(2);
+      expect(tentativasDoIndice).toBe(2);
+      const log = aviso.mock.calls.flat().join(" ");
+      expect(log).toContain("ER_TOO_LONG_KEY/1071");
+      expect(log).toContain("A presença e a leitura seguem");
+    } finally {
+      aviso.mockRestore();
+      info.mockRestore();
+      erro.mockRestore();
+      relogio.mockRestore();
     }
   });
 });
