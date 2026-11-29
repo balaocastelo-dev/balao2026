@@ -2,6 +2,22 @@
   "versao": 1,
   "artigos": [
     {
+      "slug": "notebook-nao-carrega-carregador-conector-ou-bateria",
+      "titulo": "Notebook não carrega: carregador, conector ou bateria?",
+      "resumo": "Notebook não carrega? Veja como separar problema de carregador, de conector e de bateria, o que dá para testar em casa com segurança e quando parar.",
+      "categoria": "assistencia",
+      "etiquetas": [
+        "notebook",
+        "carregador",
+        "bateria",
+        "manutenção",
+        "diagnóstico"
+      ],
+      "capa": null,
+      "publicadoEm": "2026-11-29T09:00:00.000Z",
+      "minutos": 9
+    },
+    {
       "slug": "luz-piscando-no-roteador-o-que-significa",
       "titulo": "Luz piscando no roteador: o que cada luz significa e quando preocupar",
       "resumo": "Luz piscando no roteador quase sempre é sinal de tráfego normal. Veja o que indicam as luzes de energia, internet, fibra e Wi-Fi, e qual cor pede ação.",
@@ -1537,5 +1553,5 @@
       "minutos": 10
     }
   ],
-  "atualizadoEm": "2026-11-10T22:48:19.298Z"
+  "atualizadoEm": "2026-11-29T02:05:20.403Z"
 }

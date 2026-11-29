@@ -1,0 +1,221 @@
+{
+  "slug": "notebook-nao-carrega-carregador-conector-ou-bateria",
+  "titulo": "Notebook não carrega: carregador, conector ou bateria?",
+  "resumo": "Notebook não carrega? Veja como separar problema de carregador, de conector e de bateria, o que dá para testar em casa com segurança e quando parar.",
+  "categoria": "assistencia",
+  "etiquetas": [
+    "notebook",
+    "carregador",
+    "bateria",
+    "manutenção",
+    "diagnóstico"
+  ],
+  "capa": null,
+  "publicadoEm": "2026-11-29T09:00:00.000Z",
+  "blocos": [
+    {
+      "tipo": "paragrafo",
+      "texto": "O notebook não carrega quando o Windows não registra aumento de bateria com o cabo ligado, ou quando a máquina só funciona na tomada e desliga ao soltar o carregador. Antes de trocar a bateria ou levar o aparelho, dá para separar três causas comuns: o carregador e o cabo, o conector na lateral do notebook, e a própria bateria."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O engano frequente é culpar logo a bateria. A Microsoft explica que o computador pode carregar devagar, ou até descarregar ligado na tomada, quando o carregador ou o cabo não atendem à potência que o aparelho pede. Em muitos casos, trocar a peça certa resolve; em outros, principalmente com bateria estufada, a orientação é desligar e procurar um técnico."
+    },
+    {
+      "tipo": "resumo",
+      "itens": [
+        "Comece pelo **carregador e pelo cabo**: potência insuficiente ou cabo fraco costuma aparecer como “carregando lentamente” ou “descarregando” com o plugue na tomada.",
+        "Depois, olhe o **conector** na lateral do notebook: folga, faísca, aquecimento ou sujeira no encaixe pedem cuidado e, em geral, assistência.",
+        "A **bateria** entra no diagnóstico quando o Windows a vê com saúde ruim, ou quando o aparelho só liga na tomada.",
+        "Bateria **estufada**, cheiro de queimado ou porta danificada: desligue, não force a carga e leve a um técnico. Não abra o aparelho em casa."
+      ]
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Como saber se o problema é o carregador"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A página de suporte da Microsoft sobre carregamento lento ou descarga com o cabo ligado aponta causas bem práticas: carregador incompatível, carregador com potência abaixo do que o notebook pede, cabo que não aguenta a corrente, ou o plugue fora da porta de carga. A orientação é usar o carregador e o cabo pensados para aquele aparelho e conectar na porta certa."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Isso vale sobretudo nos notebooks que carregam por USB-C. Segundo a mesma página, um USB-C simples chega a 5 V e 3 A, o equivalente a 15 W. Se o computador e o carregador seguem o padrão de Fornecimento de Energia por USB, a carga pode ser bem mais alta. Um cubo de celular, mesmo com a mesma ponta, costuma ser fraco demais para o notebook."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Um teste simples, e seguro, é este: com o notebook desligado ou em suspensão, ligue o carregador original (ou um substituto de mesma especificação) numa tomada que você já saiba que funciona. A Microsoft sugere justamente carregar com o aparelho em suspensão ou desligado para a carga andar melhor. Se outro carregador de mesa, de potência conhecida e cabo íntegro, fizer a bateria subir, o conjunto original é o suspeito."
+    },
+    {
+      "tipo": "tabela",
+      "colunas": [
+        "O que você vê",
+        "O que investigar primeiro",
+        "O que não fazer"
+      ],
+      "linhas": [
+        [
+          "Liga na tomada, desliga ao soltar o cabo",
+          "Bateria sem carga útil, ou o Windows não reconhece a bateria",
+          "Não force o notebook a rodar só no carregador por dias"
+        ],
+        [
+          "Aparece “carregando lentamente” ou a carga cai com o cabo ligado",
+          "Carregador ou cabo abaixo da potência pedida pelo aparelho",
+          "Não use cubo de celular como solução definitiva"
+        ],
+        [
+          "A luz do carregador nem acende",
+          "Tomada, cabo partido ou fonte do carregador",
+          "Não abra o bloco do carregador"
+        ],
+        [
+          "O plugue esquenta, folga ou chispa no conector",
+          "Porta de carga ou cabo com mau contato",
+          "Não force o pino e não mexa na placa"
+        ]
+      ],
+      "titulo": "O que o sintoma costuma indicar",
+      "nota": "São pistas para começar o diagnóstico, não um veredito. A confirmação depende do modelo e, em vários casos, da bancada."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Já existe no blog um passo a passo para [saber se o carregador do notebook é o problema](/blog/como-saber-se-o-carregador-do-notebook-e-o-problema). Use-o se você tem um segundo carregador compatível para comparar. Sem peça de reserva, não improvise com um carregador de voltagem ou conector diferentes: a ponta pode até entrar, e mesmo assim entregar energia errada."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Quando a culpa é do conector, não do carregador"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O conector — a porta na lateral ou o pino no meio da base — sofre com puxão de cabo, tombos e acúmulo de poeira. Se a carga só aparece numa posição específica do plugue, ou se o notebook reconhece o carregador só depois de um jeito no cabo, o encaixe provavelmente está frouxo ou com mau contato. Isso não se resolve apertando mais forte."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Olhe a porta com boa luz, sem introduzir objeto de metal. Residual de plástico queimado, pino torto ou a carcaça da porta solta da tampa são sinais de dano mecânico. Nesses casos, a troca costuma ser da placa ou do conector, serviço de bancada. Continuar puxando o cabo pelo fio, e não pelo bloco, tende a piorar o mau contato."
+    },
+    {
+      "tipo": "destaque",
+      "tom": "atencao",
+      "texto": "Não tente ressoldar o conector, abrir o carregador ou desmontar a bateria. Há risco de choque, curto e, no caso de bateria de lítio, de aquecimento. Se a porta estiver danificada ou o plugue fizer faísca, desconecte da tomada e leve o notebook a um técnico.",
+      "titulo": "Onde parar em casa"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "O que a bateria mostra, e quando ela é o problema"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Depois de eliminar carregador, cabo e porta, aí sim olhe a bateria. No Windows, o ícone na bandeja diz se está “conectado, carregando”, “conectado, não carregando” ou se a carga simplesmente não sobe. A Microsoft, no suporte do Surface, descreve avisos como bateria não detectada, conectado sem carregar, e o aparelho que desliga ao soltar o cabo — pistas que também ajudam em outros notebooks."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Dá para pedir ao próprio Windows um relatório de bateria, sem instalar programa. O artigo sobre [como testar a bateria do notebook pelo Windows](/blog/como-testar-a-bateria-do-notebook-pelo-windows) mostra o caminho. Capacidade de projeto muito acima da capacidade total atual, ou ciclos altos, indicam desgaste. Isso não autoriza abrir a tampa da bateria em casa."
+    },
+    {
+      "tipo": "lista",
+      "ordenada": true,
+      "itens": [
+        "Confirme uma tomada que já alimente outro aparelho e use o carregador original, ou um de mesma especificação, na porta de carga do notebook.",
+        "Observe o ícone de bateria com o cabo ligado: se aparece carga lenta ou descarga, troque cabo e carregador antes de culpar a bateria.",
+        "Veja se o conector está firme, sem folga, cheiro de queimado ou aquecimento anormal no encaixe.",
+        "Se o Windows enxergar a bateria, gere o relatório de saúde. Se não enxergar, ou se o aparelho só liga na tomada, o próximo passo é a assistência.",
+        "Com a tampa da base arqueada, teclado erguendo ou cheiro químico, desligue e não recarregue. Isso pede troca profissional da bateria."
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Há um “mas” importante: notebook que carrega até 50% ou 80% e para nem sempre está com defeito. Alguns fabricantes limitam a carga máxima para preservar a bateria, e o suporte da Microsoft descreve exatamente esse comportamento em certos Surfaces. Confira no utilitário do fabricante se existe um modo de conservação ligado antes de concluir que a bateria falhou."
+    },
+    {
+      "tipo": "chamada",
+      "tema": "manutencao"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Quando trocar o carregador resolve, e quando não resolve"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Trocar o carregador faz sentido quando o bloco esquenta demais, a ponta está frouxa, a luz não acende ou um segundo conjunto compatível já mostrou que a carga volta. Também faz sentido quando você vinha usando um cubo de celular ou um cabo USB-C só de dados. Nesses casos, o notebook até liga, mas a bateria não recupera no uso."
+    },
+    {
+      "tipo": "pros-contras",
+      "pros": [
+        "É o teste mais barato e mais reversível, se a peça tiver a mesma voltagem, conector e potência pedida pelo fabricante.",
+        "Elimina cabo partido e fonte fraca sem abrir o notebook.",
+        "Em USB-C, um carregador com Fornecimento de Energia adequado costuma ser a diferença entre carga lenta e carga normal."
+      ],
+      "contras": [
+        "Carregador “universal” com ponta trocada pode entrar no conector e mesmo assim entregar tensão errada.",
+        "Se o problema é a porta ou a bateria, a peça nova não muda nada e só atrasa o conserto.",
+        "Abrir o bloco do carregador ou improvisar emenda no cabo expõe a choque e a curto."
+      ],
+      "titulo": "Trocar o carregador por conta própria"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Se, com um carregador íntegro e compatível, a carga continua parada, o próximo passo não é desmontar o notebook. Na [assistência técnica](/manutencao) a bancada confere a porta, o circuito de carga e a bateria com instrumento, e troca só o que estiver realmente ruim. Para quem precisa de um carregador certo para o modelo, a loja também tem uma seção de [carregadores de notebook](/carregadores)."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Onde resolver isso em Campinas"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A Balão da Informática Anchieta, no Cambuí, em Campinas, faz o diagnóstico de notebook que não carrega: carrega a máquina, testa fonte, conector e bateria, e indica se a troca é do carregador, da porta ou da célula. Você pode deixar o aparelho e acompanhar o que foi encontrado, sem adivinhar a peça pela internet."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Se o notebook ainda liga, leve o carregador junto. É ele que permite comparar a fonte original com outra de mesma especificação e evitar uma troca desnecessária da bateria. A decisão, no fim, é simples: teste o conjunto de carga com segurança; se a porta estiver danificada ou a bateria estufada, pare e peça o conserto."
+    },
+    {
+      "tipo": "chamada",
+      "tema": "notebooks"
+    }
+  ],
+  "perguntas": [
+    {
+      "pergunta": "Posso usar o carregador de outro notebook?",
+      "resposta": "Só se a voltagem, a polaridade, o conector e a potência forem compatíveis com o que o fabricante do seu modelo pede. A Microsoft recomenda o carregador e o cabo pensados para o aparelho. Uma ponta que “entra” não basta: potência baixa deixa a carga lenta, e especificação errada pode danificar o circuito."
+    },
+    {
+      "pergunta": "O notebook liga só na tomada. A bateria acabou?",
+      "resposta": "Pode ser bateria no fim da vida útil, bateria não reconhecida pelo sistema, ou só um carregador que não consegue recarregar. Confira o ícone do Windows e, se possível, o relatório de bateria. Se o aparelho desliga ao soltar o cabo mesmo depois de horas ligado, aí sim a bateria ou o circuito de carga pedem assistência."
+    },
+    {
+      "pergunta": "Carregar por USB-C com um cubo de celular funciona?",
+      "resposta": "Em geral, não como solução. A Microsoft lembra que o USB-C simples chega a 15 W, valor baixo para a maior parte dos notebooks. Sem o Fornecimento de Energia no carregador, no cabo e no computador, a máquina pode até ligar e, ao mesmo tempo, gastar mais do que entra."
+    },
+    {
+      "pergunta": "A tampa do notebook está arqueada. Posso continuar usando?",
+      "resposta": "Não. Tampa arqueada, teclado erguendo ou cheiro químico são sinais típicos de bateria estufada. Desligue, tire da tomada e não recarregue. Não fure, não pressione e não abra a bateria. Leve o aparelho a um técnico para a troca segura da peça."
+    },
+    {
+      "pergunta": "Vale a pena trocar só a bateria de um notebook antigo?",
+      "resposta": "Depende do restante da máquina. Se o aparelho atende ao uso e a placa e a tela estão boas, a troca da bateria costuma devolver o uso fora da tomada. Se o notebook já está lento, esquenta demais ou tem outras peças no fim da vida, converse com a assistência antes de decidir entre reparo e troca do conjunto."
+    }
+  ],
+  "fontes": [
+    {
+      "nome": "O computador está carregando lentamente ou descarregando enquanto está conectado — Suporte da Microsoft",
+      "url": "https://support.microsoft.com/pt-br/windows/experience/power-battery/pc-is-charging-slowly-or-discharging-while-it-s-plugged-in",
+      "data": "consultado em novembro de 2026"
+    },
+    {
+      "nome": "A bateria do Surface não carrega ou o Surface não funciona com bateria — Suporte da Microsoft",
+      "url": "https://support.microsoft.com/pt-br/surface/battery/surface-battery-won-t-charge-or-surface-won-t-run-on-battery",
+      "data": "consultado em novembro de 2026"
+    },
+    {
+      "nome": "Atualizar drivers por meio do Gerenciador de Dispositivos no Windows — Suporte da Microsoft",
+      "url": "https://support.microsoft.com/pt-br/windows/hardware/drivers/update-drivers-through-device-manager-in-windows",
+      "data": "consultado em novembro de 2026"
+    }
+  ]
+}
