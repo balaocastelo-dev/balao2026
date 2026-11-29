@@ -109,7 +109,7 @@ const artigo: Artigo = {
     },
     {
       "tipo": "paragrafo",
-      "texto": "Memória de vídeo guarda textura, resolução e os efeitos que ficam ligados ao mesmo tempo. Quando ela acaba, o jogo não “fica só um pouco mais feio”: ele busca textura no meio do movimento, e a cidade parece que carregou atrasada. A matéria da [RTX 5060 Ti de 8 GB ou 16 GB](/blog/rtx-5060-ti-8gb-ou-16gb) mostra, com teste de terceiros, onde os 8 GB empatam e onde ficam para trás. A ficha da família está no site da NVIDIA. Nada disso é número de GTA 6. É o motivo para não repetir a economia de memória numa placa que você pretende manter por anos."
+      "texto": "Memória de vídeo guarda textura, resolução e os efeitos que ficam ligados ao mesmo tempo. Quando ela acaba, o jogo não “fica só um pouco mais feio”: ele busca textura no meio do movimento, e a cidade parece que carregou atrasada. A matéria da RTX 5060 Ti de 8 GB ou 16 GB mostra, com teste de terceiros, onde os 8 GB empatam e onde ficam para trás. A ficha da família está no site da NVIDIA. Nada disso é número de GTA 6. É o motivo para não repetir a economia de memória numa placa que você pretende manter por anos."
     },
     {
       "tipo": "paragrafo",

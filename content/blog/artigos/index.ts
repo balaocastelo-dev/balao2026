@@ -1,6 +1,5 @@
 import type { Artigo } from "@/lib/blog/tipos";
 
-import rtx5060Ti8gbOu16gb from "./rtx-5060-ti-8gb-ou-16gb";
 import steamSetembro2026Vram16gb from "./steam-setembro-2026-vram-16gb";
 // série gta 6 — início
 import gta6Lancamento19Novembro2026 from "./gta-6-lancamento-19-novembro-2026";
@@ -43,7 +42,6 @@ import comecarNoTwitchYoutubeOuKick from "./comecar-no-twitch-youtube-ou-kick";
  * Artigo em rascunho ou reprovado na régua não aparece no site.
  */
 export const ARTIGOS_AUTORAIS: Artigo[] = [
-  rtx5060Ti8gbOu16gb,
   steamSetembro2026Vram16gb,
   // série gta 6 — início
   gta6Lancamento19Novembro2026,

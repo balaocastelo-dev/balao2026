@@ -236,7 +236,7 @@ export const pcA = [
         "nota",
       ),
       h2("A lição da RTX 5060 Ti fica nos jogos atuais"),
-      p("A [comparação entre a RTX 5060 Ti de 8 GB e a de 16 GB](/blog/rtx-5060-ti-8gb-ou-16gb) serve aqui como aula de jogo que já existe. As duas versões dividem o chip, e a memória é o que separa. Em Full HD, com ajuste moderado, 8 GB costumam acompanhar. Quando a tela sobe ou a textura vai ao máximo, a de menos memória fica sem espaço."),
+      p("A comparação entre a RTX 5060 Ti de 8 GB e a de 16 GB serve aqui como aula de jogo que já existe. As duas versões dividem o chip, e a memória é o que separa. Em Full HD, com ajuste moderado, 8 GB costumam acompanhar. Quando a tela sobe ou a textura vai ao máximo, a de menos memória fica sem espaço."),
       {
         tipo: "tabela",
         titulo: "O que a lição atual permite decidir",
@@ -791,7 +791,7 @@ export const pcA = [
       h2("Full HD é o parque que a Steam mostra"),
       p("Na pesquisa de hardware da Steam de setembro de 2026, 47,91% dos jogadores usam 1920 por 1080 como resolução principal. Outros 27,04% estão em 2560 por 1440. O [artigo da loja sobre essa pesquisa](/blog/steam-setembro-2026-vram-16gb) registra os dois números. Eles descrevem telas que já estão nas mesas. Não dizem em qual resolução GTA 6 vai rodar no computador."),
       fig("telas"),
-      p("Full HD continua sendo o casamento mais folgado com uma placa de entrada ou intermediária, nos jogos de agora. É também a tela em que 8 GB de memória de vídeo ainda acompanham ajuste moderado, lição que está na comparação da [RTX 5060 Ti](/blog/rtx-5060-ti-8gb-ou-16gb) e que não se transfere para uma ficha inexistente. A [checagem do Yahoo](https://tech.yahoo.com/gaming/articles/gta-6-pc-release-date-150338948.html), em 15 de novembro de 2026, não achou essa ficha."),
+      p("Full HD continua sendo o casamento mais folgado com uma placa de entrada ou intermediária, nos jogos de agora. É também a tela em que 8 GB de memória de vídeo ainda acompanham ajuste moderado, lição que está na comparação da RTX 5060 Ti e que não se transfere para uma ficha inexistente. A [checagem do Yahoo](https://tech.yahoo.com/gaming/articles/gta-6-pc-release-date-150338948.html), em 15 de novembro de 2026, não achou essa ficha."),
       h3("Vinte e sete polegadas mudam o painel"),
       p("O mesmo Full HD numa tela de 27 polegadas espalha os pixels e a imagem fica mais grossa do que num painel de 24. Por isso 27 polegadas costumam casar com Quad HD, se a mesa e a placa aguentam. É uma decisão de nitidez que você enxerga na loja, encostando os dois painéis. Não é uma especificação de GTA 6."),
       destaque(

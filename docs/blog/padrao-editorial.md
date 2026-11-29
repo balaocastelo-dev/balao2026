@@ -136,5 +136,5 @@ que o leitor faria no balcão: "Mande a lista dos seus jogos".
 7. **Perguntas:** o que o cliente pergunta no WhatsApp sobre isso?
 8. `npm run blog:novo`, preencher, `npm run blog:conferir`.
 
-O artigo `content/blog/artigos/rtx-5060-ti-8gb-ou-16gb.ts` é o modelo
-completo: usa todos os elementos acima.
+Uma análise completa usa todos os elementos acima: nota, critérios, prós e
+contras, tabela ou gráfico com fonte, perguntas e metodologia.

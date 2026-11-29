@@ -51,7 +51,6 @@ export const ARQUIVOS_PUBLICOS: readonly string[] = [
   "/blog/capas/placa-de-video-para-gta-6.webp",
   "/blog/capas/por-que-notebook-esquenta-muito.webp",
   "/blog/capas/processador-para-gta-6.webp",
-  "/blog/capas/rtx-5060-ti-8gb-ou-16gb.webp",
   "/blog/capas/setup-de-streamer-para-gta-6.webp",
   "/blog/capas/ssd-externo-como-escolher.webp",
   "/blog/capas/ssd-nvme-em-notebook-quando-vale-upgrade.webp",

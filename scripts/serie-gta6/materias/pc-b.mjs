@@ -101,7 +101,7 @@ export const pcB = [
       p("Ler 27,04% e concluir que a Rockstar vai mirar essa tela inverte a fonte. A Steam pergunta o que está ligado na casa de quem joga hoje. O estúdio, se publicar PC, escreve outra página, com mínimo e recomendado. Até 19 de novembro de 2026 essa página não existia. O desenho desta matéria só compara a VRAM do parque."),
       fig("vram"),
       h2("Onde 8 GB e 16 GB mudam a conversa"),
-      p("Folga de VRAM, na faixa intermediária, é margem para o Quad HD nos jogos que você já trata como pesados. O retrato do parque está no artigo da [pesquisa de setembro](/blog/steam-setembro-2026-vram-16gb). A diferença, dentro de uma mesma família, entre a versão de 8 GB e a de 16 GB está no texto da [RTX 5060 Ti](/blog/rtx-5060-ti-8gb-ou-16gb). Os dois textos ajudam a escolher peça para o uso atual."),
+      p("Folga de VRAM, na faixa intermediária, é margem para o Quad HD nos jogos que você já trata como pesados. O retrato do parque está no artigo da [pesquisa de setembro](/blog/steam-setembro-2026-vram-16gb). A diferença, dentro de uma mesma família, entre a versão de 8 GB e a de 16 GB está no texto da RTX 5060 Ti. Os dois textos ajudam a escolher peça para o uso atual."),
       p("Eles não fecham GTA 6. Uma placa de 16 GB pode ser folga de verdade no seu monitor e ainda assim não ser o número que a Rockstar vai escrever. Uma de 8 GB pode bastar em Full HD, no critério da entrada, e apertar quando a tela sobe para Quad HD. O monitor que você tem decide antes da vontade de “estar preparado” para um jogo sem ficha."),
       destaque(
         "Nenhuma faixa é a do GTA 6",
@@ -253,7 +253,7 @@ export const pcB = [
       ),
       h2("Fonte, calor e gabinete entram antes do desejo"),
       p("Placa forte puxa mais energia e sopra mais calor. A fonte precisa ter folga e conector compatível. O gabinete precisa de espaço para o comprimento da placa e de ar que saia de verdade. Sem esses dois, a placa forte existe na caixa e perde o fôlego dentro do computador. A compatibilidade decide antes da vontade de estar na faixa alta."),
-      p("Memória de vídeo também entra nessa conta, sem virar ficha de GTA 6. O parque medido pela Steam em setembro de 2026 está no texto de [16 GB e 8 GB](/blog/steam-setembro-2026-vram-16gb): 27,21% e 26,71%. A comparação dentro de uma família de placa está no texto da [RTX 5060 Ti](/blog/rtx-5060-ti-8gb-ou-16gb). São referências de compra atual. O Full HD ainda era 47,91% das telas, e o Quad HD, 27,04%."),
+      p("Memória de vídeo também entra nessa conta, sem virar ficha de GTA 6. O parque medido pela Steam em setembro de 2026 está no texto de [16 GB e 8 GB](/blog/steam-setembro-2026-vram-16gb): 27,21% e 26,71%. A comparação dentro de uma família de placa está no texto da RTX 5060 Ti. São referências de compra atual. O Full HD ainda era 47,91% das telas, e o Quad HD, 27,04%."),
       h2("O que continua sem página oficial"),
       p("Nada nesta faixa antecipa o dia 19 de novembro de 2026 no computador. Esse dia, no comunicado da Rockstar, é de PlayStation 5 e Xbox Series. O guia de [PC sem requisito oficial](/blog/pc-para-gta-6-sem-requisito-oficial) é o lugar para a decisão que já dá para tomar. A série completa fica em [GTA 6](/blog/gta-6). Alto desempenho não fura essa fila."),
       p("Também não há quadro por segundo para prometer. Qualquer número de fluidez atribuído a GTA 6 no PC seria invenção, porque o jogo de computador não foi anunciado e não foi medido. A faixa alta descreve folga de peça e de tarefa. Não descreve um resultado de teste que ninguém publicou para esse jogo."),
@@ -385,7 +385,7 @@ export const pcB = [
       p("16 GB de RAM é o piso das faixas deste guia, da entrada ao meio. 32 GB pertence à faixa alta, quando há captura ou muita coisa aberta junto do jogo. Sair de 8 GB para 16 GB, no computador que troca para o disco, muda o uso de hoje. Não cria requisito de GTA 6. Cria folga para o que você já abre."),
       h2("A placa só se a fonte e o gabinete aguentam"),
       p("A placa de vídeo é o passo mais fácil de errar na pressa. Ela precisa caber no comprimento, usar um conector que a fonte tenha e deixar ar circular. Se a fonte está no limite, a placa nova liga o jogo e desliga a máquina. Se o gabinete encosta na tampa, o calor fica e a folga some. Por isso a placa não abre a fila."),
-      p("Na hora de escolher a memória da placa, o parque da Steam em setembro de 2026 está em [16 GB e 8 GB](/blog/steam-setembro-2026-vram-16gb), com 27,21% e 26,71%. A diferença prática entre essas duas quantidades, numa mesma família, está na [RTX 5060 Ti](/blog/rtx-5060-ti-8gb-ou-16gb). Use os dois textos para o monitor que você tem. Não use como ficha de um jogo sem versão de PC."),
+      p("Na hora de escolher a memória da placa, o parque da Steam em setembro de 2026 está em [16 GB e 8 GB](/blog/steam-setembro-2026-vram-16gb), com 27,21% e 26,71%. A diferença prática entre essas duas quantidades, numa mesma família, está na RTX 5060 Ti. Use os dois textos para o monitor que você tem. Não use como ficha de um jogo sem versão de PC."),
       destaque(
         "212 GB não é cota do seu SSD",
         "A PlayStation fala em pelo menos 212 GB para o jogo de console. A The Verge fala em até 212 GB, conforme o aparelho. Isso não mede a versão de PC, que não existe. O seu disco se mede pelos jogos que você instala hoje.",
@@ -682,7 +682,7 @@ export const pcB = [
       p("Se a Rockstar publicar versão e números, a conversa muda de base: mínimo, recomendado e espaço em disco passam a existir. Aí sim dá para comparar a máquina que você tem com uma ficha. Antes disso, comparar é chute. Campinas não recebe essa ficha mais cedo que o resto do país. Recebe no mesmo dia, quando o texto existir."),
       p("Até lá, a [montagem em Campinas](/blog/montagem-pc-gamer-campinas) segue o monitor e os jogos atuais. A página de [PCs gamer](/pcgamer) mostra o tipo de máquina, não uma lista secreta do jogo. Se você já tem computador e a dúvida é troca de peça, o caminho é o [upgrade](/blog/upgrade-do-pc-antes-do-gta-6), com HD, memória e placa nessa ordem, e não uma peça comprada pelo nome do jogo."),
       h2("Folga de memória e de disco sem copiar o console"),
-      p("16 GB de RAM e SSD são o piso da faixa de entrada para o uso de agora. Quad HD pede folga de VRAM, assunto da [pesquisa da Steam](/blog/steam-setembro-2026-vram-16gb) e da comparação de [8 GB e 16 GB](/blog/rtx-5060-ti-8gb-ou-16gb). Esses textos descrevem parque e família de placa. Não descrevem um recomendado de GTA 6, e não mudam porque a compra é em Campinas."),
+      p("16 GB de RAM e SSD são o piso da faixa de entrada para o uso de agora. Quad HD pede folga de VRAM, assunto da [pesquisa da Steam](/blog/steam-setembro-2026-vram-16gb) e da comparação de 8 GB e 16 GB. Esses textos descrevem parque e família de placa. Não descrevem um recomendado de GTA 6, e não mudam porque a compra é em Campinas."),
       p("Disco com folga evita instalar o próximo jogo em cima do limite. Essa folga é sua, contada em cima da biblioteca atual. Não é os 212 GB do console reaproveitados como meta. Quando, e se, o PC tiver tamanho oficial, você soma. Não antecipa."),
       pros(
         [
@@ -809,7 +809,7 @@ export const pcB = [
       h2("Onde a compatibilidade corta a lista"),
       p("Peça nova em placa-mãe velha é o corte mais comum de quem já tem computador e chama isso de montagem. O soquete do processador, o tipo da memória e a potência da fonte não negociam com o nome do jogo. Se você vai reaproveitar algo, esse algo manda na lista tanto quanto o monitor. Ignorar a peça antiga para “já deixar pronto” produz um computador que não liga."),
       h3("Monitor primeiro, placa depois"),
-      p("A placa se escolhe depois da tela, não antes. Full HD com placa dedicada recente, 16 GB de RAM e SSD fecha a entrada. Quad HD pede a folga de VRAM da [pesquisa da Steam](/blog/steam-setembro-2026-vram-16gb) e da [RTX 5060 Ti](/blog/rtx-5060-ti-8gb-ou-16gb). Captura e 32 GB puxam a alta. Começar pela placa mais forte e descobrir a tela no fim inverte a montagem e empurra folga para quem não descreveu esse uso."),
+      p("A placa se escolhe depois da tela, não antes. Full HD com placa dedicada recente, 16 GB de RAM e SSD fecha a entrada. Quad HD pede a folga de VRAM da [pesquisa da Steam](/blog/steam-setembro-2026-vram-16gb) e da RTX 5060 Ti. Captura e 32 GB puxam a alta. Começar pela placa mais forte e descobrir a tela no fim inverte a montagem e empurra folga para quem não descreveu esse uso."),
       fig("bancada"),
       destaque(
         "Reaproveitar também é compatibilidade",
