@@ -2,6 +2,21 @@
   "versao": 1,
   "artigos": [
     {
+      "slug": "chrome-158-corrige-229-falhas-de-seguranca-edge-prepara-correcao",
+      "titulo": "Chrome 158 corrige 229 falhas de segurança; Edge prepara a sua correção",
+      "resumo": "O Google liberou em 1º de dezembro uma versão do Chrome com 229 correções de segurança, 21 críticas. Veja como atualizar e o que muda para quem usa o Edge.",
+      "categoria": "noticias",
+      "etiquetas": [
+        "segurança",
+        "navegador",
+        "chrome",
+        "atualização"
+      ],
+      "capa": null,
+      "publicadoEm": "2026-12-03T15:00:00.000Z",
+      "minutos": 3
+    },
+    {
       "slug": "como-funciona-o-envio-de-pc-montado-para-outro-estado",
       "titulo": "Envio de PC montado para outro estado: como funciona e o que conferir",
       "resumo": "Envio de PC montado para outro estado, do jeito certo: como o computador deve ser embalado, o que combinar antes e o que conferir quando a caixa chega.",
@@ -1652,5 +1667,5 @@
       "minutos": 10
     }
   ],
-  "atualizadoEm": "2026-12-02T23:32:33.343Z"
+  "atualizadoEm": "2026-12-02T23:32:39.863Z"
 }

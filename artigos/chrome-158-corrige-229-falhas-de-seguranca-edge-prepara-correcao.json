@@ -1,0 +1,88 @@
+{
+  "slug": "chrome-158-corrige-229-falhas-de-seguranca-edge-prepara-correcao",
+  "titulo": "Chrome 158 corrige 229 falhas de segurança; Edge prepara a sua correção",
+  "resumo": "O Google liberou em 1º de dezembro uma versão do Chrome com 229 correções de segurança, 21 críticas. Veja como atualizar e o que muda para quem usa o Edge.",
+  "categoria": "noticias",
+  "etiquetas": [
+    "segurança",
+    "navegador",
+    "chrome",
+    "atualização"
+  ],
+  "capa": null,
+  "publicadoEm": "2026-12-03T15:00:00.000Z",
+  "seo": {
+    "titulo": "Chrome 158 corrige 229 falhas; Edge prepara correção"
+  },
+  "blocos": [
+    {
+      "tipo": "paragrafo",
+      "texto": "Em 1º de dezembro de 2026, o Google atualizou o canal estável do Chrome para computador para a versão 158.0.8127.107/.108 no Windows e no Mac e 158.0.8127.107 no Linux. Segundo o blog oficial de versões do Chrome, a atualização traz 229 correções de segurança e será distribuída ao longo dos próximos dias e semanas. No dia seguinte, a Microsoft informou que prepara a correção equivalente para o Edge."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "O que foi anunciado"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A lista publicada pelo Google classifica 21 falhas como críticas e 182 como de gravidade alta. Entre as críticas aparecem problemas em partes do navegador como o ANGLE, que cuida dos gráficos, o Skia, a navegação e o recurso de passkeys e chaves de segurança. O Google mantém os detalhes técnicos restritos até que a maioria dos usuários esteja atualizada, como faz de costume."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O comunicado não informa que alguma dessas falhas já esteja sendo usada em ataques. Mesmo assim, vale não adiar: o navegador é a porta de entrada mais usada do computador, e uma falha corrigida pode passar a ser explorada em quem não atualizou. A versão para Android, 158.0.8127.107, traz as mesmas correções, segundo o Google."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O Edge, da Microsoft, usa a mesma base do Chrome, o projeto Chromium. Nas notas de segurança do Edge, a Microsoft escreveu em 2 de dezembro que está ciente das correções recentes do Chromium e trabalha para liberar a atualização. Até a noite de 2 de dezembro, a nova versão do Edge ainda não havia sido anunciada."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "O que isso muda para você"
+    },
+    {
+      "tipo": "lista",
+      "ordenada": false,
+      "itens": [
+        "**Quem usa o Chrome no computador:** abra o menu de três pontos, vá em Ajuda e Sobre o Google Chrome. A página verifica a atualização; se aparecer o botão Reiniciar, clique nele. Se não aparecer, você já está na versão mais recente.",
+        "**Quem deixa o navegador aberto por dias:** a atualização costuma ser aplicada quando o Chrome é fechado e aberto de novo. Feche todas as janelas ao menos uma vez.",
+        "**Quem usa o Edge:** a correção ainda não tinha saído em 2 de dezembro. Abra Configurações e Sobre o Microsoft Edge nos próximos dias para receber a nova versão assim que ela for liberada.",
+        "**Quem tem computador antigo:** o Chrome no Windows exige Windows 10 ou mais novo. Em sistema sem suporte, o navegador deixa de receber correções."
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Para quem vai comprar um computador, a notícia não muda a escolha da máquina, mas reforça um cuidado: navegador e sistema atualizados contam tanto quanto um bom antivírus. Se o seu computador não recebe mais atualizações do Windows, vale ler sobre [o Windows 10 e até quando ele tem atualização](/blog/windows-10-ate-quando-tem-atualizacao)."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Se o navegador trava, não atualiza ou o computador está lento demais até para isso, a [assistência técnica](/manutencao) da Balão da Informática Anchieta, no Cambuí, em Campinas, faz o diagnóstico. Quem pensa em trocar de máquina encontra [computadores](/categoria/computadores) novos e seminovos na loja."
+    },
+    {
+      "tipo": "chamada",
+      "tema": "manutencao"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O que ainda não se sabe: quando exatamente a versão corrigida do Edge sai e se alguma das falhas passará a ser explorada. Na dúvida, atualize os dois navegadores assim que puder."
+    }
+  ],
+  "fontes": [
+    {
+      "nome": "Stable Channel Update for Desktop, 1º de dezembro de 2026 — Chrome Releases (Google)",
+      "url": "https://chromereleases.googleblog.com/search/label/Stable%20updates",
+      "data": "1º de dezembro de 2026"
+    },
+    {
+      "nome": "Release notes for Microsoft Edge Security Updates — Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security",
+      "data": "2 de dezembro de 2026"
+    },
+    {
+      "nome": "Atualizar o Google Chrome — Ajuda do Google Chrome",
+      "url": "https://support.google.com/chrome/answer/95414?hl=pt-BR",
+      "data": "consultado em dezembro de 2026"
+    }
+  ]
+}
