@@ -2,6 +2,22 @@
   "versao": 1,
   "artigos": [
     {
+      "slug": "posso-usar-o-computador-durante-uma-tempestade",
+      "titulo": "Posso usar o computador durante uma tempestade? O que fazer com raios",
+      "resumo": "Usar o computador durante uma tempestade com raios não é recomendado. Veja o que desligar, o que tirar da tomada e por que o filtro de linha não basta.",
+      "categoria": "assistencia",
+      "etiquetas": [
+        "tempestade",
+        "energia",
+        "proteção",
+        "filtro de linha"
+      ],
+      "capa": null,
+      "publicadoEm": "2026-12-03T21:00:00.000Z",
+      "minutos": 3,
+      "formato": "dica"
+    },
+    {
       "slug": "workstation-para-renderizacao-o-que-pesa-alem-do-processador",
       "titulo": "Workstation para renderização: o que pesa além do processador",
       "resumo": "Workstation para renderização não depende só do processador: a memória da placa de vídeo, a RAM e o disco decidem se a cena cabe e se o render termina.",
@@ -1684,5 +1700,5 @@
       "minutos": 10
     }
   ],
-  "atualizadoEm": "2026-12-02T23:32:46.283Z"
+  "atualizadoEm": "2026-12-02T23:32:53.177Z"
 }

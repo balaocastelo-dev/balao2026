@@ -1,0 +1,122 @@
+{
+  "slug": "posso-usar-o-computador-durante-uma-tempestade",
+  "titulo": "Posso usar o computador durante uma tempestade? O que fazer com raios",
+  "resumo": "Usar o computador durante uma tempestade com raios não é recomendado. Veja o que desligar, o que tirar da tomada e por que o filtro de linha não basta.",
+  "categoria": "assistencia",
+  "etiquetas": [
+    "tempestade",
+    "energia",
+    "proteção",
+    "filtro de linha"
+  ],
+  "capa": null,
+  "publicadoEm": "2026-12-03T21:00:00.000Z",
+  "formato": "dica",
+  "roteiro": {
+    "fala": "Começou a trovejar e você está no computador? O mais seguro é salvar o que está fazendo, desligar e tirar da tomada. Isso vale também para o roteador e o carregador do notebook. Filtro de linha ajuda com pequenas variações, mas não segura um raio que cai perto. E nada de mexer em tomada molhada. Quando a tempestade passar, aí sim você liga tudo de novo, com calma.",
+    "titulo": "Trovejou? Desligue o PC",
+    "destaques": [
+      "Salve e desligue",
+      "Tire da tomada",
+      "Roteador também",
+      "Filtro não segura raio"
+    ],
+    "legenda": "Tempestade com raios e computador ligado não combinam. Veja o que desligar, o que tirar da tomada e o que o filtro de linha não resolve. A dica completa está no blog.",
+    "hashtags": [
+      "tempestade",
+      "computador",
+      "dicas",
+      "informatica",
+      "campinas"
+    ]
+  },
+  "seo": {
+    "titulo": "Posso usar o computador durante uma tempestade?"
+  },
+  "blocos": [
+    {
+      "tipo": "paragrafo",
+      "texto": "Durante uma tempestade com raios, o mais seguro é não usar o computador ligado na tomada. Salve o que estiver fazendo, desligue a máquina e tire o plugue da tomada, junto com o roteador e o carregador do notebook. A Defesa Civil de São Paulo orienta desconectar os aparelhos eletrônicos das tomadas e não usar os que estão ligados à rede elétrica."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O engano comum é achar que o filtro de linha resolve. Ele ajuda com pequenas variações de energia, mas não foi feito para segurar a descarga de um raio que cai perto da rede. Outro engano é pensar só no aparelho: a orientação de segurança também é para você, que deve ficar longe de tomadas e de equipamentos ligados à rede durante a tempestade."
+    },
+    {
+      "tipo": "resumo",
+      "itens": [
+        "Ouviu trovão: **salve, desligue e tire da tomada** o computador, o monitor e o roteador.",
+        "Notebook na bateria pode seguir ligado, mas **sem o carregador** na tomada.",
+        "**Filtro de linha não segura raio**; ele protege de variações pequenas.",
+        "Depois da tempestade, ligue com calma e observe se tudo funciona."
+      ]
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "O que fazer quando começa a trovejar"
+    },
+    {
+      "tipo": "lista",
+      "ordenada": true,
+      "itens": [
+        "Salve os arquivos abertos e desligue o computador pelo sistema, sem cortar a energia no botão.",
+        "Tire da tomada o computador, o monitor, o roteador e o modem. O cabo de internet que chega pela rua também pode trazer surto.",
+        "No notebook, desconecte o carregador. Ele pode continuar ligado na bateria, se você realmente precisar.",
+        "Fique longe das tomadas e não toque em aparelhos que estejam ligados à rede elétrica, como orientam os bombeiros.",
+        "Espere a tempestade passar antes de reconectar tudo."
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Mas atenção: se a tomada, o fio ou o filtro de linha estiverem molhados, ou se houver cheiro de queimado, não mexa. Desligue o disjuntor do cômodo se for seguro chegar até ele e chame um eletricista. Nenhum computador vale um choque."
+    },
+    {
+      "tipo": "chamada",
+      "tema": "manutencao"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Quando a dica não basta e o que fazer depois"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Tirar da tomada protege quando você está por perto. Se o computador fica ligado enquanto você está fora, um nobreak de qualidade e uma instalação com aterramento e proteção contra surtos reduzem o risco, mas não o eliminam. O artigo sobre [nobreak, estabilizador ou filtro de linha](/blog/nobreak-estabilizador-ou-filtro-de-linha) explica a diferença, e a dica de [extensão, filtro de linha e régua](/blog/extensao-filtro-de-linha-e-regua-o-que-ligar-onde) mostra o que ligar em cada um."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Se depois da tempestade o computador não liga, a internet não volta ou a fonte faz barulho estranho, não insista ligando e desligando. Nunca abra a fonte de alimentação. Leve à [assistência técnica](/manutencao) da Balão da Informática Anchieta, no Cambuí, em Campinas, que faz o diagnóstico e, se o disco foi afetado, a [recuperação de dados](/recuperacaodados)."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A decisão em uma linha: trovejou, salve, desligue e tire da tomada."
+    }
+  ],
+  "perguntas": [
+    {
+      "pergunta": "Posso usar o notebook na bateria durante a tempestade?",
+      "resposta": "Pode, desde que o carregador esteja fora da tomada. O risco vem do que está ligado à rede elétrica e à fiação."
+    },
+    {
+      "pergunta": "O filtro de linha protege o computador de raio?",
+      "resposta": "Não de forma confiável. Ele ajuda com pequenas variações de energia, mas uma descarga próxima pode passar por ele. O mais seguro é tirar da tomada."
+    },
+    {
+      "pergunta": "Desligar no botão é suficiente?",
+      "resposta": "Não. Desligado, o aparelho continua ligado à rede pelo cabo. Para protegê-lo, é preciso tirar o plugue da tomada."
+    }
+  ],
+  "fontes": [
+    {
+      "nome": "Saiba como se proteger de raios durante tempestades — Agência Brasil, com orientações do Elat/Inpe e da Defesa Civil de SP",
+      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2024-01/saiba-como-se-proteger-de-raios-durante-tempestades",
+      "data": "janeiro de 2024"
+    },
+    {
+      "nome": "Dicas de segurança: raios e tempestades — Corpo de Bombeiros Militar de Goiás",
+      "url": "https://www.bombeiros.go.gov.br/wp-content/uploads/2012/06/Recomendacoes-Raios-e-Tempestades.pdf",
+      "data": "consultado em dezembro de 2026"
+    }
+  ]
+}
