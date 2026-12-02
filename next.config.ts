@@ -142,6 +142,8 @@ const nextConfig: NextConfig = {
       { source: "/whitelabel", destination: "/overclock", statusCode: 301 },
       // O endereço antigo da página de toner era /tonner. 301 permanente para /toner.
       { source: "/tonner", destination: "/toner", statusCode: 301 },
+      // Atalho curto do quiz de configuração. O endereço indexável é /quiz.
+      { source: "/qual-pc", destination: "/quiz", statusCode: 301 },
       // Troca de tela e bateria de iPhone passou para /iphone. O endereço
       // antigo continua valendo. É um caminho exato: não pega /sistema nem
       // nenhum outro prefixo.

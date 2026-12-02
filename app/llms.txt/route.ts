@@ -33,6 +33,11 @@ export function GET() {
 - CNPJ: ${SITE_CONFIG.cnpj} (${SITE_CONFIG.companyName})
 - Instagram: ${SITE_CONFIG.social.instagram}
 
+## Quiz — qual PC é ideal
+- https://www.balao.info/quiz
+- Atalho: https://www.balao.info/qual-pc (redireciona para /quiz)
+- Perguntas de uso, formato, investimento e prazo. O resultado abre o WhatsApp da loja com as respostas. Quando há máquina no catálogo naquela faixa, o preço é o do catálogo. Sem máquina no recorte, o quiz descreve o perfil e não inventa preço.
+
 ## Serviços e páginas principais
 ${paginas}
 

@@ -14,6 +14,9 @@ Os eventos abaixo ja sao enviados para `dataLayer`, `gtag` e `fbq` quando essas 
 - `lead_form_attempt`
 - `lead_form_success`
 - `lead_form_error`
+- `quiz_pc_inicio`
+- `quiz_pc_concluido`
+- `quiz_pc_whatsapp`
 
 ## Campos Enviados
 

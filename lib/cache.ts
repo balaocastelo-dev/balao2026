@@ -30,6 +30,7 @@ import {
 } from "./catalogo-espelho";
 import { casaComTermos } from "./catalogo/filtros";
 import { montarVitrine, RAIZ_DESKTOPS, RAIZ_NOTEBOOKS, type VitrinePremium } from "./catalogo/vitrine-premium";
+import { selecionarCandidatosDoQuiz, type CandidatoDoQuiz } from "./quiz/catalogo";
 import { selecionarNotebooks, type VitrineDeNotebooks } from "./catalogo/notebooks";
 import { montarFileiras, type VitrineDePcGamer } from "./catalogo/pc-gamer";
 import type { Product } from "./utils";
@@ -295,6 +296,28 @@ export const getCachedVitrinePcGamer = unstable_cache(
       (vitrine) => !vitrine || vitrine.total === 0
     ),
   ["pcgamer-fileiras-v2"],
+  { revalidate: 300, tags: [TAG_PRODUTOS] }
+);
+
+/**
+ * Amostra do catálogo para o quiz /quiz. Uma leitura a cada cinco minutos,
+ * igual às vitrines: guarda só as dezenas de máquinas que o quiz compara,
+ * não os milhares de computadores. Sem banco, sai da cópia do catálogo.
+ */
+export const getCachedCandidatosDoQuiz = unstable_cache(
+  async (): Promise<CandidatoDoQuiz[]> => {
+    const lista = await comEspelho<CandidatoDoQuiz[]>(
+      async () => selecionarCandidatosDoQuiz(await getComputadoresDaVitrine()),
+      (produtos) =>
+        selecionarCandidatosDoQuiz([
+          ...espelhoPorCaminhoDeCategoria(produtos, RAIZ_DESKTOPS),
+          ...espelhoPorCaminhoDeCategoria(produtos, RAIZ_NOTEBOOKS),
+        ]),
+      (lista) => !Array.isArray(lista) || lista.length === 0
+    );
+    return lista;
+  },
+  ["quiz-pc-candidatos-v2"],
   { revalidate: 300, tags: [TAG_PRODUTOS] }
 );
 

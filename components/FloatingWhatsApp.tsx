@@ -14,7 +14,9 @@ export default function FloatingWhatsApp() {
     pathname.startsWith("/crm/") ||
     pathname === "/whatsapp" ||
     pathname === "/painel" ||
-    pathname.startsWith("/painel/")
+    pathname.startsWith("/painel/") ||
+    pathname === "/quiz" ||
+    pathname === "/qual-pc"
   ) {
     return null;
   }

@@ -33,6 +33,7 @@ async function paginas(): Promise<MetadataRoute.Sitemap> {
     '/notebook-asus',
     '/notebook-samsung',
     '/qual-pc-gamer',
+    '/quiz',
     '/recuperacaodados',
     '/montagempc',
     '/sistemas',

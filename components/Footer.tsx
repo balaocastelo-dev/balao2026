@@ -94,6 +94,7 @@ export default function Footer() {
               <li><Link href="/microsoft/office-365" className="hover:text-[#E60012] transition-colors">Office e Microsoft 365</Link></li>
               <li><Link href="/montagempc" className="hover:text-[#E60012] transition-colors">Montagem de PC</Link></li>
               <li><Link href="/qual-pc-gamer" className="hover:text-[#E60012] transition-colors">Qual PC gamer</Link></li>
+              <li><Link href="/quiz" className="hover:text-[#E60012] transition-colors">Qual PC é ideal pra você?</Link></li>
               <li><Link href="/toner" className="hover:text-[#E60012] transition-colors">Toner e cartucho</Link></li>
               <li><Link href="/premium" className="hover:text-[#E60012] transition-colors">Premium</Link></li>
               <li><Link href="/ia-local" className="hover:text-[#E60012] transition-colors">IA Local</Link></li>

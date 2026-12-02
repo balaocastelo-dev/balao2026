@@ -16,6 +16,7 @@ describe("origem do lead no WhatsApp", () => {
     expect(origemDaPagina("/android")).toBe("Celulares Android");
     expect(origemDaPagina("/manutencao")).toBe("Assistência técnica");
     expect(origemDaPagina("/regiao/valinhos/conserto")).toBe("Atendimento regional");
+    expect(origemDaPagina("/quiz")).toBe("Quiz de PC");
     expect(origemDaPagina("/algo-novo")).toBe("Algo novo");
   });
 
