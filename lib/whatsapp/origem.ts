@@ -30,6 +30,7 @@ const ORIGENS: [RegExp, string][] = [
   [/^\/assistenciagames/, "Assistência de games"],
   [/^\/(montagempc|monteseupc|pcgamer3d)(\/|$)/, "Montagem de PC"],
   [/^\/pcgamer(\/|$)/, "PC Gamer"],
+  [/^\/(quiz|qual-pc)(\/|$)/, "Quiz de PC"],
   [/^\/notebooks/, "Notebooks"],
   [/^\/(seminovos|consignacao)(\/|$)/, "Seminovos e consignação"],
   [/^\/servicos-e-ofertas/, "Serviços e ofertas"],

@@ -6,7 +6,7 @@ import { Category, buildCategoryTree } from "@/lib/utils";
 import { 
   Menu, ChevronRight, ChevronDown, 
   Monitor, Smartphone, Gamepad, Speaker, Tv, Wifi, Printer, Home, Plug, HardDrive, Briefcase, Shield, List,
-  Laptop, Cpu, Keyboard, Mouse, Watch, Tablet, Headphones, Camera,
+  Laptop, Cpu, Keyboard, Mouse, Watch, Tablet, Headphones, Camera, MonitorSmartphone,
   Tag, Wrench, Handshake,
   Lock, Ghost, Key, Armchair, Square, Disc, Mic, Cable, RefreshCcw, Usb, Backpack, Lightbulb, Zap, Video, Bell, Radio, Power, ToggleLeft, User, Star, Smile, Shirt, Coffee, Image, Gift, FileText, PenTool, Table, Move, CreditCard, Copy, Droplet, Cylinder, Scan, Gamepad2, Box, Server, Book, Feather, Aperture, CircuitBoard, MemoryStick, Fan, Network, Battery,
   Filter as FilterIcon, Check, XCircle, X, type LucideIcon
@@ -273,8 +273,9 @@ export default function Sidebar({ categories, mobileOnly = false, availableTags:
           <CustomLink href="/manutencao" icon={Wrench} label="Manutenção" />
           <CustomLink href="/upgrade-ssd" icon={HardDrive} label="Upgrade de SSD" />
           <CustomLink href="/formatacao" icon={Wrench} label="Formatação" />
-          <CustomLink href="/qual-pc-gamer" icon={Gamepad} label="Qual PC gamer" />
-          <CustomLink href="/consignados" icon={RefreshCcw} label="Consignados" />
+            <CustomLink href="/qual-pc-gamer" icon={Gamepad} label="Qual PC gamer" />
+            <CustomLink href="/quiz" icon={MonitorSmartphone} label="Qual PC é ideal" />
+            <CustomLink href="/consignados" icon={RefreshCcw} label="Consignados" />
           <CustomLink href="/consignacao" icon={Handshake} label="Consignação" />
           <CustomLink href="/carregadores" icon={Battery} label="Carregadores" />
           <CustomLink href="/microsoft" icon={Key} label="Licenças Microsoft" />
@@ -376,6 +377,7 @@ export default function Sidebar({ categories, mobileOnly = false, availableTags:
             <CustomLink href="/upgrade-ssd" icon={HardDrive} label="Upgrade de SSD" />
             <CustomLink href="/formatacao" icon={Wrench} label="Formatação" />
             <CustomLink href="/qual-pc-gamer" icon={Gamepad} label="Qual PC gamer" />
+            <CustomLink href="/quiz" icon={MonitorSmartphone} label="Qual PC é ideal" />
             <CustomLink href="/microsoft" icon={Key} label="Licenças Microsoft" />
             <CustomLink href="/microsoft/windows" icon={Key} label="Windows" />
             <CustomLink href="/microsoft/windows-server" icon={Key} label="Windows Server" />

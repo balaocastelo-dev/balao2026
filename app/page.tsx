@@ -9,6 +9,7 @@ import HomePs5Gta6Destaque from "@/components/HomePs5Gta6Destaque";
 import HomePredatorHeliosDestaque from "@/components/HomePredatorHeliosDestaque";
 import HomeTrustPillars from "@/components/HomeTrustPillars";
 import HomeBlogSection from "@/components/HomeBlogSection";
+import FaixaDoQuiz from "@/components/home/FaixaDoQuiz";
 
 import Paginacao from "@/components/catalogo/Paginacao";
 import { BotaoDeFiltros, FiltrosLaterais } from "@/components/catalogo/FiltrosDoCatalogo";
@@ -213,6 +214,8 @@ export default async function Home(props: {
 
       {/* Main Content Container - Impeccable Redesign */}
       <div className="w-full max-w-[1920px] mx-auto px-4 sm:px-6 md:px-8 lg:px-12 xl:px-16 2xl:px-20 space-y-12 sm:space-y-16 py-8">
+        {!navegando && <FaixaDoQuiz />}
+
         {/* 1. Full-Width Stretched Hero Banner */}
         {!navegando && (
           <HomeHeroFullWidth />

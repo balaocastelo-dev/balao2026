@@ -34,6 +34,9 @@ export const EVENTOS_DE_TRAFEGO = [
   "cta_click",
   "lead_seminovos",
   "quiz_seminovos_concluido",
+  "quiz_pc_inicio",
+  "quiz_pc_concluido",
+  "quiz_pc_whatsapp",
 ] as const;
 
 export type EventoDeTrafego = (typeof EVENTOS_DE_TRAFEGO)[number];
@@ -55,6 +58,9 @@ export const ROTULO_DO_EVENTO: Record<string, string> = {
   cta_click: "Outros botões",
   lead_seminovos: "Seminovos",
   quiz_seminovos_concluido: "Quiz de seminovos",
+  quiz_pc_inicio: "Quiz de PC (início)",
+  quiz_pc_concluido: "Quiz de PC (conclusão)",
+  quiz_pc_whatsapp: "Quiz de PC (WhatsApp)",
 };
 
 export type PeriodoTrafego = "hoje" | "ontem" | "7d" | "30d" | "tudo";

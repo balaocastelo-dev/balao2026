@@ -119,7 +119,7 @@ describe("o que não entra no movimento", () => {
   });
 
   it("aceita os cliques novos e os leads de seminovos que a API recusava", () => {
-    for (const evento of ["cart_add", "banner_click", "product_click", "lead_seminovos", "quiz_seminovos_concluido"]) {
+    for (const evento of ["cart_add", "banner_click", "product_click", "lead_seminovos", "quiz_seminovos_concluido", "quiz_pc_inicio", "quiz_pc_concluido", "quiz_pc_whatsapp"]) {
       expect(eventoPermitido(evento), evento).toBe(true);
     }
     expect(eventoPermitido("page_view_livre")).toBe(false);
