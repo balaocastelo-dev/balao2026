@@ -1,0 +1,236 @@
+{
+  "slug": "backup-do-iphone-e-do-mac-o-minimo-para-nao-perder-fotos",
+  "titulo": "Backup do iPhone e do Mac: o mínimo para não perder fotos e arquivos",
+  "resumo": "Backup do iPhone e do Mac sem complicação: o que o iCloud guarda, o que o Time Machine faz e por que sincronizar fotos não é o mesmo que ter uma cópia.",
+  "categoria": "apple",
+  "etiquetas": [
+    "backup",
+    "iphone",
+    "mac",
+    "icloud",
+    "dados"
+  ],
+  "capa": null,
+  "publicadoEm": "2026-12-03T09:00:00.000Z",
+  "seo": {
+    "titulo": "Backup do iPhone e do Mac: o mínimo para não perder fotos"
+  },
+  "blocos": [
+    {
+      "tipo": "paragrafo",
+      "texto": "Fazer backup do iPhone e do Mac é o que separa um susto de uma perda definitiva. Se o aparelho cai na água, é roubado ou para de ligar, o backup é a cópia que devolve fotos, conversas, ajustes e documentos para um aparelho novo. O mínimo que funciona é simples: o Backup do iCloud ligado no iPhone e o Time Machine com um disco externo no Mac."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O engano mais comum é achar que o Fotos do iCloud já é um backup. Ele sincroniza: a Apple explica que, quando você apaga uma foto em um aparelho, ela some de todos os lugares em que o Fotos do iCloud está ligado. Sincronizar protege contra a perda do aparelho, mas não contra o erro de apagar. Por isso vale ter, além da nuvem, uma cópia guardada fora dela."
+    },
+    {
+      "tipo": "resumo",
+      "itens": [
+        "No iPhone, ligue **Backup do iCloud** e confira a data do último backup de vez em quando.",
+        "O **Fotos do iCloud** sincroniza: apagou em um aparelho, apaga em todos. Item apagado fica em Apagados por um tempo limitado.",
+        "No Mac, o **Time Machine** com um disco externo faz cópias automáticas e guarda versões antigas dos arquivos.",
+        "Uma cópia extra no computador, com **backup criptografado**, guarda até senhas salvas e dados do app Saúde."
+      ]
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Como ligar o backup do iPhone no iCloud"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O caminho que a Apple indica é abrir Ajustes, tocar no seu nome, depois em iCloud e em Backup do iCloud, e conferir se a opção de fazer backup deste aparelho está ativada. A partir daí, o backup acontece sozinho, sem você precisar lembrar. Na mesma tela aparece a data e a hora do último backup concluído, que é o que vale conferir."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O backup automático tem três condições, segundo o suporte da Apple: o iPhone precisa estar ligado na tomada, conectado a uma rede Wi-Fi e com a tela bloqueada. Na prática, ele costuma rodar de noite, enquanto o aparelho carrega. Se você nunca deixa o celular carregando no Wi-Fi, o backup pode estar parado há semanas sem você perceber."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Antes de uma troca de tela, de bateria ou de qualquer conserto, vale fazer o backup na hora: na mesma tela, toque em Fazer Backup Agora e deixe o aparelho no Wi-Fi até terminar. Mas atenção: se o espaço do iCloud acabar, o backup não se completa. O próprio iPhone avisa, e aí a escolha é liberar espaço na nuvem ou contratar mais armazenamento."
+    },
+    {
+      "tipo": "destaque",
+      "tom": "atencao",
+      "texto": "Com o Fotos do iCloud ligado, foto apagada no iPhone também é apagada no Mac e no iCloud. A Apple informa que dá para recuperá-la na pasta Apagados por um período limitado; depois disso, ela some de vez. A própria Apple recomenda manter cópias de backup da biblioteca.",
+      "titulo": "Sincronizar não é guardar uma cópia"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Quando vale fazer o backup do iPhone no computador"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O iCloud resolve a maior parte dos casos, mas uma cópia no computador ajuda quando o espaço na nuvem é curto ou quando você quer uma segunda via antes de trocar de aparelho. No Mac com macOS Catalina ou mais novo, o backup é feito pelo Finder: conecte o iPhone pelo cabo, confie no computador, selecione o aparelho na barra lateral e clique em Fazer Backup Agora."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "No Windows, a Apple indica o app Dispositivos Apple, que faz o mesmo papel. Nos dois casos existe a opção **Criptografar backup local**. Ela pede uma senha e, segundo a Apple, permite guardar o que um backup comum não guarda: senhas salvas, ajustes de Wi-Fi, histórico de navegação, dados do app Saúde e histórico de ligações."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Mas a senha do backup criptografado não tem volta. A Apple avisa que, sem ela, não é possível usar aquele backup. Anote em um lugar seguro, fora do próprio iPhone, antes de começar. E lembre que o backup no computador só é atualizado quando você conecta o aparelho: se ficar meses sem conectar, a cópia fica velha."
+    },
+    {
+      "tipo": "tabela",
+      "colunas": [
+        "Opção",
+        "Onde fica",
+        "Protege contra",
+        "Não protege contra"
+      ],
+      "linhas": [
+        [
+          "Backup do iCloud",
+          "Na nuvem da Apple",
+          "Perda, roubo ou defeito do iPhone",
+          "Falta de espaço no iCloud, que interrompe o backup"
+        ],
+        [
+          "Fotos do iCloud",
+          "Na nuvem, sincronizado",
+          "Perda do aparelho",
+          "Foto apagada por engano, depois do prazo de Apagados"
+        ],
+        [
+          "Backup no Mac ou PC",
+          "No disco do computador",
+          "Problema na conta ou falta de espaço na nuvem",
+          "Defeito do próprio computador, se for a única cópia"
+        ],
+        [
+          "Time Machine no Mac",
+          "Em um disco externo",
+          "Defeito do Mac e arquivo apagado ou alterado",
+          "Perda do disco junto com o Mac, como em um roubo"
+        ]
+      ],
+      "titulo": "Onde fica cada cópia e o que ela protege",
+      "colunaDestaque": 0,
+      "fonte": {
+        "nome": "Suporte da Apple — Backup do iCloud, Fotos do iCloud e Time Machine",
+        "url": "https://support.apple.com/pt-br/104984"
+      }
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Como fazer backup do Mac com o Time Machine"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O Time Machine já vem no Mac e faz cópias automáticas em um disco externo, como um SSD ou HD ligado pela porta USB-C ou Thunderbolt. No macOS Ventura ou mais novo, o caminho é menu Apple, Ajustes do Sistema, Geral e Time Machine, e então Adicionar Disco de Backup. Depois de configurado, o Mac começa a copiar sozinho."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A Apple recomenda um disco com pelo menos o dobro da capacidade de armazenamento do Mac: para um Mac de 1 TB, um disco de 2 TB. Também orienta usar esse disco só para o Time Machine, sem misturar outros arquivos. Na configuração, o Mac pode pedir para apagar o disco. Se ele tiver arquivos seus, copie-os para outro lugar antes."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A vantagem do Time Machine sobre uma cópia manual é o histórico. Segundo a Apple, ele guarda backups de hora em hora das últimas 24 horas, diários do último mês e semanais dos meses anteriores, apagando os mais antigos quando o disco enche. Isso permite voltar a uma versão de ontem de uma planilha estragada hoje. Mas o disco precisa ser conectado com frequência: desconectado, ele não copia nada."
+    },
+    {
+      "tipo": "pros-contras",
+      "pros": [
+        "Automático: depois de configurado, copia sem você lembrar",
+        "Guarda versões antigas, não só a mais recente",
+        "Permite restaurar um arquivo ou o Mac inteiro em outro Mac"
+      ],
+      "contras": [
+        "Só copia quando o disco está conectado ao Mac",
+        "Se o disco fica junto do Mac, um roubo ou acidente leva os dois",
+        "O disco precisa de espaço folgado e não deve ser usado para outros arquivos"
+      ],
+      "titulo": "Time Machine com disco externo"
+    },
+    {
+      "tipo": "chamada",
+      "tema": "apple"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "O mínimo que protege de verdade"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Para a maioria das pessoas, três passos bastam. Primeiro, Backup do iCloud ligado no iPhone, com a data do último backup conferida uma vez por mês. Segundo, Time Machine no Mac com um disco externo, conectado ao menos uma vez por semana. Terceiro, uma cópia das fotos mais importantes fora da conta, em um disco que não fica ligado o tempo todo."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Essa terceira cópia é a que muita gente pula, e é a que salva quando algo dá errado na conta ou quando uma foto é apagada por engano. O artigo sobre [o que nunca fazer com um HD externo](/blog/o-que-nunca-fazer-com-um-hd-externo) ajuda a cuidar desse disco. Mas se o seu Mac tem pouco espaço para tudo, vale ler também [quanta memória escolher no Mac](/blog/quanta-memoria-escolher-no-mac) antes da próxima compra."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Quando o backup não existe e o aparelho parou"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Se o iPhone ou o Mac parou de ligar e não há backup recente, não insista em ligar e desligar muitas vezes nem tente abrir o aparelho. Depois de um líquido derramado ou de uma queda, cada tentativa pode piorar o dano. Desligue, guarde o aparelho e leve a um técnico: primeiro se avalia o que dá para salvar, depois se pensa no conserto."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A Balão da Informática Anchieta, no Cambuí, em Campinas, tem [assistência para iPhone, iPad e Mac](/reparoapple) no mesmo endereço da loja, e também faz [recuperação de dados](/recuperacaodados) quando o disco ou o aparelho falha. Antes de qualquer conserto, a orientação é sempre a mesma: se o aparelho ainda liga, faça o backup primeiro."
+    },
+    {
+      "tipo": "chamada",
+      "tema": "dados"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A decisão em uma linha: ligue hoje o Backup do iCloud no iPhone e o Time Machine no Mac, e guarde uma terceira cópia das fotos fora da conta."
+    }
+  ],
+  "perguntas": [
+    {
+      "pergunta": "O Fotos do iCloud já serve como backup das minhas fotos?",
+      "resposta": "Não exatamente. Ele sincroniza as fotos entre os aparelhos, então uma foto apagada em um deles some de todos. A Apple recomenda manter cópias de backup da biblioteca além da sincronização."
+    },
+    {
+      "pergunta": "Por que o backup do iCloud do meu iPhone não acontece?",
+      "resposta": "O backup automático só roda com o iPhone na tomada, no Wi-Fi e com a tela bloqueada. Outra causa comum é falta de espaço no iCloud, que o próprio iPhone avisa."
+    },
+    {
+      "pergunta": "Que tamanho de disco usar no Time Machine?",
+      "resposta": "A Apple recomenda um disco com pelo menos o dobro da capacidade do Mac. Para um Mac de 512 GB, um disco de 1 TB ou mais."
+    },
+    {
+      "pergunta": "Esqueci a senha do backup criptografado. Perdi tudo?",
+      "resposta": "Os backups criptografados antigos não podem ser usados sem a senha. Dá para redefinir a senha e fazer um backup novo dos dados atuais, mas o que só existia no backup antigo não volta."
+    },
+    {
+      "pergunta": "Vale fazer backup antes de levar o iPhone para trocar a tela ou a bateria?",
+      "resposta": "Sim. Se o aparelho ainda liga, faça o backup antes de qualquer conserto. É o jeito mais simples de não depender da sorte."
+    }
+  ],
+  "fontes": [
+    {
+      "nome": "Como fazer backup do iPhone ou iPad no iCloud — Suporte da Apple",
+      "url": "https://support.apple.com/pt-br/108366",
+      "data": "consultado em dezembro de 2026"
+    },
+    {
+      "nome": "Configurar e usar o Fotos do iCloud — Suporte da Apple",
+      "url": "https://support.apple.com/pt-br/108782",
+      "data": "consultado em dezembro de 2026"
+    },
+    {
+      "nome": "Como fazer backup do iPhone ou iPad no Mac — Suporte da Apple",
+      "url": "https://support.apple.com/pt-br/108796",
+      "data": "consultado em dezembro de 2026"
+    },
+    {
+      "nome": "Sobre backups criptografados no iPhone, iPad ou iPod touch — Suporte da Apple",
+      "url": "https://support.apple.com/pt-br/108353",
+      "data": "consultado em dezembro de 2026"
+    },
+    {
+      "nome": "Fazer backup do Mac com Time Machine — Suporte da Apple",
+      "url": "https://support.apple.com/pt-br/104984",
+      "data": "consultado em dezembro de 2026"
+    }
+  ]
+}
