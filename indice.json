@@ -2,6 +2,22 @@
   "versao": 1,
   "artigos": [
     {
+      "slug": "como-funciona-o-envio-de-pc-montado-para-outro-estado",
+      "titulo": "Envio de PC montado para outro estado: como funciona e o que conferir",
+      "resumo": "Envio de PC montado para outro estado, do jeito certo: como o computador deve ser embalado, o que combinar antes e o que conferir quando a caixa chega.",
+      "categoria": "guias",
+      "etiquetas": [
+        "envio",
+        "compra a distância",
+        "pc montado",
+        "garantia"
+      ],
+      "capa": null,
+      "publicadoEm": "2026-12-03T12:00:00.000Z",
+      "minutos": 7,
+      "formato": "brasil"
+    },
+    {
       "slug": "backup-do-iphone-e-do-mac-o-minimo-para-nao-perder-fotos",
       "titulo": "Backup do iPhone e do Mac: o mínimo para não perder fotos e arquivos",
       "resumo": "Backup do iPhone e do Mac sem complicação: o que o iCloud guarda, o que o Time Machine faz e por que sincronizar fotos não é o mesmo que ter uma cópia.",
@@ -1636,5 +1652,5 @@
       "minutos": 10
     }
   ],
-  "atualizadoEm": "2026-12-02T23:32:22.232Z"
+  "atualizadoEm": "2026-12-02T23:32:33.343Z"
 }

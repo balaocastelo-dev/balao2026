@@ -1,0 +1,215 @@
+{
+  "slug": "como-funciona-o-envio-de-pc-montado-para-outro-estado",
+  "titulo": "Envio de PC montado para outro estado: como funciona e o que conferir",
+  "resumo": "Envio de PC montado para outro estado, do jeito certo: como o computador deve ser embalado, o que combinar antes e o que conferir quando a caixa chega.",
+  "categoria": "guias",
+  "etiquetas": [
+    "envio",
+    "compra a distância",
+    "pc montado",
+    "garantia"
+  ],
+  "capa": null,
+  "publicadoEm": "2026-12-03T12:00:00.000Z",
+  "formato": "brasil",
+  "seo": {
+    "titulo": "Envio de PC montado para outro estado: o que conferir"
+  },
+  "blocos": [
+    {
+      "tipo": "paragrafo",
+      "texto": "O envio de um PC montado para outro estado funciona bem quando três coisas estão combinadas antes de a caixa sair: como o computador será embalado, o que vai dentro dela além do gabinete e o que você deve conferir na chegada. Um PC montado viaja com segurança se as peças pesadas estiverem presas e a caixa não deixar o gabinete se mexer."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O engano comum é achar que a única preocupação é a transportadora. Na maior parte das vezes, o que decide se o computador chega bem é a embalagem. O próprio guia dos Correios lembra que acondicionar a encomenda é responsabilidade de quem envia e que dano por embalagem inadequada não é coberto. Por isso a conversa antes do envio importa tanto quanto a configuração."
+    },
+    {
+      "tipo": "resumo",
+      "itens": [
+        "O que mais protege o PC na viagem é a **embalagem**: caixa resistente, calços e nenhum espaço vazio para o gabinete se mexer.",
+        "Combine antes como a **placa de vídeo** e o cooler viajam: presos com suporte, calçados por dentro ou embalados à parte.",
+        "Na chegada, **fotografe a caixa** antes de abrir e confira o lacre, o conteúdo e a nota fiscal.",
+        "A compra feita à distância tem o **direito de arrependimento** do Código de Defesa do Consumidor."
+      ]
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "O que perguntar antes de o PC sair da loja"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Antes de fechar a compra, pergunte como o computador será embalado. Uma resposta boa descreve a caixa externa, os calços de espuma ou papelão e o que acontece com as peças pesadas. Se a resposta for vaga, peça uma foto do computador já embalado antes da postagem. Lojas que enviam com frequência costumam fazer isso sem problema."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Pergunte também o que vai na caixa: cabo de força, cabos e manuais das peças, adaptadores da placa de vídeo, parafusos que sobraram e a nota fiscal. Parece detalhe, mas falta de cabo é uma das reclamações mais comuns de quem recebe um PC montado. Uma lista do conteúdo, enviada por escrito na conversa, evita dúvida depois."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Por fim, combine como você será avisado da postagem e como acompanhar o trajeto. Guarde o código de rastreio junto com a conversa da compra. Mas não espere que o rastreio mostre como a caixa foi tratada: ele informa onde o pacote está, e não se ele levou um tombo. Quem protege o computador é a embalagem."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Como um PC montado deve ser embalado"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O guia técnico dos Correios para objetos frágeis traz a lógica que vale para um computador: embrulhar o item, colocá-lo em uma caixa resistente a impactos e preencher todo o espaço entre o objeto e as paredes da caixa com material protetor, para limitar o movimento. Gabinete solto dentro da caixa é o cenário que mais quebra peça."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Para um PC montado, isso costuma significar caixa dupla ou uma caixa externa bem maior que o gabinete, com calços de espuma nos cantos. Por dentro, as peças pesadas pedem cuidado extra. Uma placa de vídeo grande ou um cooler alto fazem força sobre a placa-mãe a cada solavanco. Por isso muitos montadores usam um suporte para a placa, espuma dentro do gabinete ou enviam a placa em caixa separada."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Não existe um jeito único e certo. Mas existe o jeito errado: gabinete com a placa de vídeo pendurada, sem apoio, dentro de uma caixa sem calço. Se você não sabe como a sua máquina vai viajar, pergunte especificamente pela placa de vídeo e pelo cooler. Eles são os itens que mais pedem atenção em um PC de alto desempenho."
+    },
+    {
+      "tipo": "tabela",
+      "colunas": [
+        "Parte",
+        "Risco na viagem",
+        "O que perguntar"
+      ],
+      "linhas": [
+        [
+          "Gabinete",
+          "Bater nas paredes da caixa",
+          "Se há calços nos cantos e caixa externa resistente"
+        ],
+        [
+          "Placa de vídeo",
+          "Forçar o encaixe na placa-mãe",
+          "Se vai com suporte, calço interno ou em caixa separada"
+        ],
+        [
+          "Cooler do processador",
+          "Peso sobre a placa-mãe",
+          "Se o cooler alto ou o water cooler vai preso e calçado"
+        ],
+        [
+          "Vidro lateral",
+          "Trincar com impacto",
+          "Se o vidro vai protegido ou com película"
+        ],
+        [
+          "Acessórios e cabos",
+          "Faltar na chegada",
+          "Lista por escrito do que vai na caixa"
+        ]
+      ],
+      "titulo": "O que combinar sobre cada parte do PC no envio",
+      "colunaDestaque": 0,
+      "fonte": {
+        "nome": "Guia técnico de embalagens recomendadas pelos Correios",
+        "url": "https://www.correios.com.br/enviar/encomendas/arquivo/nacional/guia-tecnico-embalagens-rpc_v1-1.pdf"
+      }
+    },
+    {
+      "tipo": "chamada",
+      "tema": "montagem"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "O que conferir quando a caixa chega"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Antes de abrir, fotografe a caixa de todos os lados, com atenção a amassados, furos, cantos esmagados e fita rompida. Se houver dano visível, registre na hora e avise a loja ainda com a caixa fechada. Essas fotos são o que permite separar dano de transporte de defeito da peça, e ajudam qualquer conversa depois."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Ao abrir, confira o conteúdo contra a lista combinada e retire os calços internos antes de ligar. Olhe se a placa de vídeo está bem encaixada e se nenhum cabo se soltou. Se algo parecer fora do lugar, não force: fotografe e fale com a loja. Mas evite desmontar peças por conta própria antes dessa conversa, para não misturar um problema do envio com um problema da montagem."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Na primeira vez que ligar, deixe o computador alguns minutos na tela inicial do sistema e observe ruídos estranhos, cheiro de queimado ou desligamentos. Qualquer um desses sinais é motivo para desligar da tomada e falar com a loja antes de insistir. Guarde a caixa e os calços por um tempo: se for preciso devolver, eles fazem falta."
+    },
+    {
+      "tipo": "pros-contras",
+      "pros": [
+        "Chega montado, com as peças já testadas juntas",
+        "Você não precisa montar nem instalar o sistema",
+        "A montagem e o cabeamento ficam a cargo de quem faz isso todo dia"
+      ],
+      "contras": [
+        "Peças pesadas exigem embalagem mais cuidadosa",
+        "Um dano de transporte pede fotos e conversa com a loja",
+        "A caixa é maior e mais pesada do que a de peças avulsas"
+      ],
+      "titulo": "PC montado enviado pronto"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Arrependimento e garantia quando você está longe"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Quem compra fora do estabelecimento, pela internet, telefone ou WhatsApp, tem o direito de arrependimento do artigo 49 do Código de Defesa do Consumidor. Ele permite desistir da compra no prazo previsto em lei, contado a partir do recebimento, com devolução dos valores pagos. Guarde a data de entrega, porque é a partir dela que o prazo corre."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A garantia segue valendo quando você usa o computador em outra cidade, mas o atendimento muda de forma: em vez de passar no balcão, você descreve o problema, manda fotos ou vídeo e combina o envio. Por isso vale guardar a nota fiscal, o número de série das peças e a conversa da compra. Mas leia o termo de garantia antes de pagar, para saber o que ele cobre."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Comprar da Balão da Informática Anchieta sem estar em Campinas"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A Balão da Informática Anchieta é uma loja física no Cambuí, em Campinas, que monta computador sob medida e envia para todo o Brasil. O atendimento pelo WhatsApp é feito por pessoas da equipe, que podem detalhar a configuração, a embalagem e o que vai na caixa antes de você fechar. Veja as opções de [montagem de PC sob medida](/montagempc) e de [PC gamer](/pcgamer)."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Se você já leu sobre [como comprar PC gamer online com segurança](/blog/comprar-pc-gamer-online-com-seguranca), este é o passo seguinte: depois de escolher a máquina, combine o envio com o mesmo cuidado. A loja também tem [assistência técnica](/manutencao) no mesmo endereço, que atende o computador se ele precisar voltar."
+    },
+    {
+      "tipo": "chamada",
+      "tema": "pc-gamer"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A decisão em uma linha: antes de pagar, combine por escrito a embalagem, a placa de vídeo e o conteúdo da caixa; na chegada, fotografe antes de abrir."
+    }
+  ],
+  "perguntas": [
+    {
+      "pergunta": "PC montado pode ser enviado pelos Correios ou por transportadora?",
+      "resposta": "Pode, e o que mais pesa é a embalagem. Uma caixa resistente com calços que impeçam o gabinete de se mexer protege mais do que a escolha do transporte."
+    },
+    {
+      "pergunta": "A placa de vídeo viaja instalada no PC?",
+      "resposta": "Depende do tamanho da placa e do jeito de embalar. Pergunte à loja se ela vai com suporte, com calço interno ou em caixa separada."
+    },
+    {
+      "pergunta": "A caixa chegou amassada. Posso abrir?",
+      "resposta": "Fotografe todos os lados antes de abrir e avise a loja. Depois abra com cuidado, fotografando o conteúdo, e não ligue o PC se algo estiver solto."
+    },
+    {
+      "pergunta": "Tenho direito de arrependimento comprando pelo WhatsApp?",
+      "resposta": "O artigo 49 do Código de Defesa do Consumidor garante o arrependimento nas compras feitas fora do estabelecimento comercial. O prazo conta a partir do recebimento do produto."
+    },
+    {
+      "pergunta": "Como fica a garantia se eu moro em outro estado?",
+      "resposta": "Ela continua valendo, mas o atendimento acontece à distância, com fotos, vídeo e envio combinado. Guarde a nota fiscal e a conversa da compra."
+    }
+  ],
+  "fontes": [
+    {
+      "nome": "Guia técnico: embalagens recomendadas pelos Correios — Correios",
+      "url": "https://www.correios.com.br/enviar/encomendas/arquivo/nacional/guia-tecnico-embalagens-rpc_v1-1.pdf",
+      "data": "consultado em dezembro de 2026"
+    },
+    {
+      "nome": "Lei nº 8.078/1990, Código de Defesa do Consumidor — Planalto",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+      "data": "consultado em dezembro de 2026"
+    }
+  ]
+}
