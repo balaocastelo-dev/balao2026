@@ -1,0 +1,204 @@
+{
+  "slug": "workstation-para-renderizacao-o-que-pesa-alem-do-processador",
+  "titulo": "Workstation para renderização: o que pesa além do processador",
+  "resumo": "Workstation para renderização não depende só do processador: a memória da placa de vídeo, a RAM e o disco decidem se a cena cabe e se o render termina.",
+  "categoria": "hardware",
+  "etiquetas": [
+    "workstation",
+    "renderização",
+    "placa de vídeo",
+    "memória ram",
+    "blender"
+  ],
+  "capa": null,
+  "publicadoEm": "2026-12-03T18:00:00.000Z",
+  "formato": "highend",
+  "seo": {
+    "titulo": "Workstation para renderização: o que pesa além da CPU"
+  },
+  "blocos": [
+    {
+      "tipo": "paragrafo",
+      "texto": "Uma workstation para renderização é um computador montado para transformar uma cena 3D em imagem ou animação, em programas como Blender, 3ds Max ou SketchUp com motor de render. O processador importa, mas quase nunca decide sozinho. Em render por GPU, o que mais pesa é a memória da placa de vídeo; em render por CPU, a quantidade de RAM."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O engano comum é escolher a máquina pelo número de núcleos e economizar no resto. O manual do Blender é direto: a causa mais comum de uma cena que renderiza na CPU e não renderiza na GPU é a falta de memória na placa de vídeo. Ou seja, antes de perguntar qual peça é mais rápida, pergunte se a sua cena cabe nela."
+    },
+    {
+      "tipo": "resumo",
+      "itens": [
+        "Em render por GPU, a **memória da placa (VRAM)** define o tamanho da cena que cabe; velocidade vem depois.",
+        "Em render por CPU, a cena usa a **RAM do sistema**, que costuma ser bem maior que a VRAM.",
+        "Duas placas renderizam mais rápido, mas normalmente **não somam memória**: cada uma usa a sua.",
+        "SSD rápido, fonte folgada e boa refrigeração seguram uma máquina que fica horas em carga."
+      ]
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "CPU ou GPU: como o seu programa renderiza"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O primeiro passo é saber onde o seu motor de render trabalha. No Cycles, o motor do Blender, dá para escolher entre a CPU e a GPU. O manual explica que a GPU costuma acelerar o render porque foi feita para muitos cálculos em paralelo, mas tem limites em cenas complexas por ter menos memória. A CPU, por sua vez, é compatível com todos os recursos do Cycles."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "No Blender, as tecnologias de GPU variam por fabricante: CUDA e OptiX nas placas NVIDIA, HIP nas AMD, oneAPI nas Intel e Metal nos Macs. Segundo o manual, o OptiX usa a aceleração de ray tracing em hardware das placas RTX. Mas nem todo recurso roda na GPU: o manual cita que o Path Guiding não é suportado em nenhuma GPU, por exemplo."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Outros programas têm motores próprios, cada um com suas regras. Antes de montar a máquina, abra a página de requisitos do programa e do motor que você usa e veja se ele trabalha melhor na CPU, na GPU ou nas duas. Essa resposta muda onde o dinheiro deve ir."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Por que a memória da placa de vídeo decide o tamanho da cena"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "VRAM é a memória que fica na própria placa de vídeo. Na GPU, a cena inteira, com geometria e texturas, precisa morar ali. O manual do Blender explica que, com CUDA, OptiX, HIP e Metal, quando a memória da placa enche, o programa tenta usar a memória do sistema. Isso deixa o render mais lento, mas costuma ainda ser mais rápido do que renderizar na CPU."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Quando nem isso resolve, aparece o erro de falta de memória. O manual sugere reduzir a resolução das texturas, entre outras medidas. Na prática, quem trabalha com cenas pesadas, como interiores com muita textura ou paisagens com vegetação, sente esse limite antes de sentir falta de velocidade. Mas para cenas leves, como objetos isolados e maquetes simples, uma placa intermediária costuma bastar."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Mais uma regra que pega muita gente: duas placas não somam memória. O manual do Blender diz que, normalmente, cada GPU só acessa a própria memória; a exceção são placas NVIDIA ligadas por NVLink, com custo de desempenho. Duas placas aceleram o render, mas a cena continua tendo de caber em cada uma."
+    },
+    {
+      "tipo": "tabela",
+      "colunas": [
+        "Item",
+        "Mínimo",
+        "Recomendado"
+      ],
+      "linhas": [
+        [
+          "Processador",
+          "4 núcleos com SSE4.2",
+          "8 núcleos"
+        ],
+        [
+          "Memória RAM",
+          "8 GB",
+          "32 GB"
+        ],
+        [
+          "Placa de vídeo",
+          "2 GB de VRAM",
+          "8 GB de VRAM"
+        ],
+        [
+          "Sistema",
+          "Windows 8.1 de 64 bits",
+          "Windows 11"
+        ]
+      ],
+      "titulo": "Requisitos do Blender para Windows",
+      "colunaDestaque": 2,
+      "fonte": {
+        "nome": "System Requirements for Blender — blender.org",
+        "url": "https://www.blender.org/download/requirements/"
+      },
+      "nota": "O recomendado é para uso geral do programa. Cenas de render pesadas costumam pedir mais memória na placa e no sistema."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "RAM, disco e fonte: o que segura a máquina em horas de render"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A RAM do sistema importa nos dois caminhos. Na CPU, é ela que guarda a cena. Na GPU, é para onde vai o que não cabe na placa, além de manter o programa, o sistema e os outros aplicativos abertos. O Blender recomenda 32 GB para uso geral; quem renderiza cenas grandes ou trabalha com vários programas ao mesmo tempo costuma precisar de mais. O guia de [quanta memória RAM você precisa](/blog/quanta-memoria-ram-voce-precisa-8-16-ou-32-gb) ajuda a pensar nisso."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O disco pesa no dia a dia mais do que no render em si. Abrir projetos grandes, carregar texturas e salvar sequências de imagens é mais rápido em um SSD NVMe. Muita gente separa um SSD para o sistema e programas e outro para os projetos e o cache. Mas lembre que disco rápido não substitui backup: projeto de render costuma valer semanas de trabalho."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Render é carga longa: a máquina pode ficar horas no limite. Isso cobra uma fonte de boa qualidade, com folga sobre o consumo das peças, e um gabinete com fluxo de ar que tire o calor da placa de vídeo e do processador. Sem isso, as peças reduzem a velocidade para se proteger do calor. O artigo sobre o [selo 80 Plus](/blog/selo-80-plus-o-que-muda-de-bronze-para-gold) explica o que olhar na fonte."
+    },
+    {
+      "tipo": "pros-contras",
+      "pros": [
+        "Render por GPU costuma ser bem mais rápido em motores compatíveis",
+        "Mais VRAM permite cenas maiores sem cair na memória do sistema",
+        "A mesma placa acelera a visualização da cena enquanto você trabalha"
+      ],
+      "contras": [
+        "Nem todo motor ou recurso roda na GPU",
+        "Duas placas normalmente não somam memória",
+        "Placas maiores pedem fonte, gabinete e refrigeração à altura"
+      ],
+      "titulo": "Priorizar a placa de vídeo na workstation de render"
+    },
+    {
+      "tipo": "chamada",
+      "tema": "placas-de-video"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Como montar a workstation no patamar certo"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Comece pelo seu trabalho real: qual programa, qual motor de render e qual o tamanho típico das cenas. Se o motor renderiza na GPU, a memória da placa vem primeiro, depois a RAM e o processador. Se renderiza na CPU, inverta: núcleos e RAM primeiro. Em qualquer caso, dimensione fonte e refrigeração para a carga longa, não para o uso leve."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A Balão da Informática Anchieta, no Cambuí, em Campinas, monta computadores sob medida e tem uma seleção de [computadores e workstations de maior desempenho](/premium). Quem está em outra cidade pode montar a configuração pelo WhatsApp com a equipe e receber em casa, já que a loja envia para todo o Brasil. Veja também a [montagem de PC sob medida](/montagempc)."
+    },
+    {
+      "tipo": "chamada",
+      "tema": "montagem"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A decisão em uma linha: descubra se o seu render roda na GPU ou na CPU e coloque o dinheiro primeiro na memória que a sua cena precisa."
+    }
+  ],
+  "perguntas": [
+    {
+      "pergunta": "Para renderizar, é melhor investir no processador ou na placa de vídeo?",
+      "resposta": "Depende do motor de render. Se ele trabalha na GPU, a placa de vídeo, e principalmente a memória dela, pesa mais. Se trabalha na CPU, núcleos e RAM vêm primeiro."
+    },
+    {
+      "pergunta": "Por que minha cena renderiza na CPU e dá erro na GPU?",
+      "resposta": "Segundo o manual do Blender, a causa mais comum é falta de memória na placa de vídeo. Reduzir a resolução das texturas ou usar uma placa com mais VRAM costuma resolver."
+    },
+    {
+      "pergunta": "Duas placas de vídeo dobram a memória para render?",
+      "resposta": "Normalmente não. Cada placa usa a própria memória, então a cena precisa caber em cada uma. Duas placas aceleram o render, mas não aumentam o tamanho da cena que cabe."
+    },
+    {
+      "pergunta": "Quanta memória RAM uma workstation de render precisa?",
+      "resposta": "O Blender recomenda 32 GB para uso geral. Cenas grandes e vários programas abertos ao mesmo tempo costumam pedir mais."
+    },
+    {
+      "pergunta": "Notebook serve para renderizar?",
+      "resposta": "Serve para cenas leves e para trabalhar fora, mas costuma esquentar e reduzir a velocidade em renders longos. Para render diário e pesado, um desktop com boa refrigeração aguenta melhor."
+    }
+  ],
+  "fontes": [
+    {
+      "nome": "System Requirements for Blender — blender.org",
+      "url": "https://www.blender.org/download/requirements/",
+      "data": "consultado em dezembro de 2026"
+    },
+    {
+      "nome": "GPU Rendering — Blender Manual",
+      "url": "https://docs.blender.org/manual/en/latest/render/cycles/gpu_rendering.html",
+      "data": "consultado em dezembro de 2026"
+    },
+    {
+      "nome": "Render Settings — Blender Manual",
+      "url": "https://docs.blender.org/manual/en/latest/render/cycles/render_settings/index.html",
+      "data": "consultado em dezembro de 2026"
+    }
+  ]
+}
