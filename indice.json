@@ -2,6 +2,22 @@
   "versao": 1,
   "artigos": [
     {
+      "slug": "como-saber-se-o-computador-tem-ssd-ou-hd",
+      "titulo": "Como saber se o computador tem SSD ou HD, sem abrir o gabinete",
+      "resumo": "Para saber se o computador tem SSD ou HD, o Gerenciador de Tarefas do Windows já mostra o tipo de disco. Veja onde olhar e o que fazer com a resposta.",
+      "categoria": "hardware",
+      "etiquetas": [
+        "ssd",
+        "hd",
+        "windows",
+        "upgrade"
+      ],
+      "capa": null,
+      "publicadoEm": "2026-12-04T21:00:00.000Z",
+      "minutos": 4,
+      "formato": "dica"
+    },
+    {
       "slug": "pc-para-ia-local-com-rtx-o-que-a-memoria-da-placa-decide",
       "titulo": "PC para IA local com RTX: o que a memória da placa decide",
       "resumo": "No PC para IA local, a memória da placa de vídeo decide qual modelo cabe e quanto contexto ele aguenta. Veja a conta e como montar a máquina certa.",
@@ -1765,5 +1781,5 @@
       "minutos": 10
     }
   ],
-  "atualizadoEm": "2026-12-03T23:26:28.374Z"
+  "atualizadoEm": "2026-12-03T23:26:35.547Z"
 }

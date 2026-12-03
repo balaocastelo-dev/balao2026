@@ -1,0 +1,167 @@
+{
+  "slug": "como-saber-se-o-computador-tem-ssd-ou-hd",
+  "titulo": "Como saber se o computador tem SSD ou HD, sem abrir o gabinete",
+  "resumo": "Para saber se o computador tem SSD ou HD, o Gerenciador de Tarefas do Windows já mostra o tipo de disco. Veja onde olhar e o que fazer com a resposta.",
+  "categoria": "hardware",
+  "etiquetas": [
+    "ssd",
+    "hd",
+    "windows",
+    "upgrade"
+  ],
+  "capa": null,
+  "publicadoEm": "2026-12-04T21:00:00.000Z",
+  "formato": "dica",
+  "roteiro": {
+    "fala": "Quer saber se o seu computador tem SSD ou HD? Não precisa abrir nada. Aperte Control, Shift e Esc para abrir o Gerenciador de Tarefas e vá em Desempenho. Embaixo do nome de cada disco, o Windows escreve se é SSD ou HD. Se aparecer HD no disco do sistema, essa costuma ser a troca que mais deixa o computador rápido.",
+    "titulo": "SSD ou HD? Veja em segundos",
+    "destaques": [
+      "Ctrl + Shift + Esc",
+      "Aba Desempenho",
+      "Leia SSD ou HDD no disco",
+      "HD no sistema? Pense no SSD"
+    ],
+    "legenda": "Dá para descobrir se o computador tem SSD ou HD sem abrir o gabinete, pelo próprio Windows. A dica completa, com o que fazer com a resposta, está no blog.",
+    "hashtags": [
+      "ssd",
+      "windows",
+      "upgrade",
+      "dicas",
+      "informatica",
+      "campinas"
+    ]
+  },
+  "seo": {
+    "titulo": "Como saber se o computador tem SSD ou HD"
+  },
+  "blocos": [
+    {
+      "tipo": "paragrafo",
+      "texto": "Para saber se o computador tem SSD ou HD, abra o Gerenciador de Tarefas do Windows com as teclas Ctrl, Shift e Esc, entre na aba Desempenho e clique no disco. Embaixo do nome dele, o Windows mostra se é SSD ou HDD. Não é preciso abrir o gabinete nem instalar programa."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O engano comum é tentar descobrir pelo tamanho do disco ou pelo barulho. Há SSD e HD de todos os tamanhos, e nem todo HD faz ruído perceptível. O próprio sistema já sabe o tipo de cada disco, e a resposta importa: um computador lento com HD no disco do sistema costuma melhorar muito com a troca por SSD."
+    },
+    {
+      "tipo": "resumo",
+      "itens": [
+        "Gerenciador de Tarefas, aba Desempenho: o Windows escreve SSD ou HDD em cada disco.",
+        "A ferramenta Desfragmentar e Otimizar Unidades mostra o mesmo, na coluna do tipo de mídia.",
+        "Se houver dois discos, os dois aparecem, cada um com o seu tipo.",
+        "HD no disco do sistema é o primeiro suspeito de lentidão."
+      ]
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Passo a passo pelo Gerenciador de Tarefas"
+    },
+    {
+      "tipo": "lista",
+      "ordenada": true,
+      "itens": [
+        "Aperte Ctrl, Shift e Esc ao mesmo tempo para abrir o Gerenciador de Tarefas.",
+        "Clique em Desempenho. No Windows 11, se só aparecerem ícones, clique no menu de três linhas para ver os nomes.",
+        "Clique em cada item chamado Disco, na coluna da esquerda.",
+        "Leia o tipo indicado junto do nome do disco: SSD ou HDD."
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O suporte da HP descreve exatamente esse caminho e lembra que, em computadores com os dois tipos de disco, os dois aparecem na aba Desempenho. É comum em desktops: um SSD menor com o Windows e um HD maior para arquivos. Nesse caso, o que pesa na velocidade é o disco onde o Windows está instalado, geralmente a unidade C."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "O segundo caminho: Desfragmentar e Otimizar Unidades"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Outra forma é digitar desfragmentar na busca do Windows e abrir Desfragmentar e Otimizar Unidades. A Microsoft explica que o Windows desfragmenta os HDs e faz o trim nos SSDs, uma limpeza interna que o disco faz quando está livre. O site Winaero mostra que essa mesma janela traz a coluna do tipo de mídia, com SSD ou HD para cada unidade."
+    },
+    {
+      "tipo": "tabela",
+      "colunas": [
+        "Onde",
+        "Como abrir",
+        "O que aparece"
+      ],
+      "linhas": [
+        [
+          "Gerenciador de Tarefas",
+          "Ctrl, Shift e Esc, aba Desempenho",
+          "SSD ou HDD embaixo do nome de cada disco"
+        ],
+        [
+          "Desfragmentar e Otimizar Unidades",
+          "Busca do Windows: desfragmentar",
+          "Tipo de mídia de cada unidade"
+        ],
+        [
+          "Gerenciador de Dispositivos",
+          "Botão direito no Iniciar, Unidades de disco",
+          "O modelo do disco, para pesquisar a ficha do fabricante"
+        ]
+      ],
+      "titulo": "Onde ver o tipo de disco no Windows",
+      "colunaDestaque": 0
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Mas há uma ressalva. O Winaero avisa que, em alguns casos, o Windows pode classificar errado um disco muito lento ou muito novo para a versão do sistema. Se a resposta parecer estranha, anote o modelo do disco no Gerenciador de Dispositivos e confira na página do fabricante."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "O que fazer com a resposta, e quando a dica não basta"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Se o disco do sistema é SSD e o computador está lento, a causa costuma estar em outro lugar: memória curta, programas demais ao ligar ou o próprio SSD dando sinais de cansaço. O artigo sobre [SSD chegando ao fim](/blog/como-saber-se-o-ssd-esta-chegando-ao-fim) mostra o que observar, e o de [computador lento](/blog/computador-lento-o-que-resolve-de-verdade) ajuda a achar o gargalo."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Se o disco do sistema é HD, a troca por SSD é a melhoria mais comum para devolver agilidade a um computador antigo. Mas não troque sem copiar os arquivos antes, e cuidado se o HD faz estalos ou some de vez em quando: nesse caso, desligue e procure ajuda antes de tentar copiar tudo."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A Balão da Informática Anchieta, no Cambuí, em Campinas, faz a troca na [assistência técnica](/manutencao) e passa os arquivos; se o disco já falhou, existe a [recuperação de dados](/recuperacaodados). Em uma linha: confira o tipo pelo Windows e, se for HD no sistema, considere o SSD."
+    },
+    {
+      "tipo": "chamada",
+      "tema": "upgrade"
+    }
+  ],
+  "perguntas": [
+    {
+      "pergunta": "Meu notebook tem SSD e HD ao mesmo tempo. Qual importa?",
+      "resposta": "Importa o disco onde o Windows está instalado, geralmente a unidade C. Se ele for SSD, o sistema abre rápido; o HD fica para guardar arquivos. Os dois aparecem separados na aba Desempenho do Gerenciador de Tarefas."
+    },
+    {
+      "pergunta": "Dá para trocar HD por SSD sem perder os arquivos?",
+      "resposta": "Dá, copiando ou clonando o conteúdo para o SSD antes da troca. Faça uma cópia de segurança dos arquivos importantes primeiro. Se o HD já dá sinais de falha, como estalos, peça ajuda antes de tentar copiar por conta própria."
+    },
+    {
+      "pergunta": "O Windows pode mostrar o tipo errado?",
+      "resposta": "Em casos raros, sim, principalmente com disco muito lento ou muito novo para a versão do sistema. Se a resposta parecer estranha, confira o modelo do disco no Gerenciador de Dispositivos e veja a ficha do fabricante."
+    }
+  ],
+  "fontes": [
+    {
+      "nome": "HP PCs - Storage and memory (RAM) verification (Windows) — HP Support",
+      "url": "https://support.hp.com/us-en/document/ish_9756213-9756262-16",
+      "data": "consultado em dezembro de 2026"
+    },
+    {
+      "nome": "Defragment / optimize your data drives in Windows — Microsoft Support",
+      "url": "https://support.microsoft.com/en-us/windows/experience/storage-filemanagement/defragment-optimize-your-data-drives-in-windows",
+      "data": "consultado em dezembro de 2026"
+    },
+    {
+      "nome": "How to find out SSD, NVMe or HDD in a Windows 11 computer — Winaero",
+      "url": "https://winaero.com/how-to-find-out-ssd-nvme-or-hdd-in-a-windows-11-computer/",
+      "data": "atualizado em 30 de maio de 2022, consultado em dezembro de 2026"
+    }
+  ]
+}
