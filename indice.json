@@ -2,6 +2,21 @@
   "versao": 1,
   "artigos": [
     {
+      "slug": "windows-11-driver-pxhlpa64-antigo-impede-pc-de-ligar",
+      "titulo": "Windows 11 pode não ligar com driver antigo de gravação de CD",
+      "resumo": "A Microsoft confirmou em 2 de dezembro que PCs com uma versão antiga do driver PxHlpa64.sys podem não iniciar após atualizações recentes do Windows 11.",
+      "categoria": "noticias",
+      "etiquetas": [
+        "windows",
+        "atualização",
+        "windows 11",
+        "manutenção"
+      ],
+      "capa": null,
+      "publicadoEm": "2026-12-04T15:00:00.000Z",
+      "minutos": 3
+    },
+    {
       "slug": "garantia-de-pc-comprado-em-campinas-usado-em-outro-estado",
       "titulo": "Garantia de PC comprado em Campinas e usado em outro estado",
       "resumo": "A garantia do PC comprado em Campinas vale em outro estado, mas o caminho do atendimento muda. Veja o que a lei diz e o que combinar antes de pagar.",
@@ -1733,5 +1748,5 @@
       "minutos": 10
     }
   ],
-  "atualizadoEm": "2026-12-03T23:26:12.318Z"
+  "atualizadoEm": "2026-12-03T23:26:21.084Z"
 }

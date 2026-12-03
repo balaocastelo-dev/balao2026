@@ -1,0 +1,114 @@
+{
+  "slug": "windows-11-driver-pxhlpa64-antigo-impede-pc-de-ligar",
+  "titulo": "Windows 11 pode não ligar com driver antigo de gravação de CD",
+  "resumo": "A Microsoft confirmou em 2 de dezembro que PCs com uma versão antiga do driver PxHlpa64.sys podem não iniciar após atualizações recentes do Windows 11.",
+  "categoria": "noticias",
+  "etiquetas": [
+    "windows",
+    "atualização",
+    "windows 11",
+    "manutenção"
+  ],
+  "capa": null,
+  "publicadoEm": "2026-12-04T15:00:00.000Z",
+  "blocos": [
+    {
+      "tipo": "paragrafo",
+      "texto": "Em 2 de dezembro de 2026, a Microsoft confirmou no painel de problemas conhecidos do Windows que alguns computadores podem não iniciar depois de instalar atualizações recentes do Windows 11. O problema atinge máquinas que têm uma versão antiga de um driver chamado PxHlpa64.sys, instalado por programas de gravação de CD e DVD."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Segundo a empresa, os computadores afetados podem reiniciar sem parar, travar no logotipo do Windows ou abrir a tela de reparo automático. A Microsoft diz que trabalha numa correção, prevista para os próximos dias, e já publicou o que fazer antes e depois de atualizar."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "O que a Microsoft confirmou"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O driver é instalado pelo Adobe Photoshop Elements 9 e por versões antigas dos programas de gravação Roxio, Corel e Sonic. A falha aparece nas versões 3.1.16 ou anteriores do PxHlpa64.sys, quando a segurança baseada em virtualização, um recurso de proteção do Windows, está ligada. As versões 3.1.17 em diante não são afetadas. O BleepingComputer lembra que o driver pode estar presente mesmo em PCs sem leitor de DVD."
+    },
+    {
+      "tipo": "tabela",
+      "colunas": [
+        "Versão do Windows 11",
+        "Atualizações que podem causar o problema"
+      ],
+      "linhas": [
+        [
+          "26H2 e 25H2",
+          "Lançadas a partir de 28 de outubro de 2026 (KB5127936)"
+        ],
+        [
+          "24H2",
+          "Lançadas a partir de 10 de novembro de 2026 (KB5132061)"
+        ],
+        [
+          "26H1",
+          "Também listada pela Microsoft entre as afetadas"
+        ]
+      ],
+      "titulo": "Quem está na lista da Microsoft",
+      "fonte": {
+        "nome": "Windows release health — Microsoft",
+        "url": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-25H2"
+      }
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A Microsoft orienta conferir a versão do arquivo antes de instalar essas atualizações. Ele fica em C:\\Windows\\System32\\drivers; clique com o botão direito, vá em Propriedades e abra a guia Detalhes. Se a versão for 3.1.16 ou anterior, atualize o programa que instalou o driver ou, se não usa mais o programa, desinstale-o em Configurações, Aplicativos, Aplicativos instalados."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "O que isso muda para você"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "**Para quem nunca instalou programa de gravação de disco:** provavelmente nada muda. Mas, se o computador é antigo, foi comprado com programas de fábrica ou veio de outro dono, vale conferir se o arquivo existe antes de atualizar."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "**Para quem ainda usa Roxio, Corel ou Photoshop Elements antigo:** atualize o programa ou desinstale-o antes da próxima atualização do Windows. Não deixe de atualizar o Windows por causa disso: as atualizações trazem correções de segurança, e a Microsoft já indicou o caminho para seguir em frente."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "**Para quem já está com o PC reiniciando sem parar:** a Microsoft descreve um procedimento pelo ambiente de recuperação do Windows para renomear o driver. Se o disco usa a criptografia BitLocker, o computador pode pedir a chave de recuperação, e sem ela os arquivos ficam inacessíveis. Se você não se sente seguro, desligue e leve à [assistência técnica](/manutencao). O guia [PC não liga: o que verificar](/blog/pc-nao-liga-o-que-verificar) ajuda a anotar os sintomas."
+    },
+    {
+      "tipo": "chamada",
+      "tema": "manutencao"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "O que ainda não se sabe"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A Microsoft não informou quantos computadores foram afetados nem a data exata da correção. Enquanto ela não sai, o caminho seguro é conferir o driver antes de atualizar e guardar a chave de recuperação do BitLocker, se o seu computador usar a criptografia. Quem tem arquivos importantes num PC que não liga pode contar com a [recuperação de dados](/recuperacaodados)."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A Balão da Informática Anchieta, no Cambuí, em Campinas, tem assistência técnica para diagnóstico e reparo do Windows. Em uma linha: confira a versão do PxHlpa64.sys antes de atualizar e, se o PC já não liga, não force; peça ajuda."
+    }
+  ],
+  "fontes": [
+    {
+      "nome": "Windows 11, version 25H2 known issues and notifications — Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-25H2",
+      "data": "atualizado em 2 de dezembro de 2026"
+    },
+    {
+      "nome": "Windows 11, version 24H2 known issues and notifications — Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-24H2",
+      "data": "atualizado em 2 de dezembro de 2026"
+    },
+    {
+      "nome": "Microsoft: Recent Windows updates cause boot issues on some PCs — BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-recent-windows-updates-cause-boot-issues-on-some-pcs/",
+      "data": "3 de dezembro de 2026"
+    }
+  ]
+}
