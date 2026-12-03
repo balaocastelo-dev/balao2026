@@ -2,6 +2,23 @@
   "versao": 1,
   "artigos": [
     {
+      "slug": "garantia-de-pc-comprado-em-campinas-usado-em-outro-estado",
+      "titulo": "Garantia de PC comprado em Campinas e usado em outro estado",
+      "resumo": "A garantia do PC comprado em Campinas vale em outro estado, mas o caminho do atendimento muda. Veja o que a lei diz e o que combinar antes de pagar.",
+      "categoria": "guias",
+      "etiquetas": [
+        "garantia",
+        "compra online",
+        "envio",
+        "assistência",
+        "direito do consumidor"
+      ],
+      "capa": null,
+      "publicadoEm": "2026-12-04T12:00:00.000Z",
+      "minutos": 8,
+      "formato": "brasil"
+    },
+    {
       "slug": "notebook-ou-desktop-para-home-office-qual-compensa",
       "titulo": "Notebook ou desktop para home office: qual compensa no seu caso",
       "resumo": "Notebook ou desktop para home office depende de onde você trabalha, da postura e do upgrade. Veja como decidir sem gastar com o que não vai usar.",
@@ -1716,5 +1733,5 @@
       "minutos": 10
     }
   ],
-  "atualizadoEm": "2026-12-03T23:26:02.021Z"
+  "atualizadoEm": "2026-12-03T23:26:12.318Z"
 }
