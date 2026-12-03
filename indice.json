@@ -2,6 +2,22 @@
   "versao": 1,
   "artigos": [
     {
+      "slug": "notebook-ou-desktop-para-home-office-qual-compensa",
+      "titulo": "Notebook ou desktop para home office: qual compensa no seu caso",
+      "resumo": "Notebook ou desktop para home office depende de onde você trabalha, da postura e do upgrade. Veja como decidir sem gastar com o que não vai usar.",
+      "categoria": "guias",
+      "etiquetas": [
+        "home office",
+        "notebook",
+        "desktop",
+        "ergonomia",
+        "guia de compra"
+      ],
+      "capa": null,
+      "publicadoEm": "2026-12-04T09:00:00.000Z",
+      "minutos": 8
+    },
+    {
       "slug": "posso-usar-o-computador-durante-uma-tempestade",
       "titulo": "Posso usar o computador durante uma tempestade? O que fazer com raios",
       "resumo": "Usar o computador durante uma tempestade com raios não é recomendado. Veja o que desligar, o que tirar da tomada e por que o filtro de linha não basta.",
@@ -1700,5 +1716,5 @@
       "minutos": 10
     }
   ],
-  "atualizadoEm": "2026-12-02T23:32:53.177Z"
+  "atualizadoEm": "2026-12-03T23:26:02.021Z"
 }
