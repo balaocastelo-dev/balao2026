@@ -2,6 +2,23 @@
   "versao": 1,
   "artigos": [
     {
+      "slug": "pc-para-ia-local-com-rtx-o-que-a-memoria-da-placa-decide",
+      "titulo": "PC para IA local com RTX: o que a memória da placa decide",
+      "resumo": "No PC para IA local, a memória da placa de vídeo decide qual modelo cabe e quanto contexto ele aguenta. Veja a conta e como montar a máquina certa.",
+      "categoria": "ia",
+      "etiquetas": [
+        "ia local",
+        "placa de vídeo",
+        "vram",
+        "pc para ia",
+        "workstation"
+      ],
+      "capa": null,
+      "publicadoEm": "2026-12-04T18:00:00.000Z",
+      "minutos": 8,
+      "formato": "highend"
+    },
+    {
       "slug": "windows-11-driver-pxhlpa64-antigo-impede-pc-de-ligar",
       "titulo": "Windows 11 pode não ligar com driver antigo de gravação de CD",
       "resumo": "A Microsoft confirmou em 2 de dezembro que PCs com uma versão antiga do driver PxHlpa64.sys podem não iniciar após atualizações recentes do Windows 11.",
@@ -1748,5 +1765,5 @@
       "minutos": 10
     }
   ],
-  "atualizadoEm": "2026-12-03T23:26:21.084Z"
+  "atualizadoEm": "2026-12-03T23:26:28.374Z"
 }

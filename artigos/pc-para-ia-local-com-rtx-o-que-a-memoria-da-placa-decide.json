@@ -1,0 +1,248 @@
+{
+  "slug": "pc-para-ia-local-com-rtx-o-que-a-memoria-da-placa-decide",
+  "titulo": "PC para IA local com RTX: o que a memória da placa decide",
+  "resumo": "No PC para IA local, a memória da placa de vídeo decide qual modelo cabe e quanto contexto ele aguenta. Veja a conta e como montar a máquina certa.",
+  "categoria": "ia",
+  "etiquetas": [
+    "ia local",
+    "placa de vídeo",
+    "vram",
+    "pc para ia",
+    "workstation"
+  ],
+  "capa": null,
+  "publicadoEm": "2026-12-04T18:00:00.000Z",
+  "formato": "highend",
+  "blocos": [
+    {
+      "tipo": "paragrafo",
+      "texto": "Num PC para IA local com placa RTX, a memória da placa de vídeo, a VRAM, é o que decide qual modelo de linguagem roda e com que folga. Antes de pensar em velocidade, a pergunta é se o modelo cabe inteiro na placa. Quando não cabe, o programa divide o trabalho com o processador e a memória do sistema, e a resposta fica bem mais lenta."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O engano comum é escolher a placa pela posição na tabela de desempenho em jogos. Para IA local, uma placa mais rápida com pouca memória pode perder para uma mais modesta com mais VRAM, porque o modelo que você quer simplesmente não cabe na primeira. A conta da memória vem antes, e ela é mais simples do que parece."
+    },
+    {
+      "tipo": "resumo",
+      "itens": [
+        "O tamanho do modelo, em bilhões de parâmetros, define quanta memória ele ocupa.",
+        "A quantização, que guarda cada parâmetro com menos bits, reduz bastante essa conta.",
+        "O contexto, que é o tamanho da conversa, também ocupa memória e cresce com o uso.",
+        "Fonte, refrigeração e memória do sistema precisam acompanhar a placa escolhida."
+      ]
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "A conta: quanto um modelo ocupa na placa"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A documentação da Hugging Face dá uma regra prática. Um modelo com X bilhões de parâmetros ocupa cerca de 4 vezes X gigabytes em precisão de 32 bits e cerca de 2 vezes X gigabytes em 16 bits, o formato em que a maior parte dos modelos é distribuída. Um parâmetro é cada número que o modelo aprendeu no treinamento."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A mesma documentação explica que os pesos podem ser quantizados para 8 ou 4 bits sem perda significativa de qualidade na maior parte dos casos. Quantizar é guardar cada parâmetro com menos precisão. Pela mesma conta, 8 bits ocupam cerca de 1 byte por parâmetro, e 4 bits, cerca de meio byte. É isso que leva modelos grandes para placas de uso doméstico."
+    },
+    {
+      "tipo": "tabela",
+      "colunas": [
+        "Precisão",
+        "Por bilhão de parâmetros",
+        "Modelo de 8 bilhões",
+        "Modelo de 30 bilhões"
+      ],
+      "linhas": [
+        [
+          "32 bits",
+          "cerca de 4 GB",
+          "cerca de 32 GB",
+          "cerca de 120 GB"
+        ],
+        [
+          "16 bits",
+          "cerca de 2 GB",
+          "cerca de 16 GB",
+          "cerca de 60 GB"
+        ],
+        [
+          "8 bits",
+          "cerca de 1 GB",
+          "cerca de 8 GB",
+          "cerca de 30 GB"
+        ],
+        [
+          "4 bits",
+          "cerca de 0,5 GB",
+          "cerca de 4 GB",
+          "cerca de 15 GB"
+        ]
+      ],
+      "titulo": "Memória aproximada só para os pesos do modelo",
+      "colunaDestaque": 1,
+      "fonte": {
+        "nome": "Optimizing LLMs for Speed and Memory — Hugging Face",
+        "url": "https://huggingface.co/docs/transformers/llm_tutorial_optimization"
+      },
+      "nota": "Conta só dos pesos. O contexto e o próprio programa ocupam memória a mais."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Mas a tabela mostra o mínimo, não o total. A Hugging Face lembra que, além dos pesos, a inferência guarda o cache de chaves e valores, uma memória de trabalho que cresce a cada trecho da conversa. Em textos curtos ele pesa pouco; em conversas longas e documentos grandes, ele passa a contar. Por isso, deixe folga em relação à conta dos pesos."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "O contexto também mora na memória da placa"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Contexto é a quantidade de texto que o modelo consegue considerar de uma vez: a conversa, o documento colado, o código aberto. A documentação do Ollama, um dos programas mais usados para rodar modelos em casa, diz que aumentar o contexto aumenta a memória exigida, e que é preciso ter VRAM suficiente para isso."
+    },
+    {
+      "tipo": "tabela",
+      "colunas": [
+        "Memória de vídeo",
+        "Contexto padrão"
+      ],
+      "linhas": [
+        [
+          "Menos de 24 GiB",
+          "4 mil tokens"
+        ],
+        [
+          "De 24 a 48 GiB",
+          "32 mil tokens"
+        ],
+        [
+          "48 GiB ou mais",
+          "256 mil tokens"
+        ]
+      ],
+      "titulo": "Contexto padrão do Ollama conforme a memória da placa",
+      "fonte": {
+        "nome": "Context length — Ollama",
+        "url": "https://docs.ollama.com/context-length"
+      }
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A mesma página recomenda pelo menos 64 mil tokens para tarefas pesadas de contexto, como agentes, busca na web e ferramentas de programação. Token é um pedaço de palavra. Para quem quer usar IA para ler contratos longos ou trabalhar com código, isso significa que a memória da placa decide não só o modelo, mas também o tipo de tarefa que roda bem."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Para conferir se o modelo está inteiro na placa, o Ollama oferece o comando ollama ps. Na coluna PROCESSOR, 100% GPU quer dizer que o modelo está todo na placa de vídeo; uma divisão entre CPU e GPU mostra que parte foi para a memória do sistema. A própria documentação recomenda evitar essa divisão para ter o melhor desempenho."
+    },
+    {
+      "tipo": "chamada",
+      "tema": "ia-local"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Mais memória ou mais velocidade: como escolher a placa"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Com a conta em mãos, a escolha fica mais clara. Primeiro, defina o maior modelo e o maior contexto que você pretende usar. Depois, procure a placa que acomoda os dois com folga. Só então compare velocidade entre as que passam nesse filtro. Inverter essa ordem é o erro que mais gera arrependimento em PC para IA."
+    },
+    {
+      "tipo": "pros-contras",
+      "pros": [
+        "Cabem modelos maiores ou menos quantizados",
+        "Sobra espaço para contexto longo",
+        "Menos chance de o modelo dividir trabalho com o processador",
+        "A máquina aguenta modelos novos por mais tempo"
+      ],
+      "contras": [
+        "Placas com mais memória costumam custar mais",
+        "Para jogar, a memória extra nem sempre faz diferença",
+        "Exige fonte e refrigeração à altura",
+        "Não compensa se você só usa modelos pequenos"
+      ],
+      "titulo": "Priorizar mais memória na placa de vídeo"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A compatibilidade também conta. O Ollama informa que roda em placas Nvidia com capacidade de computação 5.0 ou mais nova, com driver 550 ou posterior, e algumas gerações antigas pedem driver mais novo. Na prática, as RTX atuais estão cobertas, mas vale conferir a lista se a ideia é aproveitar uma placa usada."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "O resto do PC que precisa acompanhar a placa"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A placa de vídeo é a peça central, mas não trabalha sozinha. A memória do sistema precisa ser suficiente para carregar o modelo antes de ele ir para a placa e para o caso de parte dele ficar na CPU. O SSD também importa: arquivos de modelo são grandes, e um disco rápido encurta o tempo de carregamento."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Fonte e refrigeração entram na mesma conta. Placas com muita memória costumam consumir mais energia, e a IA local mantém a placa ocupada por longos períodos. A fonte deve seguir a recomendação do fabricante da placa, e o gabinete precisa de fluxo de ar que dê conta desse uso contínuo. O artigo sobre [PC gamer equilibrado](/blog/pc-gamer-equilibrado-quando-a-placa-passa-do-resto) mostra como evitar peça sobrando ou faltando."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Mas nem todo mundo precisa de uma placa grande. Quem quer um assistente para textos curtos, resumos e perguntas simples costuma ficar bem servido com modelos pequenos e quantizados. O guia [computador para rodar IA em casa](/blog/que-computador-preciso-para-rodar-ia-em-casa) ajuda a definir o uso antes de definir a máquina."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Como a Balão da Informática Anchieta monta essa máquina"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A Balão da Informática Anchieta, no Cambuí, em Campinas, tem uma seleção de [computadores para IA local](/ia-local) e monta PC sob medida, com envio para todo o Brasil. A conversa começa pelo modelo e pelo contexto que você quer usar, e a [placa de vídeo](/categoria/hardware-placa-de-video-vga) é escolhida a partir dessa conta, com fonte e refrigeração casadas."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Quem compra à distância pode pedir a lista completa por escrito e o teste da máquina ligada antes do envio. Preço e prazo ficam para o atendimento, porque mudam. A decisão, em uma linha: escolha a placa pela memória que o seu modelo e o seu contexto pedem, e só depois pela velocidade."
+    },
+    {
+      "tipo": "chamada",
+      "tema": "montagem"
+    }
+  ],
+  "perguntas": [
+    {
+      "pergunta": "Quanta memória de vídeo preciso para rodar IA local?",
+      "resposta": "Depende do modelo e da quantização. Pela regra da Hugging Face, um modelo em 16 bits ocupa cerca de 2 GB por bilhão de parâmetros, e em 4 bits, cerca de meio gigabyte. Some uma folga para o contexto e para o programa."
+    },
+    {
+      "pergunta": "O que acontece se o modelo não couber na placa?",
+      "resposta": "Programas como o Ollama dividem o modelo entre a placa e a memória do sistema. Ele continua funcionando, mas fica mais lento. O comando ollama ps mostra se o modelo está 100% na GPU ou dividido."
+    },
+    {
+      "pergunta": "Quantizar o modelo piora as respostas?",
+      "resposta": "A documentação da Hugging Face diz que 8 e 4 bits costumam ter perda pequena de qualidade, mas que 4 bits pode dar resultados diferentes. Vale testar o modelo quantizado no seu próprio uso antes de decidir."
+    },
+    {
+      "pergunta": "Uma placa antiga serve para IA local?",
+      "resposta": "Pode servir, se tiver memória suficiente e for compatível com o programa. O Ollama exige placas Nvidia com capacidade de computação 5.0 ou mais nova e driver recente. Confira a lista do programa antes de comprar uma placa usada."
+    },
+    {
+      "pergunta": "Preciso de muita memória RAM além da placa?",
+      "resposta": "É recomendável ter folga. A memória do sistema ajuda a carregar o modelo e recebe a parte que não couber na placa. Com pouca RAM, o computador pode ficar lento ou recusar modelos maiores."
+    }
+  ],
+  "fontes": [
+    {
+      "nome": "Optimizing LLMs for Speed and Memory — Hugging Face",
+      "url": "https://huggingface.co/docs/transformers/llm_tutorial_optimization",
+      "data": "consultado em dezembro de 2026"
+    },
+    {
+      "nome": "Context length — Ollama",
+      "url": "https://docs.ollama.com/context-length",
+      "data": "consultado em dezembro de 2026"
+    },
+    {
+      "nome": "Hardware support (GPU) — Ollama",
+      "url": "https://docs.ollama.com/gpu",
+      "data": "consultado em dezembro de 2026"
+    },
+    {
+      "nome": "FAQ — Ollama",
+      "url": "https://docs.ollama.com/faq",
+      "data": "consultado em dezembro de 2026"
+    }
+  ]
+}
