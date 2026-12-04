@@ -1,0 +1,247 @@
+{
+  "slug": "pc-para-streaming-o-que-a-transmissao-pede-alem-de-jogar",
+  "titulo": "PC para streaming: o que a transmissão pede além da máquina de jogar",
+  "resumo": "Transmitir jogo ao vivo pesa em pontos que o PC de jogar não usa: codificador, internet de envio, memória e áudio. Veja como equilibrar a máquina.",
+  "categoria": "hardware",
+  "etiquetas": [
+    "streaming",
+    "pc gamer",
+    "placa de vídeo",
+    "live"
+  ],
+  "capa": null,
+  "publicadoEm": "2026-12-05T18:00:00.000Z",
+  "formato": "highend",
+  "seo": {
+    "titulo": "PC para streaming: o que a live pede além de jogar"
+  },
+  "blocos": [
+    {
+      "tipo": "paragrafo",
+      "texto": "Você já tem um PC que roda bem os seus jogos e quer começar a transmitir, ou vai montar um pensando em streaming desde o início. A dúvida é se a mesma máquina aguenta jogar e transmitir ao mesmo tempo sem engasgar a partida nem a live. Na maioria dos casos aguenta, desde que alguns pontos que o jogo sozinho não usa estejam bem resolvidos."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O engano comum é achar que streaming pede simplesmente a placa de vídeo mais cara. O que mais pesa é outro conjunto: o codificador de vídeo, que comprime a imagem para a internet, a velocidade de envio da sua conexão, a memória para os programas que rodam juntos e o áudio. Uma máquina equilibrada nesses pontos transmite melhor que uma máquina forte só na placa."
+    },
+    {
+      "tipo": "resumo",
+      "itens": [
+        "O trabalho extra da live é **codificar o vídeo**. As placas GeForce RTX têm um codificador dedicado, o NVENC, que faz isso sem tirar desempenho do jogo, segundo a NVIDIA.",
+        "A qualidade da live é limitada pela **velocidade de envio** da internet. A NVIDIA sugere usar cerca de 75% dela.",
+        "Programa de transmissão, navegador, chat e música somam **memória RAM**: o PC de live pede folga além do que o jogo usa.",
+        "Microfone, webcam e um **segundo monitor** costumam melhorar mais a live do que trocar a placa."
+      ]
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "O codificador: a peça que o jogo não usa e a live usa o tempo todo"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Transmitir é comprimir cada quadro do jogo em tempo real e mandar o resultado para a plataforma. Esse trabalho se chama codificação. Ele pode ser feito pelo processador ou por um circuito dedicado na placa de vídeo. A NVIDIA explica que as GeForce RTX têm codificadores de hardware, o NVENC, que permitem gravar e transmitir sem afetar o desempenho da placa ou do processador."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "As gerações mais novas aceitam formatos de compressão mais eficientes. Pela tabela da NVIDIA, as RTX das séries 20 e 30 codificam em H.264 e HEVC, e as das séries 40 e 50 acrescentam o AV1. Formato mais eficiente entrega imagem melhor com a mesma internet. Mas a plataforma precisa aceitar: no guia, a NVIDIA indica H.264 para a Twitch e AV1 ou HEVC para o YouTube."
+    },
+    {
+      "tipo": "tabela",
+      "colunas": [
+        "Série da placa",
+        "H.264",
+        "HEVC",
+        "AV1"
+      ],
+      "linhas": [
+        [
+          "RTX 20",
+          "Sim",
+          "Sim",
+          "Não"
+        ],
+        [
+          "RTX 30",
+          "Sim",
+          "Sim",
+          "Não"
+        ],
+        [
+          "RTX 40",
+          "Sim",
+          "Sim",
+          "Sim"
+        ],
+        [
+          "RTX 50",
+          "Sim",
+          "Sim",
+          "Sim"
+        ]
+      ],
+      "titulo": "Formatos que o codificador das GeForce RTX aceita",
+      "colunaDestaque": 3,
+      "fonte": {
+        "nome": "NVIDIA — NVENC OBS Guide",
+        "url": "https://www.nvidia.com/en-us/geforce/guides/broadcasting-guide/"
+      },
+      "nota": "Placas da AMD e processadores da Intel também têm codificadores próprios; confira na ficha do fabricante quais formatos o seu modelo aceita."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Mas o codificador dedicado não resolve tudo. Se o jogo já leva a placa de vídeo ao limite, a cena da live, com câmera, sobreposições e alertas, ainda disputa recursos. E a NVIDIA não recomenda usar uma segunda placa só para codificar: o ganho se perde ao copiar a imagem de uma placa para a outra."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Internet de envio: o teto da qualidade"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A placa decide se o PC consegue codificar, mas quem decide a qualidade que chega ao espectador é a velocidade de envio da internet, o upload. A NVIDIA orienta medir o upload e usar cerca de 75% dele na live, porque o jogo, o chat de voz e outros programas também precisam de banda. Taxa de bits, ou bitrate, é a quantidade de dados por segundo da transmissão."
+    },
+    {
+      "tipo": "tabela",
+      "colunas": [
+        "Resolução e quadros",
+        "AV1 ou H.265",
+        "H.264"
+      ],
+      "linhas": [
+        [
+          "720p a 60 quadros",
+          "6 Mbps",
+          "8 Mbps"
+        ],
+        [
+          "1080p a 30 quadros",
+          "10 Mbps",
+          "14 Mbps"
+        ],
+        [
+          "1080p a 60 quadros",
+          "12 Mbps",
+          "17 Mbps"
+        ],
+        [
+          "1440p a 60 quadros",
+          "24 Mbps",
+          "34 Mbps"
+        ]
+      ],
+      "titulo": "Taxa de bits recomendada pelo YouTube para transmissão",
+      "colunaDestaque": 1,
+      "fonte": {
+        "nome": "YouTube Help — Choose live encoder settings, bitrates, and resolutions",
+        "url": "https://support.google.com/youtube/answer/2853702?hl=en"
+      },
+      "nota": "Valores recomendados pelo YouTube; a página também traz os mínimos. Cada plataforma tem a sua tabela e os seus limites."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A tabela mostra por que o formato importa: com AV1 ou H.265, o YouTube recomenda menos banda para a mesma resolução. Na prática, quem tem upload curto ganha mais trocando para um formato eficiente, ou baixando a resolução, do que trocando a placa. E vale o conselho básico: cabo de rede no PC da live, sempre que der. O artigo [internet para fazer live](/blog/internet-para-fazer-live) detalha a conexão."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Memória, processador e disco: a folga que a live consome"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Durante a live, o PC roda o jogo, o programa de transmissão, o navegador com o chat, às vezes o Discord e uma música de fundo. Cada um ocupa memória. Um computador que joga bem com a memória justa pode começar a engasgar quando tudo isso abre junto. Para entender quanto é suficiente, veja [quanta memória RAM você precisa](/blog/quanta-memoria-ram-voce-precisa-8-16-ou-32-gb)."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O processador também trabalha mais: compõe a cena com câmera e sobreposições e atende os programas paralelos. Se a codificação ficar com ele, em vez da placa, a carga sobe bastante. Por isso, em PC de jogo e live, a configuração mais comum é deixar a codificação com o codificador da placa e o processador livre para o jogo."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Mas há um caso em que o processador volta a pesar: quem grava a partida em alta qualidade enquanto transmite, para cortar vídeos depois. Aí entram também o espaço em disco e a velocidade do SSD, porque o arquivo de gravação cresce rápido. Um SSD separado só para gravações costuma organizar melhor o trabalho."
+    },
+    {
+      "tipo": "pros-contras",
+      "pros": [
+        "Uma máquina só, um gabinete só, uma tomada só",
+        "O codificador da placa tira a maior parte do peso extra",
+        "Configuração mais simples que a de dois computadores",
+        "Mesmo PC serve para gravar e editar os cortes"
+      ],
+      "contras": [
+        "Jogo e cena da live disputam a placa nos títulos mais pesados",
+        "Pede mais memória e um processador com folga",
+        "Uma falha derruba o jogo e a live juntos",
+        "Calor e ruído aumentam em sessões longas"
+      ],
+      "titulo": "Jogar e transmitir no mesmo PC"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Periféricos e segundo monitor: o que o espectador percebe"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O espectador perdoa uma imagem um pouco mais suave, mas não perdoa áudio ruim. Um microfone dedicado costuma melhorar a live mais do que qualquer troca de peça. Webcam e iluminação vêm em seguida. Os artigos [microfone para live de jogo](/blog/microfone-para-live-de-jogo) e [webcam para stream](/blog/webcam-para-stream) ajudam a escolher."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O segundo monitor é a peça mais subestimada. Nele ficam o chat, o programa de transmissão e os alertas, sem você precisar sair do jogo. Ele pede uma saída de vídeo livre na placa e espaço na mesa, e não exige nada de especial do resto da máquina."
+    },
+    {
+      "tipo": "chamada",
+      "tema": "pc-gamer"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Como montar o PC de jogo e live com quem entende"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A Balão da Informática Anchieta, loja física no Cambuí, em Campinas, faz [montagem de PC sob medida](/montagempc) pensando no uso: jogo, live, gravação e corte de vídeo. A loja envia para todo o Brasil, e quem estiver em Campinas pode ver o computador ligado e testar antes de pagar. Veja também os [PCs gamer](/pcgamer) e as máquinas de [maior desempenho](/premium)."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Se a sua máquina atual já joga bem, talvez baste ajustar o codificador, a memória e o áudio antes de pensar em trocar a placa. Para equilibrar o conjunto, leia também [OBS para live de jogo](/blog/obs-para-live-de-jogo)."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A decisão em uma linha: para transmitir bem, priorize codificador moderno, upload suficiente, memória com folga e um bom microfone, nessa ordem, antes da placa mais cara."
+    }
+  ],
+  "perguntas": [
+    {
+      "pergunta": "Preciso de dois computadores para fazer live?",
+      "resposta": "Na maioria dos casos, não. Com o codificador dedicado da placa de vídeo, um PC equilibrado joga e transmite ao mesmo tempo. Dois computadores fazem mais sentido em produções complexas."
+    },
+    {
+      "pergunta": "Vale colocar uma segunda placa de vídeo só para a live?",
+      "resposta": "A NVIDIA não recomenda: o codificador já é eficiente, e o pequeno ganho se perde ao copiar a imagem de uma placa para a outra."
+    },
+    {
+      "pergunta": "Qual formato de vídeo usar na live?",
+      "resposta": "Depende da plataforma e da placa. No guia da NVIDIA, a indicação é H.264 para a Twitch e AV1 ou HEVC para o YouTube, conforme o que a placa aceita."
+    },
+    {
+      "pergunta": "Quanta internet eu preciso para transmitir em 1080p?",
+      "resposta": "O YouTube recomenda 12 Mbps em AV1 ou H.265 e 17 Mbps em H.264 para 1080p a 60 quadros. A NVIDIA sugere usar cerca de 75% do seu upload, então a conexão precisa de folga acima disso."
+    },
+    {
+      "pergunta": "Notebook gamer serve para fazer live?",
+      "resposta": "Pode servir, desde que a placa tenha codificador dedicado e o notebook aguente o calor de sessões longas. A troca de peças e a refrigeração costumam ser mais limitadas que no desktop."
+    }
+  ],
+  "fontes": [
+    {
+      "nome": "NVIDIA NVENC OBS Guide — NVIDIA",
+      "url": "https://www.nvidia.com/en-us/geforce/guides/broadcasting-guide/",
+      "data": "janeiro de 2025"
+    },
+    {
+      "nome": "Choose live encoder settings, bitrates, and resolutions — YouTube Help",
+      "url": "https://support.google.com/youtube/answer/2853702?hl=en",
+      "data": "dezembro de 2026"
+    }
+  ]
+}

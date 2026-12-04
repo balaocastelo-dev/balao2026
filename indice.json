@@ -2,6 +2,22 @@
   "versao": 1,
   "artigos": [
     {
+      "slug": "pc-para-streaming-o-que-a-transmissao-pede-alem-de-jogar",
+      "titulo": "PC para streaming: o que a transmissão pede além da máquina de jogar",
+      "resumo": "Transmitir jogo ao vivo pesa em pontos que o PC de jogar não usa: codificador, internet de envio, memória e áudio. Veja como equilibrar a máquina.",
+      "categoria": "hardware",
+      "etiquetas": [
+        "streaming",
+        "pc gamer",
+        "placa de vídeo",
+        "live"
+      ],
+      "capa": null,
+      "publicadoEm": "2026-12-05T18:00:00.000Z",
+      "minutos": 8,
+      "formato": "highend"
+    },
+    {
       "slug": "amd-ryzen-8000-sete-modelos-novos-am5-o-que-muda",
       "titulo": "Ryzen 8000 ganha sete modelos novos para AM5: o que muda para você",
       "resumo": "A AMD publicou em dezembro as páginas de sete Ryzen 8000 novos para o soquete AM5. Veja o que eles têm, o que ainda não se sabe e quem deve esperar.",
@@ -1827,5 +1843,5 @@
       "minutos": 10
     }
   ],
-  "atualizadoEm": "2026-12-04T23:23:42.746Z"
+  "atualizadoEm": "2026-12-04T23:24:39.707Z"
 }
