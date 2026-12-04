@@ -1,0 +1,154 @@
+{
+  "slug": "amd-ryzen-8000-sete-modelos-novos-am5-o-que-muda",
+  "titulo": "Ryzen 8000 ganha sete modelos novos para AM5: o que muda para você",
+  "resumo": "A AMD publicou em dezembro as páginas de sete Ryzen 8000 novos para o soquete AM5. Veja o que eles têm, o que ainda não se sabe e quem deve esperar.",
+  "categoria": "noticias",
+  "etiquetas": [
+    "processador",
+    "amd",
+    "ryzen",
+    "am5"
+  ],
+  "capa": null,
+  "publicadoEm": "2026-12-05T15:00:00.000Z",
+  "seo": {
+    "titulo": "Ryzen 8000 ganha sete modelos novos para AM5: o que muda"
+  },
+  "blocos": [
+    {
+      "tipo": "paragrafo",
+      "texto": "No começo de dezembro de 2026, a AMD colocou no ar, em seu site, as páginas de sete processadores novos da linha Ryzen 8000 para computadores de mesa com soquete AM5. Segundo a Ars Technica, que noticiou o caso em 3 de dezembro, não houve anúncio formal: os modelos apareceram direto nas fichas técnicas oficiais, sem preço e sem data de venda."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Os nomes terminam em 95: Ryzen 7 8695G, Ryzen 7 8695F, Ryzen 5 8595G, Ryzen 5 8495G, Ryzen 5 8495GE, Ryzen 5 8395F e Ryzen 3 8295GE. Não é uma geração nova. São variações de chips que a AMD já vende desde o começo de 2024, com a mesma arquitetura Zen 4 e o mesmo projeto, chamado Phoenix nas páginas da AMD."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "O que a AMD publicou"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O modelo de cima ajuda a entender o resto. Pela ficha oficial, o Ryzen 7 8695G tem 8 núcleos e 16 linhas de execução, frequência base de 4,1 GHz e máxima de até 5 GHz, vídeo integrado Radeon 780M com 12 núcleos gráficos, NPU de até 16 TOPS (o processador dedicado a tarefas de IA) e consumo padrão de 65 W. Usa memória DDR5."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A ficha do Ryzen 7 8700G, lançado no primeiro trimestre de 2024, mostra os mesmos 8 núcleos, o mesmo vídeo Radeon 780M e a mesma NPU, com base de 4,2 GHz e máxima de até 5,1 GHz. A diferença, portanto, são 100 MHz a menos no modelo novo. A Ars Technica aponta o mesmo padrão nos outros modelos da leva."
+    },
+    {
+      "tipo": "tabela",
+      "colunas": [
+        "Modelo",
+        "Núcleos / linhas",
+        "Vídeo integrado",
+        "NPU"
+      ],
+      "linhas": [
+        [
+          "Ryzen 7 8695G",
+          "8 / 16",
+          "Radeon 780M",
+          "Sim"
+        ],
+        [
+          "Ryzen 7 8695F",
+          "8 / 16",
+          "Não tem",
+          "Sim"
+        ],
+        [
+          "Ryzen 5 8595G",
+          "6 / 12",
+          "Radeon 760M",
+          "Sim"
+        ],
+        [
+          "Ryzen 5 8495G",
+          "6 / 12",
+          "Radeon 740M",
+          "Não"
+        ],
+        [
+          "Ryzen 5 8495GE",
+          "6 / 12",
+          "Radeon 740M",
+          "Não"
+        ],
+        [
+          "Ryzen 5 8395F",
+          "6 / 12",
+          "Não tem",
+          "Não"
+        ],
+        [
+          "Ryzen 3 8295GE",
+          "4 / 8",
+          "Radeon 740M",
+          "Não"
+        ]
+      ],
+      "titulo": "Os sete Ryzen 8000 novos",
+      "fonte": {
+        "nome": "Ars Technica, a partir das fichas técnicas da AMD",
+        "url": "https://arstechnica.com/gadgets/2026/12/amd-gives-ryzen-8000-lineup-a-second-run-with-seven-new-variants/"
+      },
+      "nota": "Nos modelos com NPU, a AMD informa até 16 TOPS. Os modelos F não têm vídeo integrado e precisam de placa de vídeo."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A letra no fim do nome segue a regra de sempre da AMD: G tem vídeo integrado, GE tem vídeo integrado e consumo menor, e F não tem vídeo nenhum. Isso importa na compra: um computador com Ryzen F não dá imagem sem uma [placa de vídeo](/categoria/hardware-placa-de-video-vga) instalada."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "O que isso muda para você"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "**Para quem vai comprar agora:** nada muda de imediato. A AMD não divulgou preço nem disponibilidade, e não há data para os modelos chegarem ao Brasil. Como o desempenho tende a ficar muito perto dos modelos atuais, a decisão vai depender do preço quando eles aparecerem. Comprar um Ryzen 8000 atual continua sendo uma escolha válida."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "**Para quem já tem um Ryzen 8000:** não há motivo para trocar. O chip novo é praticamente o mesmo, com frequência um pouco menor. **Para quem vai montar uma máquina de escritório ou de estudo sem placa de vídeo:** vale acompanhar. Os modelos G dispensam placa de vídeo, e por isso são os que mais interessam a esse tipo de máquina."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O que ainda não se sabe: preço, data de venda, se todos os sete modelos chegarão às lojas e se os computadores de marca vão usá-los primeiro. A AMD também lista versões PRO, voltadas a empresas. Até a AMD falar, qualquer preço que circular é estimativa."
+    },
+    {
+      "tipo": "chamada",
+      "tema": "montagem"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Se você vai montar um computador e está em dúvida entre processador com vídeo integrado ou placa de vídeo separada, a [montagem de PC sob medida](/montagempc) da Balão da Informática Anchieta, no Cambuí, em Campinas, ajuda a escolher pelo uso, e você pode ver a máquina ligada antes de pagar."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Em uma linha: os novos Ryzen 8000 são os mesmos chips com um pouco menos de frequência, e só valem a troca se o preço vier mais baixo."
+    }
+  ],
+  "fontes": [
+    {
+      "nome": "AMD Ryzen 7 8695G Desktop Processor — AMD",
+      "url": "https://www.amd.com/en/products/processors/desktops/ryzen/8000-series/amd-ryzen-7-8695g.html",
+      "data": "dezembro de 2026"
+    },
+    {
+      "nome": "AMD Ryzen 7 8700G Desktop Processor — AMD",
+      "url": "https://www.amd.com/en/products/processors/desktops/ryzen/8000-series/amd-ryzen-7-8700g.html",
+      "data": "dezembro de 2026"
+    },
+    {
+      "nome": "AMD gives Ryzen 8000 lineup a second run with 7 new variants — Ars Technica",
+      "url": "https://arstechnica.com/gadgets/2026/12/amd-gives-ryzen-8000-lineup-a-second-run-with-seven-new-variants/",
+      "data": "3 de dezembro de 2026"
+    },
+    {
+      "nome": "AMD launches new Ryzen 8000 APUs for the AM5 socket — Tom's Hardware",
+      "url": "https://www.tomshardware.com/pc-components/cpus/amd-launches-new-ryzen-8000-apus-for-the-am5-socket-ryzen-7-8695g-includes-eight-zen-4-cores-radeon-780m-igpu-and-npu",
+      "data": "1º de dezembro de 2026"
+    }
+  ]
+}

@@ -2,6 +2,21 @@
   "versao": 1,
   "artigos": [
     {
+      "slug": "amd-ryzen-8000-sete-modelos-novos-am5-o-que-muda",
+      "titulo": "Ryzen 8000 ganha sete modelos novos para AM5: o que muda para você",
+      "resumo": "A AMD publicou em dezembro as páginas de sete Ryzen 8000 novos para o soquete AM5. Veja o que eles têm, o que ainda não se sabe e quem deve esperar.",
+      "categoria": "noticias",
+      "etiquetas": [
+        "processador",
+        "amd",
+        "ryzen",
+        "am5"
+      ],
+      "capa": null,
+      "publicadoEm": "2026-12-05T15:00:00.000Z",
+      "minutos": 4
+    },
+    {
       "slug": "xmp-e-expo-memoria-rodando-abaixo-da-velocidade",
       "titulo": "XMP e EXPO: por que a memória pode estar rodando abaixo do que você pagou",
       "resumo": "Memória nova costuma ligar na velocidade padrão, mais baixa que a da caixa. Entenda o XMP e o EXPO, como conferir a sua e quando vale ligar o perfil.",
@@ -1796,5 +1811,5 @@
       "minutos": 10
     }
   ],
-  "atualizadoEm": "2026-12-04T23:22:13.965Z"
+  "atualizadoEm": "2026-12-04T23:22:50.709Z"
 }
