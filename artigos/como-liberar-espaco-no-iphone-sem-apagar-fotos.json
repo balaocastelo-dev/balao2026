@@ -1,0 +1,156 @@
+{
+  "slug": "como-liberar-espaco-no-iphone-sem-apagar-fotos",
+  "titulo": "Como liberar espaço no iPhone sem apagar fotos",
+  "resumo": "Dá para liberar espaço no iPhone sem perder nenhuma foto: veja o que o próprio iPhone recomenda, como desinstalar apps sem perder dados e otimizar as fotos.",
+  "categoria": "apple",
+  "etiquetas": [
+    "iphone",
+    "armazenamento",
+    "icloud",
+    "fotos"
+  ],
+  "capa": null,
+  "publicadoEm": "2026-12-05T21:00:00.000Z",
+  "formato": "dica",
+  "roteiro": {
+    "fala": "Seu iPhone avisou que o armazenamento está cheio e você não quer apagar nenhuma foto? Dá para resolver. Primeiro, abra Ajustes, Geral, Armazenamento do iPhone e veja as recomendações que ele mesmo mostra. Depois, desinstale os apps que você quase não usa: o app sai, mas seus dados ficam. Se você usa Fotos do iCloud, ligue a opção Otimizar Armazenamento. E olhe os anexos antigos das Mensagens, que ocupam mais do que parece.",
+    "titulo": "iPhone cheio sem apagar fotos",
+    "destaques": [
+      "Veja as recomendações",
+      "Desinstale apps parados",
+      "Otimize as fotos no iCloud",
+      "Limpe anexos das Mensagens"
+    ],
+    "legenda": "iPhone sem espaço não precisa significar apagar fotos. Veja o que o próprio iPhone recomenda e as três mudanças que mais liberam espaço. A dica completa está no blog.",
+    "hashtags": [
+      "iphone",
+      "icloud",
+      "armazenamento",
+      "dicas",
+      "apple",
+      "campinas"
+    ]
+  },
+  "blocos": [
+    {
+      "tipo": "paragrafo",
+      "texto": "Dá para liberar espaço no iPhone sem apagar nenhuma foto. O caminho é olhar primeiro o que o próprio iPhone recomenda, desinstalar os apps parados sem perder os dados deles, deixar as fotos em versão leve no aparelho com o original guardado no iCloud e limpar anexos antigos das Mensagens. Em geral, essas quatro mudanças resolvem o aviso de armazenamento cheio."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O engano comum é achar que as fotos são sempre as culpadas. Muitas vezes são os apps, os vídeos baixados e os anexos de conversa. A Apple informa ainda que o próprio iPhone, quando falta espaço, já remove sozinho itens temporários e que podem ser baixados de novo."
+    },
+    {
+      "tipo": "resumo",
+      "itens": [
+        "Comece em **Ajustes, Geral, Armazenamento do iPhone**: ali aparecem as recomendações e o espaço de cada app.",
+        "**Desinstalar** um app libera o espaço dele, mas mantém documentos e dados. **Apagar** remove tudo.",
+        "Com Fotos do iCloud, a opção **Otimizar Armazenamento** deixa versões leves no aparelho e o original no iCloud.",
+        "Antes de mexer nas fotos, confirme que existe **uma cópia** delas em outro lugar."
+      ]
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "O passo a passo, do mais seguro para o mais trabalhoso"
+    },
+    {
+      "tipo": "lista",
+      "ordenada": true,
+      "itens": [
+        "**Veja as recomendações.** Em Ajustes, Geral, Armazenamento do iPhone, toque em Mostrar Tudo e leia cada recomendação antes de ativar.",
+        "**Desinstale apps parados.** Toque no app da lista e escolha Desinstalar App. O app sai, mas a Apple informa que documentos e dados ficam; ao reinstalar, tudo volta.",
+        "**Otimize as fotos.** Se você usa Fotos do iCloud, vá em Ajustes, toque no seu nome, iCloud, Fotos, e escolha Otimizar Armazenamento.",
+        "**Limpe anexos das Mensagens.** Na mesma tela de armazenamento, toque em Mensagens e revise os vídeos e arquivos grandes de conversas antigas.",
+        "**Confira vídeos e músicas baixados.** Séries, filmes e playlists salvos para ver sem internet ocupam muito e podem ser baixados de novo."
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A opção de otimizar funciona assim, segundo a Apple: o iPhone guarda versões menores das fotos e dos vídeos, e o iCloud guarda os originais em alta resolução. Quando falta espaço, ele otimiza primeiro o que você menos abre. Você pode baixar o original quando precisar, pelo Wi-Fi ou pelos dados móveis."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Quando a dica não vale"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A otimização só funciona se as fotos estiverem no iCloud, e o espaço do iCloud precisa comportar a biblioteca inteira. A Apple informa que toda conta começa com 5 GB gratuitos, que se esgotam rápido com fotos. Se o iCloud estiver cheio, as fotos novas deixam de subir e a otimização não resolve."
+    },
+    {
+      "tipo": "tabela",
+      "colunas": [
+        "",
+        "Desinstalar App",
+        "Apagar App"
+      ],
+      "linhas": [
+        [
+          "Libera o espaço do app",
+          "Sim",
+          "Sim"
+        ],
+        [
+          "Mantém documentos e dados",
+          "Sim",
+          "Não"
+        ],
+        [
+          "Para usar de novo",
+          "Reinstale e os dados voltam",
+          "Instale do zero"
+        ]
+      ],
+      "titulo": "Desinstalar ou apagar um app",
+      "colunaDestaque": 1,
+      "fonte": {
+        "nome": "Apple — Como verificar o armazenamento no iPhone e no iPad",
+        "url": "https://support.apple.com/en-us/108429"
+      }
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Outro cuidado: a categoria Sistema e a parte que a Apple chama de Outros, com vozes da Siri, índices e caches, não se apagam à mão. Se o iPhone continua cheio mesmo depois dos passos acima, ou se ele trava e reinicia sozinho, o problema pode ser outro. Antes de qualquer conserto, faça uma cópia das fotos, como mostra o artigo [backup do iPhone e do Mac](/blog/backup-do-iphone-e-do-mac-o-minimo-para-nao-perder-fotos)."
+    },
+    {
+      "tipo": "chamada",
+      "tema": "apple"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Se o aparelho apresenta defeito, a [assistência de iPhone, iPad e Mac](/reparoapple) da Balão da Informática Anchieta, no Cambuí, em Campinas, faz o diagnóstico. Em resumo: comece pelas recomendações do próprio iPhone e só pense em apagar fotos depois de esgotar o resto."
+    }
+  ],
+  "perguntas": [
+    {
+      "pergunta": "Desinstalar um app apaga minhas conversas ou documentos?",
+      "resposta": "Não. Segundo a Apple, desinstalar libera o espaço do app, mas mantém os documentos e dados. Ao reinstalar, eles voltam. Já apagar o app remove tudo."
+    },
+    {
+      "pergunta": "Otimizar Armazenamento apaga minhas fotos?",
+      "resposta": "Não. O iPhone passa a guardar versões menores, e os originais ficam no iCloud. Mas a opção só funciona com Fotos do iCloud ligado e com espaço suficiente no iCloud."
+    },
+    {
+      "pergunta": "Por que a parte de Sistema ocupa tanto espaço?",
+      "resposta": "É o espaço do próprio iOS, que varia conforme o aparelho e o modelo. Ela não pode ser apagada à mão."
+    }
+  ],
+  "fontes": [
+    {
+      "nome": "How to check the storage on your iPhone and iPad — Apple Support",
+      "url": "https://support.apple.com/en-us/108429",
+      "data": "dezembro de 2026"
+    },
+    {
+      "nome": "Set up and use iCloud Photos — Apple Support",
+      "url": "https://support.apple.com/en-us/108782",
+      "data": "dezembro de 2026"
+    },
+    {
+      "nome": "Manage your iCloud storage on your Apple device — Apple Support",
+      "url": "https://support.apple.com/en-us/108922",
+      "data": "dezembro de 2026"
+    }
+  ]
+}

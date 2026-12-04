@@ -2,6 +2,22 @@
   "versao": 1,
   "artigos": [
     {
+      "slug": "como-liberar-espaco-no-iphone-sem-apagar-fotos",
+      "titulo": "Como liberar espaço no iPhone sem apagar fotos",
+      "resumo": "Dá para liberar espaço no iPhone sem perder nenhuma foto: veja o que o próprio iPhone recomenda, como desinstalar apps sem perder dados e otimizar as fotos.",
+      "categoria": "apple",
+      "etiquetas": [
+        "iphone",
+        "armazenamento",
+        "icloud",
+        "fotos"
+      ],
+      "capa": null,
+      "publicadoEm": "2026-12-05T21:00:00.000Z",
+      "minutos": 4,
+      "formato": "dica"
+    },
+    {
       "slug": "pc-para-streaming-o-que-a-transmissao-pede-alem-de-jogar",
       "titulo": "PC para streaming: o que a transmissão pede além da máquina de jogar",
       "resumo": "Transmitir jogo ao vivo pesa em pontos que o PC de jogar não usa: codificador, internet de envio, memória e áudio. Veja como equilibrar a máquina.",
@@ -1843,5 +1859,5 @@
       "minutos": 10
     }
   ],
-  "atualizadoEm": "2026-12-04T23:24:39.707Z"
+  "atualizadoEm": "2026-12-04T23:25:20.032Z"
 }
