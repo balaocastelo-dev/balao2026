@@ -17,6 +17,22 @@
       "minutos": 4
     },
     {
+      "slug": "seminovo-enviado-para-outro-estado-fotos-e-testes-para-pedir",
+      "titulo": "Seminovo enviado para outro estado: fotos e testes para pedir na conversa",
+      "resumo": "Comprar computador seminovo sem ver pessoalmente pede provas na conversa. Veja quais fotos e testes pedir, o que guardar e o que a lei garante na chegada.",
+      "categoria": "guias",
+      "etiquetas": [
+        "seminovos",
+        "compra à distância",
+        "envio",
+        "garantia"
+      ],
+      "capa": null,
+      "publicadoEm": "2026-12-05T12:00:00.000Z",
+      "minutos": 7,
+      "formato": "brasil"
+    },
+    {
       "slug": "xmp-e-expo-memoria-rodando-abaixo-da-velocidade",
       "titulo": "XMP e EXPO: por que a memória pode estar rodando abaixo do que você pagou",
       "resumo": "Memória nova costuma ligar na velocidade padrão, mais baixa que a da caixa. Entenda o XMP e o EXPO, como conferir a sua e quando vale ligar o perfil.",
@@ -1811,5 +1827,5 @@
       "minutos": 10
     }
   ],
-  "atualizadoEm": "2026-12-04T23:22:50.709Z"
+  "atualizadoEm": "2026-12-04T23:23:42.746Z"
 }

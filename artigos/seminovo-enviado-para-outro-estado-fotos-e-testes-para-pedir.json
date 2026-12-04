@@ -1,0 +1,222 @@
+{
+  "slug": "seminovo-enviado-para-outro-estado-fotos-e-testes-para-pedir",
+  "titulo": "Seminovo enviado para outro estado: fotos e testes para pedir na conversa",
+  "resumo": "Comprar computador seminovo sem ver pessoalmente pede provas na conversa. Veja quais fotos e testes pedir, o que guardar e o que a lei garante na chegada.",
+  "categoria": "guias",
+  "etiquetas": [
+    "seminovos",
+    "compra à distância",
+    "envio",
+    "garantia"
+  ],
+  "capa": null,
+  "publicadoEm": "2026-12-05T12:00:00.000Z",
+  "formato": "brasil",
+  "seo": {
+    "titulo": "Seminovo de outro estado: fotos e testes para pedir antes"
+  },
+  "blocos": [
+    {
+      "tipo": "paragrafo",
+      "texto": "Você achou um computador ou notebook seminovo numa loja de outra cidade, o preço cabe no bolso, mas não dá para ir até lá ver. A dúvida é como saber, pelo WhatsApp, se a máquina está mesmo no estado descrito. A resposta está nas fotos e nos testes certos, pedidos antes de pagar, e no que você guarda depois."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O engano comum é achar que seminovo comprado à distância é uma aposta, sem direito nenhum. Não é. Quando quem vende é uma loja, a compra é relação de consumo e o Código de Defesa do Consumidor vale também para usados. O que muda é que a sua inspeção acontece pela conversa, e por isso ela precisa ser mais caprichada que no balcão."
+    },
+    {
+      "tipo": "resumo",
+      "itens": [
+        "Peça fotos **da máquina que você vai receber**, e não do modelo: de todos os lados, com o número de série legível.",
+        "Peça **provas de funcionamento**: tela ligada, relatório de bateria no notebook e informações do disco e da memória.",
+        "Combine por escrito o que vai na caixa e quais **marcas de uso** já existem, para não haver surpresa na chegada.",
+        "O CDC dá **90 dias** para reclamar de vício em produto durável, contados da entrega, e **7 dias** de arrependimento em compra fora da loja."
+      ]
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Fotos que mostram a máquina de verdade"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A primeira regra é simples: a foto tem de ser do aparelho que vai para a caixa, e não uma imagem de catálogo. Um jeito prático de confirmar é pedir uma foto com a etiqueta do número de série legível. Esse número volta a aparecer na nota fiscal e no próprio aparelho quando ele chegar, e amarra tudo."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Peça a máquina por todos os lados: tampa, laterais, fundo, portas e, no notebook, o teclado aberto e as dobradiças. Marcas de uso são normais num seminovo, mas você precisa saber quais são. Arranhão na tampa é estética; trinca perto da dobradiça ou parafuso faltando no fundo merecem pergunta."
+    },
+    {
+      "tipo": "lista",
+      "ordenada": false,
+      "itens": [
+        "Etiqueta com número de série, legível.",
+        "Tampa, fundo e laterais, com as marcas de uso à vista.",
+        "Teclado e touchpad do notebook, com a tela aberta.",
+        "Todas as portas: USB, vídeo, rede e a entrada do carregador.",
+        "O carregador ou a fonte que vão junto, com a etiqueta de potência."
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Mas foto de corpo não prova que funciona. Um gabinete bonito pode ter disco cansado, e um notebook impecável pode ter bateria no fim. Por isso, a segunda rodada da conversa é sobre testes, e é nela que uma loja séria se diferencia de um anúncio qualquer."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Testes para pedir antes de pagar"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Comece pela tela. Peça uma foto ou um vídeo curto com a tela ligada numa imagem toda branca e depois toda preta: assim aparecem manchas, pontos apagados e vazamento de luz nos cantos. No vídeo, a máquina ligando do zero até a área de trabalho também mostra se ela demora ou trava."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "No notebook, a bateria é o item que mais pesa. O Windows gera um relatório de bateria com o comando powercfg /batteryreport, documentado pela Microsoft. Ele compara a capacidade de fábrica com a capacidade atual. Peça uma foto desse trecho do relatório. Se quiser entender o que os números querem dizer, veja [como testar a bateria do notebook pelo Windows](/blog/como-testar-a-bateria-do-notebook-pelo-windows)."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Peça também a tela de informações do sistema, com processador e memória, e uma leitura da saúde do disco. Isso confere se a configuração anunciada é a que está instalada e se o SSD ou o HD está em bom estado. O artigo [SSD chegando ao fim: como saber antes de perder os arquivos](/blog/como-saber-se-o-ssd-esta-chegando-ao-fim) explica quais sinais olhar."
+    },
+    {
+      "tipo": "tabela",
+      "colunas": [
+        "Pedido",
+        "O que mostra",
+        "Vale para"
+      ],
+      "linhas": [
+        [
+          "Foto do número de série",
+          "Que a máquina da foto é a que vai chegar",
+          "Notebook e desktop"
+        ],
+        [
+          "Tela branca e tela preta",
+          "Manchas, pontos apagados e vazamento de luz",
+          "Notebook e monitor"
+        ],
+        [
+          "Vídeo ligando até a área de trabalho",
+          "Que liga, não trava e o sistema está instalado",
+          "Notebook e desktop"
+        ],
+        [
+          "Relatório de bateria do Windows",
+          "Capacidade atual comparada com a de fábrica",
+          "Notebook"
+        ],
+        [
+          "Informações do sistema",
+          "Processador e memória reais",
+          "Notebook e desktop"
+        ],
+        [
+          "Leitura de saúde do disco",
+          "Estado do SSD ou do HD",
+          "Notebook e desktop"
+        ]
+      ],
+      "titulo": "O que pedir e o que cada prova mostra",
+      "colunaDestaque": 0,
+      "nota": "Nenhuma prova por foto substitui a conferência na chegada. Ela serve para você decidir antes e para comparar depois."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Mas cuidado com o excesso. Pedir que o vendedor instale programas desconhecidos, entregue senha ou dê acesso remoto não é teste, é risco para os dois lados. Os recursos do próprio Windows e um vídeo bem feito costumam bastar."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "O que combinar por escrito e o que a lei garante"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Antes de pagar, deixe na conversa, por escrito: a configuração exata, as marcas de uso já conhecidas, o que vai na caixa (carregador, cabo de força, mídia ou chave do sistema, quando houver) e a forma de envio. O Procon de Mato Grosso orienta que, em produto usado com avaria, o fornecedor descreva os vícios na nota ou no comprovante. Isso protege você e a loja."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O CDC garante, no artigo 26, 90 dias para reclamar de vício aparente em produto durável, contados da entrega efetiva. O artigo 49 dá 7 dias para desistir da compra feita fora do estabelecimento, como a feita pela internet ou pelo telefone, a contar do recebimento. E o artigo 50 diz que a garantia da loja, quando existe, é complementar à legal e deve vir por escrito."
+    },
+    {
+      "tipo": "pros-contras",
+      "pros": [
+        "Acesso a máquinas que não existem na sua cidade",
+        "A lei vale também para usados vendidos por loja",
+        "Com fotos e testes, você decide com informação",
+        "Tudo fica registrado na conversa e na nota"
+      ],
+      "contras": [
+        "Você não toca na máquina antes de pagar",
+        "Marcas de uso podem parecer diferentes ao vivo",
+        "Envio exige embalagem caprichada",
+        "Resolver um problema leva mais tempo que no balcão"
+      ],
+      "titulo": "Seminovo comprado à distância"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A garantia de um seminovo comprado fora do seu estado tem detalhes próprios, como onde a assistência é feita e quem paga o transporte. Esse assunto está no artigo [garantia de PC comprado em Campinas e usado em outro estado](/blog/garantia-de-pc-comprado-em-campinas-usado-em-outro-estado)."
+    },
+    {
+      "tipo": "chamada",
+      "tema": "seminovos"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Quando a caixa chega: confira antes de guardar"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Na chegada, fotografe a caixa antes de abrir, principalmente se estiver amassada. Depois compare o número de série com a foto e com a nota, ligue a máquina e repita os testes que você pediu na conversa. Se algo não bate, avise logo e por escrito: os prazos do CDC contam a partir da entrega."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A Balão da Informática Anchieta é uma loja física no Cambuí, em Campinas, vende [seminovos](/seminovos) e [notebooks](/notebooks) e envia para todo o Brasil. O atendimento no WhatsApp é feito por pessoas da equipe: é ali que você faz as perguntas deste guia antes de decidir. Quem puder ir à loja pode ver o computador ligado e testar antes de pagar."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A decisão em uma linha: peça as fotos e os testes, deixe tudo por escrito e só pague quando a máquina da conversa for a mesma que vai para a caixa."
+    }
+  ],
+  "perguntas": [
+    {
+      "pergunta": "Seminovo tem garantia pelo Código de Defesa do Consumidor?",
+      "resposta": "Tem, quando quem vende é uma loja ou um comerciante. O CDC dá 90 dias para reclamar de vício em produto durável, contados da entrega. A garantia da loja, se houver, soma-se a essa e deve vir por escrito."
+    },
+    {
+      "pergunta": "Posso desistir de um seminovo comprado pela internet?",
+      "resposta": "O artigo 49 do CDC dá 7 dias, a contar do recebimento, para desistir de compra feita fora do estabelecimento comercial. Os valores pagos devem ser devolvidos."
+    },
+    {
+      "pergunta": "Que foto prova que a máquina é a mesma que vai chegar?",
+      "resposta": "A do número de série legível. Ele aparece na etiqueta do aparelho e costuma constar da nota fiscal, e você confere na chegada."
+    },
+    {
+      "pergunta": "Como saber a saúde da bateria de um notebook seminovo à distância?",
+      "resposta": "Peça uma foto do relatório de bateria do Windows, gerado com o comando powercfg /batteryreport. Ele compara a capacidade de fábrica com a capacidade atual."
+    },
+    {
+      "pergunta": "A caixa chegou amassada. O que faço?",
+      "resposta": "Fotografe a caixa antes de abrir, confira a máquina e avise a loja por escrito o quanto antes, com as fotos. Os prazos para reclamar começam na entrega."
+    }
+  ],
+  "fontes": [
+    {
+      "nome": "Lei nº 8.078/1990 — Código de Defesa do Consumidor — Planalto",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+      "data": "dezembro de 2026"
+    },
+    {
+      "nome": "Procon-MT dá orientações sobre a aplicação do CDC na compra de produtos usados — Procon-MT",
+      "url": "https://www.procon.mt.gov.br/-/11919843-mercado-de-produtos-usados-ganha-forca-como-forma-de-minimizar-impactos-a-natureza",
+      "data": "junho de 2019"
+    },
+    {
+      "nome": "Powercfg command-line options — Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/windows-hardware/design/device-experiences/powercfg-command-line-options",
+      "data": "dezembro de 2026"
+    }
+  ]
+}
