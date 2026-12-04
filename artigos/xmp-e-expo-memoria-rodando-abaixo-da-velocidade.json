@@ -1,0 +1,260 @@
+{
+  "slug": "xmp-e-expo-memoria-rodando-abaixo-da-velocidade",
+  "titulo": "XMP e EXPO: por que a memória pode estar rodando abaixo do que você pagou",
+  "resumo": "Memória nova costuma ligar na velocidade padrão, mais baixa que a da caixa. Entenda o XMP e o EXPO, como conferir a sua e quando vale ligar o perfil.",
+  "categoria": "hardware",
+  "etiquetas": [
+    "memória ram",
+    "bios",
+    "ddr5",
+    "desempenho"
+  ],
+  "capa": null,
+  "publicadoEm": "2026-12-05T09:00:00.000Z",
+  "seo": {
+    "titulo": "XMP e EXPO: por que a memória RAM roda abaixo da velocidade"
+  },
+  "blocos": [
+    {
+      "tipo": "paragrafo",
+      "texto": "Você comprou memória RAM de 6000 ou de 3200, montou o computador, abriu o Gerenciador de Tarefas e viu um número menor. A primeira suspeita é de defeito ou de propaganda enganosa. Quase sempre não é nenhum dos dois: o XMP ou o EXPO, o perfil que leva a memória à velocidade da caixa, simplesmente não foi ligado."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O engano comum é achar que a memória já sai funcionando na velocidade anunciada. Ela liga numa configuração padrão, segura e mais lenta, para funcionar em qualquer placa. A velocidade da caixa fica guardada no próprio pente, num perfil que você ativa na BIOS. É um ajuste de poucos minutos, mas tem condições e um custo de garantia que vale conhecer antes."
+    },
+    {
+      "tipo": "resumo",
+      "itens": [
+        "Memória nova costuma ligar no **padrão JEDEC**, mais lento que o número da caixa, para garantir que o computador ligue.",
+        "O **XMP** (Intel) e o **EXPO** (AMD) são perfis gravados no pente com velocidade, tempos de resposta e tensão testados pelo fabricante da memória.",
+        "Ligar o perfil é feito na **BIOS** e depende de a placa-mãe e o processador aceitarem. Em notebook e em PC de marca, quase sempre não há essa opção.",
+        "Intel e AMD avisam que rodar fora da especificação **pode tirar a garantia do processador**. Pese isso antes de ligar."
+      ]
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Por que a memória liga mais lenta do que a caixa diz"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Todo pente de memória traz, gravada num pequeno chip, uma configuração padrão definida pelo JEDEC, a entidade que cria as normas de memória. Essa configuração prioriza compatibilidade: funciona em praticamente qualquer placa, com folga. A Corsair explica que, por padrão, a memória instalada roda nesses ajustes seguros, que favorecem a compatibilidade e não o desempenho."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A velocidade anunciada na caixa dos kits mais rápidos fica num segundo conjunto de ajustes, o perfil de overclock. Overclock é fazer uma peça trabalhar acima do padrão. A Intel descreve que os pentes com XMP sempre ligam primeiro no padrão JEDEC, para garantir que a primeira inicialização dê certo mesmo em placa que não aceita overclock. Só depois o perfil pode ser escolhido."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Por isso não há nada errado quando o número aparece mais baixo logo depois da montagem. O computador está fazendo o que foi projetado para fazer. Mas há um caso em que não adianta procurar perfil: memória comum, vendida já na velocidade padrão, não tem XMP nem EXPO, e o número que aparece é mesmo o máximo dela."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "XMP e EXPO: o que cada um é e onde funciona"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O XMP, sigla de Extreme Memory Profile, é a tecnologia da Intel. Segundo a página oficial, os perfis trazem combinações de velocidade, tempos e tensão testadas pelo fabricante da memória, e a placa aplica tudo de uma vez quando você liga o perfil na BIOS. O XMP 2.0 é o da DDR4, com dois perfis; o XMP 3.0 é o da DDR5, com até cinco."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O EXPO, Extended Profiles for Overclocking, é o equivalente da AMD. A AMD o apresenta como o jeito simples de fazer overclock de memória DDR5 nos processadores Ryzen do soquete AM5. Na prática, os dois fazem a mesma coisa: poupam você de digitar uma dúzia de números na BIOS, um por um."
+    },
+    {
+      "tipo": "tabela",
+      "colunas": [
+        "",
+        "XMP",
+        "EXPO"
+      ],
+      "linhas": [
+        [
+          "Quem criou",
+          "Intel",
+          "AMD"
+        ],
+        [
+          "Memória",
+          "DDR4 (XMP 2.0) e DDR5 (XMP 3.0)",
+          "DDR5"
+        ],
+        [
+          "Plataforma pensada",
+          "Processadores Intel Core e Core Ultra",
+          "Ryzen no soquete AM5"
+        ],
+        [
+          "Onde se liga",
+          "Na BIOS da placa-mãe",
+          "Na BIOS da placa-mãe"
+        ],
+        [
+          "O que o perfil guarda",
+          "Velocidade, tempos e tensão",
+          "Velocidade, tempos e tensão"
+        ]
+      ],
+      "titulo": "XMP e EXPO lado a lado",
+      "colunaDestaque": 1,
+      "fonte": {
+        "nome": "Intel — Extreme Memory Profile (XMP); AMD — EXPO Technology",
+        "url": "https://www.intel.com/content/www/us/en/gaming/extreme-memory-profile-xmp.html"
+      },
+      "nota": "Muitas placas para Ryzen também leem perfis XMP, e a lista de compatibilidade da AMD indica quais kits são compatíveis com o padrão XMP. Confira no manual da sua placa."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O perfil só funciona se a placa-mãe tiver a opção. A Intel informa que as placas das séries Z e B têm o recurso de overclock de memória pelo XMP. Em notebooks e em computadores de marca, a orientação da própria Intel é perguntar ao fabricante do equipamento, porque a BIOS deles costuma travar esses ajustes."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Como saber se a sua memória está abaixo da velocidade"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Não é preciso abrir o gabinete. No Windows, abra o Gerenciador de Tarefas, vá em Desempenho e clique em Memória. O campo Velocidade mostra o valor em que os pentes estão trabalhando agora. Compare com o número da caixa, da nota fiscal ou da etiqueta do pente. Se estiver bem abaixo, o perfil provavelmente está desligado."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Um detalhe evita confusão: o número da caixa costuma vir em MT/s, a taxa de transferência, e muita gente e muito programa chamam isso de MHz. Alguns programas mostram a metade do valor, porque contam a frequência real do barramento. A Corsair mostra no próprio guia um kit DDR5 de 6000 aparecendo como 3000 MHz no programa CPU-Z. Não é defeito, é a forma de contar."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Se você quer conferir a capacidade e a ocupação da memória, e não só a velocidade, o artigo [como ver quanta memória RAM o computador tem](/blog/como-ver-quanta-memoria-ram-o-computador-tem) mostra o caminho. E se a dúvida é se a placa aceita mais pentes, veja [como saber se o PC aceita mais memória](/blog/como-saber-se-o-pc-aceita-mais-memoria)."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Ligar o perfil na BIOS: o passo a passo e onde parar"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O caminho muda de placa para placa, e o manual é a referência. O roteiro geral, descrito pela Corsair, cabe em quatro passos. Faça com o computador ligado na tomada de sempre e sem pressa, porque a placa pode demorar mais que o normal para ligar depois da mudança, enquanto testa a memória."
+    },
+    {
+      "tipo": "lista",
+      "ordenada": true,
+      "itens": [
+        "Reinicie e entre na BIOS, normalmente apertando Del ou F2 logo que a máquina liga.",
+        "Procure a opção XMP, EXPO ou perfil de memória. No modo simples ela costuma estar na tela inicial; no avançado, em menus como Overclocking ou Memória.",
+        "Escolha o **perfil 1** quando houver mais de um, salve e saia.",
+        "De volta ao Windows, confira o campo Velocidade no Gerenciador de Tarefas."
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Se o computador não ligar depois da mudança, não force. Muitas placas voltam sozinhas ao padrão depois de algumas tentativas. A Corsair sugere, se o perfil não pegar, restaurar os padrões da BIOS, conferir se os pentes estão nos slots certos indicados no manual e, persistindo, atualizar a BIOS. Atualizar BIOS tem risco: se faltar luz no meio, a placa pode não ligar mais."
+    },
+    {
+      "tipo": "destaque",
+      "tom": "atencao",
+      "texto": "Ligar o perfil pronto é o limite seguro. Mudar à mão tensão e tempos da memória, ou zerar a BIOS pelo jumper da placa, fica para quem tem prática. Se o computador ficou sem imagem e não volta, desligue da tomada e leve a um técnico.",
+      "titulo": "Onde parar"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Um cuidado vale mais que todos: perfil de memória pressupõe um kit casado. A Kingston não recomenda misturar dois kits diferentes, nem dois kits de mesmo código comprados separados, porque podem ter componentes distintos e ficar instáveis no overclock. Se você somou um pente novo a um antigo, o perfil pode simplesmente não se sustentar."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Vale a pena ligar? Os prós e os contras"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Para quem joga, edita vídeo ou usa o processador gráfico integrado, memória mais rápida costuma ajudar, e a Intel e a AMD vendem o recurso justamente para isso. Para quem usa o computador para escritório e navegação, a diferença tende a ser pequena. Mas o ponto que mais pesa é outro: a garantia."
+    },
+    {
+      "tipo": "pros-contras",
+      "pros": [
+        "A memória passa a render o que você pagou",
+        "O ajuste é pronto, testado pelo fabricante do pente",
+        "Dá para voltar ao padrão a qualquer momento na BIOS",
+        "Ajuda mais em jogos e no vídeo integrado do processador"
+      ],
+      "contras": [
+        "Intel e AMD avisam que pode anular a garantia do processador",
+        "Nem toda placa ou notebook tem a opção",
+        "Kits misturados podem ficar instáveis",
+        "Em uso de escritório, o ganho costuma ser pouco perceptível"
+      ],
+      "titulo": "Ligar o XMP ou o EXPO"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A AMD escreve, na página do EXPO, que alterar frequência, tempos ou tensão da memória fora da especificação dela anula a garantia do produto AMD, mesmo quando feito pelas ferramentas da própria AMD. A Intel tem aviso parecido para o XMP usado além das especificações. Por isso, a decisão é sua: em máquina de trabalho crítico, ficar no padrão é uma escolha razoável."
+    },
+    {
+      "tipo": "chamada",
+      "tema": "upgrade"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Quando é melhor levar o computador a um técnico"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Se o perfil não se sustenta, o computador reinicia sozinho ou aparece tela azul depois de ligar o XMP, volte ao padrão e observe. Persistindo, pode ser pente com defeito, combinação ruim de kits ou slot errado. Na [assistência técnica](/manutencao) da Balão da Informática Anchieta, no Cambuí, em Campinas, a equipe faz o diagnóstico e a troca de peças."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Se a ideia é aproveitar a montagem para fazer certo desde o começo, a [montagem de PC sob medida](/montagempc) já sai com memória em par, nos slots corretos, e você pode ver o computador ligado e testar antes de pagar. Para entender por que o par importa, leia [dual channel: por que duas memórias rendem mais que uma](/blog/dual-channel-por-que-duas-memorias-rendem-mais)."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Em resumo: confira a velocidade no Gerenciador de Tarefas; se estiver abaixo da caixa e a placa tiver a opção, ligar o perfil pronto costuma resolver, desde que você aceite o aviso de garantia."
+    },
+    {
+      "tipo": "chamada",
+      "tema": "montagem"
+    }
+  ],
+  "perguntas": [
+    {
+      "pergunta": "Ligar o XMP pode estragar a memória?",
+      "resposta": "O perfil usa valores que o fabricante da memória testou para aquele pente. Mesmo assim, Intel e AMD consideram isso overclock e avisam que pode anular a garantia do processador. Em caso de instabilidade, volte ao padrão na BIOS."
+    },
+    {
+      "pergunta": "Meu notebook não tem opção de XMP. É defeito?",
+      "resposta": "Não. Em notebooks e computadores de marca, a BIOS costuma travar ajustes de memória. A Intel orienta confirmar com o fabricante do equipamento se ele aceita o XMP."
+    },
+    {
+      "pergunta": "Posso usar EXPO em processador Intel ou XMP em Ryzen?",
+      "resposta": "O EXPO foi feito para os Ryzen do soquete AM5. Muitas placas para Ryzen também leem perfis XMP, e a lista de compatibilidade da AMD indica os kits compatíveis com esse padrão. O manual da placa diz o que ela aceita."
+    },
+    {
+      "pergunta": "Por que o programa mostra metade da velocidade da caixa?",
+      "resposta": "Alguns programas mostram a frequência real do barramento, que é a metade da taxa de transferência anunciada. Um kit de 6000 aparecendo como 3000 é normal nessa forma de contar."
+    },
+    {
+      "pergunta": "Comprei um pente a mais e o perfil parou de funcionar. O que fazer?",
+      "resposta": "Kits diferentes podem não se sustentar juntos no overclock, como alerta a Kingston. Volte ao padrão e teste; se quiser o perfil, o ideal é um kit casado, comprado junto."
+    }
+  ],
+  "fontes": [
+    {
+      "nome": "Intel Extreme Memory Profile (XMP) — Intel",
+      "url": "https://www.intel.com/content/www/us/en/gaming/extreme-memory-profile-xmp.html",
+      "data": "dezembro de 2026"
+    },
+    {
+      "nome": "AMD EXPO Technology for AMD Ryzen Processors on Socket AM5 — AMD",
+      "url": "https://www.amd.com/en/products/processors/technologies/expo.html",
+      "data": "dezembro de 2026"
+    },
+    {
+      "nome": "How to Enable XMP/EXPO in BIOS — Corsair",
+      "url": "https://www.corsair.com/us/en/explorer/diy-builder/memory/how-to-enable-xmpexpo-in-bios/",
+      "data": "dezembro de 2026"
+    },
+    {
+      "nome": "Performance/Gaming Memory — Support — Kingston Technology",
+      "url": "https://www.kingston.com/en/support/technical/products/gaming-memory",
+      "data": "dezembro de 2026"
+    }
+  ]
+}

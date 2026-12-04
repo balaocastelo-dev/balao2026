@@ -2,6 +2,21 @@
   "versao": 1,
   "artigos": [
     {
+      "slug": "xmp-e-expo-memoria-rodando-abaixo-da-velocidade",
+      "titulo": "XMP e EXPO: por que a memória pode estar rodando abaixo do que você pagou",
+      "resumo": "Memória nova costuma ligar na velocidade padrão, mais baixa que a da caixa. Entenda o XMP e o EXPO, como conferir a sua e quando vale ligar o perfil.",
+      "categoria": "hardware",
+      "etiquetas": [
+        "memória ram",
+        "bios",
+        "ddr5",
+        "desempenho"
+      ],
+      "capa": null,
+      "publicadoEm": "2026-12-05T09:00:00.000Z",
+      "minutos": 9
+    },
+    {
       "slug": "como-saber-se-o-computador-tem-ssd-ou-hd",
       "titulo": "Como saber se o computador tem SSD ou HD, sem abrir o gabinete",
       "resumo": "Para saber se o computador tem SSD ou HD, o Gerenciador de Tarefas do Windows já mostra o tipo de disco. Veja onde olhar e o que fazer com a resposta.",
@@ -1781,5 +1796,5 @@
       "minutos": 10
     }
   ],
-  "atualizadoEm": "2026-12-03T23:26:35.547Z"
+  "atualizadoEm": "2026-12-04T23:22:13.965Z"
 }
