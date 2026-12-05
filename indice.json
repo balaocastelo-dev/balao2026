@@ -2,6 +2,22 @@
   "versao": 1,
   "artigos": [
     {
+      "slug": "fonte-e-refrigeracao-pc-de-alto-desempenho",
+      "titulo": "Fonte e refrigeração num PC de alto desempenho: o que não pode ser o mínimo",
+      "resumo": "Fonte e refrigeração seguram um PC gamer de alto desempenho. Veja como ler a potência que a placa pede, por que o mínimo é arriscado e o que o processador exige.",
+      "categoria": "hardware",
+      "etiquetas": [
+        "pc gamer",
+        "fonte",
+        "refrigeração",
+        "placa de vídeo"
+      ],
+      "capa": null,
+      "publicadoEm": "2026-12-06T18:00:00.000Z",
+      "minutos": 9,
+      "formato": "highend"
+    },
+    {
       "slug": "amd-adrenalin-26-12-1-gravacao-excessiva-ssd-radeon-antigas",
       "titulo": "AMD corrige gravação excessiva no SSD em Radeon RX 400, RX 500 e Vega",
       "resumo": "O driver AMD Adrenalin 26.12.1 corrige gravações excessivas no disco do sistema em placas Radeon RX 400, RX 500 e Vega. Veja quem deve atualizar e como.",
@@ -1905,5 +1921,5 @@
       "minutos": 10
     }
   ],
-  "atualizadoEm": "2026-12-05T23:29:09.495Z"
+  "atualizadoEm": "2026-12-05T23:29:15.966Z"
 }

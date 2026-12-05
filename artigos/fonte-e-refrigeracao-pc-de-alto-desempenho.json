@@ -1,0 +1,241 @@
+{
+  "slug": "fonte-e-refrigeracao-pc-de-alto-desempenho",
+  "titulo": "Fonte e refrigeração num PC de alto desempenho: o que não pode ser o mínimo",
+  "resumo": "Fonte e refrigeração seguram um PC gamer de alto desempenho. Veja como ler a potência que a placa pede, por que o mínimo é arriscado e o que o processador exige.",
+  "categoria": "hardware",
+  "etiquetas": [
+    "pc gamer",
+    "fonte",
+    "refrigeração",
+    "placa de vídeo"
+  ],
+  "capa": null,
+  "publicadoEm": "2026-12-06T18:00:00.000Z",
+  "formato": "highend",
+  "seo": {
+    "titulo": "Fonte e refrigeração no PC gamer: o que não pode ser o mínimo"
+  },
+  "blocos": [
+    {
+      "tipo": "paragrafo",
+      "texto": "Você está montando ou comprando um PC gamer de alto desempenho e já escolheu a placa de vídeo e o processador. Agora vêm a fonte e a refrigeração, que parecem detalhe. Não são. Fonte e refrigeração num PC de alto desempenho decidem se a máquina entrega o que as peças prometem ou se desliga, esquenta e perde velocidade no meio do jogo."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O engano comum é escolher a fonte pelo número mínimo que o fabricante da placa indica e o cooler pelo que sobrou no orçamento. O número de potência das fichas é uma referência montada com uma configuração específica, e o processador de topo costuma vir sem cooler na caixa. Nos dois casos, o mínimo é o ponto de partida, e não a meta."
+    },
+    {
+      "tipo": "resumo",
+      "itens": [
+        "A potência que a NVIDIA indica é para o **sistema inteiro**, calculada com um processador de referência: outra configuração pode pedir mais.",
+        "Placas de topo usam o cabo **PCIe Gen 5** ou adaptadores de vários cabos de 8 pinos: a fonte precisa ter os conectores certos.",
+        "Processadores como o Ryzen 9 9950X e o Ryzen 7 9800X3D vêm **sem cooler**, e a AMD recomenda refrigeração líquida para o melhor desempenho.",
+        "O gabinete precisa **tirar o calor** que fonte e cooler movem: entrada e saída de ar contam tanto quanto as peças."
+      ]
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Como ler a potência que a placa de vídeo pede"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Nas fichas da NVIDIA aparecem dois números que se confundem. O primeiro é a potência total da placa, o consumo dela sozinha. O segundo é a potência de sistema exigida, que é a recomendação para a fonte do computador inteiro. É esse segundo número que interessa na hora de escolher a fonte, e ele já é bem maior que o da placa."
+    },
+    {
+      "tipo": "tabela",
+      "colunas": [
+        "Placa",
+        "Potência total da placa",
+        "Potência de sistema exigida",
+        "Conectores de energia"
+      ],
+      "linhas": [
+        [
+          "GeForce RTX 5080",
+          "360 W",
+          "850 W",
+          "3 cabos PCIe de 8 pinos com adaptador ou 1 cabo PCIe Gen 5 de 450 W ou mais"
+        ],
+        [
+          "GeForce RTX 5070 Ti",
+          "300 W",
+          "750 W",
+          "2 cabos PCIe de 8 pinos com adaptador ou 1 cabo PCIe Gen 5 de 300 W ou mais"
+        ],
+        [
+          "GeForce RTX 5070",
+          "250 W",
+          "650 W",
+          "2 cabos PCIe de 8 pinos com adaptador ou 1 cabo PCIe Gen 5 de 300 W ou mais"
+        ]
+      ],
+      "titulo": "Consumo da placa e potência de sistema indicada pela NVIDIA",
+      "colunaDestaque": 2,
+      "fonte": {
+        "nome": "NVIDIA — especificações da GeForce RTX 5080 e da família RTX 5070",
+        "url": "https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5080/"
+      },
+      "nota": "Valores das placas Founders Edition ou de referência. Modelos de outros fabricantes podem ter consumo e conectores diferentes."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A nota de rodapé da NVIDIA é a parte mais importante da tabela. Ela diz que o mínimo foi calculado com um PC equipado com o Ryzen 9 9950X, que a recomendação é uma fonte compatível com a especificação PCIe CEM 5.1, e que a necessidade pode mudar conforme a configuração. Ou seja: o número vale para aquele cenário, e não para qualquer máquina."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Na prática, se o seu PC tem mais coisas penduradas na fonte, como vários SSDs, muitas ventoinhas com iluminação, um processador que consome mais ou uma placa de outro fabricante com frequência maior de fábrica, o consumo sobe. É por isso que ninguém experiente monta um PC de topo com a fonte exatamente no mínimo. Mas também não é preciso exagerar: folga não é dobrar a potência."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Por que a fonte no mínimo é um risco"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A fonte trabalha melhor longe do limite. Perto da potência máxima, ela esquenta mais, a ventoinha gira mais rápido e o barulho aumenta. Além da potência, a NVIDIA recomenda, na mesma ficha, uma fonte compatível com a especificação PCIe CEM 5.1. Fonte antiga, sem essa compatibilidade ou sem os conectores certos, é o primeiro ponto a revisar quando a placa nova chega."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O sintoma clássico da fonte no limite é o PC que desliga ou reinicia sozinho no meio do jogo, sem tela azul. Não é a única causa possível, mas é das primeiras a investigar. O artigo [PC desligando sozinho](/blog/pc-desligando-sozinho-temperatura-fonte-ou-sistema) mostra como separar fonte, temperatura e sistema. E aqui vale a regra de sempre: fonte de alimentação não se abre em casa, nem para olhar."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Potência não é tudo. A eficiência, indicada pelo selo 80 Plus, diz quanto da energia da tomada vira energia útil e quanto vira calor dentro do gabinete. Num PC que passa horas em jogo pesado, isso aparece no calor e no barulho. O artigo [selo 80 Plus: de Bronze para Gold](/blog/selo-80-plus-o-que-muda-de-bronze-para-gold) explica a diferença."
+    },
+    {
+      "tipo": "destaque",
+      "tom": "atencao",
+      "texto": "Os cabos PCIe Gen 5 e os adaptadores das placas de topo precisam entrar até o fim, sem dobra forte logo na saída do conector. Use o cabo da própria fonte ou o adaptador que veio com a placa, e não emendas de terceiros. Se notar cheiro de queimado ou plástico derretido, desligue da tomada e leve a um técnico.",
+      "titulo": "Conector de energia da placa: encaixe completo"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Refrigeração do processador: o que vem e o que falta na caixa"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Muitos processadores de alto desempenho chegam sem cooler. Na página da AMD, o Ryzen 9 9950X aparece com TDP de 170 W, sem solução térmica incluída e com a recomendação de refrigeração líquida para desempenho ideal. O Ryzen 7 9800X3D, muito usado em PC gamer, tem TDP de 120 W, também vem sem cooler e leva a mesma recomendação."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O TDP, sigla para potência de projeto térmico, é uma referência do calor que o cooler precisa dissipar. A AMD informa ainda a temperatura máxima de operação, de 95 °C para os dois. Processadores modernos se protegem ao chegar perto desse limite reduzindo a frequência. O PC não queima, mas perde parte do desempenho que você pagou para ter."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A recomendação de refrigeração líquida não quer dizer que um bom air cooler não funcione. Ela diz o que a AMD considera ideal para extrair o máximo do chip. Um air cooler grande e bem instalado pode atender muitos casos, principalmente em jogo, que nem sempre usa todos os núcleos. Mas o cooler de entrada, pensado para processadores mais modestos, não é escolha para essa faixa."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Para saber se o seu processador está chegando ao limite, observe a temperatura durante o jogo. O artigo [como conferir a temperatura do computador sem instalar nada](/blog/como-conferir-a-temperatura-do-computador-sem-instalar-nada) mostra o caminho. Temperatura sempre colada no máximo é sinal de cooler pequeno, pasta térmica velha ou gabinete sem circulação."
+    },
+    {
+      "tipo": "chamada",
+      "tema": "pc-gamer"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "O gabinete fecha a conta do calor"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Fonte e coolers apenas movem o calor das peças para dentro do gabinete. Quem tira esse calor para fora é o fluxo de ar: ventoinhas puxando ar frio pela frente ou por baixo e expulsando ar quente por trás e por cima. Gabinete de frente fechada, com poucas entradas, pode prender o calor mesmo com peças boas dentro."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A placa de vídeo é a maior fonte de calor do PC gamer. A NVIDIA informa temperatura máxima de 88 °C para a RTX 5080, e placas de vídeo costumam reduzir a velocidade ao se aproximar desse limite. Placa que encosta no limite com frequência indica gabinete apertado, ventoinhas mal posicionadas ou poeira. Limpeza interna e boa disposição dos cabos ajudam mais do que parece."
+    },
+    {
+      "tipo": "pros-contras",
+      "pros": [
+        "A máquina mantém o desempenho em sessões longas de jogo",
+        "Menos barulho, porque fonte e coolers trabalham longe do limite",
+        "Espaço para trocar a placa de vídeo depois sem trocar a fonte",
+        "Menos risco de desligamentos e reinícios sob carga"
+      ],
+      "contras": [
+        "A fonte maior e o cooler melhor ocupam parte do orçamento",
+        "Refrigeração líquida pede gabinete com espaço para o radiador",
+        "Folga demais na fonte não traz ganho e só encarece",
+        "Mais ventoinhas pedem limpeza periódica de filtros"
+      ],
+      "titulo": "Fonte com folga e refrigeração reforçada"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Como equilibrar as peças antes de fechar a compra"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A conta começa pela placa de vídeo: veja a potência de sistema que o fabricante indica e acrescente uma folga razoável se o seu processador consome mais que o de referência ou se você pretende trocar a placa no futuro. Depois confira os conectores: a fonte precisa ter o cabo PCIe Gen 5 ou os cabos de 8 pinos em número suficiente."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "No processador, leia na página do fabricante se o cooler vem na caixa e qual refrigeração ele recomenda. Por fim, escolha o gabinete pelo fluxo de ar e pelo espaço para o radiador ou o cooler alto. O artigo [PC gamer equilibrado](/blog/pc-gamer-equilibrado-quando-a-placa-passa-do-resto) mostra como evitar gastar demais numa peça e de menos nas outras."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Montar um PC de alto desempenho com a Balão da Informática Anchieta"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A Balão da Informática Anchieta, loja física no Cambuí, em Campinas, monta o computador sob medida em [montagem de PC](/montagempc), escolhendo fonte, cooler e gabinete de acordo com a placa de vídeo e o processador. Veja também os [PCs gamer](/pcgamer) e as [fontes](/categoria/hardware-fontes) disponíveis. A loja envia computadores para todo o Brasil."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Se o seu PC atual desliga no jogo ou esquenta demais, a [assistência técnica](/manutencao) no mesmo endereço faz o diagnóstico antes de qualquer troca. Num PC de alto desempenho, fonte e refrigeração não são onde economizar: escolha pela placa e pelo processador, com folga, e não pelo mínimo da ficha."
+    },
+    {
+      "tipo": "chamada",
+      "tema": "montagem"
+    }
+  ],
+  "perguntas": [
+    {
+      "pergunta": "A potência de sistema da NVIDIA é a potência mínima da fonte?",
+      "resposta": "É a recomendação para o computador inteiro, calculada pela NVIDIA com um Ryzen 9 9950X. Outra configuração pode pedir mais, como avisa a própria nota da ficha."
+    },
+    {
+      "pergunta": "Preciso de fonte nova para usar o cabo PCIe Gen 5?",
+      "resposta": "Não necessariamente: as placas Founders Edition trazem adaptador para cabos de 8 pinos. Mas a NVIDIA recomenda fonte compatível com a especificação PCIe CEM 5.1."
+    },
+    {
+      "pergunta": "Air cooler serve para o Ryzen 7 9800X3D?",
+      "resposta": "A AMD recomenda refrigeração líquida para desempenho ideal, mas um air cooler grande e bem instalado pode atender muitos usos. Cooler de entrada não é indicado para essa faixa."
+    },
+    {
+      "pergunta": "Como saber se a fonte do meu PC está no limite?",
+      "resposta": "Desligamentos ou reinícios sob carga, sem tela azul, são o sinal mais comum, mas há outras causas. Não abra a fonte: leve o PC para diagnóstico."
+    },
+    {
+      "pergunta": "Folga maior na fonte sempre é melhor?",
+      "resposta": "Até certo ponto. Uma folga razoável deixa a fonte trabalhar com conforto e permite trocar a placa depois; potência muito acima do necessário só encarece."
+    }
+  ],
+  "fontes": [
+    {
+      "nome": "GeForce RTX 5080 — especificações — NVIDIA",
+      "url": "https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5080/",
+      "data": "dezembro de 2026"
+    },
+    {
+      "nome": "GeForce RTX 5070 Family — especificações — NVIDIA",
+      "url": "https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5070-family/",
+      "data": "dezembro de 2026"
+    },
+    {
+      "nome": "AMD Ryzen 9 9950X — especificações — AMD",
+      "url": "https://www.amd.com/en/products/processors/desktops/ryzen/9000-series/amd-ryzen-9-9950x.html",
+      "data": "dezembro de 2026"
+    },
+    {
+      "nome": "AMD Ryzen 7 9800X3D — especificações — AMD",
+      "url": "https://www.amd.com/en/products/processors/desktops/ryzen/9000-series/amd-ryzen-7-9800x3d.html",
+      "data": "dezembro de 2026"
+    }
+  ]
+}
