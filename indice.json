@@ -2,6 +2,21 @@
   "versao": 1,
   "artigos": [
     {
+      "slug": "transcrever-reuniao-e-resumir-documento-no-computador",
+      "titulo": "Transcrever reunião no próprio computador: o que a máquina precisa ter",
+      "resumo": "Transcrever reunião e resumir documento sem mandar nada para a nuvem é possível. Veja quanta memória, placa de vídeo e disco cada etapa pede no seu computador.",
+      "categoria": "ia",
+      "etiquetas": [
+        "ia local",
+        "transcrição",
+        "memória",
+        "placa de vídeo"
+      ],
+      "capa": null,
+      "publicadoEm": "2026-12-06T09:00:00.000Z",
+      "minutos": 9
+    },
+    {
       "slug": "como-liberar-espaco-no-iphone-sem-apagar-fotos",
       "titulo": "Como liberar espaço no iPhone sem apagar fotos",
       "resumo": "Dá para liberar espaço no iPhone sem perder nenhuma foto: veja o que o próprio iPhone recomenda, como desinstalar apps sem perder dados e otimizar as fotos.",
@@ -1859,5 +1874,5 @@
       "minutos": 10
     }
   ],
-  "atualizadoEm": "2026-12-04T23:25:20.032Z"
+  "atualizadoEm": "2026-12-05T23:28:53.039Z"
 }

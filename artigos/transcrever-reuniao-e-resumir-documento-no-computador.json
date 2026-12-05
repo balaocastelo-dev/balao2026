@@ -1,0 +1,259 @@
+{
+  "slug": "transcrever-reuniao-e-resumir-documento-no-computador",
+  "titulo": "Transcrever reunião no próprio computador: o que a máquina precisa ter",
+  "resumo": "Transcrever reunião e resumir documento sem mandar nada para a nuvem é possível. Veja quanta memória, placa de vídeo e disco cada etapa pede no seu computador.",
+  "categoria": "ia",
+  "etiquetas": [
+    "ia local",
+    "transcrição",
+    "memória",
+    "placa de vídeo"
+  ],
+  "capa": null,
+  "publicadoEm": "2026-12-06T09:00:00.000Z",
+  "seo": {
+    "titulo": "Transcrever reunião no computador: o que a máquina precisa"
+  },
+  "blocos": [
+    {
+      "tipo": "paragrafo",
+      "texto": "Você grava reuniões, aulas ou atendimentos e gostaria de transformar o áudio em texto e depois em um resumo, sem enviar a conversa para um serviço na internet. A pergunta é se o seu computador dá conta de transcrever reunião e resumir documento sozinho, e o que ele precisaria ter para isso funcionar sem virar uma espera de horas."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O engano comum é achar que isso exige um computador caríssimo. A transcrição, na verdade, é a parte leve: modelos abertos de reconhecimento de fala rodam até sem placa de vídeo. O que pesa é o resumo de textos longos, feito por um modelo de linguagem. Ali a memória, principalmente a da placa de vídeo, decide o tamanho do documento que cabe."
+    },
+    {
+      "tipo": "resumo",
+      "itens": [
+        "A **transcrição** roda em quase qualquer computador recente; a placa de vídeo só deixa o trabalho mais rápido.",
+        "O **resumo** de documentos longos é a etapa exigente: quanto maior o texto, mais memória o modelo precisa.",
+        "Pela documentação do Ollama, placas com **menos de 24 GB** de memória começam com uma janela de contexto menor.",
+        "Separe **espaço em disco** para os modelos: a instalação pede alguns gigabytes e cada modelo ocupa mais."
+      ]
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "As duas etapas: ouvir e resumir"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Quando se fala em transcrever e resumir no computador, são duas tarefas diferentes, feitas por programas diferentes. A primeira é o reconhecimento de fala: um modelo escuta o áudio e escreve o que foi dito. A segunda é o resumo: um modelo de linguagem lê esse texto e devolve os pontos principais, as decisões e as tarefas combinadas."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Separar as duas ajuda na hora de escolher a máquina. Um computador pode ser ótimo na primeira e limitado na segunda. Por isso vale perguntar o que você faz mais: se o que importa é ter o texto da reunião para consultar depois, a exigência é baixa. Se você quer jogar um relatório inteiro e pedir uma síntese, a conversa muda."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Mas há um ponto em comum: tudo acontece dentro do computador. O áudio e o texto não saem da máquina, o que é a razão principal de muita gente preferir esse caminho. O artigo [IA no computador ou IA na nuvem](/blog/ia-no-computador-ou-ia-na-nuvem-o-que-muda) compara os dois jeitos com mais calma."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Transcrição: o que o Whisper e o whisper.cpp pedem"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O modelo aberto mais conhecido para transcrever áudio é o Whisper, publicado pela OpenAI com o código disponível no GitHub. Ele vem em seis tamanhos, do tiny ao large, mais uma versão turbo. Quanto maior o modelo, mais preciso ele costuma ser e mais memória da placa de vídeo pede, segundo a tabela do próprio projeto."
+    },
+    {
+      "tipo": "tabela",
+      "colunas": [
+        "Tamanho",
+        "Whisper original (memória da placa)",
+        "whisper.cpp (memória total)"
+      ],
+      "linhas": [
+        [
+          "tiny",
+          "cerca de 1 GB",
+          "cerca de 273 MB"
+        ],
+        [
+          "base",
+          "cerca de 1 GB",
+          "cerca de 388 MB"
+        ],
+        [
+          "small",
+          "cerca de 2 GB",
+          "cerca de 852 MB"
+        ],
+        [
+          "medium",
+          "cerca de 5 GB",
+          "cerca de 2,1 GB"
+        ],
+        [
+          "large",
+          "cerca de 10 GB",
+          "cerca de 3,9 GB"
+        ],
+        [
+          "turbo",
+          "cerca de 6 GB",
+          "não listado"
+        ]
+      ],
+      "titulo": "Memória aproximada por tamanho de modelo de transcrição",
+      "colunaDestaque": 2,
+      "fonte": {
+        "nome": "openai/whisper e ggml-org/whisper.cpp — README no GitHub",
+        "url": "https://github.com/openai/whisper"
+      },
+      "nota": "Valores aproximados informados pelos projetos. O uso real varia com o programa, a versão e as configurações."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A segunda coluna mostra uma versão reescrita em C e C++, o whisper.cpp, que roda o mesmo modelo gastando bem menos memória. O projeto informa que funciona só com o processador, aceita placas NVIDIA e AMD e é otimizado para os chips da Apple. Com ele, até o modelo grande cabe com folga em um computador com 16 GB de memória."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Duas observações antes de decidir. A primeira: o projeto do Whisper avisa que a qualidade varia bastante de idioma para idioma, e o português não é o caso mais forte em todos os tamanhos. Por isso o modelo pequeno pode não bastar para uma reunião com termos técnicos. A segunda: a versão turbo é uma variante otimizada do large-v3, mais rápida com pequena perda de precisão."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Na prática, sem placa de vídeo a transcrição funciona, só demora mais. Para quem transcreve uma reunião por semana, isso basta. Para quem transcreve várias horas por dia, uma placa de vídeo com memória para o modelo médio ou grande poupa muito tempo. Mas não é preciso uma placa de topo: pela tabela, de 6 GB a 10 GB de memória de vídeo já atendem aos maiores modelos."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Resumo de documento: onde a memória faz diferença"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O resumo é feito por um modelo de linguagem, o mesmo tipo de programa que conversa com você em um assistente de IA, só que rodando no seu computador. Uma ferramenta comum para isso é o Ollama, que baixa e executa modelos abertos. Aqui entra um conceito novo: a janela de contexto, que é quanto texto o modelo consegue considerar de uma vez."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A janela é medida em tokens, pedaços de palavras. Um documento longo ou a transcrição de uma reunião de uma hora ocupam muitos tokens. Se o texto não cabe na janela, o modelo perde o começo ou o programa precisa dividir o trabalho em partes, o que deixa o resumo menos fiel. E janela maior pede mais memória."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A documentação do Ollama deixa isso explícito. Por padrão, ele usa 4 mil tokens de contexto em placas com menos de 24 GiB de memória, 32 mil entre 24 e 48 GiB e 256 mil a partir de 48 GiB. A mesma página avisa que aumentar o contexto aumenta a memória necessária. É possível mudar o valor, desde que a placa tenha espaço para isso."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O comando ollama ps mostra quanto do modelo está na placa de vídeo e quanto foi para o processador. Quando parte vai para o processador, tudo fica mais lento. Esse é o sinal de que o modelo, ou a janela escolhida, passou do que a placa comporta. Mas atenção: para resumir textos curtos, como um e-mail longo ou uma ata, a janela padrão costuma bastar."
+    },
+    {
+      "tipo": "destaque",
+      "tom": "atencao",
+      "texto": "Rodar no computador evita mandar o áudio para fora, mas o arquivo fica gravado no disco. Avise os participantes de que a reunião será gravada, guarde as transcrições em pasta protegida e apague o que não precisa mais. O artigo sobre [proteger seus dados ao usar assistentes de IA](/blog/como-proteger-seus-dados-ao-usar-assistentes-de-ia) traz outros cuidados.",
+      "titulo": "Conteúdo sensível continua sensível"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Que computador escolher para cada uso"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Para transcrever de vez em quando, um computador recente com 16 GB de memória e SSD resolve, usando o whisper.cpp no processador. A espera é maior, mas o resultado é o mesmo do modelo rodando na placa. Esse perfil serve bem a quem grava aulas ou reuniões curtas e não tem pressa para ter o texto."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Para transcrever todo dia e resumir atas e relatórios curtos, uma placa de vídeo com memória entre 8 GB e 16 GB faz diferença. Ela roda o Whisper grande com folga e um modelo de linguagem de tamanho médio com a janela padrão. É o equilíbrio que atende a maioria dos escritórios que querem manter tudo dentro de casa."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Para resumir documentos longos inteiros, de uma só vez, a memória da placa vira o fator principal. É aí que entram as placas de 24 GB ou mais, ou os Macs com bastante memória unificada. Mas antes de partir para essa faixa, vale testar dividir o documento em partes: muitas vezes o resultado atende sem trocar de máquina."
+    },
+    {
+      "tipo": "pros-contras",
+      "pros": [
+        "O áudio e o texto não saem da máquina",
+        "Não depende de internet nem de assinatura",
+        "A transcrição roda até sem placa de vídeo",
+        "Você escolhe o modelo e pode trocá-lo quando quiser"
+      ],
+      "contras": [
+        "Resumir documentos longos pede bastante memória de vídeo",
+        "Exige instalar e configurar programas",
+        "A qualidade em português varia conforme o tamanho do modelo",
+        "Os modelos ocupam espaço considerável no disco"
+      ],
+      "titulo": "Transcrever e resumir no próprio computador"
+    },
+    {
+      "tipo": "chamada",
+      "tema": "ia-local"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Disco, memória e notebook: o que não pode faltar"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O disco costuma ser esquecido. A documentação do Ollama para Windows pede ao menos 4 GB de espaço para a instalação, e avisa que os modelos ocupam de dezenas a centenas de gigabytes, conforme quantos e quais você baixa. Somando gravações de áudio e transcrições, um SSD de 1 TB deixa folga. O artigo [SSD de 500 GB ou de 1 TB](/blog/ssd-de-500-gb-ou-1-tb-quanto-espaco-voce-usa) ajuda a calcular."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A memória do sistema também conta. Quando o modelo não cabe inteiro na placa, a parte que sobra vai para a memória comum, e 16 GB viram o mínimo confortável. Em notebook, o cuidado é dobrado: a placa de vídeo de notebook costuma ter menos memória que a de desktop, e nada disso é trocado depois. O artigo [notebook para usar IA](/blog/notebook-para-usar-ia-o-que-olhar-antes-de-comprar) detalha o que olhar."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Montar ou adaptar a máquina na Balão da Informática Anchieta"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Se você quer transcrever e resumir sem mandar nada para fora, a Balão da Informática Anchieta, no Cambuí, em Campinas, tem uma seleção de [computadores para rodar IA local](/ia-local) e monta a máquina sob medida em [montagem de PC](/montagempc), com a memória de vídeo pensada para o tamanho do documento que você resume. Você pode ver o computador ligado e testar antes de pagar."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Se o seu computador atual já tem uma base boa, a [assistência técnica](/manutencao) avalia se um upgrade de memória, de SSD ou de placa de vídeo resolve. Para transcrever reuniões de vez em quando, comece pelo que você tem; troque de máquina só quando o resumo de documentos longos virar rotina."
+    },
+    {
+      "tipo": "chamada",
+      "tema": "upgrade"
+    }
+  ],
+  "perguntas": [
+    {
+      "pergunta": "Dá para transcrever áudio sem placa de vídeo?",
+      "resposta": "Dá. O whisper.cpp roda os modelos do Whisper só com o processador. A transcrição demora mais, mas o texto sai igual ao do modelo rodando na placa de vídeo."
+    },
+    {
+      "pergunta": "O Whisper entende português?",
+      "resposta": "Entende, mas a precisão varia conforme o idioma e o tamanho do modelo, como avisa o próprio projeto. Para reuniões com termos técnicos, os modelos médio, grande ou turbo costumam errar menos."
+    },
+    {
+      "pergunta": "Quanta memória de vídeo preciso para resumir um documento longo?",
+      "resposta": "Depende do tamanho do texto e do modelo. Pela documentação do Ollama, placas com menos de 24 GiB começam com uma janela de contexto de 4 mil tokens; janelas maiores pedem mais memória."
+    },
+    {
+      "pergunta": "Notebook serve para transcrever reuniões?",
+      "resposta": "Serve, principalmente para transcrição. Para resumir documentos longos, a memória da placa de vídeo do notebook costuma ser o limite, e ela não pode ser trocada depois."
+    },
+    {
+      "pergunta": "Os arquivos ficam seguros se tudo roda no computador?",
+      "resposta": "O áudio não sai da máquina, mas fica gravado no disco. Guarde as transcrições em pasta protegida, faça backup e apague o que não precisa mais."
+    }
+  ],
+  "fontes": [
+    {
+      "nome": "openai/whisper — README (Available models and languages) — GitHub",
+      "url": "https://github.com/openai/whisper",
+      "data": "dezembro de 2026"
+    },
+    {
+      "nome": "ggml-org/whisper.cpp — README (Memory usage) — GitHub",
+      "url": "https://github.com/ggml-org/whisper.cpp",
+      "data": "dezembro de 2026"
+    },
+    {
+      "nome": "Context length — Ollama",
+      "url": "https://docs.ollama.com/context-length",
+      "data": "dezembro de 2026"
+    },
+    {
+      "nome": "Ollama Windows — Filesystem requirements — Ollama",
+      "url": "https://docs.ollama.com/windows",
+      "data": "dezembro de 2026"
+    }
+  ]
+}
