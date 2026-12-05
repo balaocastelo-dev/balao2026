@@ -1,0 +1,156 @@
+{
+  "slug": "qual-placa-de-video-eu-tenho-como-descobrir-no-windows",
+  "titulo": "Qual placa de vídeo eu tenho? Como descobrir pelo Windows em um minuto",
+  "resumo": "Descubra qual placa de vídeo o seu computador tem sem abrir o gabinete: três caminhos no Windows 11 e como saber se ela é integrada ou dedicada.",
+  "categoria": "hardware",
+  "etiquetas": [
+    "placa de vídeo",
+    "windows",
+    "diagnóstico",
+    "pc gamer"
+  ],
+  "capa": null,
+  "publicadoEm": "2026-12-06T21:00:00.000Z",
+  "formato": "dica",
+  "roteiro": {
+    "fala": "Quer saber qual placa de vídeo tem no seu computador, sem abrir nada? É rápido. Aperte Control, Shift e Esc para abrir o Gerenciador de Tarefas. Vá em Desempenho e clique em GPU. O nome da placa aparece no canto de cima, junto com a memória dela. Se aparecer GPU zero e GPU um, o computador tem duas: uma integrada e uma dedicada. Com esse nome em mãos, fica fácil ver se um jogo roda.",
+    "titulo": "Qual placa de vídeo eu tenho?",
+    "destaques": [
+      "Ctrl + Shift + Esc",
+      "Desempenho > GPU",
+      "GPU 0 e GPU 1: duas placas",
+      "Memória dedicada na tela"
+    ],
+    "legenda": "Descubra em um minuto qual placa de vídeo o seu computador tem, sem abrir o gabinete e sem instalar nada. A dica completa, com outros dois caminhos no Windows, está no blog.",
+    "hashtags": [
+      "placadevideo",
+      "windows",
+      "pcgamer",
+      "dicas",
+      "informatica",
+      "campinas"
+    ]
+  },
+  "seo": {
+    "titulo": "Qual placa de vídeo eu tenho? Descubra pelo Windows"
+  },
+  "blocos": [
+    {
+      "tipo": "paragrafo",
+      "texto": "Para saber qual placa de vídeo o seu computador tem, abra o Gerenciador de Tarefas com Ctrl + Shift + Esc, vá em Desempenho e clique em GPU. O nome da placa aparece no canto superior direito. Não precisa abrir o gabinete nem instalar programa: o próprio Windows mostra, e há mais dois caminhos se esse não aparecer."
+    },
+    {
+      "tipo": "resumo",
+      "itens": [
+        "O caminho mais rápido é o **Gerenciador de Tarefas**, em Desempenho, GPU.",
+        "Também dá para ver em **Configurações**, em Sistema, Tela, Vídeo avançado, e na ferramenta **dxdiag**.",
+        "Se aparecerem **GPU 0 e GPU 1**, o computador tem duas placas, em geral uma integrada e uma dedicada."
+      ]
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Três caminhos no Windows 11"
+    },
+    {
+      "tipo": "lista",
+      "ordenada": true,
+      "itens": [
+        "**Gerenciador de Tarefas.** Aperte Ctrl + Shift + Esc ou clique com o botão direito no botão Iniciar e escolha Gerenciador de Tarefas. Vá em Desempenho e clique em GPU, normalmente no fim da lista. O fabricante e o modelo aparecem no canto superior direito, com a memória da placa logo abaixo dos gráficos.",
+        "**Configurações.** Abra Configurações, vá em Sistema e depois em Tela. Desça até Configurações relacionadas e entre em Vídeo avançado. A marca e o modelo aparecem em Informações de exibição.",
+        "**dxdiag.** Aperte Windows + R, digite dxdiag e confirme. Na aba Exibição, o nome da placa aparece na parte Dispositivo. A Microsoft indica essa ferramenta para quem quer conferir se placa e driver atendem aos requisitos de um jogo."
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Os três mostram a mesma informação, só que em lugares diferentes. O Gerenciador de Tarefas tem a vantagem de mostrar também o uso da placa em tempo real, o que ajuda a ver se um jogo ou programa está mesmo usando a placa de vídeo. Para anotar o nome e mandar para alguém, qualquer um dos três serve."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Integrada ou dedicada: o que o nome diz"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A Microsoft explica que existem dois tipos de placa de vídeo. A integrada fica no próprio processador ou na placa-mãe, gasta menos energia e é comum em notebooks e computadores de escritório. A dedicada é uma placa separada, com memória própria, maior e mais forte, indicada para jogos, edição de vídeo e projetos."
+    },
+    {
+      "tipo": "tabela",
+      "colunas": [
+        "O que aparece",
+        "O que costuma indicar"
+      ],
+      "linhas": [
+        [
+          "Só uma GPU, com nome de processador ou gráficos integrados",
+          "Placa integrada, sem placa dedicada instalada"
+        ],
+        [
+          "GPU 0 e GPU 1, cada uma com um nome",
+          "Duas placas: uma integrada e uma dedicada"
+        ],
+        [
+          "Memória dedicada de vários gigabytes",
+          "Placa dedicada com memória própria"
+        ],
+        [
+          "Adaptador de vídeo básico da Microsoft",
+          "O driver da placa não está instalado"
+        ]
+      ],
+      "titulo": "Como reconhecer o tipo de placa pelo que o Windows mostra",
+      "colunaDestaque": 0,
+      "fonte": {
+        "nome": "Microsoft — How to Check Your GPU and Why It Matters",
+        "url": "https://www.microsoft.com/en-us/windows/learning-center/how-to-check-gpu"
+      }
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Em notebook com duas placas, a numeração não diz qual é a mais forte: confira o nome de cada uma. E se aparecer o adaptador básico da Microsoft no lugar do nome, o Windows está usando um driver genérico. Instalar o driver do fabricante costuma resolver e deixar a placa render o que deve."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Quando a dica não resolve"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Esses caminhos dependem de o computador ligar e dar imagem. Se a tela fica preta, o problema é outro, e o artigo [computador liga mas não dá imagem](/blog/computador-liga-mas-nao-da-imagem) mostra por onde começar. Se o nome aparece mas jogos travam ou a imagem falha, pode ser driver, temperatura ou a própria placa: aí vale um diagnóstico na [assistência técnica](/manutencao)."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Com o nome em mãos, fica fácil comparar com o que um jogo ou programa pede, ou planejar uma troca. O artigo [PC gamer equilibrado](/blog/pc-gamer-equilibrado-quando-a-placa-passa-do-resto) ajuda a ver se a placa combina com o resto do computador, e a Balão da Informática Anchieta, no Cambuí, em Campinas, tem [placas de vídeo](/categoria/hardware-placa-de-video-vga) para quem decidir trocar."
+    },
+    {
+      "tipo": "chamada",
+      "tema": "placas-de-video"
+    }
+  ],
+  "perguntas": [
+    {
+      "pergunta": "Dá para ver a memória da placa de vídeo sem abrir o computador?",
+      "resposta": "Dá. O Gerenciador de Tarefas, em Desempenho, GPU, mostra a memória dedicada da placa logo abaixo dos gráficos. O dxdiag também mostra, na aba Exibição."
+    },
+    {
+      "pergunta": "Meu notebook mostra GPU 0 e GPU 1. Qual ele usa nos jogos?",
+      "resposta": "Em geral, a dedicada entra nos programas pesados e a integrada no uso leve, para poupar bateria. Abra um jogo e veja no Gerenciador de Tarefas qual GPU sobe de uso."
+    },
+    {
+      "pergunta": "Aparece adaptador de vídeo básico da Microsoft. A placa queimou?",
+      "resposta": "Nem sempre. Costuma indicar que o driver da placa não está instalado. Instale o driver do fabricante; se o nome continuar sem aparecer, leve para diagnóstico."
+    }
+  ],
+  "fontes": [
+    {
+      "nome": "How to Check Your GPU and Why It Matters — Microsoft Windows",
+      "url": "https://www.microsoft.com/en-us/windows/learning-center/how-to-check-gpu",
+      "data": "dezembro de 2026"
+    },
+    {
+      "nome": "How to Check PC Specs — Microsoft Windows",
+      "url": "https://www.microsoft.com/en-us/windows/learning-center/how-to-check-pc-specs",
+      "data": "dezembro de 2026"
+    }
+  ]
+}
