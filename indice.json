@@ -2,6 +2,21 @@
   "versao": 1,
   "artigos": [
     {
+      "slug": "amd-adrenalin-26-12-1-gravacao-excessiva-ssd-radeon-antigas",
+      "titulo": "AMD corrige gravação excessiva no SSD em Radeon RX 400, RX 500 e Vega",
+      "resumo": "O driver AMD Adrenalin 26.12.1 corrige gravações excessivas no disco do sistema em placas Radeon RX 400, RX 500 e Vega. Veja quem deve atualizar e como.",
+      "categoria": "noticias",
+      "etiquetas": [
+        "placa de vídeo",
+        "driver",
+        "ssd",
+        "atualização"
+      ],
+      "capa": null,
+      "publicadoEm": "2026-12-06T15:00:00.000Z",
+      "minutos": 3
+    },
+    {
       "slug": "comprar-notebook-a-distancia-o-que-perguntar-antes-de-fechar",
       "titulo": "Comprar notebook à distância: o que perguntar antes de fechar",
       "resumo": "Vai comprar notebook à distância, de uma loja em outra cidade? Veja as perguntas que evitam surpresa na chegada e o que a lei garante em compra fora da loja.",
@@ -1890,5 +1905,5 @@
       "minutos": 10
     }
   ],
-  "atualizadoEm": "2026-12-05T23:29:03.474Z"
+  "atualizadoEm": "2026-12-05T23:29:09.495Z"
 }
