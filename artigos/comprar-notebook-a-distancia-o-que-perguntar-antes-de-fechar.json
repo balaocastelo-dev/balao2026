@@ -1,0 +1,238 @@
+{
+  "slug": "comprar-notebook-a-distancia-o-que-perguntar-antes-de-fechar",
+  "titulo": "Comprar notebook à distância: o que perguntar antes de fechar",
+  "resumo": "Vai comprar notebook à distância, de uma loja em outra cidade? Veja as perguntas que evitam surpresa na chegada e o que a lei garante em compra fora da loja.",
+  "categoria": "guias",
+  "etiquetas": [
+    "notebooks",
+    "compra à distância",
+    "garantia",
+    "envio"
+  ],
+  "capa": null,
+  "publicadoEm": "2026-12-06T12:00:00.000Z",
+  "formato": "brasil",
+  "blocos": [
+    {
+      "tipo": "paragrafo",
+      "texto": "Você encontrou o notebook certo numa loja de outra cidade, mas não vai poder ir até lá ver. A dúvida é como comprar notebook à distância sem receber uma máquina diferente da que imaginou: memória menor, tela de outro tipo, teclado sem cedilha ou carregador que não veio. Quase tudo isso se resolve com as perguntas certas antes de pagar."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O engano comum é achar que a ficha do anúncio basta. Ela mostra o processador e a memória, mas costuma esconder o que mais pesa no dia a dia: se a memória pode ser ampliada, como é a tela, que versão do Windows vem instalada. A boa notícia é que a lei protege quem compra fora da loja, e a conversa por escrito vira a sua prova."
+    },
+    {
+      "tipo": "resumo",
+      "itens": [
+        "Confirme **quem é a loja**: nome empresarial, CNPJ e endereço físico, como pede o decreto do comércio eletrônico.",
+        "Peça o **código exato do modelo**, e não só o nome comercial: dois notebooks com o mesmo nome podem ter peças diferentes.",
+        "Pergunte o que a ficha esconde: **memória soldada ou com encaixe**, tipo de tela, padrão do teclado e o que vem na caixa.",
+        "Guarde a conversa e a nota: o CDC dá **7 dias** de arrependimento em compra fora da loja e **90 dias** para reclamar de vício aparente."
+      ]
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Antes do notebook, confirme quem está vendendo"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A primeira pergunta não é sobre a máquina, é sobre a loja. O Decreto nº 7.962, de 2013, que regula o comércio eletrônico, manda o vendedor mostrar em local de destaque o nome empresarial, o CNPJ, o endereço físico e os meios de contato. Se essas informações não aparecem ou a loja desconversa quando você pede, desconfie antes de qualquer outra coisa."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Com o nome e o CNPJ em mãos, procure o endereço no mapa e veja se existe uma loja de verdade ali. Uma loja física que envia para outros estados costuma mostrar o endereço com tranquilidade. Mas atenção: endereço bonito não substitui o resto. Ele só confirma que existe alguém para responder se algo der errado depois da entrega."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O mesmo decreto pede que a loja informe as condições completas da oferta, incluindo formas de pagamento e a forma de entrega, e que confirme o pedido logo depois da compra. Se a conversa é pelo WhatsApp, peça que esses pontos venham por escrito na própria conversa. O artigo [comprar PC gamer online com segurança](/blog/comprar-pc-gamer-online-com-seguranca) traz outros sinais de anúncio furado."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "O modelo exato: o nome comercial não basta"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Fabricantes usam o mesmo nome comercial para várias configurações. Dois notebooks vendidos com o mesmo nome podem ter processadores, telas e quantidades de memória diferentes. Por isso, peça o código completo do modelo, que aparece na etiqueta embaixo do aparelho ou na caixa. Com ele, você confere a ficha no site do fabricante antes de pagar."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Se o notebook for seminovo, peça uma foto da etiqueta com o número de série legível. Esse número volta a aparecer quando a máquina chegar e amarra o que foi combinado ao que foi entregue. O artigo [como identificar o modelo exato do notebook](/blog/como-identificar-o-modelo-exato-do-notebook) mostra onde encontrar esse código no Windows e na etiqueta."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Outra prova simples é pedir uma foto ou vídeo da tela de especificações do Windows, com o aparelho ligado. A Microsoft mostra, nas suas páginas de ajuda, que Configurações, o Gerenciador de Tarefas e o msinfo32 exibem processador, memória e placa de vídeo. Mas lembre: isso confirma o que está instalado hoje, e não o que pode ser trocado depois."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "As perguntas que a ficha não responde"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Com a loja e o modelo confirmados, vem a parte que mais evita arrependimento. São perguntas curtas, que qualquer vendedor que conhece o produto responde em minutos. Se a resposta for vaga, peça para ele conferir no aparelho. A tabela abaixo reúne as principais e o motivo de cada uma, para você copiar na conversa."
+    },
+    {
+      "tipo": "tabela",
+      "colunas": [
+        "Pergunte",
+        "Por que importa"
+      ],
+      "linhas": [
+        [
+          "A memória é soldada ou tem encaixe livre?",
+          "Define se dá para ampliar depois ou se a compra é definitiva"
+        ],
+        [
+          "Qual é o tipo de SSD e há espaço para um segundo?",
+          "Indica se o armazenamento pode crescer sem trocar o disco"
+        ],
+        [
+          "A tela é IPS, VA, TN ou OLED, e qual a resolução?",
+          "Muda ângulo de visão, cores e nitidez no uso diário"
+        ],
+        [
+          "O teclado é padrão brasileiro, com cedilha?",
+          "Importados às vezes vêm em outro padrão"
+        ],
+        [
+          "Qual Windows vem instalado e ativado?",
+          "Home e Pro têm recursos diferentes, e a ativação precisa ser válida"
+        ],
+        [
+          "O carregador original vem na caixa?",
+          "Carregador de outra potência pode não dar conta"
+        ],
+        [
+          "É novo, de vitrine ou seminovo?",
+          "Muda o estado da bateria, da embalagem e da garantia contratual"
+        ]
+      ],
+      "titulo": "Perguntas para fazer antes de fechar a compra do notebook",
+      "colunaDestaque": 0,
+      "nota": "Peça que as respostas venham por escrito na conversa. É o registro do que foi combinado."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Duas perguntas merecem atenção especial. A da memória, porque muitos notebooks finos vêm com ela soldada na placa, e então 8 GB serão 8 GB para sempre. E a do estado do aparelho: notebook de vitrine ou seminovo pode ser ótima compra, mas a bateria já teve uso. Nesse caso, peça o relatório de bateria, que o Windows gera com o comando powercfg /batteryreport."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Mas não exagere no questionário. Se você vai usar o notebook para estudar e navegar, o tipo exato do SSD importa pouco. Concentre-se no que muda a sua rotina: memória, tela, teclado e bateria. O artigo [notebook seminovo com garantia vale a pena?](/blog/notebook-seminovo-com-garantia-vale-a-pena) ajuda a pesar o seminovo."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "O que a lei garante quando a compra é fora da loja"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O artigo 49 do Código de Defesa do Consumidor diz que, quando a contratação ocorre fora do estabelecimento comercial, você pode desistir em até 7 dias, contados da assinatura ou do recebimento do produto. Se desistir, os valores pagos devem ser devolvidos de imediato e corrigidos. O decreto do comércio eletrônico completa: a loja precisa informar como exercer esse direito."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Além disso, o artigo 26 do CDC dá 90 dias para reclamar de vício aparente em produto durável, como um notebook, contados da entrega. A garantia que a loja ou o fabricante oferecem é contratual, complementar à legal, e deve vir em termo escrito, segundo o artigo 50. Pergunte qual é essa garantia e onde ela é atendida."
+    },
+    {
+      "tipo": "destaque",
+      "tom": "dica",
+      "texto": "Quando você mora em outro estado, a pergunta prática é como o aparelho volta para análise, se precisar. Peça que a loja explique por escrito. O artigo [garantia de PC comprado em Campinas e usado em outro estado](/blog/garantia-de-pc-comprado-em-campinas-usado-em-outro-estado) detalha esse caminho.",
+      "titulo": "Combine onde a garantia é atendida"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Mas o arrependimento não é uma garantia estendida. Ele existe porque você não viu o produto antes de comprar, e serve para devolver o que não atendeu à sua expectativa. Se o problema aparece depois desse prazo, o caminho passa a ser a garantia legal e a contratual. Por isso a conferência na chegada é tão importante."
+    },
+    {
+      "tipo": "pros-contras",
+      "pros": [
+        "Acesso a lojas e modelos que não existem na sua cidade",
+        "Direito de arrependimento em compra fora da loja",
+        "A conversa por escrito registra tudo o que foi combinado",
+        "Dá para conferir a ficha pelo código do modelo antes de pagar"
+      ],
+      "contras": [
+        "Você não sente o teclado nem vê a tela antes",
+        "Devolução e garantia dependem de envio",
+        "Exige mais perguntas e mais atenção na chegada",
+        "Resposta vaga do vendedor deixa dúvidas que só a entrega revela"
+      ],
+      "titulo": "Comprar notebook à distância"
+    },
+    {
+      "tipo": "chamada",
+      "tema": "notebooks"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Quando a caixa chegar: os primeiros minutos"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Antes de abrir, fotografe a caixa por todos os lados, principalmente se houver amassado ou fita violada. Depois, confira o número de série na etiqueta do notebook e compare com a nota fiscal e com a foto da conversa. Ligue, veja se a tela não tem manchas nem pixels apagados e teste o teclado, as portas e o carregador."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Abra a tela de especificações do Windows e confira processador, memória e armazenamento contra o que foi combinado. Se algo não bate, avise a loja por escrito no mesmo dia, com fotos. O artigo [envio de PC montado para outro estado](/blog/como-funciona-o-envio-de-pc-montado-para-outro-estado) traz a lista de conferência para a chegada."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Comprar notebook da Balão da Informática Anchieta de outra cidade"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A Balão da Informática Anchieta é uma loja física no Cambuí, em Campinas, e envia computadores e notebooks para todo o Brasil. O atendimento no WhatsApp é feito por pessoas da equipe, que respondem às perguntas da tabela acima com o aparelho na mão. Veja os [notebooks](/notebooks) e os [seminovos](/seminovos) disponíveis."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A loja tem assistência técnica no mesmo endereço, o que ajuda quando a dúvida é sobre memória, SSD ou bateria antes do envio. Se você não pode ir até a loja, faça as perguntas, peça as respostas por escrito e guarde a conversa: é assim que se compra notebook à distância com segurança."
+    },
+    {
+      "tipo": "chamada",
+      "tema": "seminovos"
+    }
+  ],
+  "perguntas": [
+    {
+      "pergunta": "Posso devolver o notebook comprado pela internet se não gostar?",
+      "resposta": "Pelo artigo 49 do CDC, em compra fora do estabelecimento você pode desistir em até 7 dias, contados do recebimento. Os valores pagos devem ser devolvidos de imediato e corrigidos."
+    },
+    {
+      "pergunta": "Como saber se a memória do notebook pode ser ampliada?",
+      "resposta": "Pergunte ao vendedor se a memória é soldada ou se há encaixe livre, e confira pelo código exato do modelo no site do fabricante. Em muitos notebooks finos ela é soldada."
+    },
+    {
+      "pergunta": "Que documento devo guardar depois da compra à distância?",
+      "resposta": "A nota fiscal, o termo de garantia, as fotos da caixa na chegada e a conversa com o que foi combinado. Juntos, eles provam o que você comprou e quando recebeu."
+    },
+    {
+      "pergunta": "Notebook de vitrine é uma boa compra à distância?",
+      "resposta": "Pode ser, desde que a loja informe o estado por escrito e mostre o relatório de bateria do Windows. Pergunte também como fica a garantia contratual nesse caso."
+    }
+  ],
+  "fontes": [
+    {
+      "nome": "Decreto nº 7.962/2013 — contratação no comércio eletrônico — Planalto",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/decreto/d7962.htm",
+      "data": "dezembro de 2026"
+    },
+    {
+      "nome": "Lei nº 8.078/1990 — Código de Defesa do Consumidor — Planalto",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+      "data": "dezembro de 2026"
+    },
+    {
+      "nome": "How to Check PC Specs — Microsoft Windows",
+      "url": "https://www.microsoft.com/en-us/windows/learning-center/how-to-check-pc-specs",
+      "data": "dezembro de 2026"
+    },
+    {
+      "nome": "Powercfg command-line options — Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/windows-hardware/design/device-experiences/powercfg-command-line-options",
+      "data": "dezembro de 2026"
+    }
+  ]
+}

@@ -2,6 +2,22 @@
   "versao": 1,
   "artigos": [
     {
+      "slug": "comprar-notebook-a-distancia-o-que-perguntar-antes-de-fechar",
+      "titulo": "Comprar notebook à distância: o que perguntar antes de fechar",
+      "resumo": "Vai comprar notebook à distância, de uma loja em outra cidade? Veja as perguntas que evitam surpresa na chegada e o que a lei garante em compra fora da loja.",
+      "categoria": "guias",
+      "etiquetas": [
+        "notebooks",
+        "compra à distância",
+        "garantia",
+        "envio"
+      ],
+      "capa": null,
+      "publicadoEm": "2026-12-06T12:00:00.000Z",
+      "minutos": 9,
+      "formato": "brasil"
+    },
+    {
       "slug": "transcrever-reuniao-e-resumir-documento-no-computador",
       "titulo": "Transcrever reunião no próprio computador: o que a máquina precisa ter",
       "resumo": "Transcrever reunião e resumir documento sem mandar nada para a nuvem é possível. Veja quanta memória, placa de vídeo e disco cada etapa pede no seu computador.",
@@ -1874,5 +1890,5 @@
       "minutos": 10
     }
   ],
-  "atualizadoEm": "2026-12-05T23:28:53.039Z"
+  "atualizadoEm": "2026-12-05T23:29:03.474Z"
 }
