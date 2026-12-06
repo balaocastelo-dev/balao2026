@@ -2,6 +2,22 @@
   "versao": 1,
   "artigos": [
     {
+      "slug": "pc-montado-ou-pecas-avulsas-o-que-viaja-melhor",
+      "titulo": "PC montado ou peças avulsas: o que viaja melhor para outra cidade",
+      "resumo": "PC montado ou peças avulsas para receber em outra cidade? Veja o que quebra na viagem, o que cada opção exige de você e o meio-termo mais seguro.",
+      "categoria": "guias",
+      "etiquetas": [
+        "envio",
+        "compra a distância",
+        "pc montado",
+        "placa de vídeo"
+      ],
+      "capa": null,
+      "publicadoEm": "2026-12-07T12:00:00.000Z",
+      "minutos": 10,
+      "formato": "brasil"
+    },
+    {
       "slug": "bateria-de-notebook-durando-pouco-quando-trocar",
       "titulo": "Bateria de notebook durando pouco: quando trocar",
       "resumo": "Bateria de notebook durando pouco nem sempre pede troca. Veja como separar configuração de desgaste, os sinais de bateria gasta e quando a troca compensa.",
@@ -1952,5 +1968,5 @@
       "minutos": 10
     }
   ],
-  "atualizadoEm": "2026-12-06T23:26:21.090Z"
+  "atualizadoEm": "2026-12-06T23:26:28.419Z"
 }

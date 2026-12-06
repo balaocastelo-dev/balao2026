@@ -1,0 +1,257 @@
+{
+  "slug": "pc-montado-ou-pecas-avulsas-o-que-viaja-melhor",
+  "titulo": "PC montado ou peças avulsas: o que viaja melhor para outra cidade",
+  "resumo": "PC montado ou peças avulsas para receber em outra cidade? Veja o que quebra na viagem, o que cada opção exige de você e o meio-termo mais seguro.",
+  "categoria": "guias",
+  "etiquetas": [
+    "envio",
+    "compra a distância",
+    "pc montado",
+    "placa de vídeo"
+  ],
+  "capa": null,
+  "publicadoEm": "2026-12-07T12:00:00.000Z",
+  "formato": "brasil",
+  "seo": {
+    "titulo": "PC montado ou peças avulsas: o que viaja melhor"
+  },
+  "blocos": [
+    {
+      "tipo": "paragrafo",
+      "texto": "Você vai comprar um computador numa loja de outra cidade e surge a dúvida: pedir o **PC montado ou as peças avulsas**, para montar quando chegar? A pergunta é justa, porque cada caminho viaja de um jeito. O montado chega pronto para ligar, mas carrega peças pesadas presas a encaixes delicados. As peças soltas viajam protegidas, mas deixam a montagem com você."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O engano comum é achar que peça solta é sempre mais segura. Ela é mais segura na estrada e mais arriscada na sua mesa: pino de processador torto e memória mal encaixada não aparecem no rastreio. Para a maioria das pessoas, o que viaja melhor é o meio-termo: o PC montado e testado, com a placa de vídeo embalada à parte."
+    },
+    {
+      "tipo": "resumo",
+      "itens": [
+        "O que mais sofre na viagem é o **peso pendurado**: placa de vídeo e cooler de ar grande forçam os encaixes quando a caixa balança.",
+        "PC montado chega **testado como conjunto**; peça avulsa chega protegida, mas a montagem e o primeiro teste ficam por sua conta.",
+        "O meio-termo mais seguro costuma ser o **PC montado com a placa de vídeo em caixa separada**, recolocada na chegada.",
+        "Em qualquer caso, a embalagem precisa **eliminar folga**: espuma firme e nenhum espaço vazio para o conteúdo se mexer."
+      ]
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "O que de fato quebra quando um computador viaja"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Um computador parado na mesa quase não sofre esforço. Na viagem, a caixa sobe, desce, é empilhada e balança. A Corsair, fabricante de peças e de computadores prontos, explica que uma placa de vídeo moderna é pesada a ponto de exigir suporte contra o envergamento. Com o sobe e desce, o peso dela força o slot PCIe e o próprio conector da placa."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O slot PCIe é o encaixe comprido da placa-mãe onde a placa de vídeo entra. Se ele ou o conector da placa quebram, a Corsair diz que o reparo é quase impossível. O mesmo raciocínio vale para o cooler de ar grande, aquele dissipador alto preso sobre o processador: a fabricante recomenda considerar retirá-lo também, enquanto o water cooler do tipo AIO costuma viajar sem problema."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Já as peças soltas correm outro tipo de risco. Cada uma é leve e vai na própria caixa, mas são muitos volumes pequenos, e peça eletrônica não pode viajar em envelope. A página de embalagem da iBuyPower, montadora americana de computadores, pede que placa de vídeo, discos e memórias sigam sempre em caixa, porque são sensíveis a queda e esmagamento."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Mas não confunda risco com certeza de estrago. Computador montado viaja todos os dias pelo país e chega bem quando a embalagem faz o trabalho dela. O guia técnico de embalagens dos Correios resume a regra que vale para qualquer objeto frágil: caixa resistente a impactos e espaços vazios preenchidos, para limitar o movimento do que está dentro."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "PC montado: o que ele ganha e o que precisa vir preso"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A maior vantagem do PC montado é chegar testado como conjunto. A loja liga a máquina, instala o sistema e confere se processador, memória, disco e placa de vídeo conversam entre si. Quando você abre a caixa, a dúvida deixa de ser se as peças são compatíveis e passa a ser apenas se a viagem foi boa."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Para a viagem ser boa, alguns pontos precisam vir resolvidos de fábrica. A iBuyPower recomenda proteger os cantos do gabinete, cobrir o painel de vidro lateral com papelão grosso e deixar uma camada de espuma firme entre o gabinete e as paredes da caixa. A mesma página desaconselha flocos de isopor, jornal e cobertores, que se acomodam e deixam o gabinete encostar na caixa."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Por dentro, o ponto sensível volta a ser a placa de vídeo. A Corsair trata a retirada dela como o mínimo para transportar um PC com segurança. Se a placa ficar no lugar, o mínimo passa a ser um calço firme por baixo dela. A exceção é o PC com refrigeração líquida personalizada, de mangueiras e conexões feitas sob medida: ali a recomendação da fabricante é manter as peças instaladas, drenar o líquido e calçar tudo com espuma."
+    },
+    {
+      "tipo": "tabela",
+      "colunas": [
+        "Ponto",
+        "PC montado completo",
+        "Montado com a placa à parte",
+        "Peças avulsas"
+      ],
+      "linhas": [
+        [
+          "Risco principal na viagem",
+          "Peso da placa e do cooler forçando encaixes",
+          "Baixo, se o gabinete vier bem calçado",
+          "Volumes pequenos amassados ou extraviados"
+        ],
+        [
+          "Quem testa o conjunto",
+          "A loja, antes do envio",
+          "A loja, antes do envio",
+          "Você, depois de montar"
+        ],
+        [
+          "O que você faz na chegada",
+          "Retirar calços e ligar",
+          "Recolocar a placa e ligar",
+          "Montar tudo, instalar o sistema e testar"
+        ],
+        [
+          "Risco de dano na montagem",
+          "Nenhum da sua parte",
+          "Baixo, só a placa",
+          "Pinos, memória e cabos por sua conta"
+        ],
+        [
+          "Quando algo não funciona",
+          "O conjunto é avaliado de uma vez",
+          "O conjunto é avaliado de uma vez",
+          "Cada peça é avaliada separadamente"
+        ]
+      ],
+      "titulo": "PC montado, peças avulsas ou o meio-termo: como cada um viaja",
+      "colunaDestaque": 2,
+      "nota": "Os riscos de viagem seguem as orientações de embalagem da Corsair, da iBuyPower e dos Correios listadas nas fontes."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Peças avulsas: quando compensa e o que você assume"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Comprar as peças soltas faz sentido quando você já montou computadores, quando vai aproveitar parte da máquina antiga, como o gabinete ou a fonte, ou quando quer trocar só uma ou duas peças. Nesses casos, receber um PC inteiro não resolve o problema, e a caixa de cada peça, feita pelo fabricante, já é uma boa proteção para a viagem."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O que muda é quem assume o risco da montagem. A própria iBuyPower avisa que processador devolvido com pinos tortos não é aceito, e que dano de transporte por embalagem mal feita anula a garantia. O pino torto costuma acontecer na sua mesa, não na estrada. Memória mal encaixada e cabo de força esquecido também viram, à distância, longas conversas de diagnóstico."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Há ainda a questão de quem responde se algo falhar. Com peças avulsas, cada uma é avaliada por conta própria, e você precisa descobrir qual delas é a culpada antes de pedir a troca. No PC montado, o defeito é do conjunto que a loja entregou. Mas lembre: montar em casa é uma escolha legítima e econômica para quem tem prática, ferramenta e tempo."
+    },
+    {
+      "tipo": "pros-contras",
+      "pros": [
+        "Cada peça viaja leve, na caixa do próprio fabricante",
+        "Permite aproveitar peças da máquina que você já tem",
+        "Você conhece a máquina por dentro desde o primeiro dia",
+        "Faz sentido quando a troca é de uma ou duas peças"
+      ],
+      "contras": [
+        "Montagem, sistema e primeiro teste ficam por sua conta",
+        "Dano feito na montagem, como pino torto, costuma ser recusado na garantia",
+        "Se algo falha, você precisa descobrir qual peça é a culpada",
+        "Mais volumes para conferir e mais chance de faltar um item"
+      ],
+      "titulo": "Receber as peças avulsas para montar em outra cidade"
+    },
+    {
+      "tipo": "chamada",
+      "tema": "montagem"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "O meio-termo: montado, testado e com a placa de vídeo à parte"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Para quem não quer montar nem arriscar a placa pendurada, existe o caminho do meio. O computador é montado e testado inteiro na loja, a placa de vídeo é retirada e segue na própria caixa, e o gabinete viaja com calços. A Corsair sugere justamente isso: transportar a placa separada, de preferência na caixa original, com os cabos de energia presos."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Na chegada, recolocar a placa é a parte mais simples da montagem. Com o computador desligado e fora da tomada, você encaixa a placa no slot até a trava fechar, recoloca os parafusos que a prendem ao gabinete e liga o cabo de energia da fonte na placa. É uma tarefa curta, mas peça à loja uma foto de como a placa estava instalada, para conferir depois."
+    },
+    {
+      "tipo": "destaque",
+      "tom": "atencao",
+      "texto": "Recolocar a placa de vídeo e os cabos dela é seguro com o PC desligado e fora da tomada. Abrir a fonte de alimentação, não: ela guarda carga mesmo desligada. Se o computador não der imagem depois da montagem, desligue e chame a loja antes de desmontar outras peças.",
+      "titulo": "Onde parar na montagem em casa"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O que guardar na conversa vale para os três caminhos: o que vai em cada caixa, quantos volumes são, como a placa viaja e o que fazer se algo chegar amassado. O artigo [envio de PC montado para outro estado](/blog/como-funciona-o-envio-de-pc-montado-para-outro-estado) detalha a conferência da caixa na chegada, do lacre à primeira vez que você liga."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "O que a lei cobre em cada caminho"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Na compra à distância, pela internet, pelo telefone ou pelo WhatsApp, o artigo 49 do Código de Defesa do Consumidor dá ao comprador o direito de desistir em até 7 dias a partir do recebimento. Isso vale tanto para o PC montado quanto para as peças avulsas. O artigo 18 completa: os fornecedores respondem pelos vícios que tornem o produto impróprio ao uso."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O artigo 50 diz que a garantia contratual, oferecida pela loja ou pelo fabricante, complementa a legal e deve vir em termo escrito. Na prática, guarde a nota fiscal com cada peça discriminada, mesmo no PC montado: ela identifica o que foi entregue. Mas atenção: dano causado na sua montagem não é vício do produto, e é aí que as peças avulsas pesam."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Do lado de quem envia, os Correios deixam claro no guia de embalagens que o acondicionamento é responsabilidade do remetente, e que eventuais danos ao conteúdo não são cobertos por eles. Por isso vale perguntar como a loja embala antes de pagar. O artigo [garantia de PC comprado em Campinas e usado em outro estado](/blog/garantia-de-pc-comprado-em-campinas-usado-em-outro-estado) explica o atendimento à distância."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Comprar o PC montado da Balão da Informática Anchieta de outra cidade"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A Balão da Informática Anchieta é uma loja física no Cambuí, em Campinas, que monta computadores sob medida e envia computadores e notebooks para todo o Brasil. Pelo WhatsApp, quem atende são pessoas da equipe, e é ali que você pergunta como o gabinete será embalado e como a placa de vídeo vai viajar. Veja a [montagem de PC sob medida](/montagempc) e os [PCs gamer](/pcgamer)."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Se você prefere montar em casa, a loja também vende peças avulsas, como [placas de vídeo](/categoria/hardware-placa-de-video-vga) e [memórias RAM](/categoria/hardware-memoria-ram). E se a montagem travar num ponto que pede bancada, a [assistência técnica](/manutencao) fica no mesmo endereço. A decisão em uma linha: se você não monta computadores com frequência, peça o PC montado e testado, com a placa de vídeo à parte."
+    },
+    {
+      "tipo": "chamada",
+      "tema": "pc-gamer"
+    }
+  ],
+  "perguntas": [
+    {
+      "pergunta": "É mais seguro receber o PC montado ou as peças separadas?",
+      "resposta": "Na estrada, as peças soltas correm menos risco; na montagem, o risco passa para você. Para quem não monta com frequência, o PC montado e testado, com a placa de vídeo em caixa separada, costuma ser o caminho mais seguro."
+    },
+    {
+      "pergunta": "A placa de vídeo pode viajar instalada no gabinete?",
+      "resposta": "Pode, desde que esteja bem calçada por dentro. Fabricantes como a Corsair recomendam retirá-la e enviá-la na caixa própria, porque o peso dela força o slot PCIe quando a caixa balança."
+    },
+    {
+      "pergunta": "Recolocar a placa de vídeo em casa é difícil?",
+      "resposta": "É a parte mais simples de uma montagem: com o PC desligado e fora da tomada, encaixe a placa até a trava fechar, parafuse e ligue o cabo de energia. Peça à loja uma foto de como ela estava instalada."
+    },
+    {
+      "pergunta": "Se eu estragar uma peça na montagem, a garantia cobre?",
+      "resposta": "Normalmente não. Dano físico causado na montagem, como pino de processador torto, não é defeito de fabricação, e lojas e fabricantes costumam recusar a troca nesse caso."
+    },
+    {
+      "pergunta": "Tenho direito de arrependimento comprando peças avulsas à distância?",
+      "resposta": "Sim. O artigo 49 do Código de Defesa do Consumidor vale para qualquer compra feita fora da loja, seja o PC montado, seja a peça avulsa."
+    }
+  ],
+  "fontes": [
+    {
+      "nome": "How To Transport a Gaming PC and Monitor Safely — Corsair",
+      "url": "https://www.corsair.com/us/en/explorer/gamer/gaming-pcs/how-to-transport-a-gaming-pc-safely/",
+      "data": "dezembro de 2026"
+    },
+    {
+      "nome": "Packing Instructions — iBuyPower",
+      "url": "https://www.ibuypower.com/support/packing-instructions",
+      "data": "dezembro de 2026"
+    },
+    {
+      "nome": "Guia técnico de embalagens recomendadas — Correios",
+      "url": "https://www.correios.com.br/enviar/encomendas/arquivo/nacional/guia-tecnico-embalagens-rpc_v1-1.pdf",
+      "data": "dezembro de 2026"
+    },
+    {
+      "nome": "Lei nº 8.078/1990 — Código de Defesa do Consumidor — Planalto",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+      "data": "dezembro de 2026"
+    }
+  ]
+}
