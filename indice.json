@@ -2,6 +2,23 @@
   "versao": 1,
   "artigos": [
     {
+      "slug": "workstation-para-edicao-de-video-memoria-disco-e-placa-de-video",
+      "titulo": "Workstation para edição de vídeo: memória, disco e placa de vídeo",
+      "resumo": "Workstation para edição de vídeo vai além do processador: o arquivo da câmera, a memória, os discos e o decodificador da placa decidem se a timeline anda.",
+      "categoria": "hardware",
+      "etiquetas": [
+        "workstation",
+        "edição de vídeo",
+        "placa de vídeo",
+        "memória ram",
+        "ssd"
+      ],
+      "capa": null,
+      "publicadoEm": "2026-12-07T18:00:00.000Z",
+      "minutos": 9,
+      "formato": "highend"
+    },
+    {
       "slug": "qwen4-35b-ia-aberta-roda-no-pc-memoria",
       "titulo": "Qwen4 35B: nova IA aberta roda no PC, mas pede mais de 30 GB de memória",
       "resumo": "A equipe Qwen liberou em 4 de dezembro o Qwen4-35B-A3B, IA aberta que roda no próprio computador. Veja quanta memória ela pede e quem consegue usar.",
@@ -1983,5 +2000,5 @@
       "minutos": 10
     }
   ],
-  "atualizadoEm": "2026-12-06T23:26:35.236Z"
+  "atualizadoEm": "2026-12-06T23:26:41.756Z"
 }

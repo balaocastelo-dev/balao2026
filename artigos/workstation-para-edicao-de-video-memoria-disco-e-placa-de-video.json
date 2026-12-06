@@ -1,0 +1,267 @@
+{
+  "slug": "workstation-para-edicao-de-video-memoria-disco-e-placa-de-video",
+  "titulo": "Workstation para edição de vídeo: memória, disco e placa de vídeo",
+  "resumo": "Workstation para edição de vídeo vai além do processador: o arquivo da câmera, a memória, os discos e o decodificador da placa decidem se a timeline anda.",
+  "categoria": "hardware",
+  "etiquetas": [
+    "workstation",
+    "edição de vídeo",
+    "placa de vídeo",
+    "memória ram",
+    "ssd"
+  ],
+  "capa": null,
+  "publicadoEm": "2026-12-07T18:00:00.000Z",
+  "formato": "highend",
+  "seo": {
+    "titulo": "Workstation para edição de vídeo: memória, disco e placa"
+  },
+  "blocos": [
+    {
+      "tipo": "paragrafo",
+      "texto": "Uma **workstation para edição de vídeo** é o computador que precisa tocar a timeline sem engasgar enquanto você corta, corrige cor e exporta, em programas como Adobe Premiere ou DaVinci Resolve. Se a reprodução trava, o primeiro impulso é culpar o processador. Muitas vezes a causa está em outro lugar: no formato do arquivo que a sua câmera grava."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O engano comum é tratar edição como se fosse renderização. No render, a máquina pode levar horas calculando uma cena; na edição, ela precisa decodificar o vídeo em tempo real, quadro a quadro, enquanto você mexe. Por isso a memória RAM, os discos e o decodificador da placa de vídeo pesam tanto quanto o processador, e a ordem de compra muda."
+    },
+    {
+      "tipo": "resumo",
+      "itens": [
+        "Comece pelo **arquivo da câmera**: o codec e a amostragem de cor decidem se a placa de vídeo consegue decodificar o vídeo sozinha.",
+        "Para 4K, a Adobe recomenda **32 GB de RAM ou mais** e **8 GB de memória na placa de vídeo**.",
+        "Separe **sistema, cache e mídia** em discos diferentes, de preferência SSD NVMe; HD mecânico serve para arquivo, não para editar.",
+        "Confira na tabela do fabricante se a placa decodifica o **seu formato**, como H.264 e HEVC em 4:2:2 de 10 bits."
+      ]
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Comece pelo arquivo da câmera, não pela peça"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Antes de escolher peça, descubra o que você edita. Celulares, câmeras e drones gravam quase sempre em H.264 ou HEVC, também chamado H.265. São codecs comprimidos: ocupam pouco espaço, mas exigem muito trabalho para serem abertos quadro a quadro. Quando o computador tem um decodificador de hardware compatível, esse trabalho sai do processador e vai para um circuito dedicado."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A Adobe explica que o Premiere usa decodificação e codificação por hardware para H.264 e HEVC, e que o suporte varia conforme o fabricante: NVIDIA, Intel, AMD ou Apple. A página de codecs suportados detalha que a aceleração funciona com arquivos MP4 nesses dois codecs, e que o formato M2TS, comum em câmeras mais antigas, não entra na lista."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O detalhe que mais pega é a amostragem de cor. Em 4:2:0, a câmera guarda menos informação de cor; em 4:2:2, guarda o dobro, e muitas câmeras usam 4:2:2 de 10 bits para dar margem à correção de cor. Nem todo decodificador aceita esse formato. Mas se você grava em codecs pensados para edição, como ProRes, ou trabalha com proxies, isso pesa bem menos."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Placa de vídeo: memória e o decodificador certo"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A tabela de codificação e decodificação da NVIDIA mostra a diferença entre gerações. Nas GeForce RTX 50, da arquitetura Blackwell, o decodificador aceita H.264 e HEVC em 4:2:2. Nas GeForce RTX 40 e RTX 30 de mesa, essas duas colunas aparecem como não suportadas. Para quem grava 4:2:2 de 10 bits, isso pode pesar mais do que a velocidade da placa."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A Adobe, por sua vez, indica que o Premiere decodifica HEVC 4:2:2 de 10 bits nas plataformas Intel, e a recomendação dela cita processador Intel com Quick Sync, o decodificador de vídeo embutido no chip. Nos Macs com Apple silicon, a partir do M1 Pro, a decodificação de 10 bits em 4:2:2 também é feita por hardware. Ou seja, há mais de um caminho, e o processador com vídeo integrado entra na conta."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Depois do decodificador vem a memória da placa, a VRAM. O mínimo da Adobe para o Premiere no Windows é uma placa com 4 GB; o recomendado é 8 GB. Boa parte dos efeitos, da correção de cor e da redução de ruído costuma rodar na placa e ocupar essa memória. Mas a VRAM aqui não manda como no render 3D, assunto do artigo [workstation para renderização](/blog/workstation-para-renderizacao-o-que-pesa-alem-do-processador)."
+    },
+    {
+      "tipo": "tabela",
+      "colunas": [
+        "Componente",
+        "Mínimo (edição em HD)",
+        "Recomendado (HD, 4K ou mais)"
+      ],
+      "linhas": [
+        [
+          "Processador",
+          "Intel de 6ª geração ou Ryzen 1000, com AVX2",
+          "Intel de 11ª geração com Quick Sync, ou Ryzen 3000 ou Threadripper 3000 em diante"
+        ],
+        [
+          "Memória RAM",
+          "8 GB",
+          "16 GB para HD; 32 GB ou mais para 4K"
+        ],
+        [
+          "Placa de vídeo",
+          "4 GB de memória",
+          "8 GB de memória"
+        ],
+        [
+          "Armazenamento",
+          "8 GB livres para instalar, mais um disco rápido para a mídia",
+          "SSD interno rápido para programa e cache, mais um disco rápido para a mídia"
+        ],
+        [
+          "Rede (mídia compartilhada)",
+          "1 Gigabit Ethernet, só para HD",
+          "10 Gigabit Ethernet para 4K compartilhado"
+        ]
+      ],
+      "titulo": "O que a Adobe indica para o Premiere no Windows",
+      "colunaDestaque": 2,
+      "fonte": {
+        "nome": "Adobe Premiere technical requirements, versão 27.0",
+        "url": "https://helpx.adobe.com/premiere/desktop/get-started/technical-requirements/adobe-premiere-pro-technical-requirements.html"
+      },
+      "nota": "Os requisitos mudam a cada versão do programa. Confira a página da Adobe para a versão que você usa."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "No DaVinci Resolve, a lógica é parecida, com uma diferença de versão. A Blackmagic lista entre os recursos do DaVinci Resolve Studio, a versão paga, a decodificação e a codificação por hardware de H.264 e H.265 e o uso de mais de uma placa de vídeo, com CUDA e OpenCL no Windows. Confira se a versão que você usa tem o que você espera da placa."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Memória RAM: o que a resolução do projeto cobra"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A memória RAM guarda o programa, os quadros em reprodução, os efeitos e tudo o que estiver aberto ao lado, como o navegador e o programa de áudio. A Adobe pede 8 GB no mínimo para editar HD, mas recomenda 16 GB para HD e 32 GB ou mais para 4K. Na prática, quem edita 4K e mantém outros programas abertos começa em 32 GB."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Há um detalhe pouco lembrado. A Adobe avisa que, em computadores com 8 GB ou menos, a decodificação pelo vídeo integrado da Intel pode ser limitada, e o processador acaba assumindo o trabalho. Ou seja, pouca memória atrapalha até o recurso que deveria aliviar a máquina. Por isso, 16 GB é o piso da recomendação mesmo para quem edita só HD."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Mas memória não corrige formato. Se o arquivo da câmera não é decodificado por hardware, dobrar a RAM não deixa a timeline fluida. E memória em pares importa: duas peças iguais trabalham em dual channel, como explica o artigo [dual channel](/blog/dual-channel-por-que-duas-memorias-rendem-mais). Confira também se ela roda na velocidade certa, com o perfil XMP ou EXPO ligado."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Disco: três funções, não um SSD grande"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Edição de vídeo lê e grava o tempo todo, e a Adobe separa o armazenamento em três funções. O disco do sistema guarda Windows e programas. O disco de cache guarda os arquivos de forma de onda e de áudio conformado, os PEK e CFA, que o Premiere acessa milhares de vezes por segundo. E o disco de mídia guarda os vídeos e o projeto."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A recomendação da Adobe é usar discos dedicados para cada função, com SSD NVMe para a mídia. Se você tem só dois discos, a mesma página manda colocar o cache e a mídia juntos, no mesmo disco. E mantenha o cache em disco local, mesmo quando a mídia fica num servidor de rede, que pede 10 Gigabit Ethernet para 4K compartilhado."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O HD mecânico não sai de cena, mas muda de papel. A Adobe observa que disco giratório não acompanha vídeo HD e UHD sem um arranjo RAID. Ele continua útil para arquivar projetos fechados e para cópia de segurança. Se a mídia chega em SSD externo, veja o artigo [SSD externo: como escolher](/blog/ssd-externo-como-escolher) para não criar um gargalo na porta USB."
+    },
+    {
+      "tipo": "pros-contras",
+      "pros": [
+        "Decodificador compatível tira o trabalho pesado do processador",
+        "Efeitos, cor e redução de ruído costumam rodar na placa",
+        "Codificação por hardware acelera a exportação em H.264 e HEVC",
+        "Uma placa nova pode resolver formatos que a antiga não abria"
+      ],
+      "contras": [
+        "Não ajuda se o seu formato não está na tabela do decodificador",
+        "Processador fraco segura a timeline em codecs sem aceleração",
+        "Recursos de hardware podem depender da versão do programa",
+        "Placa forte com pouca RAM ou disco lento continua engasgando"
+      ],
+      "titulo": "Colocar a placa de vídeo à frente do processador na workstation de edição"
+    },
+    {
+      "tipo": "chamada",
+      "tema": "placas-de-video"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Como montar a workstation de edição no patamar certo"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Comece pelo que você grava e pelo programa que usa. Abra as propriedades de um arquivo da câmera e anote codec, resolução e amostragem de cor. Depois confira na tabela da NVIDIA, ou na página da Intel e da AMD, se o decodificador da placa e o vídeo integrado do processador aceitam esse formato. Só então escolha as peças."
+    },
+    {
+      "tipo": "lista",
+      "ordenada": true,
+      "itens": [
+        "Placa de vídeo com decodificador compatível com o seu arquivo e memória dentro da recomendação do programa.",
+        "Memória RAM conforme a resolução: 16 GB para HD e 32 GB ou mais para 4K, em pares iguais.",
+        "Três discos, ou ao menos dois: sistema, cache e mídia, com SSD NVMe para mídia e cache.",
+        "Processador dentro da recomendação do programa, de preferência com vídeo integrado.",
+        "Fonte com folga e gabinete com bom fluxo de ar, porque exportação longa é carga contínua."
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Se o seu trabalho mistura edição com render 3D ou animação, as prioridades se somam, e a memória da placa volta a pesar mais. O artigo [computador para edição de vídeo](/blog/computador-para-edicao-de-video) traz o panorama para quem está começando. Mas lembre: a configuração certa é a que toca o seu arquivo, não a da ficha mais vistosa."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Fechar a configuração com a Balão da Informática Anchieta"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A Balão da Informática Anchieta, loja física no Cambuí, em Campinas, monta computadores sob medida e tem uma seleção de [computadores e workstations de maior desempenho](/premium). Leve para a conversa o codec da sua câmera e o programa que você usa: com isso, a equipe equilibra placa, memória e discos. Quem mora em outra cidade recebe a máquina pelo envio para todo o Brasil."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A [montagem de PC sob medida](/montagempc) permite separar os discos de sistema, cache e mídia desde o início, e a [assistência técnica](/manutencao) no mesmo endereço cuida de upgrade de memória, SSD e placa quando o projeto crescer. A decisão em uma linha: escolha a placa pelo decodificador que abre o seu arquivo, e só depois pense no resto."
+    },
+    {
+      "tipo": "chamada",
+      "tema": "montagem"
+    }
+  ],
+  "perguntas": [
+    {
+      "pergunta": "Para editar vídeo, é melhor investir no processador ou na placa de vídeo?",
+      "resposta": "Depende do arquivo que você edita. Se o decodificador da placa aceita o codec da sua câmera, ela alivia muito o processador. Se não aceita, o processador volta a carregar a timeline."
+    },
+    {
+      "pergunta": "Quanta memória RAM preciso para editar vídeo em 4K?",
+      "resposta": "A Adobe recomenda 32 GB ou mais para 4K no Premiere, e 16 GB para HD. Com outros programas abertos ao mesmo tempo, 32 GB costuma ser o ponto de partida."
+    },
+    {
+      "pergunta": "Por que meu vídeo 4:2:2 de 10 bits trava na timeline?",
+      "resposta": "Muitos decodificadores de hardware não aceitam 4:2:2. Na tabela da NVIDIA, as GeForce RTX 30 e RTX 40 de mesa não decodificam H.264 e HEVC em 4:2:2; as RTX 50 decodificam. Proxies também resolvem."
+    },
+    {
+      "pergunta": "Preciso mesmo de mais de um SSD para editar?",
+      "resposta": "A Adobe recomenda discos separados para sistema, cache e mídia. Com só dois, a orientação é colocar cache e mídia juntos no mesmo disco, deixando o sistema no outro."
+    },
+    {
+      "pergunta": "HD mecânico serve para edição de vídeo?",
+      "resposta": "Para editar, não é o ideal: a Adobe observa que ele não acompanha vídeo HD e UHD sem um arranjo RAID. Ele serve bem para arquivar projetos e guardar cópias de segurança."
+    }
+  ],
+  "fontes": [
+    {
+      "nome": "Adobe Premiere technical requirements — Adobe",
+      "url": "https://helpx.adobe.com/premiere/desktop/get-started/technical-requirements/adobe-premiere-pro-technical-requirements.html",
+      "data": "dezembro de 2026"
+    },
+    {
+      "nome": "Storage recommendations for video editing — Adobe",
+      "url": "https://helpx.adobe.com/premiere/desktop/get-started/technical-requirements/storage-recommendations.html",
+      "data": "dezembro de 2026"
+    },
+    {
+      "nome": "Hardware-accelerated decoding and encoding — Adobe",
+      "url": "https://helpx.adobe.com/premiere/desktop/get-started/technical-requirements/hardware-accelerated-decoding-and-encoding.html",
+      "data": "dezembro de 2026"
+    },
+    {
+      "nome": "Supported codecs and drivers for hardware-accelerated decoding — Adobe",
+      "url": "https://helpx.adobe.com/premiere/desktop/get-started/technical-requirements/supported-codecs-and-drivers-for-hardware-accelerated-decoding.html",
+      "data": "dezembro de 2026"
+    },
+    {
+      "nome": "Video Encode and Decode Support Matrix — NVIDIA Developer",
+      "url": "https://developer.nvidia.com/video-encode-decode-support-matrix",
+      "data": "dezembro de 2026"
+    },
+    {
+      "nome": "DaVinci Resolve Studio — Blackmagic Design",
+      "url": "https://www.blackmagicdesign.com/products/davinciresolve/studio",
+      "data": "dezembro de 2026"
+    }
+  ]
+}
