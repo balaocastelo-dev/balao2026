@@ -2,6 +2,21 @@
   "versao": 1,
   "artigos": [
     {
+      "slug": "qwen4-35b-ia-aberta-roda-no-pc-memoria",
+      "titulo": "Qwen4 35B: nova IA aberta roda no PC, mas pede mais de 30 GB de memória",
+      "resumo": "A equipe Qwen liberou em 4 de dezembro o Qwen4-35B-A3B, IA aberta que roda no próprio computador. Veja quanta memória ela pede e quem consegue usar.",
+      "categoria": "noticias",
+      "etiquetas": [
+        "ia local",
+        "placa de vídeo",
+        "memória",
+        "modelo aberto"
+      ],
+      "capa": null,
+      "publicadoEm": "2026-12-07T15:00:00.000Z",
+      "minutos": 3
+    },
+    {
       "slug": "pc-montado-ou-pecas-avulsas-o-que-viaja-melhor",
       "titulo": "PC montado ou peças avulsas: o que viaja melhor para outra cidade",
       "resumo": "PC montado ou peças avulsas para receber em outra cidade? Veja o que quebra na viagem, o que cada opção exige de você e o meio-termo mais seguro.",
@@ -1968,5 +1983,5 @@
       "minutos": 10
     }
   ],
-  "atualizadoEm": "2026-12-06T23:26:28.419Z"
+  "atualizadoEm": "2026-12-06T23:26:35.236Z"
 }

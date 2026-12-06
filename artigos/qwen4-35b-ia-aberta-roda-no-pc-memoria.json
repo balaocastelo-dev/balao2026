@@ -1,0 +1,109 @@
+{
+  "slug": "qwen4-35b-ia-aberta-roda-no-pc-memoria",
+  "titulo": "Qwen4 35B: nova IA aberta roda no PC, mas pede mais de 30 GB de memória",
+  "resumo": "A equipe Qwen liberou em 4 de dezembro o Qwen4-35B-A3B, IA aberta que roda no próprio computador. Veja quanta memória ela pede e quem consegue usar.",
+  "categoria": "noticias",
+  "etiquetas": [
+    "ia local",
+    "placa de vídeo",
+    "memória",
+    "modelo aberto"
+  ],
+  "capa": null,
+  "publicadoEm": "2026-12-07T15:00:00.000Z",
+  "seo": {
+    "titulo": "Qwen4 35B: IA aberta roda no PC, mas pede muita memória"
+  },
+  "blocos": [
+    {
+      "tipo": "paragrafo",
+      "texto": "Em 4 de dezembro de 2026, a equipe Qwen, da Alibaba, publicou no Hugging Face o [Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B), o primeiro modelo aberto da família Qwen4. É uma inteligência artificial que você baixa e roda no próprio computador, sem mandar seus arquivos para a nuvem. No mesmo dia, a AMD publicou como rodar o modelo em seus processadores e placas de vídeo."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O engano comum é olhar o 35B do nome e achar que qualquer PC com placa de vídeo dá conta. Não dá: a versão compactada em 4 bits publicada no Hugging Face passa de 30 GB em arquivos, e mesmo a mais compactada de todas fica perto de 28 GB. Ela é pensada para máquinas com muita memória, e não para o computador de uso comum."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "O que foi anunciado"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Segundo a página oficial do modelo, o Qwen4-35B-A3B tem 35 bilhões de parâmetros no núcleo, que são os valores aprendidos pela IA, e usa só cerca de 3 bilhões a cada palavra gerada. Esse desenho se chama mistura de especialistas: o modelo escolhe, a cada passo, uma pequena parte de si para trabalhar, o que o deixa mais rápido do que o tamanho sugere."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O modelo entende texto, imagem e vídeo e responde em texto. A janela de contexto, que é quanto material ele consegue considerar de uma vez, chega a cerca de 1 milhão de tokens, os pedaços de palavra que a IA lê. A licença é a Apache 2.0, que permite uso comercial. O modelo ainda traz uma tabela extra de cerca de 20 bilhões de parâmetros, que também ocupa memória."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O [blog da AMD](https://www.amd.com/en/blogs/2026/run-qwen4-35b-a3b-on-amd-ryzen-ai-max-agentic-and-pcs-radeon-gpus.html) cita duas configurações: um computador com processador Ryzen AI Max+ ou uma estação de trabalho com uma placa Radeon AI PRO R9700 de 32 GB. Os programas indicados são LM Studio, Unsloth Desktop e Lemonade. O blog do Hugging Face informa versões para o llama.cpp e para Macs com chip da Apple, pelo MLX."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "O que isso muda para você"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "**Se você tem um PC comum**, com placa de vídeo de 8 GB a 16 GB, o modelo não cabe inteiro na memória da placa. Programas como o llama.cpp costumam dividir o trabalho entre a placa e a memória RAM do sistema, mas aí a resposta fica bem mais lenta, e a máquina precisa ter memória de sobra para isso."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "**Se você vai comprar pensando em IA local**, a notícia reforça o que já pesava: a quantidade de memória decide qual modelo cabe, mais do que a velocidade do processador. As opções citadas pela AMD juntam muita memória em um só lugar, seja numa placa de 32 GB, seja num processador com memória compartilhada. O artigo [computador para rodar IA em casa](/blog/que-computador-preciso-para-rodar-ia-em-casa) explica essa conta."
+    },
+    {
+      "tipo": "chamada",
+      "tema": "ia-local"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "**Se você pode esperar**, faz sentido. A página do modelo diz que a série aberta do Qwen4 está a caminho, mas não traz datas nem tamanhos. Para tarefas simples, modelos menores já existentes costumam rodar bem em máquinas comuns, e a diferença entre [IA no computador ou na nuvem](/blog/ia-no-computador-ou-ia-na-nuvem-o-que-muda) continua valendo."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "O que ainda não se sabe"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "As páginas oficiais não dizem quando chegam versões menores da família Qwen4, nem como o modelo se sai em português no uso do dia a dia. Os testes independentes ainda estão no começo, e o consumo de memória cresce conforme o tamanho do texto que você entrega à IA, então os números de arquivo são o mínimo, não o total."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Se você quer uma máquina para rodar IA em casa ou no escritório, a Balão da Informática Anchieta, no Cambuí, em Campinas, tem uma [seleção de computadores para IA local](/ia-local) e monta [PC sob medida](/montagempc), com a memória escolhida para o uso. Em uma linha: o Qwen4 aberto é real, mas só compensa em computador com bastante memória."
+    },
+    {
+      "tipo": "chamada",
+      "tema": "montagem"
+    }
+  ],
+  "fontes": [
+    {
+      "nome": "Qwen4-35B-A3B — página oficial do modelo (Qwen Team) — Hugging Face",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "data": "dezembro de 2026"
+    },
+    {
+      "nome": "Run Qwen4 35B A3B on AMD Ryzen AI Max Agentic PCs and Radeon GPUs — AMD",
+      "url": "https://www.amd.com/en/blogs/2026/run-qwen4-35b-a3b-on-amd-ryzen-ai-max-agentic-and-pcs-radeon-gpus.html",
+      "data": "4 de dezembro de 2026"
+    },
+    {
+      "nome": "Welcome Qwen 4: Cutting-edge intelligence on-device — Hugging Face",
+      "url": "https://huggingface.co/blog/qwen4",
+      "data": "4 de dezembro de 2026"
+    },
+    {
+      "nome": "Qwen4-35B-A3B-GGUF (versões compactadas para llama.cpp) — Hugging Face",
+      "url": "https://huggingface.co/ggml-org/Qwen4-35B-A3B-GGUF",
+      "data": "dezembro de 2026"
+    },
+    {
+      "nome": "Alibaba open-weights Qwen4-35B-A3B under Apache 2.0 — Local AI",
+      "url": "https://local-ai.net/news/qwen4-35b-a3b-open-weights/",
+      "data": "4 de dezembro de 2026"
+    }
+  ]
+}
