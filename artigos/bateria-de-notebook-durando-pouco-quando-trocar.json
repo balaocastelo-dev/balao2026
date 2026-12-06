@@ -1,0 +1,256 @@
+{
+  "slug": "bateria-de-notebook-durando-pouco-quando-trocar",
+  "titulo": "Bateria de notebook durando pouco: quando trocar",
+  "resumo": "Bateria de notebook durando pouco nem sempre pede troca. Veja como separar configuração de desgaste, os sinais de bateria gasta e quando a troca compensa.",
+  "categoria": "assistencia",
+  "etiquetas": [
+    "bateria",
+    "notebook",
+    "manutenção",
+    "diagnóstico"
+  ],
+  "capa": null,
+  "publicadoEm": "2026-12-07T09:00:00.000Z",
+  "blocos": [
+    {
+      "tipo": "paragrafo",
+      "texto": "A bateria de notebook durando pouco é uma das queixas mais comuns no balcão: a máquina que aguentava uma tarde inteira longe da tomada agora pede o carregador no meio da manhã. A dúvida é se chegou a hora de trocar a bateria ou se o problema está em outro lugar, como uma configuração ou um programa gastando energia sem você perceber."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O engano comum é concluir pela troca só porque a carga acaba rápido. Muitas vezes a bateria ainda está saudável e o consumo é que aumentou: brilho alto, modo de desempenho, aplicativos rodando escondidos. A troca faz sentido quando a capacidade real caiu bastante, quando o notebook desliga com carga sobrando ou quando a bateria mostra sinal físico de problema."
+    },
+    {
+      "tipo": "resumo",
+      "itens": [
+        "Antes de trocar, confira em **Uso da bateria**, no Windows, se algum aplicativo está gastando mais do que deveria.",
+        "A Dell indica pensar na troca quando a autonomia cai para **menos da metade** da original ou quando há desligamentos com carga sobrando.",
+        "Porcentagem que pula ou trava pode ser só **calibração** do medidor, e não bateria ruim.",
+        "Bateria **estufada** é caso de parar de usar, tirar da tomada e levar a um técnico. Não aperte nem tente remover."
+      ]
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Primeiro, descarte o que gasta bateria sem ela estar ruim"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Comece pelo que não custa nada. No Windows 11, abra Configurações, Sistema, Energia e bateria, e entre em Uso da bateria. Ali aparece o gasto por aplicativo, inclusive em segundo plano, que é quando o programa trabalha sem estar na tela. A Microsoft orienta limitar a atividade em segundo plano dos aplicativos que permitirem esse ajuste."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Na mesma página de Energia e bateria ficam o modo de energia e a economia de energia. A Microsoft recomenda escolher um modo mais eficiente, reduzir o brilho, encurtar o tempo até a tela desligar e, em telas rápidas, baixar a taxa de atualização, que é quantas vezes por segundo a imagem se renova. Cada item parece pequeno, mas juntos fazem diferença."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A HP lembra de outros ralos de energia: muitos programas abertos ao mesmo tempo, mesmo minimizados, e periféricos ligados sem uso, como um HD externo esquecido na porta USB. Wi-Fi e Bluetooth ligados sem necessidade também consomem. Reiniciar o computador, segundo a Microsoft, às vezes corrige problemas que estavam reduzindo a duração da bateria."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Mas há um limite para esse ajuste. Se, depois de tudo isso, a autonomia continua muito abaixo da que você tinha com o notebook novo, fazendo o mesmo tipo de trabalho, a configuração não é a explicação. Nesse ponto, o próximo passo é medir a própria bateria, e não seguir mexendo em opções do sistema."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Os sinais de que a bateria está gasta"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Toda bateria de íon de lítio perde capacidade com o tempo, e isso é normal. A Dell estima que o usuário típico começa a notar autonomia menor entre 18 e 24 meses de uso; quem usa programas pesados pode notar antes disso. Temperatura alta e muitos ciclos de carga e descarga aceleram esse desgaste, segundo o mesmo fabricante."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Para saber quanto a sua já perdeu, o Windows tem um relatório que compara a capacidade de fábrica com a capacidade atual. O passo a passo está no artigo [como testar a bateria do notebook pelo próprio Windows](/blog/como-testar-a-bateria-do-notebook-pelo-windows). Muitas marcas também têm diagnóstico próprio: o da HP, por exemplo, roda antes de o Windows abrir e classifica a bateria."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Nesse diagnóstico da HP, o resultado Weak ou Very Weak quer dizer que a bateria funciona, mas o tempo entre cargas ficou bem menor por envelhecimento normal, e a troca é recomendada. Replace indica falha e troca o quanto antes. Já Calibrate significa que a bateria está boa e só o medidor precisa ser recalibrado para mostrar a porcentagem certa."
+    },
+    {
+      "tipo": "tabela",
+      "colunas": [
+        "O que você nota",
+        "O que costuma indicar",
+        "Próximo passo"
+      ],
+      "linhas": [
+        [
+          "Carga acaba rápido, mas só em alguns dias",
+          "Programa ou configuração gastando mais",
+          "Ver Uso da bateria e o modo de energia"
+        ],
+        [
+          "Autonomia bem menor que a de quando era novo",
+          "Desgaste natural da bateria",
+          "Gerar o relatório de bateria do Windows"
+        ],
+        [
+          "Porcentagem pula de repente ou trava",
+          "Medidor descalibrado ou bateria fraca",
+          "Rodar o diagnóstico do fabricante"
+        ],
+        [
+          "Desliga com carga sobrando no indicador",
+          "Bateria no fim da vida útil",
+          "Pensar na troca"
+        ],
+        [
+          "Carcaça abrindo, touchpad levantado",
+          "Bateria estufada",
+          "Parar de usar e levar a um técnico"
+        ]
+      ],
+      "titulo": "O que cada sintoma costuma indicar",
+      "colunaDestaque": 0,
+      "fonte": {
+        "nome": "Dell Laptop Battery — Frequently Asked Questions",
+        "url": "https://www.dell.com/support/kbdoc/en-us/000175212/dell-laptop-battery-frequently-asked-questions"
+      },
+      "nota": "Resumo das orientações da Dell, da HP e da Microsoft. Cada fabricante usa nomes próprios no diagnóstico."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A Dell resume quando considerar a troca: saúde da bateria aparecendo como regular ou ruim, autonomia abaixo de metade da capacidade original, códigos de erro repetidos no diagnóstico, desligamentos inesperados com carga sobrando e bateria com mais de dois ou três anos de uso pesado. Um sinal isolado pede atenção; dois ou mais juntos costumam fechar a questão."
+    },
+    {
+      "tipo": "chamada",
+      "tema": "manutencao"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Hábitos que aceleram o desgaste"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Calor é o maior inimigo da bateria. Usar o notebook em cima da cama ou do sofá bloqueia as saídas de ar e esquenta a máquina, e deixá-lo dentro do carro ao sol também prejudica. A Dell recomenda guardar o notebook que vai ficar parado mais de quatro dias com cerca de metade da carga, em lugar fresco e seco."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Ficar na tomada, por si só, não sobrecarrega: a Dell informa que o notebook para de carregar quando a bateria enche e passa a funcionar pelo carregador. O que pesa é carga alta por muito tempo somada a calor. O artigo sobre [deixar o notebook na tomada o tempo todo](/blog/posso-deixar-o-notebook-na-tomada-o-tempo-todo) mostra como ativar o limite de carga do fabricante."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Mas cuidado com a conclusão errada. Mudar os hábitos ajuda a bateria nova a durar mais; não devolve a capacidade de uma bateria que já se desgastou. Se o relatório mostra que ela segura bem menos que a capacidade de fábrica, não há configuração que traga de volta o que foi perdido."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Bateria estufada: pare de usar e leve a um técnico"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Algumas baterias, em especial as de polímero de lítio usadas nos notebooks finos, podem estufar com o envelhecimento. A Dell lista os sinais: tampa inferior abaulada, frestas na carcaça, touchpad ou teclado levantado ou sem clicar direito, notebook balançando numa mesa plana e tela que não fecha por completo."
+    },
+    {
+      "tipo": "destaque",
+      "tom": "atencao",
+      "texto": "Se notar algum desses sinais, desligue o notebook, tire o carregador da tomada e não use mais até a troca. Não aperte, não fure, não dobre e não tente abrir o aparelho para remover a bateria. Mantenha-o longe de fonte de calor e leve a um técnico.",
+      "titulo": "Não mexa em bateria estufada"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A HP também orienta parar de usar o notebook e desconectá-lo da tomada até a bateria ser trocada, para evitar danos à carcaça, ao teclado, ao touchpad e à tela. Esse não é um caso de esperar a bateria acabar de vez: quanto mais tempo ela fica dentro do aparelho, maior a chance de estragar outras peças."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Trocar a bateria ou trocar o notebook"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Na maioria dos notebooks atuais a bateria fica do lado de dentro, e a própria Dell observa que muitos modelos têm bateria não removível. A troca, então, envolve abrir a máquina, o que é trabalho para a assistência. Dell e HP recomendam bateria original ou indicada para o modelo; a HP alerta para baterias falsificadas vendidas como originais."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Também vale olhar a capacidade em watt-hora, a unidade que mede quanta energia a bateria guarda. Quanto maior esse número, maior a autonomia nas mesmas condições, segundo a Dell. Ao trocar, a bateria precisa ter a especificação certa para o modelo: encaixar no lugar não basta, ela tem de conversar com o controle de carga do notebook."
+    },
+    {
+      "tipo": "pros-contras",
+      "pros": [
+        "Devolve a autonomia de quando o notebook era novo",
+        "Costuma sair mais em conta que um notebook novo",
+        "Mantém seus programas, arquivos e configurações",
+        "Resolve de vez desligamentos causados por bateria fraca"
+      ],
+      "contras": [
+        "Não deixa mais rápido um notebook que já está lento",
+        "Bateria de origem duvidosa pode carregar mal ou falhar cedo",
+        "Em modelos com bateria interna, exige abrir a máquina",
+        "Em modelos muito antigos, a peça pode ser difícil de encontrar"
+      ],
+      "titulo": "Trocar só a bateria"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A conta muda quando a bateria é só um dos problemas. Se o notebook também está lento, com pouco espaço e sem atualização do sistema, talvez seja hora de pensar em outra máquina, nova ou [seminova](/seminovos). Se ele ainda atende bem ao seu uso, a troca da bateria costuma ser o caminho mais simples."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Troca de bateria na Balão da Informática Anchieta"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Na [assistência técnica](/manutencao) da Balão da Informática Anchieta, no Cambuí, em Campinas, o diagnóstico separa o que é bateria, carregador ou consumo do sistema antes de qualquer troca. Se a carga nem chega a subir, o problema pode ser outro, e o artigo [notebook não carrega](/blog/notebook-nao-carrega-carregador-conector-ou-bateria) ajuda a começar. A loja também tem [carregadores de notebook](/carregadores)."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Leve o notebook com o carregador e, se puder, anote há quanto tempo a autonomia caiu e o que você costuma fazer nele. Se a avaliação mostrar que não vale a pena insistir, há [notebooks](/notebooks) novos para ver ligados antes de decidir. Ajuste primeiro o consumo; troque a bateria quando o relatório confirmar que ela perdeu boa parte da capacidade."
+    },
+    {
+      "tipo": "chamada",
+      "tema": "notebooks"
+    }
+  ],
+  "perguntas": [
+    {
+      "pergunta": "Com quanto tempo de uso a bateria do notebook começa a perder autonomia?",
+      "resposta": "Depende do uso. A Dell estima que o usuário típico nota a queda entre 18 e 24 meses, e quem usa programas pesados pode notar antes. Calor e muitos ciclos de carga aceleram o desgaste."
+    },
+    {
+      "pergunta": "Calibrar a bateria faz ela durar mais?",
+      "resposta": "Não. A calibração só corrige o medidor, para que a porcentagem mostrada seja a real. Se a bateria perdeu capacidade, ela continua com a mesma autonomia depois de calibrada."
+    },
+    {
+      "pergunta": "Posso usar o notebook só na tomada com a bateria ruim?",
+      "resposta": "Com bateria apenas gasta, muitos notebooks funcionam na tomada, mas desligam se o cabo sair. Com bateria estufada, não: pare de usar, tire da tomada e leve a um técnico."
+    },
+    {
+      "pergunta": "Bateria paralela serve?",
+      "resposta": "Dell e HP recomendam bateria original ou indicada para o modelo, por segurança e compatibilidade. A HP alerta para baterias falsificadas vendidas como originais. Desconfie de peça sem procedência."
+    },
+    {
+      "pergunta": "Trocar a bateria deixa o notebook mais rápido?",
+      "resposta": "Não. A troca devolve a autonomia longe da tomada. Se o notebook está lento, a causa costuma ser outra, como disco, memória ou sistema."
+    }
+  ],
+  "fontes": [
+    {
+      "nome": "Dell Laptop Battery — Frequently Asked Questions — Dell",
+      "url": "https://www.dell.com/support/kbdoc/en-us/000175212/dell-laptop-battery-frequently-asked-questions",
+      "data": "dezembro de 2026"
+    },
+    {
+      "nome": "HP Notebook PCs — Testing and calibrating the battery (Windows) — HP",
+      "url": "https://support.hp.com/us-en/document/ish_2268927-1713329-16",
+      "data": "dezembro de 2026"
+    },
+    {
+      "nome": "HP Notebook PCs — Swelling or deformation of notebook battery — HP",
+      "url": "https://support.hp.com/us-en/document/ish_4158581-4158704-16",
+      "data": "dezembro de 2026"
+    },
+    {
+      "nome": "HP Notebook PCs and Chromebooks — Improving battery performance — HP",
+      "url": "https://support.hp.com/us-en/document/ish_4034543-1660469-16",
+      "data": "dezembro de 2026"
+    },
+    {
+      "nome": "Dicas de economia de bateria para Windows — Suporte da Microsoft",
+      "url": "https://support.microsoft.com/pt-br/windows/experience/power-battery/battery-saving-tips-for-windows",
+      "data": "dezembro de 2026"
+    }
+  ]
+}

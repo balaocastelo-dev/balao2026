@@ -2,6 +2,21 @@
   "versao": 1,
   "artigos": [
     {
+      "slug": "bateria-de-notebook-durando-pouco-quando-trocar",
+      "titulo": "Bateria de notebook durando pouco: quando trocar",
+      "resumo": "Bateria de notebook durando pouco nem sempre pede troca. Veja como separar configuração de desgaste, os sinais de bateria gasta e quando a troca compensa.",
+      "categoria": "assistencia",
+      "etiquetas": [
+        "bateria",
+        "notebook",
+        "manutenção",
+        "diagnóstico"
+      ],
+      "capa": null,
+      "publicadoEm": "2026-12-07T09:00:00.000Z",
+      "minutos": 9
+    },
+    {
       "slug": "qual-placa-de-video-eu-tenho-como-descobrir-no-windows",
       "titulo": "Qual placa de vídeo eu tenho? Como descobrir pelo Windows em um minuto",
       "resumo": "Descubra qual placa de vídeo o seu computador tem sem abrir o gabinete: três caminhos no Windows 11 e como saber se ela é integrada ou dedicada.",
@@ -1937,5 +1952,5 @@
       "minutos": 10
     }
   ],
-  "atualizadoEm": "2026-12-05T23:29:22.099Z"
+  "atualizadoEm": "2026-12-06T23:26:21.090Z"
 }
