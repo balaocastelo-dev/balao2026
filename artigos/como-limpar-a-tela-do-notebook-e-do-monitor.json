@@ -1,0 +1,167 @@
+{
+  "slug": "como-limpar-a-tela-do-notebook-e-do-monitor",
+  "titulo": "Como limpar a tela do notebook e do monitor sem estragar",
+  "resumo": "Para limpar a tela do notebook e do monitor sem estragar, desligue o aparelho e use pano de microfibra seco ou levemente úmido com água. Veja o que nunca usar.",
+  "categoria": "guias",
+  "etiquetas": [
+    "limpeza",
+    "monitor",
+    "notebook",
+    "manutenção"
+  ],
+  "capa": null,
+  "publicadoEm": "2026-12-07T21:00:00.000Z",
+  "formato": "dica",
+  "roteiro": {
+    "fala": "Vai limpar a tela do notebook ou do monitor? Primeiro, desligue e tire da tomada. Passe um pano de microfibra seco, sem apertar. Se a mancha ficar, umedeça só um pouquinho o pano com água e passe de novo. Nunca borrife nada direto na tela. E esqueça limpa-vidros, álcool comum de mercado, detergente e papel-toalha. Eles podem tirar a película da tela ou deixar riscos. Na dúvida, água e microfibra resolvem.",
+    "titulo": "Limpar a tela sem estragar",
+    "destaques": [
+      "Desligue e tire da tomada",
+      "Microfibra seca primeiro",
+      "Pano úmido, nunca borrifar",
+      "Sem limpa-vidros nem álcool"
+    ],
+    "legenda": "Limpar a tela errado pode manchar ou riscar para sempre. Veja o passo a passo seguro para notebook e monitor e o que nunca usar. A dica completa está no blog.",
+    "hashtags": [
+      "limpeza",
+      "monitor",
+      "notebook",
+      "dicas",
+      "informatica",
+      "campinas"
+    ]
+  },
+  "blocos": [
+    {
+      "tipo": "paragrafo",
+      "texto": "Para limpar a tela do notebook e do monitor sem estragar, desligue o aparelho, tire da tomada e passe um pano de microfibra seco, de leve. Se a marca continuar, umedeça o pano com um pouco de água, nunca a tela, e passe de novo. Limpa-vidros, álcool comum, detergente e papel-toalha ficam de fora: podem manchar ou riscar a tela de vez."
+    },
+    {
+      "tipo": "resumo",
+      "itens": [
+        "Desligue e desconecte da tomada antes de começar; a HP recomenda isso também para reduzir o risco de choque.",
+        "Comece com **microfibra seca**. Só depois, se precisar, use o pano **levemente úmido** com água.",
+        "**Nunca borrife** líquido direto na tela: ele escorre para dentro, como avisa a Apple.",
+        "Álcool só se o **manual do seu aparelho** permitir. A Samsung, por exemplo, não indica álcool nos monitores dela."
+      ]
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "O passo a passo seguro"
+    },
+    {
+      "tipo": "lista",
+      "ordenada": true,
+      "itens": [
+        "**Desligue e desconecte.** Desligue o notebook ou o monitor e o computador, e tire o cabo de força. Com a tela apagada, a sujeira aparece melhor. A Samsung pede ainda para esperar o monitor esfriar.",
+        "**Tire o pó com o pano seco.** Use um pano de microfibra limpo, sem fiapos, e passe sem apertar. Pressionar a tela pode danificar o painel, alerta a Samsung.",
+        "**Umedeça o pano, não a tela.** Se a marca de dedo continuar, molhe um pouco o pano com água e torça bem. A Samsung recomenda água destilada, que não deixa resíduo de minerais; a Apple indica água.",
+        "**Passe em um sentido só.** A HP orienta passar o pano de cima para baixo, em um sentido, em vez de esfregar em círculos.",
+        "**Espere secar.** No notebook, a HP pede que a tela esteja seca antes de fechar a tampa ou ligar a máquina. No monitor, ligue o cabo de força só depois de seco."
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Se ainda assim ficar alguma mancha, a HP e a Apple aceitam um limpador próprio para telas, aplicado no pano. Para sujeira grudada, como resto de comida, a Samsung sugere em seus monitores uma mistura de partes iguais de água destilada e vinagre branco, sempre no pano bem torcido."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "O que não passar na tela"
+    },
+    {
+      "tipo": "tabela",
+      "colunas": [
+        "Produto",
+        "Por que evitar"
+      ],
+      "linhas": [
+        [
+          "Limpa-vidros e limpadores domésticos",
+          "Alguns têm amônia, que pode danificar a tela de forma permanente"
+        ],
+        [
+          "Acetona, solventes e álcool etílico",
+          "A HP lista esses produtos entre os que podem estragar a tela de vez"
+        ],
+        [
+          "Papel-toalha, toalha de pano e esponja abrasiva",
+          "Riscam a superfície, segundo a Samsung"
+        ],
+        [
+          "Spray aplicado direto na tela",
+          "O líquido escorre pela borda e entra no aparelho"
+        ],
+        [
+          "Água oxigenada e produtos abrasivos",
+          "A Apple pede para não usar nas telas dos Mac"
+        ]
+      ],
+      "titulo": "Produtos que os fabricantes mandam evitar",
+      "colunaDestaque": 0,
+      "fonte": {
+        "nome": "HP PCs — How to clean your computer",
+        "url": "https://support.hp.com/us-en/document/ish_4507286-4416682-16"
+      },
+      "nota": "Lista reunida a partir das páginas de suporte da HP, da Apple, da Dell e da Samsung. Em caso de dúvida, siga o manual do seu modelo."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O álcool merece atenção. O álcool comum de supermercado costuma ser etílico, justamente um dos que a HP diz para não usar na tela. A HP aceita, para desinfetar, uma solução de álcool isopropílico com água, mas a Samsung não indica nada com álcool nos monitores dela. Por isso, a regra segura é seguir o manual do seu aparelho."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Quando a limpeza não resolve"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Mancha que não sai com pano úmido pode não ser sujeira. Manchas claras ou escuras que aparecem com a tela ligada costumam vir do painel, e o artigo [tela do notebook com mancha](/blog/tela-do-notebook-com-mancha-defeito-ou-pressao) ajuda a diferenciar. Risco na película também não sai com limpeza. E se algum líquido escorreu para dentro, não ligue o aparelho: leve a um técnico."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Nesses casos, a [assistência técnica](/manutencao) da Balão da Informática Anchieta, no Cambuí, em Campinas, avalia o notebook ou o monitor; para MacBook e iMac, há a [assistência Apple](/reparoapple). Para o dia a dia, porém, basta pano de microfibra e um pouco de água."
+    },
+    {
+      "tipo": "chamada",
+      "tema": "manutencao"
+    }
+  ],
+  "perguntas": [
+    {
+      "pergunta": "Posso usar álcool 70 para limpar a tela?",
+      "resposta": "Depende do aparelho. O álcool comum de mercado costuma ser etílico, que a HP diz para não usar na tela. Alguns fabricantes aceitam álcool isopropílico, outros, como a Samsung nos monitores, não. Siga o manual."
+    },
+    {
+      "pergunta": "Lenço umedecido serve para limpar a tela?",
+      "resposta": "Só se for próprio para telas. Lenços de limpeza comuns podem ter álcool, perfume ou outros produtos que mancham a película. Na dúvida, use microfibra com um pouco de água."
+    },
+    {
+      "pergunta": "Dá para limpar com o notebook ligado?",
+      "resposta": "Não é o indicado. A HP pede para não limpar a tela com o sistema ligado e para desconectar o cabo de força, o que reduz o risco de choque. Com a tela apagada, você também enxerga melhor a sujeira."
+    }
+  ],
+  "fontes": [
+    {
+      "nome": "HP PCs — How to clean your computer — HP",
+      "url": "https://support.hp.com/us-en/document/ish_4507286-4416682-16",
+      "data": "dezembro de 2026"
+    },
+    {
+      "nome": "Clean your Mac computer's screen or display — Apple Support",
+      "url": "https://support.apple.com/guide/mac-help/clean-your-computer-screen-mchlp2657/mac",
+      "data": "dezembro de 2026"
+    },
+    {
+      "nome": "Clean your Samsung monitor — Samsung US",
+      "url": "https://www.samsung.com/us/support/answer/ANS10005269/",
+      "data": "dezembro de 2026"
+    },
+    {
+      "nome": "Best Practices for Use, How to Clean and Maintain Your Dell Laptop — Dell",
+      "url": "https://www.dell.com/support/kbdoc/en-us/000124304/notebook-best-practices-for-care-and-use",
+      "data": "dezembro de 2026"
+    }
+  ]
+}

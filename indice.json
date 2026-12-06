@@ -2,6 +2,22 @@
   "versao": 1,
   "artigos": [
     {
+      "slug": "como-limpar-a-tela-do-notebook-e-do-monitor",
+      "titulo": "Como limpar a tela do notebook e do monitor sem estragar",
+      "resumo": "Para limpar a tela do notebook e do monitor sem estragar, desligue o aparelho e use pano de microfibra seco ou levemente úmido com água. Veja o que nunca usar.",
+      "categoria": "guias",
+      "etiquetas": [
+        "limpeza",
+        "monitor",
+        "notebook",
+        "manutenção"
+      ],
+      "capa": null,
+      "publicadoEm": "2026-12-07T21:00:00.000Z",
+      "minutos": 4,
+      "formato": "dica"
+    },
+    {
       "slug": "workstation-para-edicao-de-video-memoria-disco-e-placa-de-video",
       "titulo": "Workstation para edição de vídeo: memória, disco e placa de vídeo",
       "resumo": "Workstation para edição de vídeo vai além do processador: o arquivo da câmera, a memória, os discos e o decodificador da placa decidem se a timeline anda.",
@@ -2000,5 +2016,5 @@
       "minutos": 10
     }
   ],
-  "atualizadoEm": "2026-12-06T23:26:41.756Z"
+  "atualizadoEm": "2026-12-06T23:26:49.167Z"
 }
