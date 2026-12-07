@@ -2,6 +2,22 @@
   "versao": 1,
   "artigos": [
     {
+      "slug": "computador-para-programar-o-que-priorizar",
+      "titulo": "Computador para programar: o que priorizar na memória, no disco e na tela",
+      "resumo": "Para programar, memória RAM e SSD pesam mais que o processador mais caro. Veja o que Visual Studio, Android Studio e Docker pedem e onde vale gastar.",
+      "categoria": "guias",
+      "etiquetas": [
+        "programação",
+        "memória ram",
+        "ssd",
+        "notebook",
+        "desktop"
+      ],
+      "capa": null,
+      "publicadoEm": "2026-12-08T09:00:00.000Z",
+      "minutos": 8
+    },
+    {
       "slug": "como-limpar-a-tela-do-notebook-e-do-monitor",
       "titulo": "Como limpar a tela do notebook e do monitor sem estragar",
       "resumo": "Para limpar a tela do notebook e do monitor sem estragar, desligue o aparelho e use pano de microfibra seco ou levemente úmido com água. Veja o que nunca usar.",
@@ -2016,5 +2032,5 @@
       "minutos": 10
     }
   ],
-  "atualizadoEm": "2026-12-06T23:26:49.167Z"
+  "atualizadoEm": "2026-12-07T23:33:03.112Z"
 }

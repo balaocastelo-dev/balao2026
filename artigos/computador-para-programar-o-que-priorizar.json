@@ -1,0 +1,245 @@
+{
+  "slug": "computador-para-programar-o-que-priorizar",
+  "titulo": "Computador para programar: o que priorizar na memória, no disco e na tela",
+  "resumo": "Para programar, memória RAM e SSD pesam mais que o processador mais caro. Veja o que Visual Studio, Android Studio e Docker pedem e onde vale gastar.",
+  "categoria": "guias",
+  "etiquetas": [
+    "programação",
+    "memória ram",
+    "ssd",
+    "notebook",
+    "desktop"
+  ],
+  "capa": null,
+  "publicadoEm": "2026-12-08T09:00:00.000Z",
+  "seo": {
+    "titulo": "Computador para programar: o que priorizar"
+  },
+  "blocos": [
+    {
+      "tipo": "paragrafo",
+      "texto": "Quem procura um **computador para programar** costuma começar pelo processador, porque é o número que aparece primeiro no anúncio. Mas o dia a dia de quem escreve código é outro: editor aberto, navegador com documentação, terminal, às vezes um emulador de celular ou um contêiner rodando ao lado. Quem sofre primeiro com isso é a memória, não o processador."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O engano comum é achar que programar pede uma máquina de jogo ou, no outro extremo, que qualquer notebook básico serve. A resposta fica no meio: as ferramentas mais usadas recomendam **16 GB de memória RAM**, um **SSD** com folga e uma tela boa para ler. O processador importa, mas a partir de um patamar intermediário ele deixa de ser o gargalo."
+    },
+    {
+      "tipo": "resumo",
+      "itens": [
+        "Memória primeiro: o Visual Studio recomenda **16 GB** para projetos profissionais, e o Android Studio pede 16 GB para usar o emulador.",
+        "SSD não é luxo: a Microsoft e o Google recomendam instalar as ferramentas em unidade de estado sólido.",
+        "Para emulador de Android e Docker, o processador precisa de **virtualização ligada** na BIOS.",
+        "App para iPhone só se compila no Mac: o Xcode roda apenas no macOS."
+      ]
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "O que cada tipo de programação pede da máquina"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Antes de olhar a ficha técnica, defina o que você vai programar. Site e sistema web pedem pouco do processador, mas muito da memória, porque navegador, editor e servidor local ficam abertos juntos. Aplicativo de Android soma o emulador, que é um celular inteiro rodando dentro do computador. Ciência de dados e jogos pedem mais de tudo."
+    },
+    {
+      "tipo": "tabela",
+      "colunas": [
+        "Tipo de projeto",
+        "O que mais pesa",
+        "Ponto de atenção"
+      ],
+      "linhas": [
+        [
+          "Sites e sistemas web",
+          "Memória RAM",
+          "Navegador, editor e servidor local abertos ao mesmo tempo"
+        ],
+        [
+          "Aplicativos Android",
+          "Memória e processador",
+          "O emulador pede virtualização ligada e 16 GB de RAM"
+        ],
+        [
+          "Aplicativos para iPhone e Mac",
+          "Ser um Mac",
+          "O Xcode só roda no macOS"
+        ],
+        [
+          "Contêineres e serviços locais",
+          "Memória e SSD",
+          "O Docker no Windows pede ao menos 8 GB de RAM no sistema"
+        ],
+        [
+          "Jogos e dados",
+          "Placa de vídeo e memória",
+          "Depende da ferramenta: confira o requisito de cada uma"
+        ]
+      ],
+      "titulo": "O que pesa em cada tipo de projeto",
+      "colunaDestaque": 1,
+      "fonte": {
+        "nome": "Requisitos do Visual Studio, do Android Studio e do Docker Desktop",
+        "url": "https://developer.android.com/studio/install"
+      },
+      "nota": "Os requisitos mudam a cada versão das ferramentas. Confira a página oficial antes de comprar."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Mas não leve a tabela ao pé da letra se você está começando. Para aprender lógica e as primeiras linguagens, um editor leve e o navegador bastam, e quase qualquer computador recente dá conta. A conta muda quando entram ferramentas pesadas, projetos grandes ou o emulador, e é aí que a escolha da máquina faz diferença."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Memória RAM: onde não economizar"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A Microsoft diz que o Visual Studio roda com o mínimo de 4 GB de memória, mas **recomenda 16 GB** para soluções profissionais típicas. O Google é mais direto: o Android Studio sozinho pede 8 GB, com o emulador o mínimo passa a 16 GB, e a recomendação é 32 GB. Cada emulador aberto reserva memória própria."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Na prática, 16 GB é o ponto de partida sensato para quem programa como trabalho, e 32 GB faz sentido para quem usa emulador, contêineres ou máquinas virtuais com frequência. Se o computador aceita aumentar depois, começar com 16 GB em dois módulos é uma saída. O artigo [quanta memória RAM você precisa](/blog/quanta-memoria-ram-voce-precisa-8-16-ou-32-gb) detalha cada faixa."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O cuidado está nos notebooks finos: em muitos deles a memória vem soldada na placa e não dá para trocar. Nesse caso, a quantidade que você compra é a que terá até o fim da vida da máquina. Para programar, vale pagar pela memória maior no momento da compra, porque é o recurso que mais faz falta com o tempo."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "SSD e espaço: as ferramentas são grandes"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Ferramenta de programação ocupa mais espaço do que parece. A Microsoft informa que o Visual Studio pode ocupar de menos de 1 GB a 210 GB, conforme os recursos instalados, e que a instalação típica pede de 20 GB a 50 GB livres. Some o sistema, os projetos, as bibliotecas baixadas e as imagens de contêiner."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "As duas empresas recomendam instalar em **SSD**. O Google indica SSD com 32 GB ou mais livres só para o Android Studio com o emulador. Um disco rígido comum deixa a compilação e a abertura de projetos lentas. Para a maioria, um SSD de 1 TB dá folga; o artigo sobre [SSD de 500 GB ou 1 TB](/blog/ssd-de-500-gb-ou-1-tb-quanto-espaco-voce-usa) ajuda a calcular."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Processador e virtualização: o detalhe que trava o emulador"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O processador acelera a compilação, mas o ponto que mais pega quem programa é outro: a **virtualização**, recurso do processador que permite rodar um sistema dentro do outro. O emulador do Android Studio exige que ela esteja ligada na BIOS, e o Docker no Windows também depende dela. Em muitos computadores ela vem desligada de fábrica."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O Google também orienta evitar processadores de baixo consumo das séries N e U para o Android Studio, por desempenho insuficiente, e recomenda um i5, i7 ou i9, ou um Ryzen 5, 7 ou 9, de geração recente. Mas para desenvolvimento web sem emulador, um processador intermediário costuma bastar, e o dinheiro rende mais na memória."
+    },
+    {
+      "tipo": "chamada",
+      "tema": "montagem"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Tela, teclado e o segundo monitor"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Quem programa passa horas lendo texto, e a tela conta tanto quanto o processador. O Visual Studio funciona com resolução mínima de 1366 por 768, mas a Microsoft diz que ele rende melhor em **1920 por 1080 ou mais**. O Google recomenda a mesma resolução para o Android Studio. Abaixo disso, sobra pouco espaço para o código ao lado das janelas."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Um segundo monitor costuma render mais do que um processador mais caro: código de um lado, documentação ou o resultado do outro. Mas ele só ajuda se o computador tiver a saída de vídeo certa. O guia de [monitor para trabalho](/blog/como-escolher-monitor-para-trabalho) mostra tamanho e resolução, e no notebook o teclado confortável pesa, já que você vai digitar o dia todo."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Mac ou PC para programar"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A escolha do sistema depende do que você vai entregar. Para aplicativo de iPhone, iPad ou Mac, o caminho é o Mac: o Xcode, a ferramenta da Apple, roda apenas no macOS, e a versão 27.2 pede o macOS Tahoe 26.6 ou mais novo. Mac muito antigo pode não receber essa versão do sistema e ficar fora."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "No Windows, o WSL permite rodar Linux dentro do próprio sistema, e a Microsoft informa que ele funciona no Windows 10 versão 2004 ou mais novo e no Windows 11. Isso atende bem quem trabalha com servidores Linux. Mas o Docker para contêineres Windows exige as edições Pro ou Enterprise; na edição Home, só contêineres Linux."
+    },
+    {
+      "tipo": "pros-contras",
+      "pros": [
+        "Aceita mais memória e mais discos ao longo do tempo",
+        "Liga dois ou três monitores com mais facilidade",
+        "Costuma ficar mais silencioso sob carga longa, como compilação"
+      ],
+      "contras": [
+        "Não acompanha você em reunião, aula ou viagem",
+        "Pede monitor, teclado e mouse à parte",
+        "Ocupa espaço fixo na mesa"
+      ],
+      "titulo": "Desktop para programar, em vez de notebook"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Se você precisa de mobilidade, um notebook com 16 GB e SSD atende, e um monitor externo em casa resolve a tela. Se trabalha sempre no mesmo lugar, o desktop rende mais pelo mesmo uso e cresce junto. O artigo [notebook ou desktop para home office](/blog/notebook-ou-desktop-para-home-office-qual-compensa) aprofunda essa escolha."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Como montar a máquina certa na Balão da Informática Anchieta"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A Balão da Informática Anchieta é uma loja física no Cambuí, em Campinas, que monta computadores sob medida e vende notebooks novos e seminovos. Com a lista das ferramentas que você usa, a equipe ajuda a equilibrar memória, disco e processador na [montagem do PC](/montagempc), e você pode ver a máquina ligada e testar antes de pagar."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Se você prefere notebook, a seção de [notebooks](/notebooks) reúne os modelos, e a assistência técnica no mesmo endereço faz upgrade de memória e de SSD quando a máquina aceita. Em uma linha: para programar, priorize 16 GB de memória ou mais, um SSD com folga e uma boa tela, e só depois o processador."
+    },
+    {
+      "tipo": "chamada",
+      "tema": "notebooks"
+    }
+  ],
+  "perguntas": [
+    {
+      "pergunta": "8 GB de memória dão para programar?",
+      "resposta": "Dão para aprender e para projetos leves, com editor e navegador. Para Android Studio com emulador, o Google pede 16 GB, e o Visual Studio recomenda 16 GB para projetos profissionais."
+    },
+    {
+      "pergunta": "Preciso de placa de vídeo para programar?",
+      "resposta": "Para web e sistemas, normalmente não. O emulador do Android Studio pede uma placa com 4 GB de memória de vídeo, e jogos ou IA pedem mais. Fora isso, o vídeo integrado costuma bastar."
+    },
+    {
+      "pergunta": "Dá para programar para iPhone no Windows?",
+      "resposta": "Não com a ferramenta oficial. O Xcode, usado para criar apps para iPhone, iPad e Mac, roda apenas no macOS."
+    },
+    {
+      "pergunta": "Como saber se a virtualização está ligada?",
+      "resposta": "Ela se confere e se liga na BIOS, e o manual da placa-mãe ou do notebook indica onde fica a opção. Se o emulador do Android Studio ou o Docker reclamarem de virtualização na instalação, é sinal de que ela está desligada."
+    }
+  ],
+  "fontes": [
+    {
+      "nome": "Visual Studio 2022 System Requirements — Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/visualstudio/releases/2022/system-requirements",
+      "data": "dezembro de 2026"
+    },
+    {
+      "nome": "Install Android Studio — Android Developers",
+      "url": "https://developer.android.com/studio/install",
+      "data": "dezembro de 2026"
+    },
+    {
+      "nome": "Install Docker Desktop on Windows — Docker Docs",
+      "url": "https://docs.docker.com/desktop/setup/install/windows-install/",
+      "data": "dezembro de 2026"
+    },
+    {
+      "nome": "Install WSL — Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/windows/wsl/install",
+      "data": "dezembro de 2026"
+    },
+    {
+      "nome": "Xcode SDKs and system requirements — Apple Developer",
+      "url": "https://developer.apple.com/support/xcode/",
+      "data": "dezembro de 2026"
+    }
+  ]
+}
