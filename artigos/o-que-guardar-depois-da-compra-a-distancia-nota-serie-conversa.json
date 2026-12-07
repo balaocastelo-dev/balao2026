@@ -1,0 +1,240 @@
+{
+  "slug": "o-que-guardar-depois-da-compra-a-distancia-nota-serie-conversa",
+  "titulo": "O que guardar depois da compra à distância: nota, série e a conversa",
+  "resumo": "Comprou computador de uma loja de outra cidade? Guarde a nota com o arquivo XML, o número de série, as fotos da chegada e a conversa. Veja como organizar.",
+  "categoria": "guias",
+  "etiquetas": [
+    "compra a distância",
+    "garantia",
+    "nota fiscal",
+    "envio"
+  ],
+  "capa": null,
+  "publicadoEm": "2026-12-08T12:00:00.000Z",
+  "formato": "brasil",
+  "seo": {
+    "titulo": "O que guardar depois da compra à distância"
+  },
+  "blocos": [
+    {
+      "tipo": "paragrafo",
+      "texto": "Depois de uma **compra à distância**, o computador chega, liga e tudo parece resolvido. É nesse momento que muita gente joga fora a caixa, apaga a conversa do WhatsApp e esquece onde ficou a nota. Se algo der defeito meses depois, a loja está em outra cidade e é a sua papelada que conta a história da compra."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O engano comum é achar que a nota fiscal basta. Ela é a peça principal, mas sozinha não mostra o estado em que a máquina chegou, nem o que foi combinado na conversa. O que resolve é um kit simples: a nota com o arquivo digital, o número de série, as fotos da chegada e a conversa salva."
+    },
+    {
+      "tipo": "resumo",
+      "itens": [
+        "Guarde a **nota fiscal eletrônica** em PDF e, se possível, o arquivo XML: a consulta completa no portal oficial tem validade limitada.",
+        "Anote e fotografe o **número de série** do computador e das peças principais.",
+        "Fotografe a caixa e o equipamento na chegada, antes de ligar.",
+        "Salve a **conversa** e o termo de garantia fora do celular, numa pasta só."
+      ]
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Por que a papelada pesa mais quando a loja está longe"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Na compra de balcão, você volta à loja com o equipamento na mão e o vendedor lembra de você. Na compra à distância, todo atendimento depois da venda passa por mensagem, foto e documento. Quanto mais claro estiver o registro do que você comprou e de como recebeu, mais rápido qualquer problema anda, para você e para a loja."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O Código de Defesa do Consumidor ajuda a entender o motivo. O artigo 26 diz que o direito de reclamar de vício aparente em produto durável vale por noventa dias, contados a partir da **entrega efetiva** do produto. Ou seja, a data em que a caixa chegou é a referência, e o comprovante de entrega passa a ser um documento."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O artigo 18 completa que os fornecedores respondem pelos vícios que tornem o produto impróprio ao uso. Mas a lei não substitui a prova: é a nota que mostra quem vendeu e o que foi vendido, e são as fotos que mostram como chegou. Sem isso, até uma troca simples vira uma troca de mensagens longa."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "A nota fiscal: o que conferir e como guardar"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A nota fiscal eletrônica, a NF-e, existe só em formato digital. O papel que vem na caixa, o DANFE, é uma representação dela e traz a **chave de acesso**, a sequência numérica que identifica a nota. Segundo a Receita Estadual do Rio Grande do Sul, com essa chave dá para consultar a nota no portal nacional da NF-e ou no site da Secretaria da Fazenda do estado de quem emitiu."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Há um detalhe que pouca gente sabe: a consulta dos dados completos fica disponível por 180 dias após a nota ser recebida pela Secretaria da Fazenda. Depois disso, o portal pode mostrar só informações parciais, como número, data, valor e situação. Por isso vale pedir à loja o PDF e o arquivo XML da nota e guardar os dois."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Na conferência, olhe se o seu nome e o CPF ou CNPJ estão certos e se os itens estão descritos de forma que dê para reconhecer o que chegou. Mas não se preocupe se a nota não traz o número de série: isso é comum. O número de série você registra à parte, como mostra a próxima seção."
+    },
+    {
+      "tipo": "tabela",
+      "colunas": [
+        "O que guardar",
+        "Para que serve",
+        "Como guardar"
+      ],
+      "linhas": [
+        [
+          "Nota fiscal em PDF e XML",
+          "Prova de quem vendeu, o que e quando",
+          "Na nuvem e no e-mail, além do papel da caixa"
+        ],
+        [
+          "Comprovante de entrega",
+          "Marca a data em que você recebeu",
+          "Print do rastreio ou foto do aviso de entrega"
+        ],
+        [
+          "Número de série",
+          "Identifica a sua máquina e as peças",
+          "Foto da etiqueta e anotação na mesma pasta"
+        ],
+        [
+          "Fotos da chegada",
+          "Mostram o estado da caixa e do equipamento",
+          "Tiradas antes de ligar, com a data no arquivo"
+        ],
+        [
+          "Conversa e termo de garantia",
+          "Registram o que foi combinado",
+          "Exportados do aplicativo para a pasta"
+        ]
+      ],
+      "titulo": "O kit da compra à distância",
+      "colunaDestaque": 0,
+      "fonte": {
+        "nome": "Código de Defesa do Consumidor e Receita Estadual do RS",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm"
+      },
+      "nota": "Guarde também a caixa original por algum tempo: ela é a melhor embalagem se o equipamento precisar voltar."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Número de série e as fotos da chegada"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O **número de série** é o que identifica a sua máquina entre todas as do mesmo modelo. No notebook, ele fica numa etiqueta embaixo do aparelho ou na caixa. No PC montado, cada peça principal tem o seu: placa de vídeo, placa-mãe, fonte e SSD trazem etiqueta própria. Peça à loja a lista ou fotos dessas etiquetas antes do envio."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Na chegada, fotografe a caixa fechada, de todos os lados, antes de abrir. Depois, o equipamento ainda na embalagem e, por fim, a máquina fora dela. Se houver amassado ou peça solta, as fotos tiradas antes de ligar valem mais do que qualquer descrição. O artigo sobre [envio de PC montado](/blog/como-funciona-o-envio-de-pc-montado-para-outro-estado) mostra o que olhar."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Mas não precisa transformar a chegada num ritual. Cinco ou seis fotos bem tiradas resolvem. O que importa é que elas existam e estejam guardadas junto da nota. Se o equipamento é seminovo, as fotos e os testes que você pediu antes da compra entram no mesmo lugar, como explica o artigo sobre [seminovo enviado para outro estado](/blog/seminovo-enviado-para-outro-estado-fotos-e-testes-para-pedir)."
+    },
+    {
+      "tipo": "chamada",
+      "tema": "notebooks"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "A conversa e o termo de garantia"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Na compra pelo WhatsApp ou pelo e-mail, a conversa é o registro do combinado: a configuração escolhida, o que vai em cada caixa, como a placa de vídeo viaja. O Decreto 7.962, que regula o comércio eletrônico, diz que o fornecedor deve disponibilizar o contrato num meio que permita conservação e reprodução. Salvar a conversa é a sua parte desse cuidado."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O termo de garantia merece atenção à parte. O artigo 50 do Código de Defesa do Consumidor diz que a garantia contratual, a que a loja ou o fabricante oferecem, complementa a legal e deve vir em **termo escrito**, explicando forma, prazo e lugar em que pode ser usada. Guarde esse termo com a nota e leia antes de precisar dele."
+    },
+    {
+      "tipo": "pros-contras",
+      "pros": [
+        "Rápido: a conversa e as fotos já estão ali",
+        "Fácil de mostrar numa nova mensagem"
+      ],
+      "contras": [
+        "Troca de aparelho ou limpeza do aplicativo apaga o histórico",
+        "Foto perdida no meio de milhares de outras",
+        "Celular roubado ou quebrado leva tudo junto"
+      ],
+      "titulo": "Deixar tudo só no celular"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A saída é simples: exporte a conversa pelo próprio aplicativo e mande para o seu e-mail, e copie as fotos para uma pasta na nuvem. Mas cuidado com o que você divulga: nota fiscal tem dados pessoais, e a pasta deve ser privada. Para o que fazer quando o equipamento dá defeito longe da loja, veja o artigo sobre [garantia de PC usado em outro estado](/blog/garantia-de-pc-comprado-em-campinas-usado-em-outro-estado)."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Como organizar o kit em poucos minutos"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Não precisa de programa nenhum. Uma pasta com o nome da compra e a data, no serviço de nuvem que você já usa, resolve. O ideal é montar o kit no mesmo dia em que o equipamento chega, enquanto a caixa ainda está na sala e as fotos estão frescas no celular."
+    },
+    {
+      "tipo": "lista",
+      "ordenada": true,
+      "itens": [
+        "Crie uma pasta com o nome do equipamento e a data da chegada.",
+        "Salve nela o PDF e o XML da nota fiscal e o print do comprovante de entrega.",
+        "Copie as fotos da caixa, da chegada e das etiquetas com número de série.",
+        "Exporte a conversa com a loja e salve o termo de garantia.",
+        "Mande uma cópia da nota para o seu e-mail e guarde a caixa original por um tempo."
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Se a compra é para uma empresa, a mesma pasta serve para o controle de patrimônio: o número de série liga a máquina à nota e ao funcionário que a usa. Mas não é preciso planilha sofisticada; o importante é que qualquer pessoa da empresa ache os documentos sem depender de quem fez a compra."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Comprar da Balão da Informática Anchieta morando em outra cidade"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A Balão da Informática Anchieta é uma loja física no Cambuí, em Campinas, que envia computadores e notebooks para todo o Brasil. O atendimento no WhatsApp é feito por pessoas da equipe, e é ali que você pede as fotos das etiquetas, combina o que vai em cada caixa e tira dúvidas sobre a nota. Veja os [notebooks](/notebooks) e a [montagem de PC sob medida](/montagempc)."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Depois da compra, a [assistência técnica](/manutencao) fica no mesmo endereço da loja, para diagnóstico, troca de peça e upgrade. Em uma linha: no dia em que a caixa chegar, junte nota, série, fotos e conversa numa pasta só, e a compra à distância fica tão bem documentada quanto a de balcão."
+    },
+    {
+      "tipo": "chamada",
+      "tema": "geral"
+    }
+  ],
+  "perguntas": [
+    {
+      "pergunta": "O papel da nota que vem na caixa é a nota fiscal?",
+      "resposta": "Não exatamente. A nota fiscal eletrônica existe só em formato digital; o papel é o DANFE, uma representação dela que traz a chave de acesso. Peça à loja o PDF e o XML e guarde os dois."
+    },
+    {
+      "pergunta": "Até quando consigo consultar a nota no portal?",
+      "resposta": "Segundo a Receita Estadual do RS, os dados completos ficam disponíveis por 180 dias após a nota ser recebida pela Secretaria da Fazenda. Depois disso, a consulta pode trazer só informações parciais, por isso vale guardar o arquivo."
+    },
+    {
+      "pergunta": "Preciso guardar a caixa do computador?",
+      "resposta": "Não é obrigatório, mas ajuda. Se o equipamento precisar voltar para a loja, a caixa original com a proteção interna costuma ser a embalagem mais segura."
+    },
+    {
+      "pergunta": "Print da conversa vale como registro?",
+      "resposta": "Ajuda, mas a conversa exportada pelo próprio aplicativo é mais completa, porque traz datas e a sequência das mensagens. Guarde os dois na mesma pasta da nota."
+    }
+  ],
+  "fontes": [
+    {
+      "nome": "Lei nº 8.078/1990 — Código de Defesa do Consumidor — Planalto",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+      "data": "dezembro de 2026"
+    },
+    {
+      "nome": "Decreto nº 7.962/2013 — comércio eletrônico — Planalto",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/decreto/d7962.htm",
+      "data": "dezembro de 2026"
+    },
+    {
+      "nome": "Como funciona a consulta da NF-e na Internet? — Receita Estadual do RS",
+      "url": "https://atendimento.receita.rs.gov.br/como-funciona-a-consulta-da-nf-e-na-internet",
+      "data": "dezembro de 2026"
+    }
+  ]
+}

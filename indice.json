@@ -2,6 +2,22 @@
   "versao": 1,
   "artigos": [
     {
+      "slug": "o-que-guardar-depois-da-compra-a-distancia-nota-serie-conversa",
+      "titulo": "O que guardar depois da compra à distância: nota, série e a conversa",
+      "resumo": "Comprou computador de uma loja de outra cidade? Guarde a nota com o arquivo XML, o número de série, as fotos da chegada e a conversa. Veja como organizar.",
+      "categoria": "guias",
+      "etiquetas": [
+        "compra a distância",
+        "garantia",
+        "nota fiscal",
+        "envio"
+      ],
+      "capa": null,
+      "publicadoEm": "2026-12-08T12:00:00.000Z",
+      "minutos": 8,
+      "formato": "brasil"
+    },
+    {
       "slug": "computador-para-programar-o-que-priorizar",
       "titulo": "Computador para programar: o que priorizar na memória, no disco e na tela",
       "resumo": "Para programar, memória RAM e SSD pesam mais que o processador mais caro. Veja o que Visual Studio, Android Studio e Docker pedem e onde vale gastar.",
@@ -2032,5 +2048,5 @@
       "minutos": 10
     }
   ],
-  "atualizadoEm": "2026-12-07T23:33:03.112Z"
+  "atualizadoEm": "2026-12-07T23:33:10.307Z"
 }
