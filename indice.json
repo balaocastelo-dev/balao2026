@@ -2,6 +2,22 @@
   "versao": 1,
   "artigos": [
     {
+      "slug": "mouse-dando-clique-duplo-sozinho-o-que-testar",
+      "titulo": "Mouse dando clique duplo sozinho: o que testar antes de trocar",
+      "resumo": "Mouse que dá clique duplo com um clique só pode ser ajuste do Windows, sujeira ou desgaste do botão. Veja a ordem dos testes e quando a troca é o caminho.",
+      "categoria": "assistencia",
+      "etiquetas": [
+        "mouse",
+        "periféricos",
+        "windows",
+        "manutenção"
+      ],
+      "capa": null,
+      "publicadoEm": "2026-12-08T21:00:00.000Z",
+      "minutos": 4,
+      "formato": "dica"
+    },
+    {
       "slug": "jogar-e-rodar-ia-local-no-mesmo-pc-o-que-os-dois-usos-disputam",
       "titulo": "Jogar e rodar IA local no mesmo PC: o que os dois usos disputam",
       "resumo": "Jogo e IA local disputam a memória da placa de vídeo. Veja por que o modelo continua ocupando espaço depois de responder e como dimensionar o PC para os dois.",
@@ -2079,5 +2095,5 @@
       "minutos": 10
     }
   ],
-  "atualizadoEm": "2026-12-07T23:33:26.649Z"
+  "atualizadoEm": "2026-12-07T23:33:32.825Z"
 }

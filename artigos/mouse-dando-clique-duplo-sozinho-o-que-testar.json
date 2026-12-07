@@ -1,0 +1,169 @@
+{
+  "slug": "mouse-dando-clique-duplo-sozinho-o-que-testar",
+  "titulo": "Mouse dando clique duplo sozinho: o que testar antes de trocar",
+  "resumo": "Mouse que dá clique duplo com um clique só pode ser ajuste do Windows, sujeira ou desgaste do botão. Veja a ordem dos testes e quando a troca é o caminho.",
+  "categoria": "assistencia",
+  "etiquetas": [
+    "mouse",
+    "periféricos",
+    "windows",
+    "manutenção"
+  ],
+  "capa": null,
+  "publicadoEm": "2026-12-08T21:00:00.000Z",
+  "formato": "dica",
+  "roteiro": {
+    "fala": "Seu mouse dá clique duplo quando você clica uma vez só? Antes de trocar, faça três testes. Primeiro, veja no Windows se a opção de abrir itens com um clique está ligada. Depois, teste o mouse em outro computador e ligue o receptor direto na porta, sem hub. Por último, limpe o botão com ar comprimido. Se o defeito continua em outro computador, é o botão que gastou, e aí vale conserto ou troca.",
+    "titulo": "Mouse com clique duplo sozinho",
+    "destaques": [
+      "Confira o ajuste do Windows",
+      "Teste em outro computador",
+      "Porta USB direta, sem hub",
+      "Limpe com ar comprimido"
+    ],
+    "legenda": "Mouse dando clique duplo sozinho nem sempre é defeito. Veja os três testes que resolvem ou mostram que é hora de trocar. A dica completa está no blog.",
+    "hashtags": [
+      "mouse",
+      "windows",
+      "dicas",
+      "informatica",
+      "manutencao",
+      "campinas"
+    ]
+  },
+  "seo": {
+    "titulo": "Mouse dando clique duplo sozinho: o que testar"
+  },
+  "blocos": [
+    {
+      "tipo": "paragrafo",
+      "texto": "Quando o **mouse dá clique duplo sozinho**, a culpa pode ser de um ajuste do Windows, de sujeira no botão, da conexão ou do desgaste do próprio botão. Na maioria dos casos, três testes simples mostram qual é a causa em poucos minutos, sem abrir nada e sem instalar programa."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O engano comum é trocar o mouse logo de cara. Se ele faz isso desde o primeiro dia, o mais provável é uma configuração. Se começou depois de meses de uso, aí sim o botão pode ter gastado. A ordem dos testes poupa dinheiro e evita jogar fora um mouse que estava bom."
+    },
+    {
+      "tipo": "resumo",
+      "itens": [
+        "Mouse novo com clique duplo: confira se o Windows está configurado para abrir itens com **um clique**.",
+        "Teste em **outro computador** e ligue o mouse ou o receptor direto na porta USB, sem hub.",
+        "Limpe o botão com ar comprimido e ajuste a velocidade do clique duplo.",
+        "Se o defeito aparece em qualquer computador, o botão provavelmente gastou."
+      ]
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Os testes, na ordem certa"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A Logitech indica um caminho que vale para mouses de qualquer marca. Se o problema existe desde o primeiro uso, o primeiro suspeito é a opção do Windows que faz um clique abrir pastas e arquivos, como se fosse um clique duplo. Desligar essa opção volta o mouse ao comportamento padrão."
+    },
+    {
+      "tipo": "lista",
+      "ordenada": true,
+      "itens": [
+        "No Windows, pesquise por **clique** no menu Iniciar e abra a opção de clique único ou duplo para abrir itens. Na aba Geral, marque **clique duplo para abrir um item**.",
+        "Teste o mouse em **outro computador**. Se lá ele clica normal, o problema está no seu computador, não no mouse.",
+        "Ligue o mouse ou o receptor sem fio **direto numa porta USB** do computador, sem hub, extensão nem adaptador.",
+        "Limpe o botão soprando ou com **ar comprimido**, com o mouse desligado ou desconectado.",
+        "Ajuste a velocidade do clique duplo: em Configurações, Bluetooth e dispositivos, Mouse, abra Configurações adicionais do mouse e, na aba Botões, mova o controle de velocidade."
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A Microsoft descreve esse último caminho no Windows 11. A Logitech sugere mover o controle para o lado mais lento quando o clique sai duplicado. Mas esse ajuste é um paliativo: se o botão está registrando dois toques por defeito, mudar a velocidade só disfarça por um tempo."
+    },
+    {
+      "tipo": "tabela",
+      "colunas": [
+        "O que você viu",
+        "Causa provável",
+        "Próximo passo"
+      ],
+      "linhas": [
+        [
+          "Clique duplo desde o primeiro dia",
+          "Configuração de clique único no Windows",
+          "Voltar para clique duplo para abrir itens"
+        ],
+        [
+          "Funciona bem em outro computador",
+          "Porta, hub ou ajuste do seu computador",
+          "Trocar de porta e revisar as configurações"
+        ],
+        [
+          "Melhorou depois da limpeza",
+          "Sujeira no botão",
+          "Limpar de novo se voltar"
+        ],
+        [
+          "Falha em qualquer computador",
+          "Desgaste do botão",
+          "Conserto ou troca do mouse"
+        ]
+      ],
+      "titulo": "O que cada resultado indica",
+      "colunaDestaque": 1,
+      "fonte": {
+        "nome": "Suporte da Logitech e Suporte da Microsoft",
+        "url": "https://support.logi.com/hc/en-us/articles/360023179214-Troubleshoot-mouse-button-and-key-issues"
+      },
+      "nota": "Os nomes dos menus mudam um pouco entre as versões do Windows."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Quando a dica não resolve"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Se o mouse repete o defeito em outro computador, mesmo limpo e ligado direto na porta, o botão interno provavelmente gastou. A própria Logitech orienta procurar o suporte quando o clique duplo começou depois de um tempo de uso. Se o mouse ainda está na garantia do fabricante, esse é o primeiro caminho."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Não abra o mouse para mexer no botão se você não tem prática: as peças são pequenas, há travas escondidas e, nos sem fio, uma bateria dentro. Se o mesmo problema aparece em vários periféricos, como no [teclado com tecla falhando](/blog/teclado-com-tecla-falhando-o-que-tentar-antes-de-trocar), vale olhar as portas USB do computador."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Na Balão da Informática Anchieta, no Cambuí, em Campinas, a [assistência técnica](/manutencao) faz o diagnóstico do computador e das portas, e a loja vende computadores, notebooks e peças. Em uma linha: confira o ajuste do Windows, teste em outro computador e limpe o botão; se o defeito continuar em qualquer máquina, troque o mouse."
+    },
+    {
+      "tipo": "chamada",
+      "tema": "manutencao"
+    }
+  ],
+  "perguntas": [
+    {
+      "pergunta": "Mouse novo dando clique duplo é defeito de fábrica?",
+      "resposta": "Nem sempre. Se ele faz isso desde o primeiro dia, a causa mais comum é a opção do Windows que abre itens com um clique só. Desligue essa opção antes de pedir a troca."
+    },
+    {
+      "pergunta": "Mudar a velocidade do clique duplo resolve?",
+      "resposta": "Pode ajudar, mas é um paliativo. Se o botão está registrando dois toques por desgaste, o ajuste só disfarça o problema por um tempo."
+    },
+    {
+      "pergunta": "Mouse sem fio dando clique duplo pode ser o receptor?",
+      "resposta": "Pode ser a conexão. A Logitech orienta ligar o receptor direto numa porta USB do computador, sem hub. Se o defeito continuar em outro computador, o problema é do mouse."
+    }
+  ],
+  "fontes": [
+    {
+      "nome": "Troubleshoot mouse button and key issues — Logitech Support",
+      "url": "https://support.logi.com/hc/en-us/articles/360023179214-Troubleshoot-mouse-button-and-key-issues",
+      "data": "dezembro de 2026"
+    },
+    {
+      "nome": "Mouse double-clicks when clicked once — Logitech Support",
+      "url": "https://support.logi.com/hc/en-us/articles/360023223994-Mouse-double-clicks-when-clicked-once",
+      "data": "dezembro de 2026"
+    },
+    {
+      "nome": "Change mouse settings — Microsoft Support",
+      "url": "https://support.microsoft.com/en-us/windows/change-mouse-settings-e81356a4-0e74-fe38-7d01-9d79fbf8712b",
+      "data": "dezembro de 2026"
+    }
+  ]
+}
