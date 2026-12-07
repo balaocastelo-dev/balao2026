@@ -1,0 +1,231 @@
+{
+  "slug": "jogar-e-rodar-ia-local-no-mesmo-pc-o-que-os-dois-usos-disputam",
+  "titulo": "Jogar e rodar IA local no mesmo PC: o que os dois usos disputam",
+  "resumo": "Jogo e IA local disputam a memória da placa de vídeo. Veja por que o modelo continua ocupando espaço depois de responder e como dimensionar o PC para os dois.",
+  "categoria": "ia",
+  "etiquetas": [
+    "ia local",
+    "placa de vídeo",
+    "pc gamer",
+    "memória de vídeo"
+  ],
+  "capa": null,
+  "publicadoEm": "2026-12-08T18:00:00.000Z",
+  "formato": "highend",
+  "seo": {
+    "titulo": "Jogar e rodar IA local no mesmo PC"
+  },
+  "blocos": [
+    {
+      "tipo": "paragrafo",
+      "texto": "Quem já tem um PC gamer logo pensa em **rodar IA local** nele: a placa de vídeo forte está ali, parada boa parte do dia. Funciona, e muita gente faz. Mas jogar e rodar o modelo ao mesmo tempo é outra história, porque os dois usos querem o mesmo recurso, e ele é limitado."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O engano comum é achar que a disputa é de processamento, como se a placa só precisasse dividir a força. O que acaba primeiro, na maioria dos casos, é a **memória da placa de vídeo**, a VRAM. O jogo e o modelo querem ocupar essa memória, e o modelo costuma continuar ocupando espaço mesmo depois de terminar de responder."
+    },
+    {
+      "tipo": "resumo",
+      "itens": [
+        "Jogo e modelo de IA disputam principalmente a **memória da placa de vídeo**.",
+        "No Ollama, o modelo fica carregado por **5 minutos** depois de responder, a menos que você mude isso.",
+        "Quando a memória da placa não basta, parte do modelo vai para a memória do sistema, e tudo fica mais lento.",
+        "Para os dois usos, priorize memória na placa, 32 GB de RAM ou mais e SSD com folga."
+      ]
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "O que o jogo e o modelo disputam de verdade"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A placa de vídeo tem memória própria. Segundo a Microsoft, no Windows ela é a **memória dedicada**: a que fica na própria placa e é reservada para uso dela. O jogo guarda ali texturas e dados da cena. O modelo de IA guarda ali os pesos, os números que formam o modelo, e quanto maior o modelo, mais memória ele ocupa."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Quando os dois cabem juntos, convivem. Quando não cabem, um deles perde. O jogo pode travar ou baixar a qualidade, e o modelo pode ir parar, em parte, na memória do sistema. Mas o processamento também conta: com o modelo gerando texto, a placa divide o trabalho com o jogo, e os dois rendem menos do que sozinhos."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Por isso a pergunta certa não é se o PC roda IA e jogo, mas se roda os dois **ao mesmo tempo** com a memória que tem. Na maioria das máquinas de jogo, a resposta prática é revezar: usar o modelo, liberar a memória e depois jogar. O artigo sobre [PC para IA local com RTX](/blog/pc-para-ia-local-com-rtx-o-que-a-memoria-da-placa-decide) mostra quanto cada modelo pede."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "O modelo continua na memória depois de responder"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Este é o ponto que mais surpreende. O Ollama, um dos programas mais usados para rodar modelos em casa, informa que mantém o modelo carregado na memória por **5 minutos** depois do uso, para responder mais rápido à próxima pergunta. Durante esse tempo, a memória da placa continua ocupada, mesmo sem você estar conversando com ele."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Se você fecha a conversa e abre o jogo logo em seguida, o jogo encontra menos memória livre do que esperava. O comando ollama ps mostra o que está carregado e onde: 100% GPU significa tudo na placa; uma divisão entre CPU e GPU significa que parte foi para a memória do sistema. O comando ollama stop, seguido do nome do modelo, descarrega na hora."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Mas o comportamento muda de programa para programa. Outros aplicativos de IA local têm opções parecidas, com outros nomes, e alguns mantêm o modelo carregado até você fechar a janela. Vale olhar nas configurações do seu programa o que acontece com o modelo quando você para de usar."
+    },
+    {
+      "tipo": "tabela",
+      "colunas": [
+        "Situação",
+        "O que acontece",
+        "O que fazer"
+      ],
+      "linhas": [
+        [
+          "Modelo e jogo cabem juntos",
+          "Os dois funcionam, mas dividem o processamento",
+          "Aceitar alguma perda nos dois ou revezar"
+        ],
+        [
+          "Modelo carregado, jogo aberto depois",
+          "O jogo encontra menos memória livre",
+          "Descarregar o modelo antes de jogar"
+        ],
+        [
+          "Modelo maior que a memória da placa",
+          "Parte vai para a memória do sistema e fica mais lento",
+          "Usar um modelo menor ou mais comprimido"
+        ],
+        [
+          "Vários modelos carregados",
+          "Cada um ocupa memória até ser descarregado",
+          "Limitar quantos ficam abertos ao mesmo tempo"
+        ]
+      ],
+      "titulo": "O que acontece com a memória da placa em cada situação",
+      "colunaDestaque": 2,
+      "fonte": {
+        "nome": "Ollama FAQ e DirectX Developer Blog — Microsoft",
+        "url": "https://docs.ollama.com/faq"
+      },
+      "nota": "O comportamento descrito é o do Ollama; outros programas de IA local têm opções equivalentes com outros nomes."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Quando a memória da placa acaba"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O Windows permite que a placa de vídeo use também a **memória compartilhada**, a memória comum do sistema. Segundo a Microsoft, a placa pode usar até metade da memória física de cada vez: num computador com 16 GB, até 8 GB. Isso evita travamentos, mas essa memória fica fora da placa e costuma ser bem mais lenta para ela."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O Ollama descreve o mesmo efeito pelo lado da IA: se o modelo não cabe inteiro na placa, ele é carregado em parte na memória do sistema. Funciona, mas as respostas ficam mais lentas. E o próprio programa avisa que, para carregar vários modelos ao mesmo tempo na placa de vídeo, cada um precisa caber inteiro na memória dela."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Mas há uma forma de ver o que está acontecendo sem instalar nada: o Gerenciador de Tarefas do Windows, na aba Desempenho, mostra o uso de memória dedicada e compartilhada da placa. Se a dedicada está no limite e a compartilhada sobe quando você abre o jogo, a disputa está ali."
+    },
+    {
+      "tipo": "chamada",
+      "tema": "ia-local"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Revezar em vez de rodar junto"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Para a maioria das pessoas, a solução não é comprar outra máquina, mas organizar o uso. O Ollama permite ajustar quanto tempo o modelo fica carregado, pelo parâmetro keep_alive ou pela variável OLLAMA_KEEP_ALIVE: zero descarrega logo depois da resposta, e um número negativo mantém o modelo carregado indefinidamente."
+    },
+    {
+      "tipo": "lista",
+      "ordenada": true,
+      "itens": [
+        "Antes de abrir o jogo, veja com **ollama ps** se há modelo carregado.",
+        "Se houver, descarregue com **ollama stop** e o nome do modelo.",
+        "Se você reveza sempre, configure o tempo de permanência do modelo para um valor curto.",
+        "Se o programa de IA abre sozinho com o Windows, desative a inicialização automática nos aplicativos de inicialização do Gerenciador de Tarefas.",
+        "Abra o Gerenciador de Tarefas e confira a memória dedicada da placa antes de começar a jogar."
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O contexto também pesa. O Ollama usa, por padrão, uma janela de contexto de 4.096 tokens, a quantidade de texto que o modelo considera de uma vez. Aumentar esse número ocupa mais memória, e atender pedidos em paralelo multiplica o contexto. Mas há um alívio: a compressão do cache do contexto pode reduzir bastante essa memória, com alguma perda de precisão."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Como dimensionar um PC para jogar e rodar IA"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Se o plano é usar os dois com frequência, a prioridade é a **memória da placa de vídeo**. Ela decide o tamanho do modelo que cabe inteiro e quanto sobra para o jogo. Entre duas placas parecidas, a de mais memória costuma ser a melhor escolha para quem divide os usos, mesmo que a outra seja um pouco mais rápida em jogo."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Depois vem a memória do sistema. Como o modelo que não cabe na placa transborda para ela, e o Windows limita o uso pela placa à metade da memória física, 32 GB é um ponto de partida razoável, e 64 GB faz sentido para modelos maiores. E os modelos ocupam bastante espaço em disco: um SSD com folga evita apagar um para baixar outro."
+    },
+    {
+      "tipo": "pros-contras",
+      "pros": [
+        "A placa de vídeo forte trabalha nos dois usos, sem ficar parada",
+        "Um só computador para manter, atualizar e refrigerar",
+        "Revezar os usos resolve a disputa na maioria dos casos"
+      ],
+      "contras": [
+        "Rodar os dois ao mesmo tempo pede muita memória na placa",
+        "Modelo esquecido carregado tira memória do jogo",
+        "Uso longo dos dois pede fonte e refrigeração com folga"
+      ],
+      "titulo": "Uma máquina só para jogar e rodar IA local"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Fonte e refrigeração entram na conta porque os dois usos mantêm a placa em carga alta por bastante tempo. O artigo sobre [fonte e refrigeração num PC de alto desempenho](/blog/fonte-e-refrigeracao-pc-de-alto-desempenho) mostra por que essas peças não podem ser o mínimo. Mas se o uso de IA é ocasional, um PC gamer bem equilibrado já atende, revezando."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Um PC para os dois usos na Balão da Informática Anchieta"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A Balão da Informática Anchieta é uma loja física no Cambuí, em Campinas, que monta computadores sob medida e envia para todo o Brasil. Tem uma seleção de [computadores para rodar IA local](/ia-local) e de [PCs gamer](/pcgamer), e a equipe ajuda a equilibrar memória da placa, memória do sistema e disco para quem quer os dois usos."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Para quem precisa de mais folga, há os [computadores de maior desempenho](/premium), e a assistência técnica no mesmo endereço faz upgrade de memória e de SSD. Em uma linha: para jogar e rodar IA no mesmo PC, compre memória na placa de vídeo e reveze os usos em vez de rodar os dois juntos."
+    },
+    {
+      "tipo": "chamada",
+      "tema": "pc-gamer"
+    }
+  ],
+  "perguntas": [
+    {
+      "pergunta": "Dá para jogar com o modelo de IA aberto?",
+      "resposta": "Dá, se os dois couberem juntos na memória da placa. Se não couberem, o jogo encontra menos memória e o modelo pode ir em parte para a memória do sistema. Na maioria das máquinas, revezar funciona melhor."
+    },
+    {
+      "pergunta": "Fechei a conversa com a IA. A memória da placa foi liberada?",
+      "resposta": "Nem sempre. O Ollama mantém o modelo carregado por 5 minutos depois do uso, por padrão. O comando ollama stop descarrega na hora, e o ollama ps mostra o que está carregado."
+    },
+    {
+      "pergunta": "Como vejo quanta memória da placa está em uso?",
+      "resposta": "No Gerenciador de Tarefas do Windows, na aba Desempenho, escolha a placa de vídeo. Ele mostra o uso de memória dedicada, a da placa, e de memória compartilhada, a do sistema."
+    },
+    {
+      "pergunta": "Mais memória RAM resolve a falta de memória na placa?",
+      "resposta": "Ajuda a não travar, porque o que não cabe na placa vai para a memória do sistema. Mas essa memória é mais lenta para a placa, e o modelo responde mais devagar. Memória na placa continua sendo o que mais pesa."
+    }
+  ],
+  "fontes": [
+    {
+      "nome": "Local FAQ — Ollama Docs",
+      "url": "https://docs.ollama.com/faq",
+      "data": "dezembro de 2026"
+    },
+    {
+      "nome": "GPUs in the Task Manager — DirectX Developer Blog, Microsoft",
+      "url": "https://devblogs.microsoft.com/directx/gpus-in-the-task-manager/",
+      "data": "dezembro de 2026"
+    }
+  ]
+}

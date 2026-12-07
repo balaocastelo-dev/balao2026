@@ -2,6 +2,22 @@
   "versao": 1,
   "artigos": [
     {
+      "slug": "jogar-e-rodar-ia-local-no-mesmo-pc-o-que-os-dois-usos-disputam",
+      "titulo": "Jogar e rodar IA local no mesmo PC: o que os dois usos disputam",
+      "resumo": "Jogo e IA local disputam a memória da placa de vídeo. Veja por que o modelo continua ocupando espaço depois de responder e como dimensionar o PC para os dois.",
+      "categoria": "ia",
+      "etiquetas": [
+        "ia local",
+        "placa de vídeo",
+        "pc gamer",
+        "memória de vídeo"
+      ],
+      "capa": null,
+      "publicadoEm": "2026-12-08T18:00:00.000Z",
+      "minutos": 8,
+      "formato": "highend"
+    },
+    {
       "slug": "intel-core-ultra-series-4-cooler-atual-serve-lga-1954",
       "titulo": "Intel Core Ultra Series 4: cooler atual serve no novo soquete LGA 1954",
       "resumo": "A Intel anunciou em 1º de dezembro a chegada do Core Ultra Series 4. MSI e Noctua confirmam que coolers do LGA 1851 servem no novo soquete LGA 1954.",
@@ -2063,5 +2079,5 @@
       "minutos": 10
     }
   ],
-  "atualizadoEm": "2026-12-07T23:33:16.770Z"
+  "atualizadoEm": "2026-12-07T23:33:26.649Z"
 }
