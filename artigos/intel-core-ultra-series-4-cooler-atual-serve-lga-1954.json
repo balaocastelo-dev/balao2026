@@ -1,0 +1,105 @@
+{
+  "slug": "intel-core-ultra-series-4-cooler-atual-serve-lga-1954",
+  "titulo": "Intel Core Ultra Series 4: cooler atual serve no novo soquete LGA 1954",
+  "resumo": "A Intel anunciou em 1º de dezembro a chegada do Core Ultra Series 4. MSI e Noctua confirmam que coolers do LGA 1851 servem no novo soquete LGA 1954.",
+  "categoria": "noticias",
+  "etiquetas": [
+    "processador",
+    "intel",
+    "cooler",
+    "placa-mãe"
+  ],
+  "capa": null,
+  "publicadoEm": "2026-12-08T15:00:00.000Z",
+  "seo": {
+    "titulo": "Core Ultra Series 4: cooler atual serve no LGA 1954"
+  },
+  "blocos": [
+    {
+      "tipo": "paragrafo",
+      "texto": "Em 1º de dezembro de 2026, a Intel publicou na sua conta oficial no X que a linha **Core Ultra Series 4** está chegando, sem dar data nem especificações. No mesmo dia, a MSI informou que os seus coolers atuais servem no novo soquete da Intel, o **LGA 1954**, sem kit de montagem novo. A Noctua já diz o mesmo dos seus modelos."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O engano comum é concluir que o computador atual aceita o processador novo. Não aceita: o soquete, encaixe da placa-mãe onde o processador entra, muda de LGA 1851 para LGA 1954. O que se aproveita, segundo os fabricantes, é o cooler, a peça que resfria o processador. A placa-mãe, essa, terá de ser outra."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "O que os fabricantes anunciaram"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A publicação da Intel diz apenas que o Core Ultra Series 4 está a caminho. A da MSI é mais específica: os suportes e parafusos de montagem do LGA 1851 são totalmente compatíveis com o LGA 1954, e não é preciso kit novo. A empresa citou cinco famílias de coolers, a ar e a água, e prometeu a lista completa depois."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A Noctua informa na sua página de perguntas frequentes que todos os seus coolers compatíveis com LGA 1851 e LGA 1700 também servem no LGA 1954, sem peças extras e com a mesma instalação. O Tom's Hardware acrescenta que ASRock e ID-Cooling deram confirmação parecida para as suas linhas, e que a troca de soquete exige placa-mãe nova."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O site VideoCardz lembra um ponto que os anúncios não resolvem: encaixar não é o mesmo que dar conta. Se um cooler resfria bem o processador novo depende do consumo dele, e a Intel ainda não divulgou especificações nem requisitos térmicos da linha."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "O que isso muda para você"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "**Para quem vai montar um PC Intel agora:** um cooler bom comprado hoje para o LGA 1851 tende a ser reaproveitado numa troca futura de plataforma. Mas confira a lista do fabricante do seu modelo: a confirmação da MSI e da Noctua não vale automaticamente para todas as marcas. O artigo sobre [fonte e refrigeração](/blog/fonte-e-refrigeracao-pc-de-alto-desempenho) ajuda a dimensionar."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "**Para quem já tem um PC Intel recente:** passar para a nova geração pede placa-mãe nova, e possivelmente outros itens, mas o cooler pode ficar. Isso reduz a lista de compras, não a elimina. Se o seu computador atende bem hoje, não há motivo para trocar antes de a Intel mostrar o que a linha entrega."
+    },
+    {
+      "tipo": "chamada",
+      "tema": "montagem"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "**Para quem pode esperar:** a decisão de comprar agora ou depois depende de quando você precisa da máquina. Quem precisa já compra a geração atual sem prejuízo; quem não tem pressa pode acompanhar o anúncio completo. Na [montagem de PC sob medida](/montagempc), dá para planejar a máquina pensando no que pode ser aproveitado depois."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "O que ainda não se sabe"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A Intel não divulgou data de lançamento, modelos, consumo, preço nem chegada ao Brasil. Também não se sabe quais placas-mãe sairão primeiro. Até lá, o fato confirmado é um só: para quem tem cooler de LGA 1851 das marcas que se manifestaram, a peça deve servir no soquete novo."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A Balão da Informática Anchieta, no Cambuí, em Campinas, monta computadores sob medida e tem [PCs de mesa](/categoria/computadores-pc) e assistência técnica no mesmo endereço. Em uma linha: o processador novo pede placa-mãe nova, mas o seu cooler atual provavelmente vai junto."
+    }
+  ],
+  "fontes": [
+    {
+      "nome": "Intel Core Ultra Series 4 arriving soon — Intel no X",
+      "url": "https://x.com/intel/status/2127823507362885694",
+      "data": "1º de dezembro de 2026"
+    },
+    {
+      "nome": "MSI CPU coolers are ready for Intel's next-generation platform — MSI Gaming no X",
+      "url": "https://x.com/msigaming/status/2127749561762578678",
+      "data": "1º de dezembro de 2026"
+    },
+    {
+      "nome": "Which Noctua CPU coolers are compatible with LGA1954? — Noctua",
+      "url": "https://www.noctua.at/en/support/faqs/which-noctua-cpu-coolers-are-compatible-with-lga1954",
+      "data": "dezembro de 2026"
+    },
+    {
+      "nome": "Intel's Nova Lake processors will not require new CPU cooler — Tom's Hardware",
+      "url": "https://www.tomshardware.com/pc-components/cooling/intels-nova-lake-processors-will-not-require-new-cpu-cooler-chips-require-new-motherboard-but-existing-lga-1851-hardware-gets-compatibility-support",
+      "data": "4 de dezembro de 2026"
+    },
+    {
+      "nome": "MSI confirms LGA-1954 compatibility with existing LGA-1851 CPU coolers — VideoCardz",
+      "url": "https://videocardz.com/newz/msi-confirms-lga-1954-compatibility-with-existing-lga-1851-cpu-coolers",
+      "data": "2 de dezembro de 2026"
+    }
+  ]
+}

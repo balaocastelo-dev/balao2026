@@ -2,6 +2,21 @@
   "versao": 1,
   "artigos": [
     {
+      "slug": "intel-core-ultra-series-4-cooler-atual-serve-lga-1954",
+      "titulo": "Intel Core Ultra Series 4: cooler atual serve no novo soquete LGA 1954",
+      "resumo": "A Intel anunciou em 1º de dezembro a chegada do Core Ultra Series 4. MSI e Noctua confirmam que coolers do LGA 1851 servem no novo soquete LGA 1954.",
+      "categoria": "noticias",
+      "etiquetas": [
+        "processador",
+        "intel",
+        "cooler",
+        "placa-mãe"
+      ],
+      "capa": null,
+      "publicadoEm": "2026-12-08T15:00:00.000Z",
+      "minutos": 3
+    },
+    {
       "slug": "o-que-guardar-depois-da-compra-a-distancia-nota-serie-conversa",
       "titulo": "O que guardar depois da compra à distância: nota, série e a conversa",
       "resumo": "Comprou computador de uma loja de outra cidade? Guarde a nota com o arquivo XML, o número de série, as fotos da chegada e a conversa. Veja como organizar.",
@@ -2048,5 +2063,5 @@
       "minutos": 10
     }
   ],
-  "atualizadoEm": "2026-12-07T23:33:10.307Z"
+  "atualizadoEm": "2026-12-07T23:33:16.770Z"
 }
