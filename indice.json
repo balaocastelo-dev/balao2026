@@ -2,6 +2,22 @@
   "versao": 1,
   "artigos": [
     {
+      "slug": "computador-com-data-e-hora-erradas-bateria-da-placa-mae",
+      "titulo": "Computador com data e hora erradas: é a bateria da placa-mãe?",
+      "resumo": "Relógio que volta para uma data antiga depois de tirar o PC da tomada costuma ser a bateria da placa-mãe. Veja como confirmar e quando é só ajuste do Windows.",
+      "categoria": "hardware",
+      "etiquetas": [
+        "placa-mãe",
+        "bios",
+        "windows",
+        "manutenção"
+      ],
+      "capa": null,
+      "publicadoEm": "2026-12-10T21:00:00.000Z",
+      "minutos": 4,
+      "formato": "dica"
+    },
+    {
       "slug": "pc-para-estudio-pequeno-streaming-corte-de-video-e-jogo",
       "titulo": "PC para estúdio pequeno: streaming, corte de vídeo e jogo no mesmo gabinete",
       "resumo": "Um só PC para jogar, transmitir e cortar vídeo pede equilíbrio: codificador da placa, memória, dois SSDs e internet. Veja o que pesa em cada uso.",
@@ -2159,5 +2175,5 @@
       "minutos": 10
     }
   ],
-  "atualizadoEm": "2026-12-09T23:30:44.197Z"
+  "atualizadoEm": "2026-12-09T23:30:50.898Z"
 }

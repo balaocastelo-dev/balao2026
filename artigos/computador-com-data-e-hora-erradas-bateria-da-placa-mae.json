@@ -1,0 +1,173 @@
+{
+  "slug": "computador-com-data-e-hora-erradas-bateria-da-placa-mae",
+  "titulo": "Computador com data e hora erradas: é a bateria da placa-mãe?",
+  "resumo": "Relógio que volta para uma data antiga depois de tirar o PC da tomada costuma ser a bateria da placa-mãe. Veja como confirmar e quando é só ajuste do Windows.",
+  "categoria": "hardware",
+  "etiquetas": [
+    "placa-mãe",
+    "bios",
+    "windows",
+    "manutenção"
+  ],
+  "capa": null,
+  "publicadoEm": "2026-12-10T21:00:00.000Z",
+  "formato": "dica",
+  "roteiro": {
+    "fala": "O seu computador liga com a data errada, lá no passado, toda vez que fica fora da tomada? Isso costuma ser a bateria da placa-mãe, aquela pilha redonda que guarda o relógio. Antes de trocar, confira o Windows: hora automática ligada e fuso certo. Se o relógio só erra depois de desligar da tomada, é a bateria. No computador de mesa a troca é simples. No notebook, deixe para o técnico.",
+    "titulo": "Hora errada no PC tem explicação",
+    "destaques": [
+      "Hora automática ligada?",
+      "Fuso horário certo?",
+      "Erra só fora da tomada",
+      "Pilha CR2032 na placa"
+    ],
+    "legenda": "Computador que volta para uma data antiga ao ligar costuma ter a bateria da placa-mãe fraca. Veja como confirmar antes de trocar. A dica completa está no blog.",
+    "hashtags": [
+      "computador",
+      "placamae",
+      "bios",
+      "windows",
+      "informatica",
+      "campinas"
+    ]
+  },
+  "seo": {
+    "titulo": "Data e hora erradas no PC: é a bateria da placa-mãe?"
+  },
+  "blocos": [
+    {
+      "tipo": "paragrafo",
+      "texto": "Se o computador liga mostrando uma data antiga, ou a hora errada, toda vez que fica um tempo fora da tomada, a causa mais provável é a **bateria da placa-mãe**. É uma pilha redonda, do tipo moeda, que mantém o relógio e as configurações do BIOS funcionando enquanto o computador está desligado."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Mas nem todo relógio errado é bateria. Se a hora erra com o computador ligado, ou erra sempre pelo mesmo número de horas, o problema costuma estar no ajuste do Windows. Separar os dois casos evita abrir o gabinete à toa."
+    },
+    {
+      "tipo": "resumo",
+      "itens": [
+        "Data que volta ao passado depois de tirar da tomada aponta para a bateria da placa-mãe.",
+        "Hora que erra sempre pelas mesmas horas costuma ser o fuso horário do Windows.",
+        "A bateria mais comum é a CR2032, de 3 volts, segundo a Dell e a HP.",
+        "No notebook, a troca costuma exigir desmontagem: é serviço para o técnico."
+      ]
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Como saber se é a bateria ou o Windows"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Comece pelo Windows, que é o mais simples. A Microsoft indica o caminho Configurações, Hora e idioma, Data e hora, e a opção Definir horário automaticamente ligada. Confira também o fuso horário. Se a hora se corrige e continua certa, o problema era ajuste."
+    },
+    {
+      "tipo": "lista",
+      "ordenada": true,
+      "itens": [
+        "Ligue a opção Definir horário automaticamente e confira o fuso horário.",
+        "Desligue o computador, tire da tomada e espere algumas horas.",
+        "Ligue e veja a data e a hora no BIOS, antes de o Windows abrir e corrigir o relógio pela internet.",
+        "Se a data voltou para o passado, ou o computador pediu para ajustar a hora ao ligar, a bateria é a suspeita principal."
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A Dell lista como sintomas mais comuns a data e a hora erradas no BIOS, a perda das configurações do BIOS quando o computador é desligado e mensagens de relógio parado ao ligar. A HP acrescenta a volta para uma data padrão e, em alguns casos, problemas para dar a partida."
+    },
+    {
+      "tipo": "destaque",
+      "tom": "dica",
+      "texto": "Com a data muito errada, sites seguros podem dar erro de certificado e alguns programas se recusam a abrir. Se isso começou de repente, confira o relógio antes de culpar a internet.",
+      "titulo": "Por que a data errada atrapalha"
+    },
+    {
+      "tipo": "chamada",
+      "tema": "manutencao"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Trocar a bateria: quando dá para fazer e quando não vale"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "No computador de mesa, a troca costuma ser simples. A Dell orienta tirar o cabo de energia, usar uma pilha nova do mesmo tipo e não usar objeto de metal para soltar a antiga. Depois, é preciso acertar a data e refazer as configurações do BIOS, porque tirar a bateria apaga o que estava salvo."
+    },
+    {
+      "tipo": "tabela",
+      "colunas": [
+        "O que acontece",
+        "Causa provável",
+        "O que fazer"
+      ],
+      "linhas": [
+        [
+          "Data volta ao passado depois de tirar da tomada",
+          "Bateria da placa-mãe fraca",
+          "Trocar a bateria"
+        ],
+        [
+          "Hora sempre errada pelas mesmas horas",
+          "Fuso horário",
+          "Ajustar o fuso no Windows"
+        ],
+        [
+          "Relógio atrasa aos poucos com o PC ligado",
+          "Sincronização desligada",
+          "Ligar o horário automático"
+        ],
+        [
+          "Configurações do BIOS somem ao desligar",
+          "Bateria da placa-mãe fraca",
+          "Trocar a bateria e refazer o ajuste"
+        ]
+      ],
+      "titulo": "Bateria ou ajuste: como separar",
+      "colunaDestaque": 1
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Mas a dica não vale para o notebook. A HP avisa que, nele, chegar à bateria pode exigir tirar a tampa de baixo ou desmontar mais. Em muitos modelos ela fica presa por fio ou embaixo de outras peças. Aí, o caminho é a [assistência técnica](/manutencao), sem forçar nada."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Também não vale insistir se, depois da troca, o relógio continua errando. Nesse caso o defeito pode estar na própria placa. A Balão da Informática Anchieta, no Cambuí, em Campinas, faz diagnóstico e troca de peça no mesmo endereço. Se o notebook também anda lento, a dica sobre [as duas trocas que mais resolvem](/blog/notebook-lento-as-duas-trocas-que-mais-resolvem) ajuda a decidir o que vale fazer junto."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Em uma linha: confira o Windows primeiro e, se a data só erra depois de tirar da tomada, troque a bateria da placa-mãe."
+    }
+  ],
+  "perguntas": [
+    {
+      "pergunta": "Quanto tempo dura a bateria da placa-mãe?",
+      "resposta": "Varia com o uso e o ambiente. A Dell fala em cerca de dois a três anos nos seus computadores de mesa, e a HP, de dois a dez anos. Por isso, a idade sozinha não basta para condenar a bateria."
+    },
+    {
+      "pergunta": "Trocar a bateria apaga meus arquivos?",
+      "resposta": "Não. A bateria guarda o relógio e as configurações do BIOS, não os arquivos, que ficam no disco. Depois da troca, você só precisa acertar a data e refazer os ajustes do BIOS que tinha mudado."
+    },
+    {
+      "pergunta": "O computador funciona sem essa bateria?",
+      "resposta": "Segundo a HP, funciona, mas perde as configurações do BIOS e o relógio sempre que é desligado da energia. Isso pode causar erros ao ligar e demora na partida."
+    }
+  ],
+  "fontes": [
+    {
+      "nome": "How to Replace or Change a CMOS Battery on Your Dell Desktop — Dell",
+      "url": "https://www.dell.com/support/kbdoc/en-us/000135183/how-to-replace-a-cmos-coin-cell-battery-on-your-dell-desktop-computer",
+      "data": "consultado em dezembro de 2026"
+    },
+    {
+      "nome": "What is a CMOS Battery? — HP Tech Takes",
+      "url": "https://www.hp.com/us-en/tech-takes/components/how-to/what-is-cmos-battery-how-to-remove-and-replace.html",
+      "data": "consultado em dezembro de 2026"
+    },
+    {
+      "nome": "Set time, date, and time zone settings in Windows — Microsoft Support",
+      "url": "https://support.microsoft.com/en-us/windows/set-time-date-and-time-zone-settings-in-windows-dfaa7122-479f-5b98-2a7b-fa0b6e01b261",
+      "data": "consultado em dezembro de 2026"
+    }
+  ]
+}
