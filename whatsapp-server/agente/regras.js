@@ -31,7 +31,7 @@ const PADRAO = Object.freeze({
 // 6 s (era 8 s até 12/10/2026): o "digitando…" aparece logo que o PC pega a
 // conversa, então a espera curta não deixa o cliente no vácuo.
 // (AGENTE_ESPERA_MS só para a bancada.)
-const ESPERA_MS = Number(process.env.AGENTE_ESPERA_MS) || 6_000;
+const ESPERA_MS = Math.max(0, Number(process.env.AGENTE_ESPERA_MS ?? 0));
 // "digitando…" renovado enquanto o PC pensa (o WhatsApp apaga sozinho).
 const DIGITANDO_A_CADA_MS = 12_000;
 // Mensagens que vão para o PC: ele ainda recorta para a conversa de agora
@@ -106,7 +106,7 @@ function podeResponder({
   }
   if (barrado) return { pode: false, motivo: barrado };
   if (vendedorId && vendedorId !== ID_DO_AGENTE) return { pode: false, motivo: "conversa com vendedor" };
-  if (situacao?.situacao && situacao.situacao !== "ativo" && (situacao.ate || 0) > agora) {
+  if (situacao?.situacao && situacao.situacao !== "ativo") {
     return { pode: false, motivo: situacao.situacao === "transferida" ? "pediu um vendedor" : "vendedor respondeu" };
   }
   if ((situacao?.esperarAte || 0) > agora) return { pode: false, motivo: "deu erro; tenta de novo em instantes", espera: true };
@@ -158,6 +158,16 @@ function validarResultado(corpo) {
       if (texto) respostas.push({ tipo: "texto", texto });
     } else if (r?.tipo === "produto" && r.produtoId != null && String(r.produtoId).trim()) {
       respostas.push({ tipo: "produto", produtoId: String(r.produtoId).trim().slice(0, 80) });
+    } else if (r?.tipo === "documento") {
+      const nome = String(r.nome || "");
+      const base64 = String(r.base64 || "");
+      if (/^Orcamento-Balao-[A-Za-z0-9-]{1,40}\.pdf$/.test(nome) &&
+          base64.length <= 360_000 && base64.length % 4 === 0 && /^[A-Za-z0-9+/]+={0,2}$/.test(base64)) {
+        const bytes = Buffer.from(base64, "base64");
+        if (bytes.length >= 300 && bytes.length <= 250_000 && bytes.subarray(0, 5).toString() === "%PDF-") {
+          respostas.push({ tipo: "documento", nome, base64 });
+        }
+      }
     }
   }
 
