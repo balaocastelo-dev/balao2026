@@ -2457,8 +2457,11 @@ async function guardarTranscricao(id, texto, { provedor } = {}) {
   paraPainel().emit("whatsapp:transcricao", { id, chatId, texto, provedor: provedor || null, ...(r?.seq ? { seq: r.seq } : {}) });
 }
 
+const { descrever: descreverIa } = require("./ia");
+console.log(`[ia] ${descreverIa()}`);
+
 const transcricao = criarTranscricao({
-  url: process.env.TRANSCRICAO_URL || "",
+  url: process.env.TRANSCRICAO_URL || process.env.WHISPER_BASE_URL || "",
   chaveUrl: process.env.TRANSCRICAO_CHAVE || "",
   modeloUrl: process.env.TRANSCRICAO_MODELO || "whisper-1",
   chaveGroq: process.env.GROQ_API_KEY || "",

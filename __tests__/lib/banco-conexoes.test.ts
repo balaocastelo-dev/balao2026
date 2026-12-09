@@ -9,10 +9,12 @@ describe("conexão com o banco (cota de 500 conexões/hora)", () => {
 
   it("guarda paradas todas as conexões que abre (senão a limpeza do mysql2 destrói e reabre a cada visita)", () => {
     const fonte = readFileSync("lib/turso.ts", "utf8");
-    const limite = Number(fonte.match(/connectionLimit:\s*(\d+)/)?.[1]);
-    const maxIdle = Number(fonte.match(/maxIdle:\s*(\d+)/)?.[1]);
-    expect(limite).toBeGreaterThan(0);
-    expect(maxIdle).toBe(limite);
+    const limites = [...fonte.matchAll(/process\.env\.MYSQL_CONNECTION_LIMIT \|\| (\d+)/g)].map((m) => m[1]);
+    expect(limites.length).toBeGreaterThanOrEqual(2);
+    expect(new Set(limites).size).toBe(1);
+    expect(limites[0]).toBe("1");
+    expect(fonte).toMatch(/connectionLimit:\s*Number\(process\.env\.MYSQL_CONNECTION_LIMIT \|\| 1\)/);
+    expect(fonte).toMatch(/maxIdle:\s*Number\(process\.env\.MYSQL_CONNECTION_LIMIT \|\| 1\)/);
   });
 
   it("conexão morta antes de enviar: sempre tenta de novo", () => {

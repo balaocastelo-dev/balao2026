@@ -7,7 +7,7 @@ export default function AISettingsPage() {
   const [status, setStatus] = useState({
     backend: "checking",
     ollama: "checking",
-    supabase: "checking"
+    banco: "checking"
   });
   
   const [config, setConfig] = useState({
@@ -36,7 +36,7 @@ export default function AISettingsPage() {
       setStatus({
         backend: "online",
         ollama: config.provider === 'ollama' ? "checking" : "inactive", 
-        supabase: "online"
+        banco: "online"
       });
     }, 1000);
   }, []); // Run once on mount
@@ -82,13 +82,13 @@ export default function AISettingsPage() {
             title="Cérebro (IA)" 
             status={config.provider === 'serverless' ? "online" : status.ollama} 
             icon={<Cpu className="text-purple-500" />} 
-            detail={config.provider === 'serverless' ? "Vercel Python (Serverless)" : "Ollama Local (qwen2.5)"}
+            detail={config.provider === 'serverless' ? "Nuvem (reserva)" : "Ollama na rede (qwen3:14b)"}
         />
         <StatusCard 
-            title="Banco de Dados (Turso)" 
-            status={status.supabase} 
-            icon={<Activity className="text-green-500" />} 
-            detail="Busca de produtos habilitada"
+            title="Banco de dados"
+            status={status.banco}
+            icon={<Activity className="text-green-500" />}
+            detail="MySQL/MariaDB da loja"
         />
       </div>
 

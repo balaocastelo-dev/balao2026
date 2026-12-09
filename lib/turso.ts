@@ -82,7 +82,10 @@ function getConfig() {
     // página entram em fila na mesma conexão — milissegundos a mais — e a
     // cota gasta cai à metade. ATENÇÃO: dentro de turso.transaction(), use só
     // tx.execute; turso.execute lá dentro esperaria a própria transação.
-    connectionLimit: 1,
+    // 1 na Vercel (cada instância serverless abre o próprio pool; a cota da
+    // Hostinger conta conexões por hora). No servidor próprio, um processo
+    // só atende o site inteiro: MYSQL_CONNECTION_LIMIT=10 (ou mais).
+    connectionLimit: Number(process.env.MYSQL_CONNECTION_LIMIT || 1),
     // A cota da Hostinger conta CONEXÕES ABERTAS por hora, não consultas.
     // Até 25/10 a conexão parada era destruída em 20 s (idleTimeout: 20_000
     // com maxIdle < connectionLimit faz o mysql2 fechar até a única conexão
@@ -98,7 +101,7 @@ function getConfig() {
     // roda quando maxIdle < connectionLimit) destruía uma em ~1 s. Na visita
     // seguinte abria outra: ~1 conexão nova por visita, ~700/hora. Guardando as
     // 2, a limpeza nem é criada e a instância reaproveita as mesmas conexões.
-    maxIdle: 1,
+    maxIdle: Number(process.env.MYSQL_CONNECTION_LIMIT || 1),
     enableKeepAlive: true,
     keepAliveInitialDelay: 30_000,
     queueLimit: 0,
@@ -122,7 +125,7 @@ function getPool(): Pool {
       _pool.on('connection', () => {
         conexoesAbertas += 1;
         console.log(
-          `[db] conexão nova (instância ${instancia}, ${conexoesAbertas}ª desta instância, região ${process.env.VERCEL_REGION || '?'})`
+          `[db] conexão nova (instância ${instancia}, ${conexoesAbertas}ª desta instância, região ${process.env.VERCEL_REGION || 'self-host'})`
         );
       });
     } catch (error) {

@@ -1,5 +1,5 @@
 
-import { GoogleGenerativeAI } from "@google/generative-ai";
+import { completarTexto } from "@/lib/ia/adaptador";
 
 export interface WeeklyAnalysis {
   summary: string;
@@ -18,13 +18,11 @@ export async function analyzeWeeklyClosing(data: {
   otherExpenses: { description: string; value: number; category: string }[];
 }): Promise<WeeklyAnalysis> {
   const apiKey = process.env.NEXT_PUBLIC_GEMINI_API_KEY || process.env.GOOGLE_API_KEY;
-  
-  if (!apiKey) {
+  const ollama = Boolean((process.env.OLLAMA_BASE_URL || "").trim());
+
+  if (!ollama && !apiKey) {
     throw new Error("API Key do Gemini não encontrada");
   }
-
-  const genAI = new GoogleGenerativeAI(apiKey);
-  const model = genAI.getGenerativeModel({ model: "gemini-pro" });
 
   const prompt = `
     Atue como um consultor financeiro sênior especializado em assistências técnicas de informática.
@@ -49,9 +47,14 @@ export async function analyzeWeeklyClosing(data: {
   `;
 
   try {
-    const result = await model.generateContent(prompt);
-    const response = await result.response;
-    const text = response.text();
+    const gerado = await completarTexto({
+      prompt,
+      temperatura: 0.4,
+      maxTokens: 1200,
+      modeloGoogle: "gemini-pro",
+      reserva: ollama ? ["google", "groq"] : ["google"],
+    });
+    const text = gerado.texto;
     
     // Limpeza básica caso venha com markdown
     const cleanedText = text.replace(/```json/g, "").replace(/```/g, "").trim();

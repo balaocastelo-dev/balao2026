@@ -1,6 +1,8 @@
 # Configuração do Banco de Dados (Supabase)
 
-Para que o sistema de categorias funcione corretamente, é necessário criar a tabela `categories` e popular os dados iniciais no seu banco de dados Supabase.
+> Histórico. O banco da loja é MySQL/MariaDB (`MYSQL_*`). A pasta `supabase/` guarda SQL antigo que alguns scripts ainda leem. Ver `docs/self-hosting.md`.
+
+O texto abaixo é de quando as categorias iam para o Supabase. Não rode isto num projeto Supabase novo.
 
 Como o sistema não tem permissão para criar tabelas automaticamente, você precisa executar o script SQL manualmente.
 

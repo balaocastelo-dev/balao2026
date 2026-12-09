@@ -29,6 +29,7 @@ vi.mock('@google/generative-ai', () => {
 describe('AI Service Load Test', () => {
   it('should handle 50 concurrent requests successfully', async () => {
     process.env.GOOGLE_API_KEY = 'test-key';
+    delete process.env.OLLAMA_BASE_URL;
     const CONCURRENCY = 50;
     const requests = Array.from({ length: CONCURRENCY }, (_, i) => 
       enrichProductWithAI(`Product ${i}`)

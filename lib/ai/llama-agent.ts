@@ -1,4 +1,5 @@
 import { normalizeText } from '@/lib/searchUtils';
+import { completarTexto } from '@/lib/ia/adaptador';
 
 export type LlamaMatchResult = {
   confidence: number;
@@ -107,21 +108,49 @@ async function callOpenAICompatibleChat(params: {
 }
 
 export async function validateKabumMatch(balaoName: string, kabumTitle: string): Promise<LlamaMatchResult> {
+  const prompt = [
+    'Compare os dois textos e diga se parece ser o mesmo produto.',
+    'Critérios:',
+    '- Considere modelo, marca, capacidade, números (ex: 4060, 1TB), e sufixos',
+    '- Se faltar informação, reduza confidence',
+    '',
+    `Produto Balão: ${balaoName}`,
+    `Título Kabum: ${kabumTitle}`
+  ].join('\n');
+
+  if ((process.env.OLLAMA_BASE_URL || '').trim()) {
+    try {
+      const gerado = await completarTexto({
+        prompt,
+        system:
+          'Você é um validador. Responda APENAS com JSON puro no formato {"confidence":0.0,"sameProduct":false,"reason":"..."}',
+        temperatura: 0,
+        maxTokens: 300,
+        reserva: ['google', 'groq'],
+      });
+      const start = gerado.texto.indexOf('{');
+      const end = gerado.texto.lastIndexOf('}');
+      if (start >= 0 && end > start) {
+        const parsed = JSON.parse(gerado.texto.slice(start, end + 1));
+        const confidence = Number(parsed?.confidence);
+        if (Number.isFinite(confidence)) {
+          return {
+            confidence: Math.max(0, Math.min(1, confidence)),
+            sameProduct: Boolean(parsed?.sameProduct),
+            reason: typeof parsed?.reason === 'string' ? parsed.reason : 'Sem motivo',
+          };
+        }
+      }
+    } catch {
+      // Segue o LLAMA_API_URL ou a comparação por texto.
+    }
+  }
+
   const url = process.env.LLAMA_API_URL;
   const apiKey = process.env.LLAMA_API_KEY;
   const model = process.env.LLAMA_MODEL;
 
   if (url && model) {
-    const prompt = [
-      'Compare os dois textos e diga se parece ser o mesmo produto.',
-      'Critérios:',
-      '- Considere modelo, marca, capacidade, números (ex: 4060, 1TB), e sufixos',
-      '- Se faltar informação, reduza confidence',
-      '',
-      `Produto Balão: ${balaoName}`,
-      `Título Kabum: ${kabumTitle}`
-    ].join('\n');
-
     const result = await callOpenAICompatibleChat({ url, apiKey: apiKey || undefined, model, prompt });
     if (result) return result;
   }

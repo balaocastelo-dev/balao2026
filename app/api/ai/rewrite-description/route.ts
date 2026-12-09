@@ -1,4 +1,5 @@
 import { NextResponse } from "next/server";
+import { completarTexto } from "@/lib/ia/adaptador";
 
 export const dynamic = "force-dynamic";
 
@@ -47,13 +48,6 @@ export async function POST(req: Request) {
     const token = process.env.NEXT_PUBLIC_AI_TOKEN || process.env.AI_TOKEN || process.env.HF_TOKEN || "";
     const model = "mistralai/Mistral-7B-Instruct-v0.2";
 
-    if (!token) {
-      return NextResponse.json({
-        markdown: buildFallbackMarkdown(productName || "Produto", rawText, specs),
-        source: "heuristic",
-      });
-    }
-
     const prompt = `
 Você é um especialista em copywriting para e-commerce de informática do site balao.info.
 
@@ -83,6 +77,28 @@ ${JSON.stringify(specs || {}, null, 2)}
 Texto bruto:
 ${rawText}
 `.trim();
+
+    if ((process.env.OLLAMA_BASE_URL || "").trim()) {
+      try {
+        const gerado = await completarTexto({
+          prompt,
+          temperatura: 0.6,
+          maxTokens: 900,
+          reserva: ["google", "groq"],
+        });
+        const markdown = gerado.texto.trim();
+        if (markdown) return NextResponse.json({ markdown, source: gerado.provedor });
+      } catch {
+        // Sem Ollama e sem nuvem, segue o Hugging Face de antes.
+      }
+    }
+
+    if (!token) {
+      return NextResponse.json({
+        markdown: buildFallbackMarkdown(productName || "Produto", rawText, specs),
+        source: "heuristic",
+      });
+    }
 
     const hfRes = await fetch(`https://api-inference.huggingface.co/models/${model}`, {
       method: "POST",

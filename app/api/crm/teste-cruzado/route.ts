@@ -56,23 +56,17 @@ async function vps(caminho: string, init: RequestInit = {}) {
 }
 
 async function transcrever(id: string): Promise<string> {
-  const chave = process.env.GROQ_API_KEY;
-  if (!chave) return "GROQ_API_KEY não configurada";
+  const { temTranscricao, transcreverAudio } = await import("@/lib/ia/adaptador");
+  if (!temTranscricao()) return "nenhum transcritor (WHISPER_BASE_URL ou GROQ_API_KEY)";
   const audio = await vps(`/api/diagnostico/midia-teste/${encodeURIComponent(id)}`);
   if (!audio.ok) return `não consegui baixar o áudio (${audio.status})`;
   const tipo = audio.headers.get("content-type") || "audio/ogg";
-  const form = new FormData();
-  form.append("file", new Blob([await audio.arrayBuffer()], { type: tipo.split(";")[0] }), "audio.ogg");
-  form.append("model", process.env.GROQ_WHISPER_MODEL || "whisper-large-v3-turbo");
-  form.append("language", "pt");
-  const r = await fetch("https://api.groq.com/openai/v1/audio/transcriptions", {
-    method: "POST",
-    headers: { authorization: `Bearer ${chave}` },
-    body: form,
-    signal: AbortSignal.timeout(30000),
-  });
-  const j = await r.json().catch(() => ({}));
-  return r.ok ? String(j?.text || "").trim() : `Groq recusou: ${j?.error?.message || r.status}`;
+  try {
+    const { texto, provedor } = await transcreverAudio({ bytes: await audio.arrayBuffer(), tipo });
+    return `${texto} [${provedor}]`;
+  } catch (erro) {
+    return (erro as Error).message;
+  }
 }
 
 export async function GET(request: Request) {

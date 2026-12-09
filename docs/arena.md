@@ -18,6 +18,10 @@ quando estoura, para o site inteiro (aconteceu às 8h56 de 12/10). A Arena guard
 sem ela, cai na reserva (tabela `arena_ajustes` do MySQL, chaves `g:…`) com cache mais longo. Quando o Blob é
 criado, a Arena copia sozinha o que estava na reserva (`lib/arena/migracao.ts`).
 
+No servidor próprio a mesma gaveta grava em disco: `STORAGE_DIR` e `STORAGE_DRIVER=local`
+(`docs/self-hosting.md`). Sem `STORAGE_DRIVER`, o Blob continua ganhando se `BLOB_*` existir, para a
+Vercel não mudar até a virada de DNS. Foto pública: `/arquivos/fotos/…` além de `/api/arena/foto`.
+
 Para criar o Blob (a Vercel não deixa o Claude criar): projeto balao2026 → Storage → Create → Blob, nome
 `balao-arena`, Private, São Paulo (gru1) → Connect ao projeto. Depois, um redeploy.
 
@@ -115,7 +119,7 @@ não viram dinheiro). O telão guardado em pontos é descartado e refeito.
 | `sincronia-sistema` | a última leitura do MEU BLING (quando, período, quantas vendas, último erro, varredura do mês, dia a dia) |
 | `vigia` | última conversa do vigia (parado desde 25/10/2026; só histórico) |
 | `avisos` | o que já foi avisado no WhatsApp (cada aviso sai uma vez) |
-| `fotos/<…>` | fotos dos pilotos (192 px), servidas por `/api/arena/foto/<id>` |
+| `fotos/<…>` | fotos dos pilotos (192 px), servidas por `/api/arena/foto/<id>` e, no disco, também por `/arquivos/fotos/…` |
 
 Toda gravação é condicional à versão lida (etag do Blob): a leitura do sistema e o painel ao mesmo tempo não se atropelam.
 Anular ou trocar o valor no painel nunca é desfeito pela leitura do sistema nem pelo Fechamento.

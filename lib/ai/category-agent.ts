@@ -1,4 +1,5 @@
 import { normalizeText } from '@/lib/searchUtils';
+import { completarTexto } from '@/lib/ia/adaptador';
 
 export type CategoryMatchResult = {
   category: string | null;
@@ -209,24 +210,51 @@ export async function categorizeProductName(
     if (mapped) return mapped;
   }
 
+  const candidateCategories = pickCandidateCategories(productName, cleanCategories, ctx);
+  const prompt = [
+    'Escolha a melhor categoria para o produto, usando apenas uma das opções abaixo.',
+    '',
+    `Produto: ${productName}`,
+    ctx?.kabumBreadcrumbs && ctx.kabumBreadcrumbs.length > 0
+      ? `Breadcrumbs Kabum: ${ctx.kabumBreadcrumbs.join(' > ')}`
+      : '',
+    '',
+    'Categorias:',
+    ...candidateCategories.map(c => `- ${c}`)
+  ].join('\n');
+
+  if ((process.env.OLLAMA_BASE_URL || '').trim()) {
+    try {
+      const gerado = await completarTexto({
+        prompt,
+        system:
+          'Você é um classificador. Responda APENAS com JSON puro no formato {"category":"...","confidence":0.0,"reason":"..."} e category deve ser exatamente uma das opções fornecidas.',
+        temperatura: 0,
+        maxTokens: 300,
+        reserva: ['google', 'groq'],
+      });
+      const start = gerado.texto.indexOf('{');
+      const end = gerado.texto.lastIndexOf('}');
+      const parsed = start >= 0 && end > start ? safeJsonParse(gerado.texto.slice(start, end + 1)) : null;
+      const category = typeof parsed?.category === 'string' ? parsed.category : null;
+      const confidence = Number(parsed?.confidence);
+      if (category && cleanCategories.includes(category) && Number.isFinite(confidence)) {
+        return {
+          category,
+          confidence: Math.max(0, Math.min(1, confidence)),
+          reason: typeof parsed?.reason === 'string' ? parsed.reason : 'Sem motivo',
+        };
+      }
+    } catch {
+      // Ollama e a nuvem falharam: segue o classificador que já existia.
+    }
+  }
+
   const url = process.env.LLAMA_API_URL;
   const apiKey = process.env.LLAMA_API_KEY;
   const model = process.env.LLAMA_MODEL;
 
   if (url && model) {
-    const candidateCategories = pickCandidateCategories(productName, cleanCategories, ctx);
-    const prompt = [
-      'Escolha a melhor categoria para o produto, usando apenas uma das opções abaixo.',
-      '',
-      `Produto: ${productName}`,
-      ctx?.kabumBreadcrumbs && ctx.kabumBreadcrumbs.length > 0
-        ? `Breadcrumbs Kabum: ${ctx.kabumBreadcrumbs.join(' > ')}`
-        : '',
-      '',
-      'Categorias:',
-      ...candidateCategories.map(c => `- ${c}`)
-    ].join('\n');
-
     const result = await callOpenAICompatibleChat({ url, apiKey: apiKey || undefined, model, prompt });
     if (result?.category && cleanCategories.includes(result.category)) return result;
   }

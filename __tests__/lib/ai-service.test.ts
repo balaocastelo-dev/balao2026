@@ -23,6 +23,7 @@ describe('AI Service', () => {
   beforeEach(() => {
     vi.clearAllMocks();
     process.env.GOOGLE_API_KEY = 'test-key';
+    delete process.env.OLLAMA_BASE_URL;
   });
 
   it('should throw error if product name is missing', async () => {

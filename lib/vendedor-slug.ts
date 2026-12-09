@@ -46,6 +46,7 @@ export const SLUGS_RESERVADOS: readonly string[] = [
   "app",
   "apple-icon",
   "arena",
+  "arquivos",
   "assets",
   "assistenciagames",
   "bairro",

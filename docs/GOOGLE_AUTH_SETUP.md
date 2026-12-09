@@ -1,7 +1,9 @@
 
 # Configuração de Autenticação com Google (OAuth 2.0)
 
-Este projeto utiliza Supabase Auth para gerenciar autenticação, incluindo login social com Google.
+> Histórico. Este passo a passo não está ligado ao site que está no ar. Ver `docs/self-hosting.md`.
+
+Este texto descreve um plano antigo de Supabase Auth com login social no Google.
 
 ## Pré-requisitos
 

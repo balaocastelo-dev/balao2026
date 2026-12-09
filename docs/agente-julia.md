@@ -46,6 +46,11 @@ cliente ──WhatsApp──► VPS (servidor.js + agente/)          PC do Thiag
   Mensagem nova enquanto o PC pensava: a resposta velha não sai e a conversa volta à fila.
   Envio recusado pelo WhatsApp: tenta de novo em 1 min; na terceira, chama gente.
 - **PC** (`scripts/agente-local/`): ver `scripts/agente-local/LEIA-ME.md` (instalação, travas, testes).
+  O modelo principal é o Ollama. `OLLAMA_BASE_URL` (a RTX 4090 na rede) e `OLLAMA_MODEL` valem
+  quando `JULIA_OLLAMA_URL` / `JULIA_MODELO` não estão definidos. Se a conexão com o Ollama não abre,
+  `provedor.py` manda a conversa para a Groq e depois para o Gemini (`GROQ_API_KEY`, `GOOGLE_API_KEY`)
+  e o log diz qual provedor respondeu. Sem essas chaves, Ollama fora continua estourando a rodada.
+  Foto e vídeo não vão para a nuvem. Detalhe e modelos de 24 GB: `docs/self-hosting.md`.
 - **Painel**: Centro de Comando → **🤖 JUL.IA** (PC no ar, modo Desligada/Copiloto/Automático, "só os
   números de teste", "fechar venda sozinha", números do dia, conversas, sugestões, atividade) e o selo
   **🤖 JUL.IA** no cabeçalho da conversa (atendendo / fora e por quê / pausar / devolver / sugestão do copiloto).

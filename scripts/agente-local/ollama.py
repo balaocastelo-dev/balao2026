@@ -1,10 +1,21 @@
-"""Cliente mínimo do Ollama local (http://127.0.0.1:11434)."""
+"""Cliente do Ollama (na placa da rede ou em 127.0.0.1:11434).
+
+Se a conexão não abre (PC desligado, timeout curto), conversar() cai na
+reserva de provedor.py (Groq, depois Gemini). A geração que começa e
+estoura o prazo continua sendo TimeoutError: quem chamou desiste da rodada,
+como antes. ver() não usa a nuvem — a foto precisa do modelo de visão local.
+"""
 from __future__ import annotations
 
 import base64
+import os
+import socket
 import time
+import urllib.error
+from urllib.parse import urlparse
 
-from rede import pedir
+from rede import ErroHttp, pedir
+import provedor
 
 
 class Ollama:
@@ -17,8 +28,23 @@ class Ollama:
     def carregados(self) -> list[str]:
         return [m["name"] for m in pedir(f"{self.url}/api/ps", espera=10).get("models", [])]
 
+    def _no_ar(self) -> bool:
+        u = urlparse(self.url)
+        host = u.hostname or "127.0.0.1"
+        port = u.port or (443 if u.scheme == "https" else 80)
+        espera = float(os.environ.get("OLLAMA_CONNECT_TIMEOUT_MS") or 2500) / 1000
+        try:
+            with socket.create_connection((host, port), timeout=espera):
+                return True
+        except OSError:
+            return False
+
+    def _reserva(self, mensagens, ferramentas, temperatura, max_saida) -> dict | None:
+        return provedor.completar(mensagens, ferramentas=ferramentas, temperatura=temperatura, max_saida=max_saida)
+
     def conversar(self, modelo: str, mensagens: list[dict], *, ferramentas=None, contexto=8192,
-                  temperatura=0.3, manter="30m", formato=None, pensar=False, espera=60, max_saida=384) -> dict:
+                  temperatura=0.3, manter="30m", formato=None, pensar=False, espera=60, max_saida=384,
+                  reserva=True) -> dict:
         """Uma chamada ao modelo. Devolve a mensagem dele, com "_medida" (só números: tokens e tempos).
 
         - `contexto` tem de ser o MESMO de quem divide o modelo (URA, fábrica): o Ollama
@@ -43,8 +69,32 @@ class Ollama:
             corpo["think"] = "low"
         elif pensar is not None:
             corpo["think"] = bool(pensar)
+        if reserva and not self._no_ar():
+            print(f"[ia] ollama não respondeu (sem conexão em {self.url}); tentando reserva", flush=True)
+            nuvem = self._reserva(mensagens, ferramentas, temperatura, max_saida)
+            if nuvem is not None:
+                return nuvem
+            raise TimeoutError(f"Ollama sem conexão em {self.url}")
         inicio = time.time()
-        r = pedir(f"{self.url}/api/chat", metodo="POST", dados=corpo, espera=espera)
+        try:
+            r = pedir(f"{self.url}/api/chat", metodo="POST", dados=corpo, espera=espera)
+        except urllib.error.URLError as e:
+            if not reserva:
+                raise
+            print(f"[ia] ollama não respondeu ({e}); tentando reserva", flush=True)
+            nuvem = self._reserva(mensagens, ferramentas, temperatura, max_saida)
+            if nuvem is not None:
+                return nuvem
+            raise
+        except ErroHttp as e:
+            if not reserva or not (e.status == 404 or e.status >= 500):
+                raise
+            print(f"[ia] ollama respondeu {e.status}; tentando reserva", flush=True)
+            nuvem = self._reserva(mensagens, ferramentas, temperatura, max_saida)
+            if nuvem is not None:
+                return nuvem
+            raise
+        print(f"[ia] provedor=ollama modelo={modelo}", flush=True)
         msg = dict(r.get("message") or {})
         msg["_medida"] = {
             "ms": int((time.time() - inicio) * 1000),
@@ -68,5 +118,6 @@ class Ollama:
             temperatura=0.1,
             pensar=None,
             espera=espera,
+            reserva=False,
         )
         return (msg.get("content") or "").strip()

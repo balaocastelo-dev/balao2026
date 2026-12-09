@@ -9,8 +9,9 @@
 // o texto é guardado (store.transcricoes e crm_mensagem.transcricao) e
 // avisado ao painel. Provedores, nesta ordem:
 //
-//   1. TRANSCRICAO_URL — um servidor no formato da OpenAI
-//      (/v1/audio/transcriptions), por exemplo um Whisper local;
+//   1. TRANSCRICAO_URL ou WHISPER_BASE_URL — um servidor no formato da OpenAI
+//      (/v1/audio/transcriptions), por exemplo um Whisper na RTX 4090.
+//      O Ollama não transcreve áudio; o texto da JUL.IA é que usa OLLAMA_BASE_URL.
 //   2. GROQ_API_KEY — o Whisper da Groq (whisper-large-v3-turbo, pt);
 //   3. modo "puxado" (TRANSCRICAO_PUXADA=1) — um trabalhador no computador do
 //      Thiago pergunta o que há para fazer (GET /api/transcricao/pendentes) e
