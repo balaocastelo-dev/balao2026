@@ -45,6 +45,8 @@ export default function LayoutWrapper({
   // próprio menu e rola por dentro, sem o rodapé nem o botão da loja.
   const isPainel = pathname === "/painel" || pathname.startsWith("/painel/");
   const isDashboard = pathname === "/dashboard" || pathname.startsWith("/dashboard/");
+  // Área de trabalho da meta de 2027: menu e botão da loja cobririam o checklist no celular.
+  const isOqueFazer = pathname === "/oquefazer" || pathname.startsWith("/oquefazer/");
   const isFullscreenPanel =
     isCrmPage ||
     isPaginaVendedor ||
@@ -64,7 +66,7 @@ export default function LayoutWrapper({
       {/* O blog também recebe o menu da loja: sem ele, o botão de menu do
           cabeçalho não abria nada no celular e o leitor não tinha como ir do
           artigo para as categorias. */}
-      {!isRoletaPage && !isFullscreenPanel && !isPaginaDeVendas && (
+      {!isRoletaPage && !isFullscreenPanel && !isPaginaDeVendas && !isOqueFazer && (
         // O menu lê os filtros da URL; dentro do Suspense, só ele espera o
         // navegador — o resto da página continua saindo pronto do servidor.
         // data-loja: no soubots.com a raiz é a landing e este bloco some
@@ -106,13 +108,13 @@ export default function LayoutWrapper({
         >
           {children}
         </main>
-        {!isRoletaPage && !isFullscreenPanel && !isPaginaDeVendas && (
+        {!isRoletaPage && !isFullscreenPanel && !isPaginaDeVendas && !isOqueFazer && (
           <div data-loja="">
             <Footer />
           </div>
         )}
       </div>
-      {!isFullscreenPanel && !isPaginaDeVendas && (
+      {!isFullscreenPanel && !isPaginaDeVendas && !isOqueFazer && (
         <div data-loja="">
           <FloatingWhatsApp />
         </div>

@@ -16,6 +16,7 @@ export default function robots(): MetadataRoute.Robots {
           '/whatsapp',
           '/pdv',
           '/dashboard',
+          '/oquefazer',
           '/arena/admin',
           '/controle',
           '/api/',
