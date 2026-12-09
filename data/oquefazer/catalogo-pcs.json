@@ -1,0 +1,230 @@
+[
+  {
+    "id": "pc-01",
+    "nome": "Office Essencial i5",
+    "categoria": "office",
+    "config": {
+      "processador": "Intel Core i5 3ª geração (i5-3470 3.2 GHz)",
+      "placaMae": "H61 / B75 micro-ATX",
+      "memoria": "8GB DDR3",
+      "armazenamento": "SSD 240GB",
+      "placaVideo": "Vídeo integrado Intel HD",
+      "fonte": "200W",
+      "gabinete": "Office preto micro-ATX"
+    },
+    "preco": 1399.0,
+    "precoParcelado": "10x de R$ 139,90",
+    "descricao": "O PC que mais saiu na loja em 2026. Liga rápido com SSD, roda navegador, Office, e-mail, banco e aula online sem travar. Ideal para casa, recepção e caixa.",
+    "imagem": "pc-01.jpg",
+    "vendas2026": 34
+  },
+  {
+    "id": "pc-02",
+    "nome": "Office Essencial Plus i5 16GB",
+    "categoria": "office",
+    "config": {
+      "processador": "Intel Core i5 3ª geração (i5-3470 3.2 GHz)",
+      "placaMae": "H61 / B75 micro-ATX",
+      "memoria": "16GB DDR3",
+      "armazenamento": "SSD 480GB",
+      "placaVideo": "Vídeo integrado Intel HD",
+      "fonte": "200W",
+      "gabinete": "Office preto"
+    },
+    "preco": 1799.0,
+    "precoParcelado": "10x de R$ 179,90",
+    "descricao": "Mesma base campeã de vendas, com o dobro de memória e de SSD. Aguenta muitas abas, planilhas pesadas e sistemas de gestão abertos ao mesmo tempo.",
+    "imagem": "pc-02.jpg",
+    "vendas2026": 14
+  },
+  {
+    "id": "pc-03",
+    "nome": "Kit Office Completo com Monitor 19\"",
+    "categoria": "office",
+    "config": {
+      "processador": "Intel Core i5 3ª geração",
+      "placaMae": "H61 micro-ATX",
+      "memoria": "8GB DDR3",
+      "armazenamento": "SSD 240GB",
+      "placaVideo": "Vídeo integrado Intel HD",
+      "fonte": "200W",
+      "gabinete": "Office preto + monitor LED 19\" HDMI + kit teclado e mouse USB"
+    },
+    "preco": 2199.0,
+    "precoParcelado": "10x de R$ 219,90",
+    "descricao": "Chega e usa: PC, monitor 19\", teclado e mouse, tudo testado e configurado. A escolha certa para quem está montando o primeiro computador da casa ou do escritório.",
+    "imagem": "pc-03.jpg",
+    "vendas2026": 20
+  },
+  {
+    "id": "pc-04",
+    "nome": "Office Pro i5 6ª 16GB",
+    "categoria": "office",
+    "config": {
+      "processador": "Intel Core i5 6ª geração (i5-6500 / i5-6700 nível)",
+      "placaMae": "H110 micro-ATX",
+      "memoria": "16GB DDR4",
+      "armazenamento": "SSD 480GB",
+      "placaVideo": "Vídeo integrado Intel HD 530",
+      "fonte": "200W",
+      "gabinete": "Office preto"
+    },
+    "preco": 2699.0,
+    "precoParcelado": "10x de R$ 269,90",
+    "descricao": "Plataforma DDR4 mais nova, 16GB e SSD de 480GB. Para escritório que usa sistema, planilha e videochamada o dia todo, com folga para os próximos anos.",
+    "imagem": "pc-04.jpg",
+    "vendas2026": 25
+  },
+  {
+    "id": "pc-05",
+    "nome": "Office Performance Ryzen 5 / i5 10ª",
+    "categoria": "office",
+    "config": {
+      "processador": "AMD Ryzen 5 5600G ou Intel Core i5 10ª geração",
+      "placaMae": "A520 / H410 micro-ATX",
+      "memoria": "16GB DDR4",
+      "armazenamento": "SSD NVMe 512GB",
+      "placaVideo": "Vídeo integrado Radeon Vega 7 / Intel UHD 630",
+      "fonte": "500W",
+      "gabinete": "Office preto com ventilação frontal"
+    },
+    "preco": 3299.0,
+    "precoParcelado": "10x de R$ 329,90",
+    "descricao": "Processador atual de 6 núcleos e SSD NVMe. Rápido para trabalho pesado, edição leve de foto, estudo e home office, com fonte de 500W pronta para upgrade de placa de vídeo.",
+    "imagem": "pc-05.jpg",
+    "vendas2026": 17
+  },
+  {
+    "id": "pc-06",
+    "nome": "Corporativo i3 10ª + Windows 11",
+    "categoria": "b2b",
+    "config": {
+      "processador": "Intel Core i3 10ª geração (i3-10100)",
+      "placaMae": "H410 micro-ATX",
+      "memoria": "8GB DDR4",
+      "armazenamento": "SSD 256GB",
+      "placaVideo": "Vídeo integrado Intel UHD 630",
+      "fonte": "300W",
+      "gabinete": "Corporativo compacto preto"
+    },
+    "preco": 2999.0,
+    "precoParcelado": "10x de R$ 299,90",
+    "descricao": "O modelo que fechou o maior pedido B2B de 2026 (12 unidades para uma instituição de Campinas). Windows 11 instalado, padrão igual para todas as máquinas e nota fiscal para a empresa.",
+    "imagem": "pc-06.jpg",
+    "vendas2026": 13
+  },
+  {
+    "id": "pc-07",
+    "nome": "Corporativo i5 12ª + Windows 11",
+    "categoria": "b2b",
+    "config": {
+      "processador": "Intel Core i5 12ª geração (i5-12400)",
+      "placaMae": "H610 micro-ATX",
+      "memoria": "8GB DDR4 (expansível a 64GB)",
+      "armazenamento": "SSD NVMe 256GB",
+      "placaVideo": "GeForce GT 730 4GB (2 monitores)",
+      "fonte": "400W",
+      "gabinete": "Corporativo preto"
+    },
+    "preco": 3699.0,
+    "precoParcelado": "10x de R$ 369,90",
+    "descricao": "Plataforma 12ª geração com placa de vídeo para dois monitores. Feito para escritório de contabilidade, clínica e financeiro que trabalha com várias telas e sistemas abertos.",
+    "imagem": "pc-07.jpg",
+    "vendas2026": 9
+  },
+  {
+    "id": "pc-08",
+    "nome": "Kit Corporativo Lenovo Ryzen 5 Pro + Monitor 23\"",
+    "categoria": "b2b",
+    "config": {
+      "processador": "AMD Ryzen 5 Pro 8500G",
+      "placaMae": "Lenovo ThinkCentre M75s (placa original)",
+      "memoria": "16GB DDR5",
+      "armazenamento": "SSD NVMe 512GB",
+      "placaVideo": "Vídeo integrado Radeon 740M",
+      "fonte": "Original Lenovo 260W",
+      "gabinete": "Lenovo ThinkCentre SFF + monitor LED 23\" + kit teclado e mouse + Windows 11 Pro"
+    },
+    "preco": 6899.0,
+    "precoParcelado": "10x de R$ 689,90",
+    "descricao": "Máquina de marca com garantia de fábrica, Windows 11 Pro e monitor de 23\". Para empresas, prefeituras e escolas que exigem equipamento de fabricante em licitação ou compra corporativa.",
+    "imagem": "pc-08.jpg",
+    "vendas2026": 6
+  },
+  {
+    "id": "pc-09",
+    "nome": "Gamer Entrada Ryzen 5 5600GT",
+    "categoria": "gamer",
+    "config": {
+      "processador": "AMD Ryzen 5 5600GT",
+      "placaMae": "A520M",
+      "memoria": "16GB DDR4 3200MHz",
+      "armazenamento": "SSD NVMe 512GB",
+      "placaVideo": "Vídeo integrado Radeon Vega 7",
+      "fonte": "500W 80 Plus",
+      "gabinete": "Gamer com vidro e 3 fans RGB"
+    },
+    "preco": 3499.0,
+    "precoParcelado": "10x de R$ 349,90",
+    "descricao": "A porta de entrada no mundo gamer: roda Fortnite, Valorant, Roblox, Minecraft e LoL com boa taxa de quadros, e aceita placa de vídeo depois sem trocar nada.",
+    "imagem": "pc-09.jpg",
+    "vendas2026": 38
+  },
+  {
+    "id": "pc-10",
+    "nome": "Gamer Intermediário Ryzen 5 + RX 6600",
+    "categoria": "gamer",
+    "config": {
+      "processador": "AMD Ryzen 5 5600",
+      "placaMae": "B450M / A520M",
+      "memoria": "16GB DDR4 3200MHz",
+      "armazenamento": "SSD NVMe 512GB",
+      "placaVideo": "Radeon RX 6600 8GB",
+      "fonte": "550W 80 Plus Bronze",
+      "gabinete": "Aquário branco com fans RGB"
+    },
+    "preco": 3999.0,
+    "precoParcelado": "10x de R$ 399,90",
+    "descricao": "Placa de vídeo dedicada de 8GB para jogar em Full HD no alto: GTA V, Warzone, CS2, EA FC. O melhor custo-benefício gamer da loja.",
+    "imagem": "pc-10.jpg",
+    "vendas2026": 28
+  },
+  {
+    "id": "pc-11",
+    "nome": "Gamer Avançado i5 12ª + RTX 3060 12GB",
+    "categoria": "gamer",
+    "config": {
+      "processador": "Intel Core i5 12400F",
+      "placaMae": "H610M / B660M",
+      "memoria": "16GB DDR4 3200MHz",
+      "armazenamento": "SSD NVMe 1TB",
+      "placaVideo": "GeForce RTX 3060 12GB",
+      "fonte": "600W 80 Plus Bronze",
+      "gabinete": "Gamer preto com vidro, air cooler e fans RGB"
+    },
+    "preco": 4999.0,
+    "precoParcelado": "10x de R$ 499,90",
+    "descricao": "RTX com 12GB de memória de vídeo e 1TB de SSD. Joga lançamentos em Full HD alto, faz live e encara edição de vídeo e renderização.",
+    "imagem": "pc-11.jpg",
+    "vendas2026": 8
+  },
+  {
+    "id": "pc-12",
+    "nome": "Gamer Pro i5 13ª DDR5 + RTX 5060 Ti 16GB",
+    "categoria": "gamer",
+    "config": {
+      "processador": "Intel Core i5 13ª geração (i5-13400F)",
+      "placaMae": "B760M DDR5",
+      "memoria": "16GB DDR5",
+      "armazenamento": "SSD NVMe 1TB",
+      "placaVideo": "GeForce RTX 5060 Ti 16GB",
+      "fonte": "650W 80 Plus",
+      "gabinete": "Panorâmico branco com water cooler 240mm e fans RGB"
+    },
+    "preco": 9499.0,
+    "precoParcelado": "10x de R$ 949,90",
+    "descricao": "Topo de linha da loja: DDR5, RTX 5060 Ti de 16GB e water cooler. Para quem quer jogar em 1440p, fazer stream e editar vídeo sem limite.",
+    "imagem": "pc-12.jpg",
+    "vendas2026": 11
+  }
+]

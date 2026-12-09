@@ -1441,6 +1441,34 @@ function contarDescarte(rec) {
   diag.motivosDescarte[motivo] = (diag.motivosDescarte[motivo] || 0) + 1;
 }
 
+// Cópia da mensagem do cliente para o follow-up do site (/oquefazer).
+// Só sai se a VPS tiver OQUEFAZER_WEBHOOK_URL. Não troca o webhook da
+// Evolution: o CRM continua dono do evento. Falha aqui não trava o painel.
+function encaminharParaOqueFazer(final) {
+  const url = process.env.OQUEFAZER_WEBHOOK_URL;
+  if (!url || final.direction !== "in") return;
+  const jid = String(final.chatId || "");
+  if (jid.endsWith("@g.us") || jid === "status@broadcast") return;
+  const numero = String(final.realNumber || "").replace(/\D/g, "");
+  if (numero.length < 10) return;
+  const segredo = process.env.OQUEFAZER_WEBHOOK_SEGREDO || "";
+  fetch(url, {
+    method: "POST",
+    headers: {
+      "content-type": "application/json",
+      ...(segredo ? { "x-oquefazer-segredo": segredo } : {}),
+    },
+    body: JSON.stringify({
+      evento: "mensagem",
+      de: numero,
+      nome: final.contactName || "",
+      texto: String(final.body || "").slice(0, 4000),
+      id: String(final.id || ""),
+    }),
+    signal: AbortSignal.timeout(8000),
+  }).catch((erro) => console.warn("[oquefazer] encaminhamento não saiu:", erro.message));
+}
+
 async function tratarMensagemRecebida(rec, { chegada = Date.now() } = {}) {
   if (rec.key.remoteJid === "status@broadcast") return tratarStatusRecebido(rec);
   aprenderLid(rec.key);
@@ -1457,6 +1485,7 @@ async function tratarMensagemRecebida(rec, { chegada = Date.now() } = {}) {
   diag.ultimaMensagemPor = "webhook";
   if (final.direction === "out") diag.ultimaSaindoDoCelularEm = new Date().toISOString();
   if (final.direction === "in") marcarEntrada(final.timestamp);
+  if (nova && final.direction === "in") encaminharParaOqueFazer(final);
   if (nova) tocarConversa(final);
   baixarNaChegada(final);
   pedirTranscricao(final);

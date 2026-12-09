@@ -15,6 +15,10 @@
     {
       "path": "/api/cron/trafego-limpeza",
       "schedule": "0 7 * * *"
+    },
+    {
+      "path": "/api/cron/oquefazer",
+      "schedule": "*/15 * * * *"
     }
   ],
   "regions": [

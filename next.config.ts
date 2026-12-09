@@ -21,6 +21,10 @@ const nextConfig: NextConfig = {
   outputFileTracingIncludes: {
     "/api/precos/troca": ["./data/catalogo-inicial.json"],
     "/api/precos/importar": ["./data/techsupri-catalogo.json"],
+    // O roteiro de 2027 é lido do disco (não entra no pacote do navegador).
+    "/oquefazer": ["./data/oquefazer/planner-2027.json"],
+    "/oquefazer/placar": ["./data/oquefazer/planner-2027.json"],
+    "/api/oquefazer/tarefas": ["./data/oquefazer/planner-2027.json"],
   },
   // A landing /mybots-app não lê public/ no servidor. Sem esta exclusão, o
   // file tracer leva vídeo, apk e imagem para dentro da função (passou de
