@@ -3910,6 +3910,7 @@ async function ligarAgente(db) {
   if (agente) return;
   try {
     agente = criarAgente({
+      respostaImediata: true,
       db,
       ultimaDaConversa: ultimaMensagemDaConversa,
       mensagensDaConversa: mensagensParaOAgente,
@@ -3931,6 +3932,10 @@ async function ligarAgente(db) {
       enviarTexto: async ({ chatId, texto, vendedorId }) =>
         registrarEnviada(await enviarTexto({ destino: chatId, texto }), { vendedorId: vendedorId || ID_DO_AGENTE, automatico: "agente" }),
       enviarProduto: enviarProdutoDoAgente,
+      enviarDocumento: async ({ chatId, base64, nome, legenda, vendedorId }) =>
+        registrarEnviada(await enviarMidia({ destino: chatId, base64, mimetype: "application/pdf",
+          filename: nome, caption: legenda, comoDocumento: true }),
+          { vendedorId: vendedorId || ID_DO_AGENTE, automatico: "agente" }),
       guardarTranscricao: (id, texto) => guardarTranscricao(id, texto, { provedor: "pc" }),
       // "digitando…" enquanto o PC pensa; o pedido segura 15 s e é renovado.
       digitando: (chatId) => evolution.presenca(INSTANCIA, N.paraDestino(chatId), "composing", 15_000),
