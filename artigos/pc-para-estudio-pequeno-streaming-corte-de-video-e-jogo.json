@@ -1,0 +1,229 @@
+{
+  "slug": "pc-para-estudio-pequeno-streaming-corte-de-video-e-jogo",
+  "titulo": "PC para estúdio pequeno: streaming, corte de vídeo e jogo no mesmo gabinete",
+  "resumo": "Um só PC para jogar, transmitir e cortar vídeo pede equilíbrio: codificador da placa, memória, dois SSDs e internet. Veja o que pesa em cada uso.",
+  "categoria": "hardware",
+  "etiquetas": [
+    "streaming",
+    "edição de vídeo",
+    "pc gamer",
+    "placa de vídeo",
+    "workstation"
+  ],
+  "capa": null,
+  "publicadoEm": "2026-12-10T18:00:00.000Z",
+  "formato": "highend",
+  "seo": {
+    "titulo": "PC para estúdio pequeno: live, corte de vídeo e jogo"
+  },
+  "blocos": [
+    {
+      "tipo": "paragrafo",
+      "texto": "Você quer montar um **PC para estúdio pequeno**: jogar, transmitir a partida ao vivo e, no dia seguinte, cortar os melhores momentos para as redes. Tudo no mesmo gabinete, sem um segundo computador. É possível, mas cada um desses usos puxa a máquina para um lado diferente."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O engano comum é achar que basta a placa de vídeo mais forte. O jogo pede placa, a transmissão pede o codificador da placa e internet, e o corte de vídeo pede memória e disco. Um estúdio que funciona é o que equilibra os três, e não o que gasta tudo numa peça só."
+    },
+    {
+      "tipo": "resumo",
+      "itens": [
+        "A placa de vídeo faz duas tarefas: roda o jogo e, pelo **codificador dedicado**, comprime a transmissão sem tirar desempenho do jogo.",
+        "Para edição, a Adobe recomenda 16 GB de memória para vídeo HD e 32 GB ou mais para 4K.",
+        "Dois SSDs, um para sistema e programas e outro para o material gravado, seguem a recomendação da própria Adobe.",
+        "A transmissão depende da velocidade de envio da internet tanto quanto do computador."
+      ]
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "A placa de vídeo trabalha em dobro: jogo e codificador"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Transmitir é comprimir a imagem do jogo em tempo real. A Nvidia explica que as placas GeForce RTX têm um codificador dedicado, o NVENC, que faz isso num circuito à parte, sem pesar no desempenho da placa ou do processador. AMD e Intel têm os seus, chamados AMF e Quick Sync."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O OBS, programa gratuito de transmissão, permite escolher esse codificador nas configurações de saída, e o guia da Nvidia é justamente sobre usar o NVENC nele. Quem tem placa dedicada costuma usar o codificador dela, e não o vídeo integrado do processador."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A geração da placa também conta. Pela tabela da Nvidia, as RTX 20 e 30 codificam em H.264 e HEVC, enquanto as RTX 40 e 50 acrescentam o AV1, um formato que entrega a mesma qualidade ocupando menos banda. O YouTube aceita AV1; a Twitch, segundo a mesma tabela, aceita H.264 e HEVC."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Mas codificador não faz milagre com o jogo. Se a placa já trabalha no limite para manter a taxa de quadros, a transmissão herda os tropeços. Por isso, no estúdio, vale escolher a placa pensando no jogo com folga, e não no limite."
+    },
+    {
+      "tipo": "tabela",
+      "colunas": [
+        "Série",
+        "H.264",
+        "HEVC",
+        "AV1"
+      ],
+      "linhas": [
+        [
+          "RTX 20",
+          "Sim",
+          "Sim",
+          "Não"
+        ],
+        [
+          "RTX 30",
+          "Sim",
+          "Sim",
+          "Não"
+        ],
+        [
+          "RTX 40",
+          "Sim",
+          "Sim",
+          "Sim"
+        ],
+        [
+          "RTX 50",
+          "Sim",
+          "Sim",
+          "Sim"
+        ]
+      ],
+      "titulo": "Codificação por geração de placa GeForce RTX",
+      "colunaDestaque": 3,
+      "fonte": {
+        "nome": "NVIDIA NVENC OBS Guide — NVIDIA",
+        "url": "https://www.nvidia.com/en-us/geforce/guides/broadcasting-guide/"
+      }
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Corte de vídeo: memória e disco pesam mais que no PC de jogo"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Quando o assunto vira edição, a conta muda. A Adobe, nos requisitos do Premiere, recomenda 16 GB de memória para vídeo HD e 32 GB ou mais para 4K, além de 8 GB de memória na placa de vídeo. Num PC só de jogo, 16 GB costumam bastar; no estúdio, 32 GB dão folga para editar com outras coisas abertas."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O disco é o segundo ponto. A Adobe recomenda um SSD interno rápido para os programas e o cache, e outro disco rápido só para o material. Na prática, isso significa dois SSDs: um para o Windows, os jogos e os programas, e outro para as gravações e os projetos."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Gravação de jogo ocupa espaço depressa, principalmente em resolução alta. Separar o disco evita que a gravação dispute leitura com o jogo e facilita o backup. O artigo sobre [workstation para edição de vídeo](/blog/workstation-para-edicao-de-video-memoria-disco-e-placa-de-video) detalha memória, disco e placa para quem edita mais do que joga."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Mas não é preciso começar com tudo. Se o corte é curto e em HD, 32 GB e um segundo SSD de bom tamanho já mudam bastante a experiência. O 4K e os projetos longos é que pedem mais memória e mais espaço."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Internet, áudio e câmera: o que fica fora do gabinete"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Nenhum computador compensa uma internet fraca na transmissão. A Nvidia sugere medir a velocidade de envio e usar cerca de 75% dela na transmissão, porque o jogo e outros programas também disputam a banda. O YouTube publica faixas de taxa recomendadas para cada resolução e taxa de quadros."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Na prática, a resolução da live sai da velocidade de envio, e não do contrário. Com envio modesto, transmitir em 720p costuma ficar melhor do que forçar 1080p. Em jogos de muito movimento, a própria Nvidia sugere reduzir a resolução para a imagem não ficar quadriculada. O guia sobre [internet para fazer live](/blog/internet-para-fazer-live) aprofunda esse ponto."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Áudio e câmera também usam o computador. A Nvidia tem um programa, o Broadcast, que remove ruído do microfone e troca o fundo da câmera usando a placa de vídeo, mas avisa que os recursos mais novos pedem placas de alto desempenho. É mais um motivo para não escolher a placa no limite."
+    },
+    {
+      "tipo": "pros-contras",
+      "pros": [
+        "Um gabinete só na mesa, com menos cabos e menos consumo",
+        "O codificador da placa permite transmitir sem perder desempenho no jogo",
+        "A mesma máquina edita o que acabou de gravar"
+      ],
+      "contras": [
+        "Exige mais memória e mais disco que um PC só de jogo",
+        "Se o computador parar, o estúdio inteiro para",
+        "Edição pesada e jogo não rodam bem ao mesmo tempo"
+      ],
+      "titulo": "Um só PC para jogar, transmitir e editar"
+    },
+    {
+      "tipo": "chamada",
+      "tema": "pc-gamer"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Como equilibrar a máquina do estúdio"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Uma ordem simples ajuda. Primeiro, a placa de vídeo, escolhida para o jogo com folga e com o codificador da geração que você quer usar. Depois, a memória, com 32 GB como ponto de partida para quem edita. Em seguida, os dois SSDs. Por último, a fonte e a ventilação, para aguentar horas de live."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O processador entra para dar conta do jogo e da edição, mas raramente precisa ser o mais caro quando a codificação fica com a placa. O artigo sobre [PC para streaming](/blog/pc-para-streaming-o-que-a-transmissao-pede-alem-de-jogar) mostra o que a transmissão pede além da máquina de jogar."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Montar o estúdio com a Balão da Informática Anchieta"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A Balão da Informática Anchieta, no Cambuí, em Campinas, monta computador sob medida e envia para todo o Brasil. Para quem quer um estúdio, vale ver os [computadores de maior desempenho](/premium) e a página de [PC gamer](/pcgamer), ou pedir uma [montagem sob medida](/montagempc) a partir do seu jeito de usar."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Na loja, você pode ver o computador ligado e testar antes de pagar, e a assistência técnica no mesmo endereço cuida de upgrade de memória e de disco quando o estúdio crescer."
+    },
+    {
+      "tipo": "chamada",
+      "tema": "montagem"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Em uma linha: no estúdio de um computador só, escolha a placa pelo jogo com folga e não economize na memória, nos dois SSDs e na internet."
+    }
+  ],
+  "perguntas": [
+    {
+      "pergunta": "Preciso de dois computadores para fazer live?",
+      "resposta": "Normalmente não. Com o codificador dedicado da placa de vídeo, um computador só consegue jogar e transmitir. Dois computadores fazem sentido em produções maiores, com muitas fontes de vídeo."
+    },
+    {
+      "pergunta": "Quanta memória um PC de estúdio precisa?",
+      "resposta": "Para jogar e transmitir, 16 GB costumam bastar. Para editar também, a Adobe recomenda 16 GB para vídeo HD e 32 GB ou mais para 4K, então 32 GB é um bom ponto de partida."
+    },
+    {
+      "pergunta": "Vale a pena ter dois SSDs?",
+      "resposta": "Para quem grava e edita, vale. A Adobe recomenda um disco rápido para os programas e o cache e outro para o material. Separar também facilita o backup das gravações."
+    },
+    {
+      "pergunta": "AV1 é melhor para transmitir?",
+      "resposta": "O AV1 entrega a mesma qualidade usando menos banda, mas depende da placa e da plataforma. Pela Nvidia, ele está nas RTX 40 e 50, e o YouTube aceita; a Twitch, segundo a mesma tabela, aceita H.264 e HEVC."
+    },
+    {
+      "pergunta": "A internet limita mais que o computador?",
+      "resposta": "Muitas vezes, sim. A resolução da live depende da velocidade de envio. A Nvidia sugere usar cerca de 75% dela na transmissão, deixando o resto para o jogo e os outros programas."
+    }
+  ],
+  "fontes": [
+    {
+      "nome": "NVIDIA NVENC OBS Guide — NVIDIA",
+      "url": "https://www.nvidia.com/en-us/geforce/guides/broadcasting-guide/",
+      "data": "consultado em dezembro de 2026"
+    },
+    {
+      "nome": "Adobe Premiere technical requirements — Adobe",
+      "url": "https://helpx.adobe.com/premiere/desktop/get-started/technical-requirements/adobe-premiere-pro-technical-requirements.html",
+      "data": "consultado em dezembro de 2026"
+    },
+    {
+      "nome": "Choose live encoder settings, bitrates, and resolutions — YouTube Help",
+      "url": "https://support.google.com/youtube/answer/2853702?hl=en",
+      "data": "consultado em dezembro de 2026"
+    }
+  ]
+}

@@ -2,6 +2,23 @@
   "versao": 1,
   "artigos": [
     {
+      "slug": "pc-para-estudio-pequeno-streaming-corte-de-video-e-jogo",
+      "titulo": "PC para estúdio pequeno: streaming, corte de vídeo e jogo no mesmo gabinete",
+      "resumo": "Um só PC para jogar, transmitir e cortar vídeo pede equilíbrio: codificador da placa, memória, dois SSDs e internet. Veja o que pesa em cada uso.",
+      "categoria": "hardware",
+      "etiquetas": [
+        "streaming",
+        "edição de vídeo",
+        "pc gamer",
+        "placa de vídeo",
+        "workstation"
+      ],
+      "capa": null,
+      "publicadoEm": "2026-12-10T18:00:00.000Z",
+      "minutos": 7,
+      "formato": "highend"
+    },
+    {
       "slug": "windows-11-atualizacao-dezembro-2026-falha-tela-de-bloqueio",
       "titulo": "Windows 11: atualização de dezembro fecha falha na tela de bloqueio",
       "resumo": "A Microsoft liberou em 8 de dezembro a atualização do Windows 11 que corrige uma falha do Narrador na tela de bloqueio. Veja quem precisa instalar.",
@@ -2142,5 +2159,5 @@
       "minutos": 10
     }
   ],
-  "atualizadoEm": "2026-12-09T23:30:37.605Z"
+  "atualizadoEm": "2026-12-09T23:30:44.197Z"
 }
