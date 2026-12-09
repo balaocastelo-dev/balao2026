@@ -2,6 +2,22 @@
   "versao": 1,
   "artigos": [
     {
+      "slug": "mac-seminovo-o-que-conferir-antes-de-comprar",
+      "titulo": "Mac seminovo: o que conferir antes de comprar",
+      "resumo": "Antes de pagar por um Mac seminovo, confira o processador, o bloqueio de ativação, os ciclos da bateria e até quando ele recebe atualização do macOS.",
+      "categoria": "apple",
+      "etiquetas": [
+        "mac",
+        "seminovos",
+        "macbook",
+        "bateria",
+        "apple"
+      ],
+      "capa": null,
+      "publicadoEm": "2026-12-10T09:00:00.000Z",
+      "minutos": 9
+    },
+    {
       "slug": "mouse-dando-clique-duplo-sozinho-o-que-testar",
       "titulo": "Mouse dando clique duplo sozinho: o que testar antes de trocar",
       "resumo": "Mouse que dá clique duplo com um clique só pode ser ajuste do Windows, sujeira ou desgaste do botão. Veja a ordem dos testes e quando a troca é o caminho.",
@@ -2095,5 +2111,5 @@
       "minutos": 10
     }
   ],
-  "atualizadoEm": "2026-12-07T23:33:32.825Z"
+  "atualizadoEm": "2026-12-09T23:30:22.021Z"
 }

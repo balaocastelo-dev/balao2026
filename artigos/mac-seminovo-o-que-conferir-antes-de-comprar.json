@@ -1,0 +1,262 @@
+{
+  "slug": "mac-seminovo-o-que-conferir-antes-de-comprar",
+  "titulo": "Mac seminovo: o que conferir antes de comprar",
+  "resumo": "Antes de pagar por um Mac seminovo, confira o processador, o bloqueio de ativação, os ciclos da bateria e até quando ele recebe atualização do macOS.",
+  "categoria": "apple",
+  "etiquetas": [
+    "mac",
+    "seminovos",
+    "macbook",
+    "bateria",
+    "apple"
+  ],
+  "capa": null,
+  "publicadoEm": "2026-12-10T09:00:00.000Z",
+  "blocos": [
+    {
+      "tipo": "paragrafo",
+      "texto": "Você achou um **Mac seminovo** com preço bom e quer saber se vale fechar negócio. A dúvida é justa: um MacBook ou um iMac usado pode durar anos, mas também pode chegar com a bateria no fim, preso à conta de outra pessoa ou sem as próximas versões do sistema."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O engano mais comum é olhar só o ano e a aparência. Um Mac bonito por fora pode estar bloqueado, e um modelo recente demais para ser barato merece desconfiança. A resposta curta: confira o processador, a conta da Apple, os ciclos da bateria e o diagnóstico, nessa ordem, antes de pagar."
+    },
+    {
+      "tipo": "resumo",
+      "itens": [
+        "Mac com processador Intel não recebe o macOS 27; ele para no macOS Tahoe 26 ou antes, segundo a lista de compatibilidade da Apple.",
+        "O **Bloqueio de Ativação** precisa estar desligado: sem isso, o Mac continua preso à conta do dono anterior.",
+        "A bateria do MacBook tem um número máximo de ciclos, e o próprio Mac mostra quantos já foram usados.",
+        "O Apple Diagnostics, que vem no próprio Mac, aponta defeito de hardware antes da compra."
+      ]
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Processador Apple ou Intel: o que decide quanto tempo o Mac dura"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A primeira pergunta é qual chip está dentro. Desde 2020 a Apple usa processadores próprios, chamados de Apple silicon (M1, M2, M3 e seguintes). Antes disso, os Macs usavam Intel. Essa diferença pesa mais do que o ano de fabricação, porque decide quais versões do macOS o computador ainda vai receber."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Pela página de compatibilidade da Apple, o macOS 27 só roda em Macs com Apple silicon: MacBook Air e MacBook Pro a partir do M1, de 2020, iMac a partir de 2021, Mac mini a partir de 2020 e Mac Studio a partir de 2022, entre outros. Nenhum modelo Intel aparece na lista."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Isso não quer dizer que um Mac Intel pare de funcionar. A Ars Technica informa que os Macs Intel no macOS Tahoe 26 devem receber correções de segurança por cerca de mais dois anos depois do lançamento do macOS 27. Mas o prazo está correndo, e programas novos tendem a exigir versões mais recentes do sistema."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Para saber o chip, clique no menu Apple e em Sobre Este Mac. A linha Chip indica Apple silicon; a linha Processador, com o nome Intel, indica o modelo antigo. Peça essa tela ao vendedor antes de marcar a visita, principalmente se o anúncio só traz o ano."
+    },
+    {
+      "tipo": "tabela",
+      "colunas": [
+        "Ponto",
+        "Mac com Apple silicon",
+        "Mac com Intel"
+      ],
+      "linhas": [
+        [
+          "Recebe o macOS 27",
+          "Sim, segundo a Apple",
+          "Não"
+        ],
+        [
+          "Última versão do sistema",
+          "Continua recebendo as novas",
+          "macOS Tahoe 26, nos modelos mais novos; versões anteriores nos mais antigos"
+        ],
+        [
+          "Correções de segurança",
+          "Seguem com o sistema atual",
+          "Por tempo limitado no macOS Tahoe 26"
+        ],
+        [
+          "Bloqueio de Ativação",
+          "Existe em todos",
+          "Só nos modelos com chip T2"
+        ],
+        [
+          "Para quem faz sentido",
+          "Quem quer usar o Mac por muitos anos",
+          "Uso leve e com prazo, conhecendo o limite"
+        ]
+      ],
+      "titulo": "O que muda entre um Mac Intel e um com Apple silicon",
+      "colunaDestaque": 1,
+      "fonte": {
+        "nome": "Apple — macOS 27 Golden Gate is compatible with these computers",
+        "url": "https://support.apple.com/en-us/127255"
+      }
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Bloqueio de Ativação: o Mac precisa sair da conta do dono anterior"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O Bloqueio de Ativação é uma proteção da Apple contra roubo. Segundo o suporte da Apple, quando ele está ligado, é preciso a senha da conta Apple do dono, ou o código do aparelho, para desligar o Buscar, apagar o Mac ou ativá-lo de novo. Ele existe nos Macs com Apple silicon e nos Intel com chip T2."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Na prática, um Mac bloqueado pode até ligar, mas não deixa você configurá-lo com a sua conta depois de apagado. Por isso, peça que o vendedor desligue o Buscar Mac na sua frente: menu Apple, Ajustes do Sistema, nome dele, iCloud e Buscar Mac. Se ele não puder fazer isso, desconfie."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A Apple também orienta quem vende a usar o recurso **Apagar Conteúdo e Ajustes**, disponível no macOS Monterey ou mais recente em Macs com Apple silicon ou com chip T2. Ele devolve o Mac ao estado de fábrica e tira a conta do dono anterior. O ideal é ver isso acontecer antes de levar o computador."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Mas há um detalhe pouco conhecido: peças também podem ficar presas a uma conta. A Apple avisa que, quando uma peça de um aparelho é usada no conserto de outro, ela pode continuar ligada à conta de alguém. Nos Macs com Apple silicon e macOS Tahoe 26 ou mais novo, o Assistente de Reparo mostra se ficou algum conserto pendente."
+    },
+    {
+      "tipo": "destaque",
+      "tom": "atencao",
+      "texto": "Se o vendedor diz que não lembra a senha da conta, que o Mac era da empresa ou que você mesmo consegue desbloquear depois, não feche. Pela orientação da Apple, o pedido de desbloqueio feito ao suporte exige o comprovante de compra.",
+      "titulo": "Sinal de alerta"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Bateria: como ver os ciclos e quando a troca entra na conta"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Em MacBook, a bateria é a peça que mais se desgasta. Cada ciclo de carga corresponde a usar o equivalente a toda a carga, mesmo que em vários dias. Segundo a Apple, a bateria foi feita para manter até 80% da capacidade original quando chega ao número máximo de ciclos do modelo."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Para ver quantos ciclos já foram usados, segure a tecla Option, clique no menu Apple e escolha Informações do Sistema. Em Energia, a seção de bateria mostra a contagem. A Apple publica o limite de cada modelo; nos MacBook com Apple silicon da lista, o máximo é de 1.000 ciclos."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Bateria perto do limite não é motivo para desistir, mas entra na conta. Ela continua funcionando, com menos autonomia. Veja também se o Mac mostra o aviso de manutenção recomendada na bateria. Se a ideia é usar longe da tomada, pese o custo da troca antes de fechar, e não depois."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Mas lembre que iMac, Mac mini e Mac Studio não têm bateria. Neles, o foco vai para o estado do disco, das portas e da tela, e para o ruído da ventilação quando o computador trabalha."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Teste rápido na hora da compra"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Com o Mac na sua frente, reserve uns vinte minutos. A Apple tem uma ferramenta própria, o Apple Diagnostics, que testa o hardware e aponta a peça com problema. Nos Macs com Apple silicon, desligue, segure o botão de ligar até aparecer Opções e aperte Command e D."
+    },
+    {
+      "tipo": "lista",
+      "ordenada": true,
+      "itens": [
+        "Abra Sobre Este Mac e confira se o chip, a memória e o armazenamento batem com o anúncio.",
+        "Confirme que o Buscar Mac está desligado ou veja o vendedor apagar o Mac com Apagar Conteúdo e Ajustes.",
+        "Veja os ciclos da bateria em Informações do Sistema, na seção Energia.",
+        "Rode o Apple Diagnostics e anote o resultado.",
+        "Teste todas as portas, a câmera, o som, o teclado, o trackpad e a tela com uma imagem toda branca e outra toda preta.",
+        "Consulte a cobertura pelo número de série no site de cobertura da Apple, para saber se ainda há garantia."
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A memória é outro ponto que não dá para consertar depois. Nos Macs com Apple silicon ela vem soldada ao chip e não aceita troca. O artigo sobre [quanta memória escolher no Mac](/blog/quanta-memoria-escolher-no-mac) ajuda a decidir se a configuração do seminovo atende ao seu uso."
+    },
+    {
+      "tipo": "pros-contras",
+      "pros": [
+        "Pode custar bem menos que o novo com a mesma configuração",
+        "Macs com Apple silicon recebem as versões atuais do macOS",
+        "O próprio Mac mostra ciclos de bateria e faz diagnóstico de hardware"
+      ],
+      "contras": [
+        "Memória e armazenamento não aceitam upgrade nos modelos recentes",
+        "Mac Intel já não recebe o macOS 27",
+        "Risco de Bloqueio de Ativação quando o vendedor não colabora"
+      ],
+      "titulo": "Comprar Mac seminovo"
+    },
+    {
+      "tipo": "chamada",
+      "tema": "apple"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Onde fica o limite do que você confere sozinho"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Tudo o que está acima dá para fazer sem abrir o computador. O que não dá para ver de fora é sinal de líquido derramado, conserto mal feito ou peça trocada por outra de origem duvidosa. Se você não tem certeza, peça para levar o Mac a uma avaliação antes de pagar."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A Balão da Informática Anchieta, no Cambuí, em Campinas, tem [assistência para iPhone, iPad e Mac](/reparoapple) no mesmo endereço, com diagnóstico, troca de peça e conserto. A loja também tem uma seleção de [seminovos](/seminovos), e você pode ver o computador ligado e testar antes de pagar."
+    },
+    {
+      "tipo": "chamada",
+      "tema": "seminovos"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Em uma linha: Mac seminovo bom é o que tem Apple silicon, sai da conta do dono anterior na sua frente e tem bateria e diagnóstico conferidos antes do pagamento."
+    }
+  ],
+  "perguntas": [
+    {
+      "pergunta": "Vale a pena comprar um Mac seminovo com processador Intel?",
+      "resposta": "Depende do uso e do prazo. Ele não recebe o macOS 27, e as correções de segurança no macOS Tahoe 26 têm tempo limitado. Para uso leve e por pouco tempo pode servir; para usar por muitos anos, prefira um com Apple silicon."
+    },
+    {
+      "pergunta": "Como sei se o Mac está preso à conta de outra pessoa?",
+      "resposta": "Veja em Ajustes do Sistema, no iCloud, se o Buscar Mac está ligado. O mais seguro é o vendedor desligar o Buscar e apagar o Mac com Apagar Conteúdo e Ajustes na sua frente. Depois disso, o computador deve iniciar como novo, pedindo a configuração inicial."
+    },
+    {
+      "pergunta": "Quantos ciclos de bateria são aceitáveis num MacBook usado?",
+      "resposta": "A Apple indica o limite de cada modelo, que é de 1.000 ciclos nos MacBook com Apple silicon da lista. Quanto mais perto do limite, menos autonomia. Não é defeito, mas a troca da bateria deve entrar na conta."
+    },
+    {
+      "pergunta": "Dá para aumentar a memória de um Mac seminovo depois?",
+      "resposta": "Nos Macs com Apple silicon, não. A memória fica no próprio chip. Por isso, escolha o seminovo já com a memória que você vai precisar nos próximos anos."
+    },
+    {
+      "pergunta": "O Apple Diagnostics substitui a avaliação de um técnico?",
+      "resposta": "Não. Ele ajuda a achar defeito de hardware, mas não mostra sinal de líquido, conserto antigo ou peça trocada. Na dúvida, uma avaliação na assistência antes do pagamento evita surpresa."
+    }
+  ],
+  "fontes": [
+    {
+      "nome": "macOS 27 Golden Gate is compatible with these computers — Apple Support",
+      "url": "https://support.apple.com/en-us/127255",
+      "data": "consultado em dezembro de 2026"
+    },
+    {
+      "nome": "macOS 27 requires Apple Silicon, as Apple draws down the Intel Mac era — Ars Technica",
+      "url": "https://arstechnica.com/gadgets/2026/06/macos-27-requires-apple-silicon-as-apple-draws-down-the-intel-mac-era/",
+      "data": "8 de junho de 2026"
+    },
+    {
+      "nome": "Activation Lock for Mac — Apple Support",
+      "url": "https://support.apple.com/en-us/102541",
+      "data": "consultado em dezembro de 2026"
+    },
+    {
+      "nome": "What to do before you sell, give away, trade in, or recycle your Mac — Apple Support",
+      "url": "https://support.apple.com/en-us/102773",
+      "data": "consultado em dezembro de 2026"
+    },
+    {
+      "nome": "Determine battery cycle count for Mac laptops — Apple Support",
+      "url": "https://support.apple.com/en-us/102888",
+      "data": "consultado em dezembro de 2026"
+    },
+    {
+      "nome": "Use Apple Diagnostics to test your Mac — Apple Support",
+      "url": "https://support.apple.com/en-us/102550",
+      "data": "consultado em dezembro de 2026"
+    }
+  ]
+}
