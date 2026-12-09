@@ -29,7 +29,13 @@ export default function PaginaDoFollowup() {
         />
         <Item
           ok={Boolean(info.ia)}
-          texto={info.ia ? `Texto pela IA (${info.ia})` : "Sem GOOGLE_API_KEY nem GROQ_API_KEY: sai o texto modelo"}
+          texto={
+            info.ia === "ollama"
+              ? "Texto pelo Ollama da rede (Groq/Gemini só se a placa não responder)"
+              : info.ia
+                ? `Texto pela IA (${info.ia})`
+                : "Sem OLLAMA_BASE_URL, GOOGLE_API_KEY nem GROQ_API_KEY: sai o texto modelo"
+          }
         />
         <Item
           ok={info.webhook}

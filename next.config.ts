@@ -12,7 +12,15 @@ execFileSync(process.execPath, [path.join(process.cwd(), "scripts/gerar-manifest
   stdio: "inherit",
 });
 
+// /sistema (MEU BLING) mora fora deste processo. Na Vercel o destino é a VPS
+// da Hostinger. No servidor próprio, SISTEMA_UPSTREAM troca isso na hora do
+// build (o rewrite do Next é resolvido no build, não em cada request).
+const SISTEMA = (process.env.SISTEMA_UPSTREAM || "https://srv1963897.hstgr.cloud").replace(/\/$/, "");
+
 const nextConfig: NextConfig = {
+  // Imagem Docker. Na Vercel esta variável não existe: o deploy de lá
+  // continua com o formato padrão (standalone não é o pacote da Vercel).
+  ...(process.env.BUILD_STANDALONE === "1" ? { output: "standalone" as const } : {}),
   turbopack: {
     root: process.cwd(),
   },
@@ -89,8 +97,8 @@ const nextConfig: NextConfig = {
       // www.balao.info/sistema: a Vercel repassa a chamada e o endereço não muda.
       // Código e deploy: github.com/balaocastelo-dev/meu-bling (deploy/vps/).
       afterFiles: [
-        { source: "/sistema", destination: "https://srv1963897.hstgr.cloud/sistema/" },
-        { source: "/sistema/:caminho*", destination: "https://srv1963897.hstgr.cloud/sistema/:caminho*" },
+        { source: "/sistema", destination: `${SISTEMA}/sistema/` },
+        { source: "/sistema/:caminho*", destination: `${SISTEMA}/sistema/:caminho*` },
         // MyBots Hub (PC do Thiago via tunel Cloudflare). Mesmo-origin p/ cookie de sessao.
         // /app no soubots usa o mesmo TUNEL_HUB (beforeFiles, só naqueles hosts).
         { source: "/mybots", destination: `${TUNEL_HUB}/` },

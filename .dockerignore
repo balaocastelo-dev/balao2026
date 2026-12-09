@@ -1,0 +1,15 @@
+node_modules
+.next
+.git
+.github
+coverage
+**/.venv
+**/__pycache__
+**/*.pyc
+.env
+.env.*
+!.env.example
+whatsapp-server
+office3d/node_modules
+mybots-desktop/node_modules
+app-mobile/node_modules

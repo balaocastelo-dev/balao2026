@@ -82,8 +82,10 @@ trocar senha e tirar acesso: **[docs/acesso-vendedores.md](docs/acesso-vendedore
 
 ### Variáveis de ambiente (mínimo)
 
-- `NEXT_PUBLIC_SUPABASE_URL`
-- `NEXT_PUBLIC_SUPABASE_ANON_KEY`
-- `SUPABASE_SERVICE_ROLE_KEY`
-- `GOOGLE_API_KEY` (para geração com IA)
-- `CRON_SECRET` (opcional, proteção extra para chamadas manuais; Vercel Cron usa `x-vercel-cron`)
+- `MYSQL_HOST`, `MYSQL_DATABASE`, `MYSQL_USER`, `MYSQL_PASSWORD` (banco da loja)
+- `PAINEL_PASSWORD`
+- `GOOGLE_API_KEY` ou `GROQ_API_KEY` (texto com IA; opcional — sem chave sai o texto modelo)
+- `OLLAMA_BASE_URL` (opcional; RTX 4090 na rede. Sem ela, Gemini/Groq seguem como hoje)
+- `CRON_SECRET` (no servidor próprio é obrigatório para o container de cron; na Vercel o agendador usa `x-vercel-cron`)
+
+O Supabase não é usado. Servidor próprio (Docker, disco, crons, Ollama): **[docs/self-hosting.md](docs/self-hosting.md)**.

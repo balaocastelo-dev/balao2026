@@ -161,7 +161,7 @@ export async function estadoDoTelao(): Promise<EstadoDoTelao | null> {
     const { dados } = await ler<EstadoDoTelao>("telao");
     if (!dados || velho(dados)) return await reconstruirTelao();
     let estado = dados;
-    if (tipoDaGaveta() === "blob") {
+    if (tipoDaGaveta() === "blob" || tipoDaGaveta() === "pasta") {
       // A leitura do MEU BLING anota de 10 em 10 minutos sem refazer a corrida: lê à parte.
       const s = await lerSincronia().catch(() => null);
       if (s?.ultimoOk) estado = { ...dados, sistemaUltimaVez: s.ultimoOk };

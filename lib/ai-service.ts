@@ -1,7 +1,11 @@
 
 import { Product } from "./utils";
 
-import { GoogleGenerativeAI } from "@google/generative-ai";
+import { completarTexto } from "@/lib/ia/adaptador";
+
+function temIaDeTexto() {
+  return Boolean((process.env.OLLAMA_BASE_URL || "").trim() || process.env.GOOGLE_API_KEY);
+}
 
 export interface AIEnrichmentResult {
     specs: Record<string, string>;
@@ -24,15 +28,11 @@ export async function formatImportedProductDescription(input: {
         return { description: "", source: "empty" };
     }
 
-    const apiKey = process.env.GOOGLE_API_KEY;
-    if (!apiKey) {
+    if (!temIaDeTexto()) {
         return { description: formatDescriptionWithEmojis(raw), source: "heuristic" };
     }
 
     try {
-        const genAI = new GoogleGenerativeAI(apiKey);
-        const model = genAI.getGenerativeModel({ model: "gemini-1.5-flash" });
-
         const prompt = `
 Você é redator(a) de e-commerce.
 Reescreva o texto abaixo (pt-BR) para ficar mais legível, em tópicos curtos com emojis.
@@ -49,9 +49,14 @@ Texto:
 ${JSON.stringify(raw)}
         `;
 
-        const result = await model.generateContent(prompt);
-        const response = await result.response;
-        const text = response.text();
+        const gerado = await completarTexto({
+            prompt,
+            temperatura: 0.4,
+            maxTokens: 800,
+            modeloGoogle: "gemini-1.5-flash",
+            reserva: (process.env.OLLAMA_BASE_URL || "").trim() ? ["google", "groq"] : ["google"],
+        });
+        const text = gerado.texto;
         const jsonStr = text.replace(/```json/gi, "").replace(/```/g, "").trim();
         const data = JSON.parse(jsonStr);
         const formatted = typeof data?.description === "string" ? data.description.trim() : "";
@@ -60,7 +65,9 @@ ${JSON.stringify(raw)}
             return { description: formatDescriptionWithEmojis(raw), source: "heuristic" };
         }
 
-        return { description: normalizeEmojiLines(formatted), source: "Google Gemini 1.5 Flash" };
+        const source =
+            gerado.provedor === "google" ? "Google Gemini 1.5 Flash" : gerado.provedor === "ollama" ? `Ollama (${gerado.modelo})` : `Groq (${gerado.modelo})`;
+        return { description: normalizeEmojiLines(formatted), source };
     } catch (error) {
         return { description: formatDescriptionWithEmojis(raw), source: "heuristic" };
     }
@@ -187,8 +194,8 @@ export async function enrichProductWithAI(productName: string): Promise<AIEnrich
         };
     }
 
-    if (!apiKey) {
-        console.warn("GOOGLE_API_KEY not found. Using mock fallback for development.");
+    if (!temIaDeTexto()) {
+        console.warn("Nenhum provedor de IA configurado. Using mock fallback for development.");
         // Fallback to mock if no key provided (or throw error if strict)
         // For this task, we want to integrate the API, so we should try to use it.
         // If the user hasn't provided it, we can't really "resolve" it without it.
@@ -202,9 +209,6 @@ export async function enrichProductWithAI(productName: string): Promise<AIEnrich
     }
 
     try {
-        const genAI = new GoogleGenerativeAI(apiKey);
-        const model = genAI.getGenerativeModel({ model: "gemini-1.5-flash" });
-
         const prompt = `
         You are an e-commerce product expert. 
         Task: Analyze the product name "${productName}" and provide detailed technical specifications, SEO metadata, and a marketing description.
@@ -228,9 +232,14 @@ export async function enrichProductWithAI(productName: string): Promise<AIEnrich
         8. If exact details aren't known, provide the most likely specs for this model series or generic specs for the category, but try to be specific.
         `;
 
-        const result = await model.generateContent(prompt);
-        const response = await result.response;
-        const text = response.text();
+        const gerado = await completarTexto({
+            prompt,
+            temperatura: 0.4,
+            maxTokens: 2000,
+            modeloGoogle: "gemini-1.5-flash",
+            reserva: (process.env.OLLAMA_BASE_URL || "").trim() ? ["google", "groq"] : ["google"],
+        });
+        const text = gerado.texto;
         
         // Clean markdown code blocks if present
         const jsonStr = text.replace(/```json/g, '').replace(/```/g, '').trim();
@@ -243,7 +252,7 @@ export async function enrichProductWithAI(productName: string): Promise<AIEnrich
             seo_description: data.seo_description,
             bullet_points: data.bullet_points || [],
             json_ld: data.json_ld,
-            source: "Google Gemini 1.5 Flash",
+            source: gerado.provedor === "google" ? "Google Gemini 1.5 Flash" : gerado.provedor === "ollama" ? `Ollama (${gerado.modelo})` : `Groq (${gerado.modelo})`,
             confidence: 0.9 // Gemini is usually confident
         };
 

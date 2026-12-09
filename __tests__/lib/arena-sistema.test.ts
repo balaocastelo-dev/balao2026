@@ -121,6 +121,8 @@ beforeEach(async () => {
   delete process.env.BLOB_READ_WRITE_TOKEN;
   delete process.env.BLOB_STORE_ID;
   delete process.env.ARENA_GAVETA_DIR;
+  delete process.env.STORAGE_DIR;
+  delete process.env.STORAGE_DRIVER;
   delete process.env.MYSQL_HOST;
   process.env.MEU_BLING_CHAVE = CHAVE_DO_SISTEMA;
   _gavetaDeTeste();

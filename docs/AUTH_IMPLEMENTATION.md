@@ -1,7 +1,9 @@
 
 # Implementação de Autenticação
 
-Este documento descreve a arquitetura de autenticação do sistema Balão da Informática.
+> Histórico. O site não usa Supabase Auth. O painel entra com `PAINEL_PASSWORD`. Ver `docs/self-hosting.md`.
+
+Este documento descreve um desenho antigo de autenticação do Balão da Informática.
 
 ## Tecnologias
 

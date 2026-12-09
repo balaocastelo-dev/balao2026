@@ -49,6 +49,9 @@ beforeEach(() => {
   loja.clear();
   process.env.BLOB_READ_WRITE_TOKEN = "vercel_blob_rw_teste";
   delete process.env.MYSQL_HOST;
+  delete process.env.STORAGE_DIR;
+  delete process.env.STORAGE_DRIVER;
+  delete process.env.ARENA_GAVETA_DIR;
 });
 
 describe("gaveta no Vercel Blob", () => {

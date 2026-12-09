@@ -1,0 +1,212 @@
+# Balão da Informática no servidor próprio (HPE ProLiant, VM Ubuntu).
+# Não substitui o deploy da Vercel: é o alvo da virada de DNS.
+#
+#   cp .env.example .env   # preencha as senhas; não commite o .env
+#   docker compose -f docker-compose.exemplo.yml up -d --build
+#
+# O detalhe de cada variável está em docs/self-hosting.md.
+# A Evolution com o remendo do Baileys é a mesma de whatsapp-server/docker-compose.evo.yml.
+
+services:
+  caddy:
+    image: caddy:2-alpine
+    restart: unless-stopped
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./Caddyfile.exemplo:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data
+      - caddy_config:/config
+    depends_on:
+      - site
+
+  site:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    restart: unless-stopped
+    environment:
+      TZ: America/Sao_Paulo
+      HOSTNAME: 0.0.0.0
+      PORT: "3000"
+      MYSQL_HOST: mariadb
+      MYSQL_PORT: "3306"
+      MYSQL_DATABASE: ${MYSQL_DATABASE:-balao}
+      MYSQL_USER: ${MYSQL_USER:-balao}
+      MYSQL_PASSWORD: ${MYSQL_PASSWORD:?defina MYSQL_PASSWORD}
+      MYSQL_CONNECTION_LIMIT: ${MYSQL_CONNECTION_LIMIT:-10}
+      PAINEL_PASSWORD: ${PAINEL_PASSWORD:?defina PAINEL_PASSWORD}
+      CRON_SECRET: ${CRON_SECRET:?defina CRON_SECRET}
+      STORAGE_DIR: /dados/arquivos
+      STORAGE_DRIVER: local
+      NEXT_PUBLIC_SITE_URL: ${NEXT_PUBLIC_SITE_URL:-https://www.balao.info}
+      NEXT_PUBLIC_WHATSAPP_PANEL_SERVER_URL: http://whatsapp:4100
+      WHATSAPP_PANEL_SERVER_URL: http://whatsapp:4100
+      OLLAMA_BASE_URL: ${OLLAMA_BASE_URL:-}
+      OLLAMA_MODEL: ${OLLAMA_MODEL:-qwen3:14b}
+      OLLAMA_CONNECT_TIMEOUT_MS: ${OLLAMA_CONNECT_TIMEOUT_MS:-2500}
+      OLLAMA_TIMEOUT_MS: ${OLLAMA_TIMEOUT_MS:-45000}
+      WHISPER_BASE_URL: ${WHISPER_BASE_URL:-}
+      GROQ_API_KEY: ${GROQ_API_KEY:-}
+      GOOGLE_API_KEY: ${GOOGLE_API_KEY:-}
+      GEMINI_MODEL: ${GEMINI_MODEL:-}
+      GROQ_MODEL: ${GROQ_MODEL:-}
+      SMTP_HOST: ${SMTP_HOST:-smtp.gmail.com}
+      SMTP_PORT: ${SMTP_PORT:-465}
+      SMTP_USER: ${SMTP_USER:-}
+      SMTP_PASS: ${SMTP_PASS:-}
+      BREVO_API_KEY: ${BREVO_API_KEY:-}
+      ADMIN_EMAIL: ${ADMIN_EMAIL:-balaocastelo@gmail.com}
+      MEU_BLING_URL: ${MEU_BLING_URL:-https://srv1963897.hstgr.cloud/sistema}
+      MEU_BLING_CHAVE: ${MEU_BLING_CHAVE:-}
+      EVOLUTION_URL: http://evolution:8080
+      EVOLUTION_API_KEY: ${EVOLUTION_CHAVE:-}
+      EVOLUTION_INSTANCIA: loja
+    volumes:
+      - arquivos:/dados/arquivos
+    depends_on:
+      mariadb:
+        condition: service_healthy
+
+  mariadb:
+    image: mariadb:11
+    restart: unless-stopped
+    environment:
+      MARIADB_ROOT_PASSWORD: ${MARIADB_ROOT_PASSWORD:?defina MARIADB_ROOT_PASSWORD}
+      MARIADB_DATABASE: ${MYSQL_DATABASE:-balao}
+      MARIADB_USER: ${MYSQL_USER:-balao}
+      MARIADB_PASSWORD: ${MYSQL_PASSWORD:?defina MYSQL_PASSWORD}
+      TZ: America/Sao_Paulo
+    command: --character-set-server=utf8mb4 --collation-server=utf8mb4_unicode_ci
+    volumes:
+      - mariadb_data:/var/lib/mysql
+    healthcheck:
+      test: ["CMD", "healthcheck.sh", "--connect", "--innodb_initialized"]
+      interval: 5s
+      timeout: 5s
+      retries: 30
+
+  cron:
+    image: node:20-bookworm-slim
+    restart: unless-stopped
+    working_dir: /cron
+    command: ["node", "cron-selfhost.mjs"]
+    environment:
+      SITE_URL: http://site:3000
+      CRON_SECRET: ${CRON_SECRET:?defina CRON_SECRET}
+      TZ: America/Sao_Paulo
+    volumes:
+      - ./scripts/cron-selfhost.mjs:/cron/cron-selfhost.mjs:ro
+    depends_on:
+      - site
+
+  postgres:
+    image: postgres:15-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: evolution
+      POSTGRES_PASSWORD: ${POSTGRES_SENHA:?defina POSTGRES_SENHA}
+      POSTGRES_DB: evolution
+      TZ: America/Sao_Paulo
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U evolution -d evolution"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+  redis:
+    image: redis:7-alpine
+    restart: unless-stopped
+    command: redis-server --appendonly yes --maxmemory 200mb --maxmemory-policy allkeys-lru
+    volumes:
+      - redis_data:/data
+
+  evolution:
+    build:
+      context: ./whatsapp-server/evolution
+    image: balao-evolution:2.3.7-remendo
+    restart: unless-stopped
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_started
+    environment:
+      SERVER_TYPE: http
+      SERVER_PORT: "8080"
+      SERVER_URL: http://evolution:8080
+      SERVER_DISABLE_MANAGER: "true"
+      SERVER_DISABLE_DOCS: "true"
+      CORS_ORIGIN: "*"
+      AUTHENTICATION_API_KEY: ${EVOLUTION_CHAVE:?defina EVOLUTION_CHAVE}
+      AUTHENTICATION_EXPOSE_IN_FETCH_INSTANCES: "false"
+      DATABASE_PROVIDER: postgresql
+      DATABASE_CONNECTION_URI: postgresql://evolution:${POSTGRES_SENHA}@postgres:5432/evolution?schema=public
+      DATABASE_CONNECTION_CLIENT_NAME: evolution_balao
+      DATABASE_SAVE_DATA_INSTANCE: "true"
+      DATABASE_SAVE_DATA_NEW_MESSAGE: "true"
+      DATABASE_SAVE_MESSAGE_UPDATE: "true"
+      DATABASE_SAVE_DATA_CONTACTS: "true"
+      DATABASE_SAVE_DATA_CHATS: "true"
+      DATABASE_SAVE_DATA_HISTORIC: "true"
+      DATABASE_SAVE_DATA_LABELS: "true"
+      CACHE_REDIS_ENABLED: "true"
+      CACHE_REDIS_URI: redis://redis:6379/6
+      CACHE_REDIS_PREFIX_KEY: evolution
+      CACHE_LOCAL_ENABLED: "false"
+      LANGUAGE: pt-BR
+      LOG_LEVEL: ERROR,WARN,INFO
+      LOG_BAILEYS: error
+      WEBSOCKET_ENABLED: "false"
+      TELEMETRY_ENABLED: "false"
+      TZ: America/Sao_Paulo
+    volumes:
+      - evolution_data:/evolution/instances
+
+  whatsapp:
+    build:
+      context: ./whatsapp-server
+      dockerfile: Dockerfile.evo
+    image: balao-whats-evo
+    restart: unless-stopped
+    depends_on:
+      - evolution
+      - postgres
+    environment:
+      DATA_ROOT: /dados
+      STATUS_DB_URL: postgresql://evolution:${POSTGRES_SENHA}@postgres:5432/balao
+      STATUS_DB_URL_ADMIN: postgresql://evolution:${POSTGRES_SENHA}@postgres:5432/evolution
+      URL_INTERNA_SERVIDOR: http://whatsapp:4100
+      PORT: "4100"
+      EVOLUTION_URL: http://evolution:8080
+      EVOLUTION_API_KEY: ${EVOLUTION_CHAVE}
+      EVOLUTION_INSTANCIA: loja
+      WEBHOOK_URL_INTERNA: http://whatsapp:4100/evolution/webhook
+      SITE_URL: ${NEXT_PUBLIC_SITE_URL:-https://www.balao.info}
+      WHATSAPP_PANEL_ALLOWED_ORIGIN: ${WHATSAPP_PANEL_ALLOWED_ORIGIN:-https://www.balao.info,https://balao.info}
+      OQUEFAZER_WEBHOOK_URL: http://site:3000/api/oquefazer/whatsapp
+      OQUEFAZER_WEBHOOK_SEGREDO: ${OQUEFAZER_WEBHOOK_SEGREDO:-}
+      OLLAMA_BASE_URL: ${OLLAMA_BASE_URL:-}
+      OLLAMA_MODEL: ${OLLAMA_MODEL:-qwen3:14b}
+      OLLAMA_CONNECT_TIMEOUT_MS: ${OLLAMA_CONNECT_TIMEOUT_MS:-2500}
+      GROQ_API_KEY: ${GROQ_API_KEY:-}
+      GOOGLE_API_KEY: ${GOOGLE_API_KEY:-}
+      WHISPER_BASE_URL: ${WHISPER_BASE_URL:-}
+      TRANSCRICAO_URL: ${TRANSCRICAO_URL:-}
+      TRANSCRICAO_MODELO: ${TRANSCRICAO_MODELO:-whisper-1}
+      TZ: America/Sao_Paulo
+    volumes:
+      - whatsapp_data:/dados
+
+volumes:
+  caddy_data:
+  caddy_config:
+  mariadb_data:
+  arquivos:
+  postgres_data:
+  redis_data:
+  evolution_data:
+  whatsapp_data:

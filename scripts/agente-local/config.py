@@ -81,6 +81,12 @@ def carregar() -> dict:
                 cfg[chave] = type(PADRAO[chave])(v)
             else:
                 cfg[chave] = v
+    # Os mesmos nomes do site e do whatsapp-server. JULIA_OLLAMA_URL e
+    # JULIA_MODELO já foram aplicados no laço acima e continuam ganhando.
+    if os.environ.get("OLLAMA_BASE_URL") and not os.environ.get("JULIA_OLLAMA_URL"):
+        cfg["ollama_url"] = os.environ["OLLAMA_BASE_URL"].strip()
+    if os.environ.get("OLLAMA_MODEL") and not os.environ.get("JULIA_MODELO"):
+        cfg["modelo"] = os.environ["OLLAMA_MODEL"].strip()
     Path(cfg["pasta_dados"]).mkdir(parents=True, exist_ok=True)
     return cfg
 

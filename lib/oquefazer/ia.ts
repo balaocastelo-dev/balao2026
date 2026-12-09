@@ -1,19 +1,17 @@
-// Texto do follow-up. Com GOOGLE_API_KEY usa o Gemini que o site já usa.
-// Sem ela, tenta a Groq (GROQ_API_KEY). Sem as duas, sai o modelo pronto
-// de lib/oquefazer/followup.ts — a conversa não trava por falta de chave.
+// Texto do follow-up. Com OLLAMA_BASE_URL, o Ollama da rede escreve.
+// Sem ele, GOOGLE_API_KEY usa o Gemini; senão GROQ_API_KEY. Sem provedor,
+// sai o modelo pronto de lib/oquefazer/followup.ts — a conversa não trava.
 
-import { GoogleGenerativeAI } from "@google/generative-ai";
 import { catalogoParaOAgente } from "@/lib/oquefazer/catalogo";
 import { textoDeEntrega, textoDeParada, textoModelo, type Intencao } from "@/lib/oquefazer/followup";
 import { nomeDaPessoa, type PessoaId } from "@/lib/oquefazer/pessoas";
 import { SITE_CONFIG } from "@/lib/config";
+import { completarTexto, provedorPreferido, type ProvedorDeTexto } from "@/lib/ia/adaptador";
 
-export type ProvedorDeIa = "google" | "groq";
+export type ProvedorDeIa = ProvedorDeTexto;
 
 export function provedorDeIa(): ProvedorDeIa | null {
-  if (process.env.GOOGLE_API_KEY) return "google";
-  if (process.env.GROQ_API_KEY) return "groq";
-  return null;
+  return provedorPreferido();
 }
 
 export interface PedidoDeTexto {
@@ -66,40 +64,19 @@ function interpretar(bruto: string, pedido: PedidoDeTexto): { texto: string; aca
   return { texto, acao: "seguir" };
 }
 
-async function peloGoogle(prompt: string): Promise<string> {
-  const gen = new GoogleGenerativeAI(process.env.GOOGLE_API_KEY || "");
-  const modelo = gen.getGenerativeModel({ model: process.env.OQUEFAZER_MODELO_GOOGLE || "gemini-1.5-flash" });
-  const resposta = await modelo.generateContent(prompt);
-  return resposta.response.text();
-}
-
-async function pelaGroq(prompt: string): Promise<string> {
-  const resposta = await fetch("https://api.groq.com/openai/v1/chat/completions", {
-    method: "POST",
-    headers: {
-      Authorization: `Bearer ${process.env.GROQ_API_KEY}`,
-      "content-type": "application/json",
-    },
-    body: JSON.stringify({
-      model: process.env.OQUEFAZER_MODELO_GROQ || "llama-3.3-70b-versatile",
-      temperature: 0.4,
-      max_tokens: 400,
-      messages: [{ role: "user", content: prompt }],
-    }),
-    signal: AbortSignal.timeout(20_000),
-  });
-  if (!resposta.ok) throw new Error(`Groq respondeu ${resposta.status}`);
-  const json = (await resposta.json()) as { choices?: { message?: { content?: string } }[] };
-  return json.choices?.[0]?.message?.content || "";
-}
-
 export async function redigirMensagem(pedido: PedidoDeTexto): Promise<{ texto: string; acao: Intencao }> {
   const reserva = { texto: textoModelo(pedido.passo, pedido), acao: "seguir" as Intencao };
-  const provedor = provedorDeIa();
-  if (!provedor) return reserva;
+  if (!provedorDeIa()) return reserva;
   try {
-    const bruto = provedor === "google" ? await peloGoogle(promptDe(pedido)) : await pelaGroq(promptDe(pedido));
-    return interpretar(bruto, pedido);
+    const resposta = await completarTexto({
+      prompt: promptDe(pedido),
+      temperatura: 0.4,
+      maxTokens: 400,
+      modeloGoogle: process.env.OQUEFAZER_MODELO_GOOGLE || "gemini-1.5-flash",
+      modeloGroq: process.env.OQUEFAZER_MODELO_GROQ || "llama-3.3-70b-versatile",
+      reserva: ["google", "groq"],
+    });
+    return interpretar(resposta.texto, pedido);
   } catch (erro) {
     console.warn("[oquefazer] IA indisponível, uso o modelo pronto:", (erro as Error).message);
     return reserva;

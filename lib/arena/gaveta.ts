@@ -13,12 +13,14 @@
 //   fotos/<nome>  fotos dos pilotos
 //
 // Onde fica, na ordem:
-//   1. Vercel Blob (privado) — quando existe BLOB_STORE_ID (Blob ligado ao
+//   1. STORAGE_DRIVER=local (ou pasta) e STORAGE_DIR — disco do servidor próprio;
+//   2. Vercel Blob (privado) — quando existe BLOB_STORE_ID (Blob ligado ao
 //      projeto pelo painel da Vercel, com login OIDC, o jeito novo) ou
-//      BLOB_READ_WRITE_TOKEN (o jeito antigo, com chave);
-//   2. uma pasta (ARENA_GAVETA_DIR) — testes e desenvolvimento;
-//   3. o MySQL (tabela arena_ajustes) — só enquanto o Blob não for criado;
-//   4. memória — sem nada configurado (testes).
+//      BLOB_READ_WRITE_TOKEN (o jeito antigo, com chave). Sem STORAGE_DRIVER,
+//      o Blob continua ganhando enquanto estiver configurado (produção na Vercel);
+//   3. uma pasta (STORAGE_DIR ou ARENA_GAVETA_DIR) — quando não há Blob;
+//   4. o MySQL (tabela arena_ajustes) — reserva;
+//   5. memória — sem nada configurado (testes).
 //
 // Toda gravação é condicional à versão lida (`atualizar`): se duas escritas
 // se cruzam (vigia e painel ao mesmo tempo), a segunda relê e refaz.
@@ -113,35 +115,66 @@ function backendBlob(): Backend {
 
 // ---------------------------------------------------------------- pasta (testes)
 
+function tipoPelaExtensao(chave: string) {
+  const e = path.extname(chave).toLowerCase();
+  if (e === ".png") return "image/png";
+  if (e === ".webp") return "image/webp";
+  if (e === ".gif") return "image/gif";
+  if (e === ".jpg" || e === ".jpeg") return "image/jpeg";
+  return "application/octet-stream";
+}
+
+function arquivoDaChave(dir: string, chave: string) {
+  const c = valida(chave);
+  const partes = c.split("/");
+  const relativo = c.startsWith("fotos/") ? path.join("arena", ...partes) : `${path.join("arena", ...partes)}.json`;
+  const cheio = path.resolve(dir, relativo);
+  const raiz = path.resolve(dir);
+  if (cheio !== raiz && !cheio.startsWith(raiz + path.sep)) throw new Error(`Chave inválida: ${chave}`);
+  return cheio;
+}
+
 function backendPasta(dir: string): Backend {
-  const arq = (c: string) => path.join(dir, valida(c).replace(/\//g, "__") + (c.startsWith("fotos/") ? "" : ".json"));
+  const arq = (c: string) => arquivoDaChave(dir, c);
   return {
     tipo: "pasta",
     async ler(chave) {
       try {
         const texto = await fs.readFile(arq(chave), "utf8");
         return { dados: texto, versao: resumo(texto) };
-      } catch {
+      } catch (e) {
+        if ((e as NodeJS.ErrnoException).code !== "ENOENT") throw e;
         return { dados: null, versao: null };
       }
     },
     async gravar(chave, texto, versao) {
-      await fs.mkdir(dir, { recursive: true });
+      const destino = arq(chave);
+      await fs.mkdir(path.dirname(destino), { recursive: true });
       const atual = await this.ler(chave);
       if (versao !== POR_CIMA && (versao ?? null) !== (atual.versao ?? null)) throw new ConflitoDeVersao(chave);
-      await fs.writeFile(arq(chave), texto, "utf8");
+      await fs.writeFile(destino, texto, "utf8");
       return resumo(texto);
     },
     async lerArquivo(chave) {
       try {
-        return { corpo: await fs.readFile(arq(chave)), tipo: "image/jpeg" };
+        const destino = arq(chave);
+        const corpo = await fs.readFile(destino);
+        let tipo = "";
+        try {
+          tipo = (await fs.readFile(`${destino}.tipo`, "utf8")).trim();
+        } catch {
+          tipo = "";
+        }
+        return { corpo, tipo: tipo || tipoPelaExtensao(chave) };
       } catch {
         return null;
       }
     },
-    async gravarArquivo(chave, corpo) {
-      await fs.mkdir(dir, { recursive: true });
-      await fs.writeFile(arq(chave), corpo);
+    async gravarArquivo(chave, corpo, tipo) {
+      const destino = arq(chave);
+      await fs.mkdir(path.dirname(destino), { recursive: true });
+      await fs.writeFile(destino, corpo);
+      if (tipo) await fs.writeFile(`${destino}.tipo`, tipo, "utf8");
     },
   };
 }
@@ -255,25 +288,44 @@ function backendMemoria(): Backend {
 // ---------------------------------------------------------------- escolha
 
 let escolhido: Backend | null = null;
+let assinatura = "";
 
 function bancoConfigurado() {
   return Boolean(process.env.MYSQL_HOST && process.env.MYSQL_DATABASE && process.env.MYSQL_USER && process.env.MYSQL_PASSWORD);
 }
 
+export function pastaDaGaveta() {
+  return (process.env.STORAGE_DIR || process.env.ARENA_GAVETA_DIR || "").trim();
+}
+
+function blobConfigurado() {
+  return Boolean(process.env.BLOB_READ_WRITE_TOKEN || process.env.BLOB_STORE_ID);
+}
+
 export function tipoDaGaveta(): TipoDeGaveta {
   // Em 12/10 o Thiago ligou o Blob pelo painel: a Vercel criou só BLOB_STORE_ID
   // (o login é por OIDC, sem chave). A biblioteca do Blob entende os dois.
-  if (process.env.BLOB_READ_WRITE_TOKEN || process.env.BLOB_STORE_ID) return "blob";
-  if (process.env.ARENA_GAVETA_DIR) return "pasta";
+  // STORAGE_DRIVER escolhe de propósito. Sem ela, o Blob ganha se existir,
+  // para o deploy da Vercel não mudar até a virada de DNS.
+  const pedido = (process.env.STORAGE_DRIVER || "").trim().toLowerCase();
+  const pasta = pastaDaGaveta();
+  if ((pedido === "local" || pedido === "pasta" || pedido === "disco") && pasta) return "pasta";
+  if ((pedido === "blob" || pedido === "vercel") && blobConfigurado()) return "blob";
+  if ((pedido === "banco" || pedido === "mysql") && bancoConfigurado()) return "banco";
+  if (blobConfigurado()) return "blob";
+  if (pasta) return "pasta";
   if (bancoConfigurado()) return "banco";
   return "memoria";
 }
 
 function backend(): Backend {
   const tipo = tipoDaGaveta();
-  if (escolhido?.tipo === tipo) return escolhido;
+  const marca = `${tipo}|${pastaDaGaveta()}`;
+  if (escolhido && assinatura === marca) return escolhido;
+  const dir = pastaDaGaveta();
   escolhido =
-    tipo === "blob" ? backendBlob() : tipo === "pasta" ? backendPasta(process.env.ARENA_GAVETA_DIR!) : tipo === "banco" ? backendBanco() : backendMemoria();
+    tipo === "blob" ? backendBlob() : tipo === "pasta" ? backendPasta(dir) : tipo === "banco" ? backendBanco() : backendMemoria();
+  assinatura = marca;
   return escolhido;
 }
 
@@ -292,6 +344,8 @@ export function gavetaDoBanco(): { ler<T>(chave: string): Promise<T | null> } | 
 /** Só para os testes: troca a gaveta por uma memória limpa. */
 export function _gavetaDeTeste() {
   escolhido = backendMemoria();
+  // Marca de memória: se o ambiente pedir Blob ou pasta, backend() monta de novo.
+  assinatura = `memoria|${pastaDaGaveta()}`;
   return escolhido;
 }
 

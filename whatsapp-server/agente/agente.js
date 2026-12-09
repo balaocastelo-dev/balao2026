@@ -19,6 +19,7 @@ const R = require("./regras");
 
 function criarAgente({
   db = null,
+  respostaImediata = false,
   agora = () => Date.now(),
   ultimaDaConversa = () => null,
   mensagensDaConversa = async () => [],
@@ -34,6 +35,9 @@ function criarAgente({
   enviarProduto = async () => {
     throw new Error("envio não configurado");
   },
+  enviarDocumento = async () => {
+    throw new Error("envio de documento não configurado");
+  },
   guardarTranscricao = async () => {},
   // "digitando…" para o cliente enquanto o PC pensa (só no automático).
   digitando = async () => {},
@@ -45,6 +49,7 @@ function criarAgente({
 } = {}) {
   let config = R.normalizarConfig(R.PADRAO);
   const candidatas = new Map(); // chatId -> timestamp da última mensagem do cliente
+  const entradasEmCurso = new Set();
   const situacoes = new Map(); // chatId -> { situacao, ate, motivo, dados, memoria, respondidoAte }
   const arrendados = new Map(); // chatId -> { id, ate, ultimaId, ultimaTs }
   const automaticas = new Map(); // chatId -> [{ chave, em }] (o que robô/campanha mandou)
@@ -153,9 +158,8 @@ function criarAgente({
     const s = await situacaoDe(chatId);
     soltar(chatId);
     for (const [id, sug] of sugestoes) if (sug.chatId === chatId) sugestoes.delete(id);
-    const ate = agora() + R.PAUSA_HUMANO_MS;
-    if (s.situacao === "humano" && s.ate >= ate - 60_000) return; // nada novo
-    await gravarSituacao(chatId, { ...s, situacao: "humano", ate, motivo });
+    if (s.situacao === "humano") return;
+    await gravarSituacao(chatId, { ...s, situacao: "humano", ate: 0, motivo });
   }
 
   /** Toda mensagem que entra ou sai pelo webhook (inclusive digitada no celular da loja). */
@@ -164,13 +168,15 @@ function criarAgente({
     if (msg.direction === "in") {
       const anterior = candidatas.get(msg.chatId) || 0;
       if (msg.timestamp > anterior) candidatas.set(msg.chatId, msg.timestamp);
+      if (nova && respostaImediata) await receberImediatamente(msg);
       return;
     }
     // Saiu da loja e o servidor ainda não conhecia: foi digitada no celular
     // (ou no WhatsApp Web). Se não é eco do que o robô ou a campanha mandou,
     // é gente — o robô sai da conversa.
     if (nova && !foiAutomatica(msg.chatId, msg.body)) {
-      const s = situacoes.get(msg.chatId);
+      const s = await situacaoDe(msg.chatId);
+      if ((s.memoria?.enviados || []).includes(msg.id)) return;
       const conhecida = candidatas.has(msg.chatId) || (s && s.situacao === "ativo" && s.respondidoAte);
       if (conhecida) await humanoAssumiu(msg.chatId, "vendedor respondeu pelo celular").catch(() => {});
     }
@@ -200,7 +206,7 @@ function criarAgente({
   async function pausar(chatId, por) {
     const s = await situacaoDe(chatId);
     soltar(chatId);
-    await gravarSituacao(chatId, { ...s, situacao: "humano", ate: agora() + R.PAUSA_HUMANO_MS, motivo: `pausada por ${por || "vendedor"}` });
+    await gravarSituacao(chatId, { ...s, situacao: "humano", ate: 0, motivo: `pausada por ${por || "vendedor"}` });
     lembrar("pausa", { chatId, nome: nomeDe(chatId), texto: `pausada por ${por || "vendedor"}` });
   }
 
@@ -240,9 +246,38 @@ function criarAgente({
     return t;
   }
 
+  async function receberImediatamente(msg) {
+    const chatId = msg.chatId;
+    if (entradasEmCurso.has(chatId) || config.modo !== "automatico") return;
+    entradasEmCurso.add(chatId);
+    try {
+      const { s, parecer } = await avaliar(chatId);
+      if (!parecer.pode || agora() - (s.memoria?.recepcaoEm || 0) < 30 * 60_000) return;
+      const texto = "Olá! Sou a JUL.IA, assistente digital da Balão 🎈 Recebi sua mensagem e já vou te atender.";
+      // Marcar antes da chamada evita tratar o eco da mensagem como um vendedor.
+      lembrarAutomatica(chatId, texto);
+      const atual = await avaliar(chatId);
+      if (!atual.parecer.pode || config.modo !== "automatico") return;
+      const enviada = await enviarTexto({ chatId, texto, vendedorId: R.ID_DO_AGENTE });
+      if (!enviada?.id) return;
+      const depois = await situacaoDe(chatId);
+      const memoria = { ...depois.memoria, recepcaoEm: agora(), recepcaoId: enviada.id,
+        entradaPendente: { id: msg.id, direction: msg.direction, timestamp: msg.timestamp, body: msg.body },
+        apresentou: true,
+        enviados: [...(depois.memoria?.enviados || []), enviada.id].slice(-60) };
+      await gravarSituacao(chatId, { ...depois, memoria });
+    } catch (e) {
+      registrar("[agente] recepcao imediata indisponivel:", e.name);
+    } finally {
+      entradasEmCurso.delete(chatId);
+    }
+  }
+
   async function avaliar(chatId) {
     const s = await situacaoDe(chatId);
-    const ultima = ultimaDaConversa(chatId);
+    const recebida = ultimaDaConversa(chatId);
+    const ultima = recebida?.id === s.memoria?.recepcaoId && s.memoria?.entradaPendente
+      ? s.memoria.entradaPendente : recebida;
     return {
       s,
       ultima,
@@ -330,6 +365,9 @@ function criarAgente({
   async function enviarRespostas(chatId, respostas, { vendedorId = R.ID_DO_AGENTE } = {}) {
     const ids = [];
     for (const r of respostas) {
+      const atual = await situacaoDe(chatId);
+      if (vendedorDe(chatId) && vendedorDe(chatId) !== R.ID_DO_AGENTE) break;
+      if (atual.situacao !== "ativo") break;
       if (r.tipo === "texto") {
         lembrarAutomatica(chatId, r.texto);
         const m = await enviarTexto({ chatId, texto: r.texto, vendedorId });
@@ -342,6 +380,14 @@ function criarAgente({
         }
         const m = await enviarProduto({ chatId, produto, vendedorId, aoMontar: (legenda) => lembrarAutomatica(chatId, legenda) });
         if (m?.id) ids.push(m.id);
+      } else if (r.tipo === "documento") {
+        const legenda = "Segue seu orçamento em PDF.";
+        lembrarAutomatica(chatId, legenda);
+        const m = await enviarDocumento({ chatId, base64: r.base64, nome: r.nome, legenda, vendedorId });
+        if (m?.id) {
+          ids.push(m.id);
+          ids.pdfEnviadoNumero = r.nome.slice("Orcamento-Balao-".length, -".pdf".length);
+        }
       }
     }
     return ids;
@@ -398,12 +444,9 @@ function criarAgente({
       contagem.erros++;
       lembrar("erro", { chatId: r.chatId, nome: nomeDe(r.chatId), texto: r.erro });
       memoria.errosSeguidos = (Number(s.memoria?.errosSeguidos) || 0) + 1;
-      // Dois erros seguidos na mesma conversa: chama gente em vez de insistir
-      // (o cliente não fica esperando o PC se acertar).
+      // Falhas não mudam a posse da conversa; o trabalho volta à fila.
       if (memoria.errosSeguidos >= R.ERROS_ATE_CHAMAR_GENTE) {
-        r.transferir = r.transferir || { motivo: `o agente falhou ${memoria.errosSeguidos} vezes (${r.erro})` };
-        // O cliente fica sabendo (senão espera uma resposta que não vem).
-        if (!r.respostas.length) r.respostas = [{ tipo: "texto", texto: R.TEXTO_CHAMEI_VENDEDOR }];
+        avisar({ tipo: "acao", texto: `⚠️ JUL.IA teve ${memoria.errosSeguidos} falhas nesta conversa e continuará tentando.` });
       }
     } else {
       memoria.errosSeguidos = 0;
@@ -423,7 +466,7 @@ function criarAgente({
     const aindaPode =
       config.modo !== "desligado" &&
       !(vendedorDe(r.chatId) && vendedorDe(r.chatId) !== R.ID_DO_AGENTE) &&
-      !(depois.s.situacao !== "ativo" && depois.s.ate > agora());
+      depois.s.situacao === "ativo";
 
     const novo = { ...s, dados, memoria, respondidoAte: Math.max(s.respondidoAte || 0, a.ultimaTs), respondidoId: a.ultimaId };
     if (r.erro && !r.transferir) {
@@ -441,6 +484,7 @@ function criarAgente({
           enviados = ids.length;
           memoria.falhasDeEnvio = 0;
           memoria.enviados = [...memoria.enviados, ...ids].slice(-60);
+          if (ids.pdfEnviadoNumero) memoria.pdf_enviado_numero = ids.pdfEnviadoNumero;
           memoria.apresentou = true;
           contagem.respostas++;
           if (!vendedorDe(r.chatId)) atribuir(r.chatId, R.ID_DO_AGENTE);
@@ -448,7 +492,7 @@ function criarAgente({
           lembrar("resposta", { chatId: r.chatId, nome: nomeDe(r.chatId), texto: r.respostas.map((x) => (x.tipo === "texto" ? x.texto : `[produto ${x.produtoId}]`)).join(" · ").slice(0, 200) });
         } catch (erro) {
           // Não saiu: a mensagem do cliente continua sem resposta. Tenta de novo
-          // em 1 minuto; na terceira falha seguida, chama gente.
+          // em 1 minuto; a posse continua com a JUL.IA.
           contagem.erros++;
           lembrar("erro", { chatId: r.chatId, nome: nomeDe(r.chatId), texto: `envio falhou: ${erro.message}` });
           registrar("[agente] envio falhou:", erro.message);
@@ -456,7 +500,7 @@ function criarAgente({
           novo.respondidoId = s.respondidoId || null;
           novo.esperarAte = agora() + 60_000;
           memoria.falhasDeEnvio = (Number(s.memoria?.falhasDeEnvio) || 0) + 1;
-          if (memoria.falhasDeEnvio >= 3) r.transferir = r.transferir || { motivo: `o WhatsApp recusou o envio 3 vezes (${erro.message})` };
+          if (memoria.falhasDeEnvio >= 3) avisar({ tipo: "acao", texto: "⚠️ WhatsApp recusou três envios da JUL.IA; nova tentativa agendada." });
         }
       } else if (config.modo === "copiloto") {
         const id = crypto.randomBytes(6).toString("base64url");
@@ -473,16 +517,29 @@ function criarAgente({
       }
     }
 
-    if (r.transferir) {
+    const posseAntesDeTransferir = await situacaoDe(r.chatId);
+    const vendedorAntesDeTransferir = vendedorDe(r.chatId);
+    let transferiu = false;
+    if (r.transferir && aindaPode &&
+        (!vendedorAntesDeTransferir || vendedorAntesDeTransferir === R.ID_DO_AGENTE) &&
+        posseAntesDeTransferir.situacao === "ativo") {
+      transferiu = true;
       contagem.transferencias++;
       novo.situacao = "transferida";
-      novo.ate = agora() + R.PAUSA_TRANSFERENCIA_MS;
+      novo.ate = 0;
       novo.motivo = r.transferir.motivo;
       if (vendedorDe(r.chatId) === R.ID_DO_AGENTE) atribuir(r.chatId, null);
       const nome = nomeDe(r.chatId) || numeroDe(r.chatId);
       avisar({ tipo: "transferencia", chatId: r.chatId, texto: `🙋 JUL.IA pediu um vendedor para ${nome}: ${r.transferir.motivo}` });
       await evento("agente_transferencia", { chatId: r.chatId, detalhes: { motivo: r.transferir.motivo } }).catch(() => {});
       lembrar("transferencia", { chatId: r.chatId, nome, texto: r.transferir.motivo });
+    }
+    const posseFinal = await situacaoDe(r.chatId);
+    const vendedorFinal = vendedorDe(r.chatId);
+    if ((vendedorFinal && vendedorFinal !== R.ID_DO_AGENTE) ||
+        (posseFinal.situacao !== "ativo" && !transferiu)) {
+      await gravarSituacao(r.chatId, { ...posseFinal, dados, memoria: { ...posseFinal.memoria, ...memoria } });
+      return { aceito: true, enviados, modo: config.modo, interrompidoPorHumano: true };
     }
     await gravarSituacao(r.chatId, { ...novo, memoria });
     return { aceito: true, enviados, modo: config.modo };
@@ -497,6 +554,7 @@ function criarAgente({
     const ids = await enviarRespostas(sug.chatId, lista, { vendedorId: vendedorId || R.ID_DO_AGENTE });
     const s = await situacaoDe(sug.chatId);
     const memoria = { ...(s.memoria || {}), apresentou: true, enviados: [...(s.memoria?.enviados || []), ...ids].slice(-60) };
+    if (ids.pdfEnviadoNumero) memoria.pdf_enviado_numero = ids.pdfEnviadoNumero;
     await gravarSituacao(sug.chatId, { ...s, memoria });
     lembrar("resposta", { chatId: sug.chatId, nome: sug.nome, texto: "sugestão aprovada pelo vendedor" });
     return { enviados: ids.length };
@@ -521,7 +579,6 @@ function criarAgente({
     const lista = [];
     for (const [chatId, s] of situacoes) {
       if (s.situacao === "ativo" && !s.respondidoAte) continue;
-      if (s.situacao !== "ativo" && s.ate < agora()) continue;
       lista.push({ chatId, nome: nomeDe(chatId), numero: numeroDe(chatId), situacao: s.situacao, ate: s.ate || null, motivo: s.motivo });
     }
     return lista.slice(-40).reverse();
@@ -559,7 +616,7 @@ function criarAgente({
       modo: config.modo,
       pode: parecer.pode,
       motivo: parecer.motivo || null,
-      situacao: s.situacao !== "ativo" && (s.ate || 0) < agora() ? "ativo" : s.situacao,
+      situacao: s.situacao,
       ate: s.ate || null,
       // Já falou nesta conversa (para o selo "JUL.IA atendendo").
       respondida: Boolean(s.respondidoAte),

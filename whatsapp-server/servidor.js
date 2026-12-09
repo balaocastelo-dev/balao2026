@@ -2457,8 +2457,11 @@ async function guardarTranscricao(id, texto, { provedor } = {}) {
   paraPainel().emit("whatsapp:transcricao", { id, chatId, texto, provedor: provedor || null, ...(r?.seq ? { seq: r.seq } : {}) });
 }
 
+const { descrever: descreverIa } = require("./ia");
+console.log(`[ia] ${descreverIa()}`);
+
 const transcricao = criarTranscricao({
-  url: process.env.TRANSCRICAO_URL || "",
+  url: process.env.TRANSCRICAO_URL || process.env.WHISPER_BASE_URL || "",
   chaveUrl: process.env.TRANSCRICAO_CHAVE || "",
   modeloUrl: process.env.TRANSCRICAO_MODELO || "whisper-1",
   chaveGroq: process.env.GROQ_API_KEY || "",
@@ -3939,6 +3942,7 @@ async function ligarAgente(db) {
   if (agente) return;
   try {
     agente = criarAgente({
+      respostaImediata: true,
       db,
       ultimaDaConversa: ultimaMensagemDaConversa,
       mensagensDaConversa: mensagensParaOAgente,
@@ -3960,6 +3964,10 @@ async function ligarAgente(db) {
       enviarTexto: async ({ chatId, texto, vendedorId }) =>
         registrarEnviada(await enviarTexto({ destino: chatId, texto }), { vendedorId: vendedorId || ID_DO_AGENTE, automatico: "agente" }),
       enviarProduto: enviarProdutoDoAgente,
+      enviarDocumento: async ({ chatId, base64, nome, legenda, vendedorId }) =>
+        registrarEnviada(await enviarMidia({ destino: chatId, base64, mimetype: "application/pdf",
+          filename: nome, caption: legenda, comoDocumento: true }),
+          { vendedorId: vendedorId || ID_DO_AGENTE, automatico: "agente" }),
       guardarTranscricao: (id, texto) => guardarTranscricao(id, texto, { provedor: "pc" }),
       // "digitando…" enquanto o PC pensa; o pedido segura 15 s e é renovado.
       digitando: (chatId) => evolution.presenca(INSTANCIA, N.paraDestino(chatId), "composing", 15_000),

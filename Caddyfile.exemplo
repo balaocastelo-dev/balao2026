@@ -1,0 +1,11 @@
+# Caddy na frente do site. Troque :80 pelo domínio quando o DNS apontar
+# para este servidor (aí o Caddy pede o certificado sozinho):
+#
+#   www.balao.info, balao.info {
+#     reverse_proxy site:3000
+#   }
+
+:80 {
+	encode gzip
+	reverse_proxy site:3000
+}
