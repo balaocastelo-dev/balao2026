@@ -1,0 +1,99 @@
+{
+  "slug": "windows-11-atualizacao-dezembro-2026-falha-tela-de-bloqueio",
+  "titulo": "Windows 11: atualização de dezembro fecha falha na tela de bloqueio",
+  "resumo": "A Microsoft liberou em 8 de dezembro a atualização do Windows 11 que corrige uma falha do Narrador na tela de bloqueio. Veja quem precisa instalar.",
+  "categoria": "noticias",
+  "etiquetas": [
+    "windows",
+    "atualização",
+    "segurança",
+    "windows 11"
+  ],
+  "capa": null,
+  "publicadoEm": "2026-12-10T15:00:00.000Z",
+  "seo": {
+    "titulo": "Windows 11: atualização de dezembro fecha falha de bloqueio"
+  },
+  "blocos": [
+    {
+      "tipo": "paragrafo",
+      "texto": "Em 8 de dezembro de 2026, a Microsoft liberou a atualização de segurança mensal do Windows 11, a KB5135566, para as versões 24H2, 25H2 e 26H2. Entre as correções está uma falha no Narrador, o leitor de tela do Windows, que permitia passar pela tela de bloqueio sem a senha, desde que a pessoa estivesse com o computador nas mãos."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A falha já era conhecida publicamente antes da correção, mas a Microsoft informa que não há registro de ataques usando o problema. Ainda assim, ela atinge diretamente notebooks, que são os aparelhos mais fáceis de perder, esquecer ou deixar sem vigilância."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "O que a Microsoft corrigiu"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A falha recebeu o código CVE-2026-135312. Segundo o guia de segurança da Microsoft, uma pessoa com acesso físico ao aparelho poderia usar o Narrador a partir da tela de bloqueio para contornar as restrições de entrada e executar programas. Para isso, o computador precisa oferecer a opção de entrar com conta Microsoft."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A Microsoft classifica a falha como importante e lista como afetados o Windows 11 nas versões 24H2, 25H2, 26H1 e 26H2, além do Windows Server 2025. A correção chegou pela atualização do mês, a mesma que corrige centenas de outras falhas em Windows, Office e outros produtos."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A Redmondmag lembra que a exigência de acesso físico limita o alcance da falha, mas recomenda prioridade para empresas com muitos notebooks e computadores compartilhados. A página da atualização também avisa que não haverá a atualização opcional de prévia na segunda metade de dezembro; o ciclo normal volta em janeiro de 2027."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "O que isso muda para você"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "**Para quem tem Windows 11 em dia:** basta deixar o Windows Update instalar a atualização de dezembro e reiniciar quando pedir. Abra Configurações, Windows Update e clique em Verificar se há atualizações. No histórico, a KB5135566 deve aparecer como instalada."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "**Para quem usa notebook fora de casa:** é o caso em que a falha mais pesa. Enquanto a atualização não entra, não deixe o notebook bloqueado e sozinho em lugar público. A tela de bloqueio protege menos do que parece num aparelho desatualizado."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "**Para empresas e escritórios:** computadores compartilhados e notebooks da equipe merecem atualização logo. Se algum deles não recebe atualização há meses, vale descobrir o motivo; a [assistência técnica](/manutencao) consegue ver o que está travando o Windows Update."
+    },
+    {
+      "tipo": "chamada",
+      "tema": "manutencao"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "**Para quem vai comprar um computador:** confira se a máquina roda uma versão do Windows 11 que ainda recebe atualização. O guia sobre o [Windows Update parado na mesma porcentagem](/blog/windows-update-parado-esperar-ou-reiniciar) ajuda se a instalação travar no meio."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "O que ainda não se sabe"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A Microsoft não detalha quantos computadores estão expostos nem quem descobriu a falha, que aparece como anônima. Também não há informação sobre correção para versões do Windows que já saíram de suporte."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A Balão da Informática Anchieta, no Cambuí, em Campinas, tem assistência técnica para atualização, diagnóstico e upgrade, e vende computadores novos e [seminovos](/seminovos). Em uma linha: instale a atualização de dezembro do Windows 11 e reinicie, principalmente no notebook."
+    }
+  ],
+  "fontes": [
+    {
+      "nome": "Security Update Guide: CVE-2026-135312, Windows Narrator Elevation of Privilege Vulnerability — Microsoft",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135312",
+      "data": "8 de dezembro de 2026"
+    },
+    {
+      "nome": "December 8, 2026 — KB5135566 (OS Builds 26300.10248, 26200.10248 and 26100.10248) — Microsoft Support",
+      "url": "https://support.microsoft.com/help/5135566",
+      "data": "8 de dezembro de 2026"
+    },
+    {
+      "nome": "Microsoft Closes Out 2026 With Over 1300 Patch Tuesday Flaws — Redmondmag",
+      "url": "https://redmondmag.com/articles/2026/12/09/microsoft-closes-out-2026-with-over-1300-patch-tuesday-flaws.aspx",
+      "data": "9 de dezembro de 2026"
+    }
+  ]
+}

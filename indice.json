@@ -2,6 +2,21 @@
   "versao": 1,
   "artigos": [
     {
+      "slug": "windows-11-atualizacao-dezembro-2026-falha-tela-de-bloqueio",
+      "titulo": "Windows 11: atualização de dezembro fecha falha na tela de bloqueio",
+      "resumo": "A Microsoft liberou em 8 de dezembro a atualização do Windows 11 que corrige uma falha do Narrador na tela de bloqueio. Veja quem precisa instalar.",
+      "categoria": "noticias",
+      "etiquetas": [
+        "windows",
+        "atualização",
+        "segurança",
+        "windows 11"
+      ],
+      "capa": null,
+      "publicadoEm": "2026-12-10T15:00:00.000Z",
+      "minutos": 2
+    },
+    {
       "slug": "como-ler-a-configuracao-de-um-pc-pronto-a-distancia",
       "titulo": "Como ler a configuração de um PC pronto sem estar na frente dele",
       "resumo": "Vai comprar um PC pronto de outra cidade? Veja como ler processador, memória, disco, placa de vídeo e fonte no anúncio e quais telas pedir ao vendedor.",
@@ -2127,5 +2142,5 @@
       "minutos": 10
     }
   ],
-  "atualizadoEm": "2026-12-09T23:30:31.279Z"
+  "atualizadoEm": "2026-12-09T23:30:37.605Z"
 }
