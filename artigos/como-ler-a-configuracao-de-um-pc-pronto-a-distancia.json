@@ -1,0 +1,250 @@
+{
+  "slug": "como-ler-a-configuracao-de-um-pc-pronto-a-distancia",
+  "titulo": "Como ler a configuração de um PC pronto sem estar na frente dele",
+  "resumo": "Vai comprar um PC pronto de outra cidade? Veja como ler processador, memória, disco, placa de vídeo e fonte no anúncio e quais telas pedir ao vendedor.",
+  "categoria": "guias",
+  "etiquetas": [
+    "compra a distância",
+    "pc montado",
+    "configuração",
+    "envio"
+  ],
+  "capa": null,
+  "publicadoEm": "2026-12-10T12:00:00.000Z",
+  "formato": "brasil",
+  "seo": {
+    "titulo": "Como ler a configuração de um PC pronto a distância"
+  },
+  "blocos": [
+    {
+      "tipo": "paragrafo",
+      "texto": "Você mora longe de Campinas, achou um **PC pronto** que parece certo e vai comprar sem ver a máquina. Tudo o que você tem é uma lista: processador, memória, SSD, placa de vídeo, fonte. Ler essa lista direito é o que separa a compra certa da caixa que chega com uma peça diferente da combinada."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O engano comum é olhar só o nome grande, como a placa de vídeo, e confiar no resto. Uma configuração boa depende de detalhes que o anúncio às vezes esconde: a quantidade de pentes de memória, o tipo de SSD, a potência e o selo da fonte. A boa notícia é que dá para conferir quase tudo a distância, pedindo as telas certas."
+    },
+    {
+      "tipo": "resumo",
+      "itens": [
+        "No processador, o **sufixo** depois do número diz muito: na Intel, F indica que ele precisa de placa de vídeo dedicada.",
+        "Na memória, pergunte quantos pentes são: dois iguais costumam render mais que um só, com a mesma capacidade.",
+        "No disco, SSD NVMe, SSD SATA e HD são coisas diferentes, e o anúncio precisa dizer qual.",
+        "Peça prints de Configurações, Sistema, Sobre e do dxdiag: são telas do próprio Windows, fáceis de tirar."
+      ]
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Processador: o que o nome e o sufixo contam"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O nome do processador traz a família, a geração e um sufixo. Na Intel, a família Core Ultra vem em 5, 7 e 9, que indicam a faixa de desempenho. Segundo a própria Intel, os processadores de desktop podem ter sufixos como K, F, KF ou T, e cada um muda o que a máquina precisa ao redor."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O sufixo **F** é o que mais confunde. A tabela da Intel diz que ele exige placa de vídeo dedicada, porque o processador não tem vídeo integrado. Num PC gamer isso não pesa, já que a placa vem junto. Mas se a placa der defeito, o computador fica sem imagem até o conserto, e isso vale saber antes."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O **K** indica processador desbloqueado, voltado a desempenho alto, e o **T** indica foco em economia de energia. Nos notebooks, H e HX são os de maior desempenho e U é o de menor consumo. Se o anúncio diz só i5 ou Ryzen 5, sem o número completo, peça o modelo exato: duas gerações de distância mudam bastante."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Memória, disco e placa de vídeo: as linhas que o anúncio resume demais"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Na memória, a capacidade sozinha não basta. Pergunte quantos pentes são e de que tipo, DDR4 ou DDR5. Dois pentes iguais trabalham em dual channel, o modo em que o processador acessa os dois ao mesmo tempo. O artigo sobre [dual channel](/blog/dual-channel-por-que-duas-memorias-rendem-mais) explica por que isso pesa."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "No disco, peça o tipo e o modelo. SSD NVMe é o que encaixa direto na placa-mãe e costuma ser bem mais rápido que o SSD SATA, que por sua vez é muito mais rápido que o HD. Um anúncio que diz só 1 TB pode estar falando de um HD. O guia sobre [NVMe Gen 3, Gen 4 e Gen 5](/blog/nvme-gen-3-gen-4-gen-5-diferenca) ajuda a ler essa linha."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Na placa de vídeo, confira o modelo completo e a quantidade de memória da placa, a VRAM. O mesmo modelo às vezes sai em versões com memória diferente, e isso muda o que ela aguenta em jogo e em edição. Mas não se prenda só a ela: placa forte com processador fraco ou fonte no limite desequilibra o conjunto."
+    },
+    {
+      "tipo": "tabela",
+      "colunas": [
+        "Peça",
+        "O que o anúncio deve dizer",
+        "O que perguntar se faltar"
+      ],
+      "linhas": [
+        [
+          "Processador",
+          "Marca, família, número completo e sufixo",
+          "Qual é o modelo exato, com todas as letras?"
+        ],
+        [
+          "Memória RAM",
+          "Capacidade, tipo (DDR4 ou DDR5) e número de pentes",
+          "São dois pentes iguais ou um só?"
+        ],
+        [
+          "Armazenamento",
+          "Capacidade e tipo (SSD NVMe, SSD SATA ou HD)",
+          "Qual é o modelo do SSD?"
+        ],
+        [
+          "Placa de vídeo",
+          "Modelo completo e memória da placa",
+          "Qual é a versão e quanta memória ela tem?"
+        ],
+        [
+          "Fonte",
+          "Potência em watts, selo de eficiência e fabricante",
+          "Qual é o modelo da fonte?"
+        ],
+        [
+          "Placa-mãe",
+          "Chipset e modelo",
+          "Quantos slots de memória ficam livres?"
+        ]
+      ],
+      "titulo": "O que cada linha da configuração precisa trazer",
+      "colunaDestaque": 2
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Fonte e gabinete: as peças que não aparecem na foto"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A fonte é a peça mais esquecida e uma das mais importantes. O anúncio deve trazer a potência, o fabricante e o selo de eficiência, como o 80 Plus. O artigo sobre o [selo 80 Plus](/blog/selo-80-plus-o-que-muda-de-bronze-para-gold) explica a diferença entre os níveis. Fonte sem marca nem modelo é um sinal de alerta."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "No gabinete, pergunte quantos ventiladores vêm instalados e onde. Foto de gabinete com vidro mostra bem a parte de dentro, mas não diz se o ar entra pela frente ou só circula. Peça também uma foto de dentro com a tampa aberta: dá para ver os cabos organizados e se as peças batem com a lista."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Mas foto não substitui a ficha. Peça as duas coisas: a lista escrita, com o modelo de cada peça, e as imagens. A lista escrita é o que você vai conferir quando a caixa chegar, e é ela que vale se algo vier diferente."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "As telas do Windows que você pode pedir ao vendedor"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Com o computador montado e ligado, o vendedor consegue mostrar a configuração pelo próprio Windows, sem programa extra. A Microsoft indica o caminho Configurações, Sistema, Sobre para ver o processador, a memória instalada e a versão do Windows. É uma tela simples e boa para um primeiro print."
+    },
+    {
+      "tipo": "lista",
+      "ordenada": true,
+      "itens": [
+        "Configurações, Sistema, Sobre: processador, memória instalada e versão do Windows.",
+        "Configurações, Sistema, Armazenamento: os discos e o espaço de cada um.",
+        "Teclas Windows e R, depois msinfo32: modelo da placa-mãe e versão do BIOS.",
+        "Teclas Windows e R, depois dxdiag, aba Exibição: a placa de vídeo.",
+        "Gerenciador de Tarefas, aba Desempenho: memória, disco e placa de vídeo funcionando."
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O print do Gerenciador de Tarefas tem uma vantagem: mostra a velocidade da memória e quantos slots estão em uso. Se o anúncio fala em dois pentes, essa tela confirma. Um vídeo curto do computador ligando e abrindo essas telas ajuda ainda mais."
+    },
+    {
+      "tipo": "chamada",
+      "tema": "montagem"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Por que a configuração por escrito protege você"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O Código de Defesa do Consumidor, no artigo 30, diz que a informação suficientemente precisa sobre um produto obriga quem a divulga e passa a fazer parte do contrato. O artigo 31 exige que a oferta traga informações corretas, claras e precisas sobre as características do produto. A lista detalhada é, portanto, a sua garantia de receber o combinado."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Guarde a conversa, a lista e os prints junto com a nota fiscal. O artigo sobre [o que guardar depois da compra a distância](/blog/o-que-guardar-depois-da-compra-a-distancia-nota-serie-conversa) mostra o que vale ter à mão. E quando a caixa chegar, confira peça por peça com as mesmas telas do Windows."
+    },
+    {
+      "tipo": "pros-contras",
+      "pros": [
+        "Chega montado e testado como conjunto",
+        "Você recebe a configuração por escrito, peça por peça",
+        "Dá para conferir tudo na chegada com as telas do Windows"
+      ],
+      "contras": [
+        "Você depende do que o vendedor mostra antes de pagar",
+        "Anúncio resumido esconde detalhes como a fonte e o número de pentes",
+        "Uma troca de peça depois exige envio de volta"
+      ],
+      "titulo": "Comprar PC pronto a distância"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Comprar da Balão da Informática Anchieta sem ir até Campinas"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A Balão da Informática Anchieta é uma loja física no Cambuí, em Campinas, que monta computador sob medida e envia para todo o Brasil. O atendimento no WhatsApp é feito por pessoas da equipe, que podem passar a configuração peça por peça e mostrar o computador ligado antes do pagamento."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Para ver as opções, comece pela página de [montagem de PC sob medida](/montagempc) ou pelos [PCs gamer](/pcgamer). A loja também tem assistência técnica no mesmo endereço, para diagnóstico, troca de peça e upgrade."
+    },
+    {
+      "tipo": "chamada",
+      "tema": "pc-gamer"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Em uma linha: peça o modelo exato de cada peça e as telas do Windows antes de pagar, e guarde tudo para conferir quando a caixa chegar."
+    }
+  ],
+  "perguntas": [
+    {
+      "pergunta": "O anúncio diz i7, mas não diz a geração. Isso importa?",
+      "resposta": "Importa bastante. Um i7 de gerações antigas pode render menos que um i5 recente. Peça o número completo do processador, com o sufixo, e compare com a ficha do fabricante."
+    },
+    {
+      "pergunta": "16 GB em um pente ou em dois faz diferença?",
+      "resposta": "Costuma fazer. Dois pentes iguais trabalham em dual channel, e o processador acessa os dois ao mesmo tempo. Um pente só deixa o slot livre para upgrade, mas rende menos no dia a dia."
+    },
+    {
+      "pergunta": "Como sei se o SSD é NVMe sem abrir o computador?",
+      "resposta": "Peça um print de Configurações, Sistema, Armazenamento ou do Gerenciador de Tarefas, na aba Desempenho, que mostra o tipo do disco. A lista escrita também deve trazer o modelo do SSD, que dá para conferir no site do fabricante."
+    },
+    {
+      "pergunta": "Posso pedir um vídeo do PC ligado antes de comprar?",
+      "resposta": "Pode e vale a pena. Um vídeo curto mostrando o computador ligando e abrindo as telas de configuração do Windows confirma as peças e mostra que a máquina funciona."
+    },
+    {
+      "pergunta": "O que faço se chegar uma peça diferente da combinada?",
+      "resposta": "Não descarte nada, tire prints das telas do Windows e fale com o vendedor com a lista escrita em mãos. Pelo Código de Defesa do Consumidor, a informação precisa da oferta faz parte do contrato."
+    }
+  ],
+  "fontes": [
+    {
+      "nome": "Intel Processor Names, Numbers and Generation List — Intel",
+      "url": "https://www.intel.com/content/www/us/en/processors/processor-numbers.html",
+      "data": "consultado em dezembro de 2026"
+    },
+    {
+      "nome": "Find information about your Windows device — Microsoft Support",
+      "url": "https://support.microsoft.com/en-us/windows/experience/find-information-about-your-windows-device",
+      "data": "consultado em dezembro de 2026"
+    },
+    {
+      "nome": "How to Check PC Specs — Microsoft Windows Learning Center",
+      "url": "https://www.microsoft.com/en-us/windows/learning-center/how-to-check-pc-specs",
+      "data": "consultado em dezembro de 2026"
+    },
+    {
+      "nome": "Lei nº 8.078, de 11 de setembro de 1990 (Código de Defesa do Consumidor), arts. 30 e 31 — Planalto",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+      "data": "consultado em dezembro de 2026"
+    }
+  ]
+}

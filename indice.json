@@ -2,6 +2,22 @@
   "versao": 1,
   "artigos": [
     {
+      "slug": "como-ler-a-configuracao-de-um-pc-pronto-a-distancia",
+      "titulo": "Como ler a configuração de um PC pronto sem estar na frente dele",
+      "resumo": "Vai comprar um PC pronto de outra cidade? Veja como ler processador, memória, disco, placa de vídeo e fonte no anúncio e quais telas pedir ao vendedor.",
+      "categoria": "guias",
+      "etiquetas": [
+        "compra a distância",
+        "pc montado",
+        "configuração",
+        "envio"
+      ],
+      "capa": null,
+      "publicadoEm": "2026-12-10T12:00:00.000Z",
+      "minutos": 8,
+      "formato": "brasil"
+    },
+    {
       "slug": "mac-seminovo-o-que-conferir-antes-de-comprar",
       "titulo": "Mac seminovo: o que conferir antes de comprar",
       "resumo": "Antes de pagar por um Mac seminovo, confira o processador, o bloqueio de ativação, os ciclos da bateria e até quando ele recebe atualização do macOS.",
@@ -2111,5 +2127,5 @@
       "minutos": 10
     }
   ],
-  "atualizadoEm": "2026-12-09T23:30:22.021Z"
+  "atualizadoEm": "2026-12-09T23:30:31.279Z"
 }
