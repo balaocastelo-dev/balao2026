@@ -1,0 +1,251 @@
+{
+  "slug": "montar-na-loja-ou-montar-em-casa-quando-nao-pode-buscar",
+  "titulo": "Montar na loja ou montar em casa quando você não pode buscar",
+  "resumo": "Comprou à distância e não pode buscar? Veja o que pesa entre receber o PC montado e testado ou montar as peças em casa: ferramenta, tempo, teste e garantia.",
+  "categoria": "guias",
+  "etiquetas": [
+    "compra à distância",
+    "montagem",
+    "pc montado",
+    "garantia",
+    "envio"
+  ],
+  "capa": null,
+  "publicadoEm": "2026-12-11T12:00:00.000Z",
+  "formato": "brasil",
+  "seo": {
+    "titulo": "Montar o PC na loja ou em casa quando não dá para buscar"
+  },
+  "blocos": [
+    {
+      "tipo": "paragrafo",
+      "texto": "Você mora longe de Campinas, encontrou a configuração que queria e agora precisa decidir: receber o computador montado e testado pela loja, ou comprar as peças e montar em casa. Quando não dá para buscar, essa escolha muda o que acontece se algo der errado na primeira vez que você apertar o botão de ligar."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O engano comum é achar que montar em casa é só uma questão de saber encaixar peças. A montagem em si costuma ser a parte fácil. O que pesa é o teste, o diagnóstico quando o PC não liga e a garantia de cada peça. A resposta curta: quem nunca montou, ou não tem tempo, costuma ganhar ao receber o computador montado."
+    },
+    {
+      "tipo": "resumo",
+      "itens": [
+        "Montado pela loja: chega testado, com um responsável só pelo conjunto.",
+        "Montado em casa: você escolhe cada detalhe, mas faz o teste e o diagnóstico sozinho.",
+        "Peça com defeito numa montagem caseira vira uma garantia separada, com cada fornecedor.",
+        "Quem já montou e tem ferramenta e tempo pode montar sem medo; quem nunca montou, prefira o montado."
+      ]
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "O que muda entre receber montado e montar em casa"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Quando a loja monta, o computador costuma passar por uma sequência que você não vê: as peças são encaixadas, o cooler recebe a pasta térmica, os cabos são presos, o sistema é instalado e a máquina é ligada antes de sair. Se uma peça vier com defeito, o problema aparece ali, e não na sua casa."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Quando você monta, todas essas etapas passam para você. O guia de montagem da Intel lista o que é preciso ter à mão: uma mesa ampla, chave Phillips número 2, chave número 0 para o SSD M.2, um pen drive de 8 GB ou mais para o instalador do sistema, boa iluminação e um jeito de separar os parafusos de cada peça."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Nada disso é difícil. Mas tudo isso leva tempo, e o tempo é maior na primeira vez. Antes de decidir, vale ser honesto com você mesmo sobre quantas horas tem disponíveis e se vai ter paciência para refazer um passo que deu errado."
+    },
+    {
+      "tipo": "tabela",
+      "colunas": [
+        "O que pesa",
+        "Recebe montado",
+        "Monta em casa"
+      ],
+      "linhas": [
+        [
+          "Quem testa antes de usar",
+          "A loja, antes de enviar",
+          "Você, depois de montar"
+        ],
+        [
+          "Se não ligar de primeira",
+          "Um responsável pelo conjunto",
+          "Você descobre qual peça falhou"
+        ],
+        [
+          "Garantia",
+          "Do conjunto, com quem vendeu e montou",
+          "De cada peça, com cada fornecedor"
+        ],
+        [
+          "Ferramenta e espaço",
+          "Não precisa",
+          "Mesa, chaves, pen drive e luz"
+        ],
+        [
+          "Liberdade de escolha",
+          "A configuração combinada",
+          "Total, peça por peça"
+        ],
+        [
+          "Transporte",
+          "Precisa de embalagem e cuidado com placa e cooler",
+          "Peças viajam nas caixas originais"
+        ]
+      ],
+      "titulo": "Montado pela loja ou montado em casa",
+      "colunaDestaque": 1
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A última linha da tabela tem um porém. As peças avulsas viajam com menos risco, nas embalagens de fábrica, enquanto o computador montado pede cuidado com a placa de vídeo e o cooler. O artigo sobre [o que viaja melhor para outra cidade](/blog/pc-montado-ou-pecas-avulsas-o-que-viaja-melhor) trata só dessa parte."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "O problema real: quando o PC não liga na primeira vez"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O momento mais difícil de uma montagem caseira é a primeira partida que não dá certo. A Intel lista os casos mais comuns no fim do seu guia: se o computador não liga, a suspeita é a fonte; se liga e não dá imagem, confira os cabos, principalmente os de energia; se o teclado não responde na entrada do BIOS, pode ser o próprio teclado."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Para quem está na frente de uma loja, isso se resolve em uma conversa no balcão. Para quem mora em outro estado, cada peça suspeita pode virar uma devolução por transportadora, com espera de ida e volta, enquanto o resto do computador fica parado sobre a mesa."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Mas há um jeito de reduzir esse risco: montar fora do gabinete primeiro. Placa-mãe sobre a própria caixa, processador, cooler, um pente de memória, placa de vídeo e fonte. Se essa montagem mínima liga e mostra a tela do BIOS, as peças principais estão boas e o restante é organização."
+    },
+    {
+      "tipo": "lista",
+      "ordenada": true,
+      "itens": [
+        "Atualize-se antes: leia o manual da placa-mãe, principalmente o mapa dos conectores do painel frontal.",
+        "Confira se a placa-mãe aceita o processador com a versão de BIOS que vem de fábrica. A página do modelo informa isso.",
+        "Monte a configuração mínima fora do gabinete e ligue uma vez.",
+        "Só depois instale tudo no gabinete, organize os cabos e coloque os discos.",
+        "Instale o sistema pelo pen drive e atualize os drivers da placa de vídeo, como orienta a Intel."
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "tom": "atencao",
+      "texto": "A Intel recomenda montar sobre piso sem carpete e cita a pulseira antiestática como cuidado extra. Desligue a fonte da tomada antes de mexer em qualquer peça e toque numa parte metálica do gabinete antes de pegar a placa-mãe.",
+      "titulo": "Eletricidade estática"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Garantia e direito de desistir na compra à distância"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A diferença entre as duas escolhas aparece com mais força na garantia. No computador montado, você fala com quem vendeu e montou. Na montagem caseira, cada peça tem a garantia de quem a vendeu, e provar qual delas falhou passa a ser tarefa sua."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O Código de Defesa do Consumidor dá a base para as duas situações. O artigo 26 prevê noventa dias para reclamar de defeito aparente em produto durável. O artigo 50 diz que a garantia do fornecedor é complementar à legal e precisa vir num termo escrito, com prazo, forma e lugar em que pode ser usada."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Para quem compra sem entrar na loja, o artigo 49 garante o direito de desistir em até sete dias a contar do recebimento, com devolução dos valores pagos. Mas a regra vale para a compra, e não para uma peça que você já montou e danificou no processo. Guarde as caixas e não force nenhum encaixe."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Seja qual for a escolha, guarde a nota, o número de série de cada peça e a conversa da compra. O artigo sobre [o que guardar depois da compra à distância](/blog/o-que-guardar-depois-da-compra-a-distancia-nota-serie-conversa) explica o que cada documento resolve, e o de [garantia fora de Campinas](/blog/garantia-de-pc-comprado-em-campinas-usado-em-outro-estado) mostra como o atendimento funciona de outro estado."
+    },
+    {
+      "tipo": "chamada",
+      "tema": "montagem"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Para quem cada escolha faz sentido"
+    },
+    {
+      "tipo": "pros-contras",
+      "pros": [
+        "Você escolhe cada peça e cada detalhe de cabo e gabinete",
+        "Aprende como o computador funciona por dentro",
+        "As peças viajam nas embalagens originais"
+      ],
+      "contras": [
+        "O teste da primeira partida é seu",
+        "Peça com defeito vira uma troca separada, por transportadora",
+        "Exige mesa, ferramenta, tempo e paciência para refazer passos"
+      ],
+      "titulo": "Montar em casa quando você não pode buscar"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Montar em casa faz sentido para quem já montou um computador antes, tem uma tarde livre e gosta do processo. Também faz sentido para quem vai aproveitar peças que já tem, como gabinete, fonte ou discos, e precisa só de algumas peças novas."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Receber montado faz mais sentido para quem nunca montou, para quem precisa do computador funcionando no dia em que ele chega, e para empresas que não podem parar. Também é o caminho mais seguro em máquinas com placa de vídeo grande ou refrigeração líquida, que pedem mais cuidado na instalação."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Mas há um meio-termo. Você pode receber o computador montado e testado e, depois, fazer você mesmo os upgrades simples, como mais memória ou um segundo SSD. Assim, a parte arriscada fica com quem monta todo dia e a parte fácil fica com você."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Montagem à distância na Balão da Informática Anchieta"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A Balão da Informática Anchieta é uma loja física no Cambuí, em Campinas, que [monta computadores sob medida](/montagempc) e envia para todo o Brasil. A configuração é combinada na conversa com a equipe, e você pode pedir para ver o computador ligado antes de pagar. Se você preferir montar em casa, a loja também vende as peças avulsas."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Para quem joga, a página de [PC gamer](/pcgamer) mostra as máquinas já montadas, e a [assistência técnica](/manutencao) atende no mesmo endereço quando for preciso diagnóstico ou troca de peça. O atendimento no WhatsApp é feito por pessoas da equipe, que podem ajudar a comparar as duas opções para o seu caso."
+    },
+    {
+      "tipo": "chamada",
+      "tema": "pc-gamer"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Em uma linha: se você não pode buscar e nunca montou, receba o computador montado e testado; se já montou e tem tempo, montar em casa é uma boa escolha."
+    }
+  ],
+  "perguntas": [
+    {
+      "pergunta": "Perco a garantia das peças se eu mesmo montar?",
+      "resposta": "Montar não tira a garantia legal das peças. O que costuma não ter cobertura é o dano causado na instalação, como pino de processador torto ou conector forçado. Leia o termo de garantia de cada peça antes de começar."
+    },
+    {
+      "pergunta": "Preciso de alguma ferramenta especial para montar em casa?",
+      "resposta": "O guia da Intel cita uma chave Phillips número 2 para quase tudo, uma número 0 para o SSD M.2, um pen drive de 8 GB ou mais para o sistema e boa iluminação. A pulseira antiestática é recomendada como cuidado extra."
+    },
+    {
+      "pergunta": "Se o computador montado chegar com problema, o que faço?",
+      "resposta": "Não abra nem tente consertar. Fotografe a caixa e o computador, anote o que acontece ao ligar e fale com quem vendeu. Quem montou o conjunto conhece a configuração e tem como orientar o próximo passo."
+    },
+    {
+      "pergunta": "Posso desistir da compra feita pela internet?",
+      "resposta": "Sim. O artigo 49 do Código de Defesa do Consumidor garante a desistência em até sete dias do recebimento quando a compra é feita fora do estabelecimento. Devolva o produto nas condições em que chegou, com as embalagens."
+    },
+    {
+      "pergunta": "Vale montar em casa para economizar?",
+      "resposta": "Depende. A montagem é só uma parte do custo: conte também o seu tempo, a ferramenta que falta e o risco de ter de devolver uma peça por transportadora. Peça os dois orçamentos e compare o que cada um inclui."
+    }
+  ],
+  "fontes": [
+    {
+      "nome": "How to Build a Gaming PC — Intel",
+      "url": "https://www.intel.com/content/www/us/en/gaming/resources/how-to-build-a-gaming-pc.html",
+      "data": "consultado em dezembro de 2026"
+    },
+    {
+      "nome": "Lei nº 8.078, de 11 de setembro de 1990 (Código de Defesa do Consumidor), arts. 26, 49 e 50 — Planalto",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+      "data": "consultado em dezembro de 2026"
+    },
+    {
+      "nome": "How to Apply Thermal Paste and How It Works — Intel",
+      "url": "https://www.intel.com/content/www/us/en/gaming/resources/how-to-apply-thermal-paste.html",
+      "data": "consultado em dezembro de 2026"
+    }
+  ]
+}
