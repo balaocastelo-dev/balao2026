@@ -1,0 +1,235 @@
+{
+  "slug": "pasta-termica-de-quanto-em-quanto-tempo-trocar",
+  "titulo": "Pasta térmica: de quanto em quanto tempo trocar",
+  "resumo": "A pasta térmica não tem data fixa de validade: troque quando o cooler for retirado ou quando a temperatura subir sem outro motivo. Veja como decidir.",
+  "categoria": "assistencia",
+  "etiquetas": [
+    "pasta térmica",
+    "temperatura",
+    "manutenção",
+    "processador",
+    "cooler"
+  ],
+  "capa": null,
+  "publicadoEm": "2026-12-11T09:00:00.000Z",
+  "blocos": [
+    {
+      "tipo": "paragrafo",
+      "texto": "Se o computador começou a esquentar mais, a ventoinha passou a fazer barulho e alguém disse que é hora de trocar a pasta térmica, a pergunta é justa: de quanto em quanto tempo isso precisa ser feito? A pasta é a camada fina entre o processador e o cooler, a peça que tira o calor dele."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O engano comum é tratar a pasta como óleo de carro, com troca marcada no calendário. A Intel diz que, na maioria dos casos, não é preciso reaplicar mais de uma vez a cada poucos anos. O que pede a troca de verdade é retirar o cooler ou ver a temperatura subir sem outra explicação."
+    },
+    {
+      "tipo": "resumo",
+      "itens": [
+        "Não existe prazo fixo: a Intel fala em trocar, no máximo, a cada poucos anos.",
+        "Tirou o cooler do processador, troque a pasta. Nunca reaproveite a camada usada.",
+        "Temperatura subindo aos poucos pede limpeza de poeira antes de pasta nova.",
+        "No notebook, a troca exige desmontagem: é serviço para a assistência técnica."
+      ]
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Para que serve a pasta térmica e por que ela perde efeito"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A base do cooler e a tampa metálica do processador parecem lisas, mas têm imperfeições microscópicas. Sem nada entre elas, ficam bolsas de ar, e o ar conduz mal o calor. A pasta preenche essas falhas e deixa o calor passar do processador para o cooler, explica a Intel no seu guia de aplicação."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Com o tempo e com muitos ciclos de esquentar e esfriar, a pasta pode ressecar ou se espalhar para fora do centro. Quanto isso demora depende do produto, da temperatura de trabalho e de quantas horas por dia a máquina fica ligada. Por isso a recomendação dos fabricantes é olhar para os sinais, e não para a data da compra."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Vale lembrar o que acontece quando falta pasta, ou quando ela está mal aplicada. Segundo a página de suporte da Intel, o processador pode desligar, trabalhar com menos eficiência ou superaquecer. Em geral, o que você percebe primeiro é a ventoinha mais alta e o computador mais lento em tarefas pesadas, porque o processador reduz a velocidade para se proteger."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Quando trocar: os sinais que valem e os que enganam"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Há duas situações em que a troca é certa. A primeira é sempre que o cooler for retirado do processador, seja para limpeza, troca de peça ou transporte. A Intel orienta remover toda a pasta antiga e aplicar uma camada nova, e nunca colocar pasta nova por cima da usada."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A segunda é a temperatura que sobe aos poucos, nas mesmas tarefas de sempre, sem que nada tenha mudado no computador. Mas atenção: o motivo mais comum desse aquecimento é poeira acumulada no dissipador e nas entradas de ar, e não a pasta. Por isso, a limpeza vem antes."
+    },
+    {
+      "tipo": "tabela",
+      "colunas": [
+        "O que você nota",
+        "Causa mais provável",
+        "Primeiro passo"
+      ],
+      "linhas": [
+        [
+          "Ventoinha alta só em jogo ou render",
+          "Uso pesado normal",
+          "Conferir a temperatura antes de mexer"
+        ],
+        [
+          "Temperatura subindo mês a mês",
+          "Poeira no dissipador e nas grades",
+          "Limpeza interna"
+        ],
+        [
+          "Calor alto logo depois de uma manutenção",
+          "Cooler mal encaixado ou pasta mal aplicada",
+          "Refazer a montagem do cooler"
+        ],
+        [
+          "Desliga sozinho sob carga",
+          "Superaquecimento ou fonte",
+          "Diagnóstico na assistência"
+        ],
+        [
+          "Computador de vários anos, já limpo, ainda quente",
+          "Pasta ressecada",
+          "Troca da pasta térmica"
+        ]
+      ],
+      "titulo": "O que o sinal costuma indicar",
+      "colunaDestaque": 2
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Antes de concluir qualquer coisa, meça. O guia sobre [como conferir a temperatura do computador sem instalar nada](/blog/como-conferir-a-temperatura-do-computador-sem-instalar-nada) mostra por onde começar. Anote o valor com o computador parado e durante a tarefa que preocupa: é essa comparação, ao longo das semanas, que diz se a refrigeração piorou."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Mas o que engana é o barulho sozinho. Uma ventoinha que acelera quando você abre um jogo está fazendo o trabalho dela. A pasta só entra na conversa quando a temperatura fica alta mesmo com o computador limpo e com as ventoinhas girando normalmente."
+    },
+    {
+      "tipo": "chamada",
+      "tema": "manutencao"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Como a troca é feita no computador de mesa"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "No desktop, a troca é um serviço simples para quem já montou um computador. O roteiro abaixo resume o que a Intel orienta na página de suporte e no guia de aplicação. Leia também o manual do seu cooler, porque o sistema de fixação muda de modelo para modelo."
+    },
+    {
+      "tipo": "lista",
+      "ordenada": true,
+      "itens": [
+        "Desligue o computador, tire o cabo da tomada e toque numa parte metálica do gabinete antes de mexer nas peças.",
+        "Solte o cooler em diagonal, aos poucos, sem puxar de uma vez.",
+        "Limpe a pasta antiga da tampa do processador e da base do cooler com álcool isopropílico e um pano que não solte fiapos. Espere secar.",
+        "Aplique uma pequena porção no centro do processador, do tamanho de um grão de arroz ou de uma ervilha, segundo a Intel.",
+        "Recoloque o cooler com pressão leve e aperte os parafusos em X, um pouco de cada vez.",
+        "Confira se não vazou pasta pelas bordas. Se vazou, a Intel orienta limpar e começar de novo."
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "tom": "atencao",
+      "texto": "A Intel recomenda deixar a pressão do cooler espalhar a pasta. Espalhar à mão pode criar bolhas de ar, e pasta demais afasta as superfícies e pode escorrer para a placa-mãe.",
+      "titulo": "Não espalhe nem exagere"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Um detalhe que muita gente não sabe: vários coolers já vêm com pasta aplicada de fábrica na base. A Intel lembra que, nesse caso, não é preciso colocar mais nada na primeira montagem. A pasta extra só entra quando o cooler for retirado e recolocado."
+    },
+    {
+      "tipo": "pros-contras",
+      "pros": [
+        "Serviço curto quando o cooler é de fixação simples",
+        "Dá para aproveitar e limpar a poeira do dissipador",
+        "Você acompanha a temperatura antes e depois"
+      ],
+      "contras": [
+        "Coolers com placa traseira exigem soltar a placa-mãe ou mexer no gabinete inteiro",
+        "Aperto desigual pode deixar o cooler torto e piorar a temperatura",
+        "Mexer sem desligar da tomada arrisca as peças"
+      ],
+      "titulo": "Trocar a pasta você mesmo no desktop"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Notebook, placa de vídeo e onde parar"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "No notebook, a pasta fica embaixo de um dissipador preso à placa-mãe, e chegar até ele costuma exigir abrir a tampa inferior, soltar cabos finos e, em muitos modelos, tirar a bateria interna. É aqui que a dica caseira termina. Bateria de notebook não deve ser manuseada sem ferramenta e treino: se ela estiver estufada, desligue o aparelho e leve a um técnico."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A placa de vídeo também tem pasta entre o chip e o dissipador. A Intel observa que, na placa de vídeo, a refrigeração já vem integrada e normalmente não é preciso mexer nela. Abrir o dissipador da placa costuma exigir cuidado com as almofadas térmicas da memória e pode afetar a garantia do fabricante. Na dúvida, não abra."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Mas há casos em que vale agir logo, no notebook ou no desktop: computador que desliga sozinho em tarefa pesada, cheiro de queimado ou ventoinha parada. Desligue e procure a assistência. Se o problema for o desligamento, o artigo sobre [PC desligando sozinho](/blog/pc-desligando-sozinho-temperatura-fonte-ou-sistema) ajuda a separar temperatura, fonte e sistema."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Pasta térmica com a assistência da Balão da Informática Anchieta"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Se você prefere não abrir o computador, a [assistência técnica](/manutencao) da Balão da Informática Anchieta, no Cambuí, em Campinas, faz diagnóstico, limpeza interna e troca de pasta térmica no desktop e no notebook. O técnico confere antes se a temperatura alta vem mesmo da pasta, ou se é poeira, ventoinha ou outra peça."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Para quem vai trocar o cooler ou montar uma máquina nova, a [montagem sob medida](/montagempc) já inclui a aplicação da pasta e a fixação do cooler conforme o manual. E se a limpeza é o que está atrasado, a dica sobre [de quanto em quanto tempo limpar o computador por dentro](/blog/de-quanto-em-quanto-tempo-limpar-o-computador-por-dentro) ajuda a montar o calendário."
+    },
+    {
+      "tipo": "chamada",
+      "tema": "upgrade"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Em uma linha: troque a pasta térmica sempre que o cooler sair do lugar e quando a temperatura subir mesmo com o computador limpo, e não por data no calendário."
+    }
+  ],
+  "perguntas": [
+    {
+      "pergunta": "A pasta térmica vence?",
+      "resposta": "Não existe uma data única. A Intel diz que, na maioria dos casos, não é preciso reaplicar mais de uma vez a cada poucos anos, e que o fabricante da pasta é quem dá a recomendação do produto. O melhor indicador é a temperatura do processador."
+    },
+    {
+      "pergunta": "Posso reaproveitar a pasta quando tiro o cooler para limpar?",
+      "resposta": "Não é o recomendado. A Intel orienta limpar toda a pasta antiga e aplicar uma nova sempre que o cooler for retirado, porque a camada usada forma bolhas de ar. Reaproveitar só serve como solução provisória, até ter pasta nova."
+    },
+    {
+      "pergunta": "Trocar a pasta deixa o computador mais rápido?",
+      "resposta": "Só quando o processador estava reduzindo a velocidade por calor. Nesse caso, a temperatura mais baixa evita a redução. Se o computador está lento por disco cheio, pouca memória ou programas, a pasta não muda nada."
+    },
+    {
+      "pergunta": "Que tipo de álcool uso para limpar a pasta antiga?",
+      "resposta": "Álcool isopropílico, com um pano que não solte fiapos, como indica a Intel. Espere secar antes de aplicar a pasta nova. Evite álcool comum de cozinha, que tem água."
+    },
+    {
+      "pergunta": "Preciso trocar a pasta do notebook novo?",
+      "resposta": "Não. Notebook novo sai de fábrica com a refrigeração montada. A troca só faz sentido anos depois, se a temperatura subir mesmo com as entradas de ar limpas, e deve ser feita por um técnico."
+    }
+  ],
+  "fontes": [
+    {
+      "nome": "How to Apply Thermal Paste and How It Works — Intel",
+      "url": "https://www.intel.com/content/www/us/en/gaming/resources/how-to-apply-thermal-paste.html",
+      "data": "consultado em dezembro de 2026"
+    },
+    {
+      "nome": "How to Apply or Remove Thermal Interface Material (TIM) — Intel Support",
+      "url": "https://www.intel.com/content/www/us/en/support/articles/000005576.html",
+      "data": "revisado em janeiro de 2025, consultado em dezembro de 2026"
+    },
+    {
+      "nome": "CPU Cooler: Liquid Cooling Vs. Air Cooling — Intel",
+      "url": "https://www.intel.com/content/www/us/en/gaming/resources/cpu-cooler-liquid-cooling-vs-air-cooling.html",
+      "data": "consultado em dezembro de 2026"
+    }
+  ]
+}

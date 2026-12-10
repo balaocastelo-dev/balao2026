@@ -2,6 +2,22 @@
   "versao": 1,
   "artigos": [
     {
+      "slug": "pasta-termica-de-quanto-em-quanto-tempo-trocar",
+      "titulo": "Pasta térmica: de quanto em quanto tempo trocar",
+      "resumo": "A pasta térmica não tem data fixa de validade: troque quando o cooler for retirado ou quando a temperatura subir sem outro motivo. Veja como decidir.",
+      "categoria": "assistencia",
+      "etiquetas": [
+        "pasta térmica",
+        "temperatura",
+        "manutenção",
+        "processador",
+        "cooler"
+      ],
+      "capa": null,
+      "publicadoEm": "2026-12-11T09:00:00.000Z",
+      "minutos": 8
+    },
+    {
       "slug": "computador-com-data-e-hora-erradas-bateria-da-placa-mae",
       "titulo": "Computador com data e hora erradas: é a bateria da placa-mãe?",
       "resumo": "Relógio que volta para uma data antiga depois de tirar o PC da tomada costuma ser a bateria da placa-mãe. Veja como confirmar e quando é só ajuste do Windows.",
@@ -2175,5 +2191,5 @@
       "minutos": 10
     }
   ],
-  "atualizadoEm": "2026-12-09T23:30:50.898Z"
+  "atualizadoEm": "2026-12-10T23:19:10.452Z"
 }
