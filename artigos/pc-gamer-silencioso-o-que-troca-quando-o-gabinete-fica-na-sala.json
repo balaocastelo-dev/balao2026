@@ -1,0 +1,245 @@
+{
+  "slug": "pc-gamer-silencioso-o-que-troca-quando-o-gabinete-fica-na-sala",
+  "titulo": "PC gamer silencioso: o que troca quando o gabinete fica na sala",
+  "resumo": "PC gamer na sala pede outra conta: ventoinhas maiores e mais lentas, curva no BIOS, fonte com selo de ruído e cooler certo. Veja o que muda e o que não vale.",
+  "categoria": "hardware",
+  "etiquetas": [
+    "pc gamer",
+    "ruído",
+    "refrigeração",
+    "gabinete",
+    "fonte"
+  ],
+  "capa": null,
+  "publicadoEm": "2026-12-11T18:00:00.000Z",
+  "formato": "highend",
+  "seo": {
+    "titulo": "PC gamer silencioso: o que muda com o gabinete na sala"
+  },
+  "blocos": [
+    {
+      "tipo": "paragrafo",
+      "texto": "Quando o PC gamer sai do quarto e vai para a sala, ao lado da TV ou do sofá, o barulho que antes passava despercebido vira assunto da casa. Um PC gamer silencioso não é o que tem a peça mais cara, e sim o que foi montado para trabalhar com as ventoinhas devagar na maior parte do tempo."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O engano comum é achar que silêncio se resolve só com um cooler mais caro ou com refrigeração líquida. O ruído vem de várias fontes ao mesmo tempo: ventoinhas do gabinete, cooler do processador, placa de vídeo e fonte. A resposta curta é equilibrar as quatro e ajustar a curva das ventoinhas no BIOS."
+    },
+    {
+      "tipo": "resumo",
+      "itens": [
+        "Ventoinhas maiores girando mais devagar costumam fazer menos barulho do que pequenas em alta rotação.",
+        "A curva das ventoinhas no BIOS pesa tanto quanto a peça escolhida, segundo a Noctua.",
+        "A fonte tem selo de ruído próprio: a escala LAMBDA, da Cybenetics.",
+        "A placa de vídeo costuma ser a peça mais barulhenta em jogo, e o modelo do dissipador dela importa."
+      ]
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "De onde vem o barulho de um PC gamer"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Num computador parado na área de trabalho, quase todo o ruído vem das ventoinhas do gabinete e do cooler do processador. No jogo, a placa de vídeo passa a dominar, porque ela é a peça que mais consome energia e, portanto, a que mais esquenta. A fonte entra na conta quando a carga sobe."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Há ainda os ruídos que não são de ventoinha: o zumbido de algumas bombas de refrigeração líquida, a vibração de um HD mecânico e o chiado elétrico que certas placas fazem sob carga alta. Esses não se resolvem com curva de ventoinha, e por isso vale identificar a origem antes de trocar peças."
+    },
+    {
+      "tipo": "tabela",
+      "colunas": [
+        "Fonte do ruído",
+        "Quando aparece",
+        "O que costuma resolver"
+      ],
+      "linhas": [
+        [
+          "Ventoinhas do gabinete",
+          "Sempre, até parado",
+          "Ventoinhas maiores, PWM e curva no BIOS"
+        ],
+        [
+          "Cooler do processador",
+          "Picos de uso, abertura de programas",
+          "Cooler maior e curva menos agressiva"
+        ],
+        [
+          "Placa de vídeo",
+          "Durante o jogo",
+          "Modelo com dissipador maior e gabinete com boa entrada de ar"
+        ],
+        [
+          "Fonte",
+          "Carga alta",
+          "Fonte com selo de ruído e folga de potência"
+        ],
+        [
+          "HD mecânico",
+          "Sempre que o disco é acessado",
+          "Trocar por SSD"
+        ]
+      ],
+      "titulo": "Fonte de ruído e o que costuma resolver",
+      "colunaDestaque": 2
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O guia sobre [o que cada som do computador costuma indicar](/blog/computador-fazendo-barulho-o-que-cada-som-indica) ajuda a separar ruído normal de defeito. Estalo, raspado ou ventoinha que oscila sem parar não são questão de silêncio, e sim de manutenção."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Ventoinhas e curva: onde está a maior parte do ganho"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A Noctua, fabricante de ventoinhas, recomenda usar ventoinhas de quatro pinos, as PWM, controladas pela placa-mãe no BIOS. Segundo o guia da empresa, o controle por PWM ajusta a velocidade com mais precisão e permite rotações mais baixas do que o controle por tensão, usado nas ventoinhas de três pinos."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A mesma página explica que as curvas de fábrica podem vir agressivas demais, com rotação alta mesmo em temperatura baixa. O ajuste é feito no BIOS: cada ponto da curva diz a que velocidade a ventoinha gira em cada temperatura. A Noctua lembra que, com o computador na sala, ao lado de quem usa, o ruído pesa mais na decisão."
+    },
+    {
+      "tipo": "lista",
+      "ordenada": true,
+      "itens": [
+        "Entre no BIOS e escolha o modo PWM para as ventoinhas de quatro pinos, em vez do automático.",
+        "Se a placa oferecer, rode o teste das ventoinhas, que descobre a rotação mínima de cada uma.",
+        "Monte uma curva gradual: velocidade baixa no uso leve, média no jogo e máxima só perto do limite.",
+        "Evite degraus bruscos: a Noctua observa que mudanças de rotação incomodam mais do que um ruído constante.",
+        "Jogue um pouco e acompanhe a temperatura antes de baixar mais."
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Mas a curva tem limite. A Noctua lembra que o processador trabalha com segurança abaixo da temperatura máxima definida por Intel e AMD, em geral perto de 100 °C nos modelos atuais. Baixar demais a rotação, num gabinete com pouca entrada de ar, só troca barulho por calor, e o processador reduz a velocidade para se proteger."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A outra metade do ganho é física. Ventoinhas maiores movem o mesmo ar com menos rotação, e menos rotação costuma significar menos ruído. Por isso, num PC para a sala, um gabinete que aceite ventoinhas grandes na frente e em cima ajuda mais do que muitas ventoinhas pequenas."
+    },
+    {
+      "tipo": "chamada",
+      "tema": "pc-gamer"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Cooler do processador e refrigeração líquida"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "No guia da Intel sobre refrigeração, a empresa afirma que a refrigeração líquida do tipo tudo em um costuma ser mais silenciosa do que o cooler a ar, porque a bomba é isolada e as ventoinhas do radiador giram mais devagar. Mas a própria Intel faz a ressalva: há coolers a ar feitos para baixo ruído, e a escolha e o ajuste das ventoinhas mudam o resultado."
+    },
+    {
+      "tipo": "pros-contras",
+      "pros": [
+        "Ventoinhas do radiador costumam girar mais devagar",
+        "Leva o calor do processador para fora do gabinete",
+        "Libera espaço em volta do processador"
+      ],
+      "contras": [
+        "A bomba pode fazer um zumbido baixo e constante",
+        "Instalação mais complexa e radiador que precisa de espaço",
+        "Não resolve o ruído da placa de vídeo, que costuma ser o maior no jogo"
+      ],
+      "titulo": "Refrigeração líquida no PC da sala"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Para a maioria dos PCs gamer de sala, um bom cooler a ar de torre, com ventoinha grande, resolve o processador. A refrigeração líquida faz mais sentido com processadores de consumo alto ou em gabinetes onde a torre não cabe. O artigo sobre [fonte e refrigeração num PC de alto desempenho](/blog/fonte-e-refrigeracao-pc-de-alto-desempenho) aprofunda essa conta."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Placa de vídeo e fonte: o ruído que aparece no jogo"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A placa de vídeo é a peça que mais esquenta durante o jogo. Modelos do mesmo chip podem vir com dissipadores bem diferentes, de duas ou três ventoinhas, mais finos ou mais grossos. Para a sala, o dissipador maior costuma permitir rotação mais baixa. Confira o tamanho no gabinete antes, porque placas grandes nem sempre cabem."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Na fonte, há um selo específico para ruído. A Cybenetics, laboratório que certifica fontes, criou a escala LAMBDA, que faz a média do ruído medido em várias cargas. A faixa vai de A++, abaixo de 15 dB(A), até Standard, entre 40 e 45 dB(A). Consulte a nota do modelo na página da Cybenetics, e não só a do fabricante."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Mas a média esconde um detalhe. A própria Cybenetics mostra que duas fontes com média de ruído quase igual podem ficar bem diferentes em carga alta, que é justamente o que acontece num PC gamer. Por isso, a fonte com folga de potência costuma trabalhar mais longe do limite e com a ventoinha mais calma. O guia de [fonte ideal para PC gamer](/blog/fonte-ideal-para-pc-gamer) ajuda a dimensionar."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "O que não vale a pena para ganhar silêncio"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Algumas soluções prometem silêncio e cobram em temperatura. Gabinete fechado na frente, sem entrada de ar, abafa o som mas faz as ventoinhas girarem mais rápido para compensar. Desligar ventoinhas na marra, ou travar a rotação no mínimo sem olhar a temperatura, também não é solução."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Outro erro é colocar o gabinete dentro de um móvel fechado da sala. Sem espaço para o ar quente sair, a temperatura sobe e o barulho volta, agora com risco para as peças. Deixe espaço atrás e em cima do gabinete, e evite tapete alto embaixo se a entrada de ar da fonte for por baixo."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "PC gamer silencioso na Balão da Informática Anchieta"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A Balão da Informática Anchieta, no Cambuí, em Campinas, [monta PC gamer sob medida](/montagempc) e envia para todo o Brasil. Na conversa com a equipe, diga que o computador vai ficar na sala: isso muda a escolha do gabinete, do cooler, da fonte e do modelo da placa de vídeo."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Se você já tem o PC e o barulho piorou com o tempo, a [assistência técnica](/manutencao) faz limpeza, troca de ventoinha e diagnóstico no mesmo endereço. As máquinas de maior desempenho estão na página [Premium](/premium), e os modelos já montados, na de [PC gamer](/pcgamer)."
+    },
+    {
+      "tipo": "chamada",
+      "tema": "montagem"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Em uma linha: para o PC gamer da sala, escolha ventoinhas grandes, ajuste a curva no BIOS, prefira fonte com nota de ruído e placa de vídeo com dissipador maior, sem sufocar o gabinete."
+    }
+  ],
+  "perguntas": [
+    {
+      "pergunta": "Refrigeração líquida deixa o PC gamer silencioso?",
+      "resposta": "Ajuda no processador, segundo a Intel, porque as ventoinhas do radiador costumam girar mais devagar. Mas não resolve a placa de vídeo, que costuma ser a peça mais barulhenta no jogo, e a bomba pode ter um zumbido próprio."
+    },
+    {
+      "pergunta": "Posso deixar as ventoinhas no mínimo o tempo todo?",
+      "resposta": "Não é o recomendado. A Noctua orienta uma curva que sobe com a temperatura, chegando à rotação máxima perto do limite do processador. No mínimo fixo, o processador pode esquentar e reduzir a velocidade durante o jogo."
+    },
+    {
+      "pergunta": "O que é a nota LAMBDA da fonte?",
+      "resposta": "É a certificação de ruído da Cybenetics. Ela faz a média do ruído da fonte em várias cargas e dá uma nota de A++ a Standard. Quanto mais perto de A++, mais silenciosa a fonte na média."
+    },
+    {
+      "pergunta": "Gabinete com isolamento acústico vale a pena?",
+      "resposta": "Depende. Ele abafa parte do som, mas costuma ter a frente mais fechada, o que reduz a entrada de ar. Num PC gamer com placa de vídeo potente, um gabinete com boa ventilação e ventoinhas lentas costuma funcionar melhor."
+    },
+    {
+      "pergunta": "Trocar o HD por SSD diminui o barulho?",
+      "resposta": "Sim, quando o HD é uma das fontes de ruído. O SSD não tem partes móveis, então não faz o barulho de leitura nem vibra o gabinete."
+    }
+  ],
+  "fontes": [
+    {
+      "nome": "FAQ: How do I optimise my fan settings? — Noctua",
+      "url": "https://www.noctua.at/en/support/faqs/how-do-i-optimise-my-fan-settings",
+      "data": "consultado em dezembro de 2026"
+    },
+    {
+      "nome": "LAMBDA (Power Supplies) — Cybenetics",
+      "url": "https://www.cybenetics.com/index.php?option=lambda-(power-supplies)",
+      "data": "consultado em dezembro de 2026"
+    },
+    {
+      "nome": "CPU Cooler: Liquid Cooling Vs. Air Cooling — Intel",
+      "url": "https://www.intel.com/content/www/us/en/gaming/resources/cpu-cooler-liquid-cooling-vs-air-cooling.html",
+      "data": "consultado em dezembro de 2026"
+    }
+  ]
+}
