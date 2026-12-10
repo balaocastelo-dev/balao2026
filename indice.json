@@ -2,6 +2,23 @@
   "versao": 1,
   "artigos": [
     {
+      "slug": "webcam-do-notebook-nao-funciona-o-que-conferir",
+      "titulo": "Webcam do notebook não funciona: o que conferir antes da assistência",
+      "resumo": "Webcam do notebook sem imagem quase sempre é tampa, tecla ou permissão do Windows. Veja a ordem certa de conferir e quando o problema é mesmo peça.",
+      "categoria": "assistencia",
+      "etiquetas": [
+        "webcam",
+        "notebook",
+        "windows",
+        "privacidade",
+        "manutenção"
+      ],
+      "capa": null,
+      "publicadoEm": "2026-12-11T21:00:00.000Z",
+      "minutos": 3,
+      "formato": "dica"
+    },
+    {
       "slug": "pc-gamer-silencioso-o-que-troca-quando-o-gabinete-fica-na-sala",
       "titulo": "PC gamer silencioso: o que troca quando o gabinete fica na sala",
       "resumo": "PC gamer na sala pede outra conta: ventoinhas maiores e mais lentas, curva no BIOS, fonte com selo de ruído e cooler certo. Veja o que muda e o que não vale.",
@@ -2241,5 +2258,5 @@
       "minutos": 10
     }
   ],
-  "atualizadoEm": "2026-12-10T23:22:05.267Z"
+  "atualizadoEm": "2026-12-10T23:22:51.065Z"
 }

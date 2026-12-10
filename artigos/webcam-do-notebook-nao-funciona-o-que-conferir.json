@@ -1,0 +1,134 @@
+{
+  "slug": "webcam-do-notebook-nao-funciona-o-que-conferir",
+  "titulo": "Webcam do notebook não funciona: o que conferir antes da assistência",
+  "resumo": "Webcam do notebook sem imagem quase sempre é tampa, tecla ou permissão do Windows. Veja a ordem certa de conferir e quando o problema é mesmo peça.",
+  "categoria": "assistencia",
+  "etiquetas": [
+    "webcam",
+    "notebook",
+    "windows",
+    "privacidade",
+    "manutenção"
+  ],
+  "capa": null,
+  "publicadoEm": "2026-12-11T21:00:00.000Z",
+  "formato": "dica",
+  "roteiro": {
+    "fala": "A câmera do notebook parou de funcionar bem na hora da reunião? Antes de pensar em defeito, confira três coisas. Primeiro, se não tem uma tampinha deslizante fechada em cima da tela. Depois, se existe uma tecla de câmera no teclado. E, no Windows, vá em Privacidade e segurança, Câmera, e veja se o acesso está ligado, inclusive para os aplicativos da área de trabalho. Na maioria das vezes, é isso.",
+    "titulo": "Câmera do notebook parou?",
+    "destaques": [
+      "Tampa de privacidade",
+      "Tecla de câmera",
+      "Privacidade e segurança",
+      "Teste no app Câmera"
+    ],
+    "legenda": "A webcam do notebook parou de funcionar? Antes de levar à assistência, confira a tampa, a tecla e a permissão do Windows. A dica completa está no blog.",
+    "hashtags": [
+      "webcam",
+      "notebook",
+      "windows",
+      "dica",
+      "informatica",
+      "campinas"
+    ]
+  },
+  "seo": {
+    "titulo": "Webcam do notebook não funciona: o que conferir"
+  },
+  "blocos": [
+    {
+      "tipo": "paragrafo",
+      "texto": "Se a webcam do notebook não funciona e o aplicativo da reunião mostra só uma tela preta ou um ícone de câmera riscada, a causa mais comum não é defeito. Na maioria das vezes, é uma tampinha de privacidade fechada, uma tecla que desliga a câmera ou uma permissão do Windows."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A Microsoft lista essas causas entre as primeiras que a pessoa deve conferir, junto com driver depois de atualização e antivírus bloqueando a câmera. Seguir a ordem certa resolve a maior parte dos casos em poucos minutos, sem abrir nada."
+    },
+    {
+      "tipo": "resumo",
+      "itens": [
+        "Confira primeiro a tampa deslizante e a tecla de câmera do teclado.",
+        "No Windows, ligue o acesso à câmera e o acesso dos aplicativos da área de trabalho.",
+        "Teste no aplicativo Câmera para saber se o problema é do programa da reunião.",
+        "Se não aparece em lugar nenhum, nem no Gerenciador de Dispositivos, pode ser peça ou cabo interno."
+      ]
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "A ordem certa para conferir"
+    },
+    {
+      "tipo": "lista",
+      "ordenada": true,
+      "itens": [
+        "Procure uma tampa deslizante em cima da tela. A Microsoft cita também botão lateral e tecla acionada com Fn.",
+        "Vá em Iniciar, Configurações, Privacidade e segurança, Câmera, e ligue o Acesso à câmera.",
+        "Na mesma tela, ligue a opção que deixa os aplicativos da área de trabalho usarem a câmera. Navegadores e programas de reunião dependem dela.",
+        "Abra o aplicativo Câmera do Windows. Se a imagem aparece ali, o problema está no outro programa.",
+        "Feche outros programas que possam estar usando a câmera e reinicie o notebook. A Microsoft lembra que sair da suspensão não é o mesmo que reiniciar."
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A opção dos aplicativos da área de trabalho é a que mais engana. Segundo a Microsoft, programas que não vieram da Microsoft Store, como o Edge e o Teams, não aparecem na lista de aplicativos e dependem dessa chave. Se ela estiver desligada, a câmera funciona no aplicativo Câmera e falha na reunião."
+    },
+    {
+      "tipo": "destaque",
+      "tom": "dica",
+      "texto": "Se o acesso à câmera está desligado e não dá para mudar, a Microsoft explica que um administrador do computador precisa liberar. Isso é comum em notebook da empresa.",
+      "titulo": "Opção apagada"
+    },
+    {
+      "tipo": "chamada",
+      "tema": "manutencao"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Quando passa a ser driver, antivírus ou peça"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Se nada disso resolveu, a Microsoft sugere procurar atualizações em Windows Update, inclusive nas atualizações opcionais de driver, e rodar a solução de problemas da câmera. Alguns antivírus também bloqueiam a câmera: confira a configuração dele antes de qualquer outra coisa."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Se a câmera parou logo depois de uma atualização, o Gerenciador de Dispositivos permite reverter o driver, quando essa opção existe. Mas a dica não vale quando a câmera não aparece em nenhuma categoria do Gerenciador, nem depois de procurar alterações de hardware. Aí o problema pode estar no cabo que passa pela dobradiça ou no próprio módulo, e a troca exige desmontar a tela. É serviço para a [assistência técnica](/manutencao)."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Na Balão da Informática Anchieta, no Cambuí, em Campinas, a assistência faz o diagnóstico do notebook e a troca de peça no mesmo endereço. Se a webcam embutida for de baixa qualidade e o seu uso é profissional, uma câmera externa pode ser a saída. O artigo sobre [webcam para stream](/blog/webcam-para-stream) explica o que olhar antes de comprar uma."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Em uma linha: confira a tampa, a tecla e a permissão do Windows antes de qualquer outra coisa; se a câmera some do Gerenciador de Dispositivos, leve à assistência."
+    }
+  ],
+  "perguntas": [
+    {
+      "pergunta": "A câmera funciona no aplicativo Câmera, mas não na reunião. Por quê?",
+      "resposta": "O problema está no programa da reunião ou na permissão dos aplicativos da área de trabalho. Ligue essa opção em Privacidade e segurança, Câmera, e confira se outro programa não está usando a câmera ao mesmo tempo."
+    },
+    {
+      "pergunta": "Formatar o notebook resolve a webcam?",
+      "resposta": "Raramente é preciso. Os passos de permissão, atualização e driver resolvem a maior parte dos casos de software. Se a câmera não aparece nem no Gerenciador de Dispositivos, formatar não adianta, porque o problema costuma ser físico."
+    },
+    {
+      "pergunta": "Uma webcam USB comum funciona no Windows sem instalar nada?",
+      "resposta": "A maioria funciona. A Microsoft explica que a maior parte das webcams USB segue o padrão UVC, compatível com o driver que já vem no Windows, embora alguns recursos extras possam depender do driver do fabricante."
+    }
+  ],
+  "fontes": [
+    {
+      "nome": "Camera doesn't work in Windows — Microsoft Support",
+      "url": "https://support.microsoft.com/en-us/windows/hardware/camera/camera-doesn-t-work-in-windows",
+      "data": "consultado em dezembro de 2026"
+    },
+    {
+      "nome": "Manage app permissions for a camera in Windows — Microsoft Support",
+      "url": "https://support.microsoft.com/en-au/windows/privacy/manage-app-permissions-for-a-camera-in-windows",
+      "data": "consultado em dezembro de 2026"
+    }
+  ]
+}
