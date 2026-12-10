@@ -1,0 +1,127 @@
+{
+  "slug": "chrome-159-corrige-273-falhas-de-seguranca",
+  "titulo": "Chrome 159 chega com 273 correções de segurança, seis delas críticas",
+  "resumo": "O Google liberou em 8 de dezembro o Chrome 159, com 273 correções de segurança. Veja como atualizar e o que muda para quem usa o Edge.",
+  "categoria": "noticias",
+  "etiquetas": [
+    "chrome",
+    "navegador",
+    "segurança",
+    "atualização",
+    "edge"
+  ],
+  "capa": null,
+  "publicadoEm": "2026-12-11T15:00:00.000Z",
+  "seo": {
+    "titulo": "Chrome 159 corrige 273 falhas de segurança"
+  },
+  "blocos": [
+    {
+      "tipo": "paragrafo",
+      "texto": "Em 8 de dezembro de 2026, o Google promoveu o Chrome 159 ao canal estável para Windows, Mac e Linux. Segundo o blog oficial de versões do navegador, a atualização traz 273 correções de segurança e chega aos computadores de forma gradual, ao longo de dias ou semanas."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O engano comum é achar que o navegador se atualiza sozinho e pronto. Ele baixa a versão nova, mas as correções só valem depois que o Chrome é fechado e aberto de novo. Quem deixa o navegador aberto por dias pode continuar na versão antiga."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "O que o Google anunciou"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A nota do Google lista as versões 159.0.8154.58 para Linux e 159.0.8154.58 ou .59 para Windows e Mac. Das 273 correções, seis são classificadas como críticas, o nível mais alto da escala do Google. Quatro delas estão no ANGLE e no Dawn, as camadas que o navegador usa para desenhar gráficos em sites."
+    },
+    {
+      "tipo": "tabela",
+      "colunas": [
+        "Item",
+        "O que diz a fonte"
+      ],
+      "linhas": [
+        [
+          "Data",
+          "8 de dezembro de 2026"
+        ],
+        [
+          "Sistemas",
+          "Windows, Mac e Linux"
+        ],
+        [
+          "Versão",
+          "159.0.8154.58 e .59"
+        ],
+        [
+          "Correções de segurança",
+          "273, seis delas críticas"
+        ],
+        [
+          "Falha já usada em ataques",
+          "Nenhuma informada pelo Google"
+        ]
+      ],
+      "titulo": "Chrome 159 em resumo",
+      "colunaDestaque": 1,
+      "fonte": {
+        "nome": "Chrome Releases, Google",
+        "url": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01009249016.html"
+      }
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A nota não marca nenhuma das falhas como explorada em ataques. Como de costume, o Google avisa que pode manter os detalhes restritos até que a maioria dos usuários tenha a correção. O site Chrome Geek informa que a versão para Android saiu no mesmo dia e chega pelo Google Play nos dias seguintes."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "O que isso muda para você"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "**Para quem usa o Chrome no computador:** abra o menu de três pontos, vá em Ajuda e em Sobre o Google Chrome. O navegador procura a versão nova, baixa e pede para reiniciar. Clique em reiniciar: as abas abertas costumam voltar como estavam."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "**Para quem usa o Microsoft Edge:** o Edge usa a mesma base do Chrome, o Chromium. Na página de notas de segurança do Edge, a Microsoft informou em 8 de dezembro que está ciente das correções recentes do Chromium e trabalha numa atualização. Até ela sair, mantenha o Edge atualizado pelo menu Configurações, em Sobre o Microsoft Edge."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "**Para quem cuida dos computadores de uma empresa:** a atualização em etapas significa que nem todas as máquinas recebem a versão no mesmo dia. Vale conferir uma por uma, ou pelo painel de gerenciamento, se a empresa usa um."
+    },
+    {
+      "tipo": "chamada",
+      "tema": "manutencao"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "**Para quem tem computador antigo:** se o Chrome avisa que o sistema não recebe mais atualizações, o navegador fica sem essas correções. Nesse caso, o problema é o sistema, e não o navegador. A [assistência técnica](/manutencao) da Balão da Informática Anchieta, no Cambuí, em Campinas, ajuda a ver se vale atualizar ou trocar a máquina, e a página de [seminovos](/seminovos) mostra opções que já rodam sistemas com suporte."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "O que ainda não se sabe"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O Google ainda não publicou os detalhes técnicos das falhas, e a Microsoft não deu data para a versão corrigida do Edge. A atualização anterior, o [Chrome 158](/blog/chrome-158-corrige-229-falhas-de-seguranca-edge-prepara-correcao), seguiu o mesmo caminho. Por isso, a recomendação continua simples: atualize e reinicie o navegador assim que a versão nova aparecer."
+    }
+  ],
+  "fontes": [
+    {
+      "nome": "Stable Channel Update for Desktop — Chrome Releases (Google)",
+      "url": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01009249016.html",
+      "data": "8 de dezembro de 2026"
+    },
+    {
+      "nome": "Release notes for Microsoft Edge Security Updates — Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/deployedge/microsoft-edge-relnotes-security",
+      "data": "8 de dezembro de 2026"
+    },
+    {
+      "nome": "Chrome 159 Is Here With 273 Security Fixes — Chrome Geek",
+      "url": "https://www.chromegeek.com/chrome-159-stable/",
+      "data": "9 de dezembro de 2026"
+    }
+  ]
+}

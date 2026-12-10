@@ -2,6 +2,22 @@
   "versao": 1,
   "artigos": [
     {
+      "slug": "chrome-159-corrige-273-falhas-de-seguranca",
+      "titulo": "Chrome 159 chega com 273 correções de segurança, seis delas críticas",
+      "resumo": "O Google liberou em 8 de dezembro o Chrome 159, com 273 correções de segurança. Veja como atualizar e o que muda para quem usa o Edge.",
+      "categoria": "noticias",
+      "etiquetas": [
+        "chrome",
+        "navegador",
+        "segurança",
+        "atualização",
+        "edge"
+      ],
+      "capa": null,
+      "publicadoEm": "2026-12-11T15:00:00.000Z",
+      "minutos": 3
+    },
+    {
       "slug": "montar-na-loja-ou-montar-em-casa-quando-nao-pode-buscar",
       "titulo": "Montar na loja ou montar em casa quando você não pode buscar",
       "resumo": "Comprou à distância e não pode buscar? Veja o que pesa entre receber o PC montado e testado ou montar as peças em casa: ferramenta, tempo, teste e garantia.",
@@ -2208,5 +2224,5 @@
       "minutos": 10
     }
   ],
-  "atualizadoEm": "2026-12-10T23:20:23.041Z"
+  "atualizadoEm": "2026-12-10T23:21:00.279Z"
 }
