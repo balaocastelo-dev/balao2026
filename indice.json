@@ -2,6 +2,22 @@
   "versao": 1,
   "artigos": [
     {
+      "slug": "nvidia-reflex-2-frame-warp-chega-as-rtx-so-the-finals",
+      "titulo": "Nvidia Reflex 2 chega às placas RTX, mas só um jogo usa por enquanto",
+      "resumo": "A Nvidia liberou em 9 de dezembro o Reflex 2 com Frame Warp, que reduz a latência em jogos. Por ora, só The Finals tem o recurso. Veja o que muda.",
+      "categoria": "noticias",
+      "etiquetas": [
+        "nvidia",
+        "reflex",
+        "placa de vídeo",
+        "jogos",
+        "latência"
+      ],
+      "capa": null,
+      "publicadoEm": "2026-12-12T15:00:00.000Z",
+      "minutos": 3
+    },
+    {
       "slug": "o-que-conferir-na-caixa-quando-o-computador-chega-de-outro-estado",
       "titulo": "O que conferir na caixa quando o computador chega de outro estado",
       "resumo": "Seu computador chegou de outra cidade? Veja o que olhar na caixa, o que filmar ao abrir e quando recusar a entrega, antes de ligar o equipamento.",
@@ -2291,5 +2307,5 @@
       "minutos": 10
     }
   ],
-  "atualizadoEm": "2026-12-11T23:30:16.168Z"
+  "atualizadoEm": "2026-12-11T23:30:21.768Z"
 }

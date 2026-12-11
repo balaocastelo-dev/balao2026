@@ -1,0 +1,99 @@
+{
+  "slug": "nvidia-reflex-2-frame-warp-chega-as-rtx-so-the-finals",
+  "titulo": "Nvidia Reflex 2 chega às placas RTX, mas só um jogo usa por enquanto",
+  "resumo": "A Nvidia liberou em 9 de dezembro o Reflex 2 com Frame Warp, que reduz a latência em jogos. Por ora, só The Finals tem o recurso. Veja o que muda.",
+  "categoria": "noticias",
+  "etiquetas": [
+    "nvidia",
+    "reflex",
+    "placa de vídeo",
+    "jogos",
+    "latência"
+  ],
+  "capa": null,
+  "publicadoEm": "2026-12-12T15:00:00.000Z",
+  "seo": {
+    "titulo": "Nvidia Reflex 2 chega às placas RTX, mas só em um jogo"
+  },
+  "blocos": [
+    {
+      "tipo": "paragrafo",
+      "texto": "A Nvidia liberou em 9 de dezembro de 2026 o Reflex 2 com Frame Warp, uma tecnologia que busca diminuir o atraso entre o movimento do mouse e a imagem na tela. Segundo a empresa, o recurso funciona em todas as placas de vídeo GeForce RTX e nos sistemas RTX Spark. Mas, por ora, só um jogo o oferece: The Finals."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "O que foi anunciado"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O Reflex original, lançado em 2020, organiza o trabalho do processador e da placa de vídeo para que os comandos do jogador cheguem à tela mais cedo. A Nvidia diz que mais de 200 jogos já o aceitam. O Reflex 2 soma a isso o Frame Warp, uma técnica nova que age depois que a placa de vídeo desenha o quadro."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Pela explicação da própria Nvidia, o Frame Warp pega a posição mais recente da câmera, informada pelo mouse ou pelo controle, e desloca o quadro recém-desenhado para essa posição, o mais tarde possível, antes de ele ir ao monitor. Esse deslocamento cria pequenos buracos na imagem, que um algoritmo preditivo preenche com dados de quadros anteriores."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A empresa afirma que o recurso reduz a latência de rotação da câmera, mas não a de cliques. Também diz que ele ajuda quando o processador é o limite, situação em que o Reflex original não reduz o atraso. Os números de redução citados são medições da própria Nvidia, em configurações específicas, e o artigo não os repete."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Para ligar o recurso, o jogador precisa do driver Game Ready mais recente e da atualização de The Finals, e então ativar a opção Nvidia Reflex Frame Warp nas configurações do jogo. A Nvidia recomenda usá-lo com mais de 70 quadros por segundo e sem limite de taxa de quadros, para manter a qualidade da imagem."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Há ainda duas ressalvas. O Reflex 2 não é compatível, por enquanto, com a Geração de Quadros do DLSS, mas funciona com os modelos mais novos de DLSS Super Resolution. E a Nvidia promete liberar em breve um kit para desenvolvedores, o SDK, o que permitiria a outros jogos competitivos adotarem o Frame Warp."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "O que ainda não se sabe"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A Nvidia não informou quais jogos virão depois de The Finals, nem datas. O site The Verge lembra que a empresa havia prometido o recurso para outro jogo competitivo, o Valorant, quando o Reflex 2 foi anunciado, quase dois anos atrás, mas não há data para ele. A empresa também não explicou o motivo de a liberação ter levado quase dois anos."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Outro ponto em aberto é como o Frame Warp se comporta em cada jogo. A Nvidia admite que a técnica preenche buracos na imagem com dados de quadros anteriores, e o resultado pode variar conforme o título e a taxa de quadros. Vale esperar a chegada a mais jogos antes de tratar o recurso como um ganho certo."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "O que isso muda para você"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Quem já tem uma placa GeForce RTX e joga The Finals pode testar agora, atualizando o driver e o jogo. Não é preciso comprar nada: a Nvidia diz que o recurso vale para todas as placas RTX, incluindo as de gerações anteriores, e não só para a linha mais recente, como se previa no anúncio original."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Quem vai montar ou trocar o PC gamer não precisa mudar a escolha por causa do Reflex 2. Com um único jogo, ele ainda não é critério de compra. O que pesa mais continua sendo o equilíbrio entre processador, placa de vídeo, memória e monitor, como explica o artigo sobre [PC gamer equilibrado](/blog/pc-gamer-equilibrado-quando-a-placa-passa-do-resto)."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Quem joga outros títulos, ou usa placa de outra marca, não ganha nada hoje. Se o SDK sair e os jogos que você mais usa adotarem o recurso, o cenário muda. Até lá, o caminho é manter o driver em dia e conferir, nas configurações de cada jogo, se a opção Reflex aparece."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Se você está pensando em montar um computador para jogar, a [montagem sob medida](/montagempc) da Balão da Informática Anchieta, no Cambuí, em Campinas, ajuda a escolher as peças pelo uso. As [placas de vídeo](/categoria/hardware-placa-de-video-vga) e os [PCs gamer](/pcgamer) da loja podem ser vistos ligados antes da compra."
+    },
+    {
+      "tipo": "chamada",
+      "tema": "pc-gamer"
+    }
+  ],
+  "fontes": [
+    {
+      "nome": "NVIDIA Reflex 2 with Frame Warp Available Now, Reducing Latency in THE FINALS — NVIDIA GeForce",
+      "url": "https://www.nvidia.com/en-us/geforce/news/reflex-2-frame-warp-available-now-in-the-finals",
+      "data": "publicado em 9 de dezembro de 2026"
+    },
+    {
+      "nome": "Nvidia finally releases Reflex 2 to reduce latency on all GeForce RTX GPUs — The Verge",
+      "url": "https://www.theverge.com/news/1052753/nvidia-reflex-2-release-date-the-finals",
+      "data": "publicado em 10 de dezembro de 2026"
+    }
+  ]
+}
