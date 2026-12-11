@@ -2,6 +2,22 @@
   "versao": 1,
   "artigos": [
     {
+      "slug": "tpm-2-0-e-inicializacao-segura-como-ver-se-o-pc-tem",
+      "titulo": "TPM 2.0 e Inicialização Segura: o que são e como ver se o seu PC tem",
+      "resumo": "TPM 2.0 e Inicialização Segura são exigências do Windows 11. Veja o que cada uma faz e como conferir, em minutos, se o seu PC já está pronto.",
+      "categoria": "hardware",
+      "etiquetas": [
+        "tpm",
+        "secure boot",
+        "windows 11",
+        "bios",
+        "segurança"
+      ],
+      "capa": null,
+      "publicadoEm": "2026-12-12T09:00:00.000Z",
+      "minutos": 10
+    },
+    {
       "slug": "webcam-do-notebook-nao-funciona-o-que-conferir",
       "titulo": "Webcam do notebook não funciona: o que conferir antes da assistência",
       "resumo": "Webcam do notebook sem imagem quase sempre é tampa, tecla ou permissão do Windows. Veja a ordem certa de conferir e quando o problema é mesmo peça.",
@@ -2258,5 +2274,5 @@
       "minutos": 10
     }
   ],
-  "atualizadoEm": "2026-12-10T23:22:51.065Z"
+  "atualizadoEm": "2026-12-11T23:30:10.901Z"
 }

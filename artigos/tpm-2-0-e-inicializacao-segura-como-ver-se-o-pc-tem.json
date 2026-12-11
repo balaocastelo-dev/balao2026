@@ -1,0 +1,280 @@
+{
+  "slug": "tpm-2-0-e-inicializacao-segura-como-ver-se-o-pc-tem",
+  "titulo": "TPM 2.0 e Inicialização Segura: o que são e como ver se o seu PC tem",
+  "resumo": "TPM 2.0 e Inicialização Segura são exigências do Windows 11. Veja o que cada uma faz e como conferir, em minutos, se o seu PC já está pronto.",
+  "categoria": "hardware",
+  "etiquetas": [
+    "tpm",
+    "secure boot",
+    "windows 11",
+    "bios",
+    "segurança"
+  ],
+  "capa": null,
+  "publicadoEm": "2026-12-12T09:00:00.000Z",
+  "seo": {
+    "titulo": "TPM 2.0 e Inicialização Segura: como ver se o PC tem"
+  },
+  "blocos": [
+    {
+      "tipo": "paragrafo",
+      "texto": "Se você quer instalar o Windows 11 e o instalador reclama de TPM ou de Inicialização Segura, ou se está comprando um computador e viu essas siglas na ficha, a dúvida é a mesma: meu PC tem isso? Essas duas peças fazem parte da segurança do computador desde antes do sistema carregar."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O engano mais comum é achar que o PC é incompatível porque a tela de verificação diz que falta TPM. A Microsoft explica que muitos computadores têm o recurso, mas ele vem desligado no firmware, o programa interno da placa-mãe. Na maioria das vezes, o caminho é conferir e ligar, e não trocar de máquina."
+    },
+    {
+      "tipo": "resumo",
+      "itens": [
+        "O TPM 2.0 é um chip, ou função do processador, que guarda chaves de segurança; o Windows 11 exige a versão 2.0.",
+        "A Inicialização Segura (Secure Boot) confere se o que liga o computador é confiável; o Windows 11 também pede que o PC seja capaz dela.",
+        "Dá para conferir os dois dentro do Windows, em poucos minutos e sem abrir o gabinete.",
+        "Se algo estiver desligado, a mudança é feita no firmware, e vale ter um backup antes."
+      ]
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "O que é o TPM e para que o Windows usa"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "TPM vem de Trusted Platform Module, ou módulo de plataforma confiável. É um componente que cria e guarda chaves de criptografia de um jeito que programas comuns não conseguem copiar. Segundo a Microsoft, recursos como o Windows Hello, que reconhece rosto ou digital, e o BitLocker, que criptografa o disco, dependem dele."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Em PCs montados e em notebooks recentes, o TPM costuma não ser uma peça separada: ele vem embutido no processador ou na placa-mãe, como função de firmware. Nos processadores AMD aparece como fTPM, e nos Intel como PTT. É por isso que dá para ter TPM 2.0 sem ter comprado nada a mais."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A Microsoft afirma que a maioria dos PCs vendidos nos últimos cinco anos é capaz de rodar o TPM 2.0 e que muitas placas-mãe de varejo saem de fábrica com ele desligado, embora quase sempre possa ser ligado. Ou seja, ver a mensagem de ausência não significa que o hardware não tenha o recurso."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Mas há o caso contrário: computadores mais antigos podem ter só o TPM 1.2, que não atende ao Windows 11. Se a versão da especificação aparecer como menor que 2.0, o equipamento não cumpre a exigência, e ligar ou desligar opções do firmware não muda isso."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "O que é a Inicialização Segura"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A Inicialização Segura, ou Secure Boot, é um padrão do setor de PCs. Pela descrição da Microsoft, quando o computador liga, o firmware confere a assinatura digital de cada parte do software de inicialização, como os drivers do firmware e o próprio sistema operacional. Se a assinatura é válida, o PC liga; se não, a carga é barrada."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Na prática, isso dificulta que um programa malicioso se instale antes do Windows e passe despercebido pelo antivírus. É uma proteção silenciosa: no dia a dia você não vê nada, a não ser quando tenta ligar um pen drive de instalação antigo ou outro sistema, que pode não ser aceito."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Para usar a Inicialização Segura, o computador precisa iniciar em modo UEFI, o formato moderno de firmware que substituiu o BIOS clássico. Em modo Legacy, também chamado de CSM, a opção pode aparecer como indisponível. Esse detalhe pesa na hora de ligar o recurso, como mostra o quadro abaixo."
+    },
+    {
+      "tipo": "tabela",
+      "colunas": [
+        "Exigência",
+        "O que significa",
+        "Onde conferir"
+      ],
+      "linhas": [
+        [
+          "TPM 2.0",
+          "Chip ou função de firmware com especificação 2.0",
+          "Segurança do Windows ou tpm.msc"
+        ],
+        [
+          "Firmware UEFI",
+          "Modo moderno de inicialização, em vez do Legacy",
+          "Informações do Sistema (msinfo32)"
+        ],
+        [
+          "Capaz de Inicialização Segura",
+          "O firmware suporta o recurso, ligado ou não",
+          "Informações do Sistema e firmware"
+        ]
+      ],
+      "titulo": "O que a Microsoft pede para o Windows 11, em relação à segurança",
+      "colunaDestaque": 0,
+      "fonte": {
+        "nome": "Windows 11 requirements — Microsoft Learn",
+        "url": "https://learn.microsoft.com/en-us/windows/whats-new/windows-11-requirements"
+      }
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Como conferir os dois dentro do Windows"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Comece pelo TPM. Abra as configurações do Windows, entre em Segurança do Windows e depois em Segurança do dispositivo. Se aparecer a seção Processador de segurança, abra os detalhes e veja a Versão da especificação. A Microsoft diz que ela deve ser 2.0; se for menor, o computador não cumpre o requisito do Windows 11."
+    },
+    {
+      "tipo": "lista",
+      "ordenada": true,
+      "itens": [
+        "Aperte as teclas Windows e R, digite tpm.msc e confirme: é a segunda forma de ver o TPM, indicada pela Microsoft.",
+        "Se aparecer uma janela dizendo que o TPM está pronto, procure a Versão da especificação em Informações do Fabricante do TPM.",
+        "Se aparecer a mensagem de que não foi encontrado um TPM compatível, ele pode estar desligado no firmware.",
+        "Para a Inicialização Segura, aperte Windows e R, digite msinfo32 e confirme.",
+        "Em Resumo do Sistema, leia as linhas Modo da BIOS e Estado da Inicialização Segura (o nome pode variar um pouco conforme a versão). O ideal é UEFI e Ativado."
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A leitura das duas linhas conta uma história. UEFI com estado Desativado significa que o PC usa o modo certo, mas o recurso está desligado. Legacy indica que o Windows foi instalado no formato antigo, e aí ligar a opção sem preparo pode impedir o PC de iniciar. Sem suporte é caso de consultar o modelo do equipamento."
+    },
+    {
+      "tipo": "destaque",
+      "tom": "atencao",
+      "texto": "Conferir é seguro, mas trocar o modo de Legacy para UEFI muda a forma como o disco é lido, e feito sem preparo pode deixar o Windows sem iniciar. Antes de qualquer mudança no firmware, salve seus arquivos em outro lugar. Se o PC está em Legacy, leve a um técnico.",
+      "titulo": "Onde parar"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Como ligar o TPM e a Inicialização Segura"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "As duas opções ficam no firmware, e o nome muda conforme o fabricante. A Microsoft ensina um caminho que funciona na maioria dos PCs: em Configurações, abra Recuperação, escolha Reiniciar agora, depois Solução de problemas, Opções avançadas e Configurações de Firmware UEFI. O computador reinicia já na tela do firmware."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Lá dentro, procure em menus como Advanced, Security ou Trusted Computing. A Microsoft lista nomes como Security Device Support, TPM State, AMD fTPM switch, AMD PSP fTPM, Intel PTT e Intel Platform Trust Technology. A Inicialização Segura costuma aparecer como Secure Boot, em menu de boot ou de segurança."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Depois de ligar, salve e saia. Volte ao Windows e repita a conferência: o estado deve mudar para Ativado, e o TPM deve mostrar a versão 2.0. Se a opção estiver acinzentada ou ausente, consulte o suporte do fabricante da placa-mãe ou do notebook, porque o procedimento varia entre modelos."
+    },
+    {
+      "tipo": "chamada",
+      "tema": "manutencao"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Atenção ao certificado de 2011 da Inicialização Segura"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Há um ponto novo para quem já usa a Inicialização Segura. A Microsoft informa que os certificados que ela emitiu em 2011 começam a vencer em junho de 2026 e que o sistema precisa receber os novos para continuar verificando o software de inicialização com confiança. Para acompanhar, o blog tem o artigo sobre o [certificado que venceu em outubro](/blog/secure-boot-certificado-venceu-19-de-outubro)."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Desde abril de 2026, o aplicativo Segurança do Windows mostra o andamento dessa atualização, em Segurança do dispositivo, na área Inicialização Segura. A mensagem de que ela está ativa e que todas as atualizações de certificado foram aplicadas indica que não há nada a fazer. Já a mensagem de configuração antiga pede atualizar o Windows e reiniciar."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Se aparecer o aviso de que o dispositivo não aceita a atualização automática por limitação de hardware ou firmware, a orientação da Microsoft é procurar o fabricante do equipamento. Nesses casos, uma atualização de firmware, ou ao menos uma consulta sobre o modelo, costuma ser o primeiro passo."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Vale a pena ligar, ou é melhor deixar como está?"
+    },
+    {
+      "tipo": "pros-contras",
+      "pros": [
+        "Atende à exigência do Windows 11 e permite instalar ou atualizar.",
+        "Habilita o Windows Hello e o BitLocker, que usam o TPM.",
+        "A Inicialização Segura barra software de inicialização com assinatura inválida."
+      ],
+      "contras": [
+        "Pen drives de instalação ou sistemas antigos podem não iniciar com a Inicialização Segura ligada.",
+        "Em PC com modo Legacy, a mudança exige preparo do disco e não é simples.",
+        "Mexer no firmware sem cuidado pode impedir o PC de ligar."
+      ],
+      "titulo": "Ligar TPM e Inicialização Segura"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Para quem não vai usar o Windows 11, ligar as duas opções não é urgente. Mas o Windows 10 deixou de receber atualizações gratuitas em 14 de outubro de 2025, segundo a Microsoft, e quem ainda o usa deve planejar a troca. O artigo sobre [até quando o Windows 10 tem atualização](/blog/windows-10-ate-quando-tem-atualizacao) detalha as saídas."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Se o seu PC não cumpre os requisitos"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Se a conferência mostrar TPM 1.2, ou nenhum, e o firmware não tiver a opção de ligar, o computador não atende ao Windows 11. Nesse cenário há três caminhos: seguir no sistema atual enquanto for seguro, avaliar upgrade de placa-mãe e processador em um desktop, ou trocar de máquina."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Um detalhe: o Windows 11 exige mais que segurança. A Microsoft lista processador de dois núcleos ou mais, 4 GB de memória ou mais e 64 GB de armazenamento ou mais, além de placa de vídeo compatível com DirectX 12. Quem vai atualizar a memória pode ver [como saber se o PC aceita mais memória](/blog/como-saber-se-o-pc-aceita-mais-memoria)."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Computador que cumpre tudo só no papel, mas está lento, pode precisar de limpeza, de SSD ou de memória, e não de troca. O técnico confere o conjunto antes de indicar o caminho, para você não gastar com a peça errada."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Onde a Balão da Informática Anchieta entra"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A [assistência técnica](/manutencao) da Balão da Informática Anchieta, no Cambuí, em Campinas, confere o firmware, liga as opções de segurança quando o equipamento permite e orienta o que fazer quando ele não atende ao Windows 11. Se o PC está em modo Legacy, o técnico avalia o disco e o backup antes de qualquer mudança."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Para quem prefere começar do zero, a loja monta computador sob medida pelo serviço de [montagem de PC](/montagempc), já com a placa-mãe e o processador escolhidos para o uso. Quem prefere um equipamento pronto pode ver os [computadores](/categoria/computadores), novos e seminovos, e testar o computador ligado antes de pagar."
+    },
+    {
+      "tipo": "chamada",
+      "tema": "upgrade"
+    }
+  ],
+  "perguntas": [
+    {
+      "pergunta": "Meu PC diz que não tem TPM. Preciso trocar de computador?",
+      "resposta": "Nem sempre. A Microsoft explica que muitas placas-mãe saem com o TPM desligado no firmware. Confira se existe a opção, com nomes como Intel PTT ou AMD fTPM, e ligue. Só se a versão for menor que 2.0, ou a opção não existir, o equipamento não atende ao Windows 11."
+    },
+    {
+      "pergunta": "Ligar o TPM apaga meus arquivos?",
+      "resposta": "Ligar a opção no firmware não apaga arquivos. Já limpar o TPM apaga as chaves guardadas nele, e isso pode travar um disco criptografado com BitLocker se você não tiver a chave de recuperação. Por isso, não use a opção de limpar sem entender o que ela faz."
+    },
+    {
+      "pergunta": "O que é melhor: Inicialização Segura ligada ou desligada?",
+      "resposta": "Para o uso comum, ligada, porque barra software de inicialização sem assinatura válida. Desligue só se precisar iniciar um sistema ou pen drive que não seja aceito, e volte a ligar depois. O Windows 11 pede que o PC seja capaz do recurso."
+    },
+    {
+      "pergunta": "Como sei se meu PC inicia em UEFI ou em Legacy?",
+      "resposta": "Abra o msinfo32, em Informações do Sistema, e leia a linha Modo da BIOS. Se estiver UEFI, a Inicialização Segura pode ser ligada. Se estiver Legacy, o caminho exige converter o disco, e o ideal é um técnico fazer, com backup antes."
+    },
+    {
+      "pergunta": "Meu notebook é novo. Já vem com TPM 2.0?",
+      "resposta": "Segundo a Microsoft, todo computador novo com Windows 11 já vem com TPM 2.0 embutido. Mesmo assim, vale conferir a versão na Segurança do Windows, principalmente se o equipamento passou por reinstalação ou por atualização de firmware."
+    }
+  ],
+  "fontes": [
+    {
+      "nome": "Enable TPM 2.0 on your PC — Microsoft Support",
+      "url": "https://support.microsoft.com/en-us/windows/enable-tpm-2-0-on-your-pc-1fd5a332-360d-4f46-a1e7-ae6b0c90645c",
+      "data": "consultado em dezembro de 2026"
+    },
+    {
+      "nome": "Windows 11 requirements — Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/windows/whats-new/windows-11-requirements",
+      "data": "consultado em dezembro de 2026"
+    },
+    {
+      "nome": "Trusted Platform Module (TPM) overview — Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/windows/security/hardware-security/tpm/trusted-platform-module-overview",
+      "data": "consultado em dezembro de 2026"
+    },
+    {
+      "nome": "Secure boot — Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/windows-hardware/design/device-experiences/oem-secure-boot",
+      "data": "consultado em dezembro de 2026"
+    },
+    {
+      "nome": "Secure Boot certificate update status in the Windows Security app — Microsoft Support",
+      "url": "https://support.microsoft.com/en-us/topic/secure-boot-certificate-update-status-in-the-windows-security-app-5ce39986-7dd2-4852-8c21-ef30dd04f046",
+      "data": "consultado em dezembro de 2026"
+    }
+  ]
+}
