@@ -1,0 +1,229 @@
+{
+  "slug": "ssd-em-pc-de-render-e-de-ia-local-espaco-de-trabalho",
+  "titulo": "SSD em PC de render e de IA local: espaço de trabalho, não só o sistema",
+  "resumo": "Em PC de render, edição e IA local, o SSD pesa por quanto espaço rápido há para projetos, cache e modelos. Veja como dividir os discos sem erro.",
+  "categoria": "hardware",
+  "etiquetas": [
+    "ssd",
+    "workstation",
+    "ia local",
+    "render",
+    "armazenamento"
+  ],
+  "capa": null,
+  "publicadoEm": "2026-12-12T18:00:00.000Z",
+  "formato": "highend",
+  "seo": {
+    "titulo": "SSD em PC de render e de IA local: espaço de trabalho"
+  },
+  "blocos": [
+    {
+      "tipo": "paragrafo",
+      "texto": "Quem monta um PC para renderizar cenas, editar vídeo ou rodar modelos de IA local costuma gastar a atenção em processador, placa de vídeo e memória. O armazenamento fica para o fim, e muitos acabam com um único SSD, que guarda o Windows, os programas, os projetos e ainda os arquivos de trabalho."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O engano é achar que SSD só serve para o computador ligar rápido. Nesses usos, ele vira o espaço de trabalho: guarda a mídia que o programa lê o tempo todo, os arquivos temporários que ele cria e os modelos que a IA carrega. Quando esse espaço é pequeno ou lento, o resto da máquina espera."
+    },
+    {
+      "tipo": "resumo",
+      "itens": [
+        "Em PC de render, edição e IA, o SSD funciona como espaço de trabalho, não só como disco do sistema.",
+        "Os fabricantes de software recomendam separar sistema, cache e mídia em unidades diferentes.",
+        "Modelos de IA local ocupam dezenas de gigabytes cada, e a pasta padrão fica no disco do sistema.",
+        "HD de disco giratório serve para arquivar, e não para trabalhar com vídeo de alta resolução."
+      ]
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "O que um programa de edição pede do disco"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A Adobe, na página de recomendações de armazenamento do Premiere, separa o disco em três funções. O disco de sistema guarda o Windows e os programas e deve ser um SSD rápido. O disco de cache de mídia guarda arquivos que o Premiere consulta milhares de vezes por segundo. Já o disco de mídia guarda o material do projeto."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Para o cache de mídia, a Adobe sugere um SSD separado, e para a mídia, um SSD NVMe rápido. A empresa também diz que discos giratórios não dão conta de vídeo em alta definição e em ultra alta definição sem um arranjo RAID, que junta vários discos. Se você só tem duas unidades, a orientação é deixar cache e mídia na mesma."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O After Effects tem uma lógica parecida. A Adobe explica que, para o melhor desempenho do cache em disco, a pasta deve ficar em um disco físico diferente do que guarda o material de origem. A empresa recomenda um disco rápido ou SSD, com o máximo de espaço possível reservado a essa pasta."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Há ainda um detalhe sobre o tamanho: o tamanho padrão do cache em disco do After Effects é de 10% do volume, até 100 GB, e o programa confere se há ao menos 10 GB livres além do que foi reservado. Em um SSD de sistema quase cheio, esse espaço simplesmente não existe, e o cache acaba limitado."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Mas o disco não resolve tudo. A própria Adobe avisa que o cache em disco não ajuda quando falta memória para guardar um único quadro da composição. Se o problema é memória, mais SSD não adianta, e o artigo sobre [memória, disco e placa de vídeo na edição](/blog/workstation-para-edicao-de-video-memoria-disco-e-placa-de-video) mostra como equilibrar."
+    },
+    {
+      "tipo": "tabela",
+      "colunas": [
+        "Função",
+        "Para que serve",
+        "O que a Adobe recomenda"
+      ],
+      "linhas": [
+        [
+          "Sistema",
+          "Windows e programas",
+          "SSD rápido"
+        ],
+        [
+          "Cache",
+          "Arquivos que o programa lê o tempo todo",
+          "SSD separado, em disco diferente da mídia"
+        ],
+        [
+          "Mídia ativa",
+          "Projetos e material em uso",
+          "SSD NVMe rápido"
+        ],
+        [
+          "Arquivo morto",
+          "Projetos prontos e material antigo",
+          "Fora do trabalho: HD ou SSD externo"
+        ]
+      ],
+      "titulo": "Como dividir os discos em uma workstation de vídeo e render",
+      "colunaDestaque": 0,
+      "fonte": {
+        "nome": "Storage recommendations for video editing — Adobe Premiere",
+        "url": "https://helpx.adobe.com/premiere/desktop/get-started/technical-requirements/storage-recommendations.html"
+      }
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "IA local: o disco guarda o modelo, e o modelo é grande"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Na IA local, o SSD tem outro papel: guarda os arquivos dos modelos, que são carregados na memória da placa de vídeo ou do computador a cada uso. A documentação do Ollama, um programa popular para rodar modelos em casa, mostra um exemplo de modelo que ocupa 42 GB quando carregado, só para ilustrar a escala."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O mesmo documento informa que, por padrão, os modelos ficam em uma pasta do usuário: no Windows, dentro da pasta do perfil, em .ollama. Isso significa que eles vão para o disco do sistema, o que enche o SSD principal depressa. É possível mudar o local com uma variável de ambiente chamada OLLAMA_MODELS."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Quem testa vários modelos acumula arquivos grandes, e a pasta cresce sem avisar. Com um disco só para os modelos, a pasta cresce sem ameaçar o Windows. E o carregamento depende do disco: um modelo grande em disco giratório demora para entrar na memória, enquanto em um SSD rápido a espera costuma ser bem menor."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O que o disco não faz é compensar a memória da placa. O tamanho do modelo que cabe é decidido pela memória de vídeo, como explica o artigo sobre [PC para IA local com RTX](/blog/pc-para-ia-local-com-rtx-o-que-a-memoria-da-placa-decide). O SSD só encurta a espera para carregar, e não faz um modelo grande caber em uma placa pequena."
+    },
+    {
+      "tipo": "chamada",
+      "tema": "ia-local"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Como pensar em capacidade e velocidade"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Capacidade e velocidade são escolhas separadas. A velocidade importa mais nos discos que o programa lê e grava o tempo todo, como o de cache e o de mídia ativa. A capacidade importa mais onde há acúmulo, como a pasta de modelos de IA e o espaço de projetos. Um disco muito cheio, em geral, também perde desempenho."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Sobre o padrão NVMe, o artigo sobre [NVMe Gen 3, Gen 4 e Gen 5](/blog/nvme-gen-3-gen-4-gen-5-diferenca) explica a diferença de geração. Para quem trabalha com arquivos grandes, a geração mais nova ajuda em cópias longas, mas o ganho depende do uso, e muitas rotinas de edição ou IA ficam bem servidas por uma geração anterior."
+    },
+    {
+      "tipo": "pros-contras",
+      "pros": [
+        "Vários discos separam sistema, cache e mídia, como a Adobe recomenda.",
+        "O disco de modelos de IA cresce sem apertar o Windows.",
+        "Se um disco falha, os outros continuam inteiros."
+      ],
+      "contras": [
+        "A placa-mãe precisa ter encaixes M.2 livres para cada unidade.",
+        "Mais unidades pedem mais organização das pastas e dos backups.",
+        "Um SSD único grande é mais simples e basta para quem faz projetos leves."
+      ],
+      "titulo": "Um SSD grande único ou vários discos separados"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Para quem edita pouco e roda um ou dois modelos pequenos, um único SSD de boa capacidade costuma bastar. A separação compensa quando o trabalho é diário, os projetos são pesados ou os modelos de IA se acumulam. O artigo sobre [SSD de 500 GB ou 1 TB](/blog/ssd-de-500-gb-ou-1-tb-quanto-espaco-voce-usa) ajuda a estimar o espaço do sistema."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Backup: o espaço de trabalho não é o arquivo morto"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O SSD de trabalho é o disco mais usado e o que mais sofre desgaste. Um projeto que só existe nele está em risco. A regra 3-2-1, conhecida entre profissionais de dados, diz para manter três cópias, em dois tipos de mídia, com uma delas fora do local. Ela não substitui o disco de trabalho: é a camada que protege o que ele guarda."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Quando um projeto termina, mova os arquivos para o arquivo morto, em um HD ou SSD externo, e limpe o cache do programa. Isso devolve espaço rápido ao disco de trabalho. Se um disco começar a dar sinais de falha, o artigo sobre [como saber se o SSD está chegando ao fim](/blog/como-saber-se-o-ssd-esta-chegando-ao-fim) mostra o que observar."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Como a Balão da Informática Anchieta entra nessa conversa"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A Balão da Informática Anchieta, loja física de informática no Cambuí, em Campinas, monta computador sob medida e envia para todo o Brasil. Quem está planejando uma workstation ou um PC para IA local pode conversar pelo WhatsApp, com a equipe, sobre quantas unidades de disco o uso pede e como organizá-las."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A [montagem de PC sob medida](/montagempc) permite definir o disco do sistema e o disco de trabalho desde o início. A loja também tem uma seleção de [computadores para IA local](/ia-local) e de [máquinas de maior desempenho](/premium), que podem ser vistas ligadas antes da compra, no caso de quem está em Campinas."
+    },
+    {
+      "tipo": "chamada",
+      "tema": "montagem"
+    }
+  ],
+  "perguntas": [
+    {
+      "pergunta": "Preciso de dois SSDs para editar vídeo ou renderizar?",
+      "resposta": "Não é obrigatório, mas a Adobe recomenda separar sistema, cache e mídia quando possível. Um SSD grande e rápido funciona para projetos leves. A separação compensa quando o trabalho é pesado e diário."
+    },
+    {
+      "pergunta": "Um HD serve para guardar projetos de vídeo?",
+      "resposta": "Para arquivar projetos já prontos, sim. Para trabalhar com vídeo em alta resolução, a Adobe diz que discos giratórios não têm velocidade suficiente sem um arranjo RAID. O ideal é editar no SSD e arquivar no HD."
+    },
+    {
+      "pergunta": "Onde o Ollama guarda os modelos no Windows?",
+      "resposta": "Por padrão, na pasta .ollama\\models dentro do perfil do usuário, segundo a documentação. É possível mudar o local definindo a variável de ambiente OLLAMA_MODELS. Se o disco do sistema é pequeno, mover a pasta evita que ele encha."
+    },
+    {
+      "pergunta": "Um SSD mais rápido deixa a IA local mais veloz?",
+      "resposta": "Só no carregamento do modelo. Depois de carregado, a velocidade depende da memória da placa de vídeo e da própria placa. O SSD não faz um modelo grande caber em uma placa com pouca memória."
+    },
+    {
+      "pergunta": "O cache de disco do After Effects ajuda se eu tenho pouca memória RAM?",
+      "resposta": "Não resolve tudo. A Adobe avisa que cada quadro precisa caber na memória, mesmo com o cache em disco ligado. Ele reaproveita quadros já calculados, mas não substitui a memória que falta."
+    }
+  ],
+  "fontes": [
+    {
+      "nome": "Storage recommendations for video editing — Adobe Premiere",
+      "url": "https://helpx.adobe.com/premiere/desktop/get-started/technical-requirements/storage-recommendations.html",
+      "data": "atualizado em janeiro de 2026, consultado em dezembro de 2026"
+    },
+    {
+      "nome": "Memory and storage in After Effects — Adobe",
+      "url": "https://helpx.adobe.com/after-effects/using/memory-storage1.html",
+      "data": "consultado em dezembro de 2026"
+    },
+    {
+      "nome": "After Effects system requirements — Adobe",
+      "url": "https://helpx.adobe.com/after-effects/system-requirements.html",
+      "data": "atualizado em 7 de dezembro de 2026"
+    },
+    {
+      "nome": "Local FAQ — Ollama",
+      "url": "https://docs.ollama.com/faq",
+      "data": "consultado em dezembro de 2026"
+    }
+  ]
+}

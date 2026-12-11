@@ -2,6 +2,23 @@
   "versao": 1,
   "artigos": [
     {
+      "slug": "ssd-em-pc-de-render-e-de-ia-local-espaco-de-trabalho",
+      "titulo": "SSD em PC de render e de IA local: espaço de trabalho, não só o sistema",
+      "resumo": "Em PC de render, edição e IA local, o SSD pesa por quanto espaço rápido há para projetos, cache e modelos. Veja como dividir os discos sem erro.",
+      "categoria": "hardware",
+      "etiquetas": [
+        "ssd",
+        "workstation",
+        "ia local",
+        "render",
+        "armazenamento"
+      ],
+      "capa": null,
+      "publicadoEm": "2026-12-12T18:00:00.000Z",
+      "minutos": 8,
+      "formato": "highend"
+    },
+    {
       "slug": "nvidia-reflex-2-frame-warp-chega-as-rtx-so-the-finals",
       "titulo": "Nvidia Reflex 2 chega às placas RTX, mas só um jogo usa por enquanto",
       "resumo": "A Nvidia liberou em 9 de dezembro o Reflex 2 com Frame Warp, que reduz a latência em jogos. Por ora, só The Finals tem o recurso. Veja o que muda.",
@@ -2307,5 +2324,5 @@
       "minutos": 10
     }
   ],
-  "atualizadoEm": "2026-12-11T23:30:21.768Z"
+  "atualizadoEm": "2026-12-11T23:30:26.813Z"
 }
