@@ -1,0 +1,135 @@
+{
+  "slug": "computador-sem-som-o-que-conferir-antes-da-assistencia",
+  "titulo": "Computador sem som: o que conferir antes de levar à assistência",
+  "resumo": "Computador sem som quase sempre é saída errada, mudo ou driver. Veja a ordem certa de conferir no Windows e quando o problema é mesmo peça.",
+  "categoria": "assistencia",
+  "etiquetas": [
+    "som",
+    "áudio",
+    "windows",
+    "driver",
+    "manutenção"
+  ],
+  "capa": null,
+  "publicadoEm": "2026-12-12T21:00:00.000Z",
+  "formato": "dica",
+  "roteiro": {
+    "fala": "O computador ficou sem som de repente? Antes de achar que é defeito, confira três coisas. Primeiro, o ícone de volume na barra: veja se não está mudo e se a saída escolhida é a certa. Se o monitor ou a TV estiver como saída padrão, o som some. Depois, tire o fone e teste de novo. Por fim, rode o solucionador de problemas de áudio do Windows. Muitas vezes resolve.",
+    "titulo": "Computador sem som?",
+    "destaques": [
+      "Volume e mudo",
+      "Saída de som certa",
+      "Fone desligado",
+      "Solucionador do Windows"
+    ],
+    "legenda": "Computador sem som? Antes de levar à assistência, confira o volume, a saída de áudio e o fone. A dica completa, com o passo a passo, está no blog.",
+    "hashtags": [
+      "som",
+      "audio",
+      "windows",
+      "dica",
+      "informatica",
+      "campinas"
+    ]
+  },
+  "seo": {
+    "titulo": "Computador sem som: o que conferir antes da assistência"
+  },
+  "blocos": [
+    {
+      "tipo": "paragrafo",
+      "texto": "Se o computador ficou sem som de uma hora para outra, a causa mais comum não é defeito na caixa de som nem na placa. Na maioria das vezes, o Windows está enviando o áudio para o lugar errado, ou algum controle de volume está no mudo."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A Microsoft recomenda seguir uma ordem, do mais simples ao mais técnico, e parar quando o som voltar. Isso poupa tempo e evita mexer em driver sem necessidade. A seguir está a ordem, adaptada para quem quer resolver sem abrir o computador."
+    },
+    {
+      "tipo": "resumo",
+      "itens": [
+        "Confira o volume, o mudo e a saída de som escolhida na barra de tarefas.",
+        "Tire o fone e teste os cabos, porque conectar um fone pode silenciar as caixas.",
+        "Rode o solucionador de problemas de áudio e reinicie o Windows.",
+        "Se o dispositivo não aparece no Gerenciador de Dispositivos, o caso é de driver ou de peça."
+      ]
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "A ordem certa para conferir"
+    },
+    {
+      "tipo": "lista",
+      "ordenada": true,
+      "itens": [
+        "Clique no ícone de alto-falante na barra de tarefas e na seta ao lado do volume. Veja se a saída escolhida é a das caixas ou do fone, e não a de um monitor ou TV sem som.",
+        "Verifique se nenhum controle de volume está no mudo. Confira também o volume das próprias caixas e do aplicativo que você está usando.",
+        "Olhe os cabos: caixa ligada na tomada, cabo no conector certo e plugue bem encaixado. Troque a porta USB, se o som vem por USB.",
+        "Desconecte o fone. A Microsoft lembra que as caixas podem não tocar com o fone plugado.",
+        "Em Configurações, Sistema, Solução de problemas, abra Outros solucionadores e execute o de Áudio.",
+        "Instale as atualizações pendentes do Windows e reinicie o computador, porque muitas só entram depois da reinicialização."
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Se o computador ainda está sem som, abra o Gerenciador de Dispositivos e procure Controladores de som, vídeo e jogos. O dispositivo de áudio deve aparecer ali. Se estiver desativado, a Microsoft indica ativá-lo; se não aparecer, o caminho é mostrar os dispositivos ocultos e procurar alterações de hardware."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O passo seguinte é o driver, o programa que faz o Windows conversar com a placa de som. A Microsoft orienta baixar a versão mais recente no site do fabricante do computador ou da placa e reiniciar depois. Se o problema surgiu depois de uma atualização, vale tentar restaurar o driver anterior."
+    },
+    {
+      "tipo": "destaque",
+      "tom": "atencao",
+      "texto": "Se o dispositivo de áudio não aparece mesmo após reiniciar e atualizar o driver, ou se há estalos, cheiro de queimado ou conector solto, desligue o computador e leve a um técnico. Não abra o gabinete nem a fonte para mexer em conexões.",
+      "titulo": "Quando parar"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Quando a dica não vale"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Se o som falha só em um programa, o problema costuma estar nele, e não no computador. Abra as configurações de som do próprio aplicativo e a mistura de volume do Windows. E se a falha é só em uma caixa específica, teste outra caixa ou um fone para saber se é ela que está com defeito."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Em notebook, o som das caixas internas pode falhar por defeito físico, mas essa é a última hipótese, depois de driver e configuração. Quando o diagnóstico aponta peça, a [assistência técnica](/manutencao) da Balão da Informática Anchieta, no Cambuí, em Campinas, confere o equipamento e indica o conserto, no desktop e no notebook."
+    },
+    {
+      "tipo": "chamada",
+      "tema": "manutencao"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Se o som sumiu logo depois de uma atualização que ficou parada, veja também [Windows Update parado: esperar ou reiniciar?](/blog/windows-update-parado-esperar-ou-reiniciar). Em todo caso, a decisão em uma linha: confira saída, mudo e fone antes de pensar em peça ou em técnico."
+    }
+  ],
+  "perguntas": [
+    {
+      "pergunta": "Por que o som some quando ligo o computador no monitor ou na TV?",
+      "resposta": "Porque o Windows pode passar a usar o monitor como saída padrão de áudio. Se ele não tem alto-falante, o som fica mudo. Escolha as caixas na lista de saídas, ao lado do volume na barra de tarefas."
+    },
+    {
+      "pergunta": "Sem som depois de atualizar o Windows: o que fazer?",
+      "resposta": "Reinicie o computador e rode o solucionador de áudio. Depois, atualize o driver pelo site do fabricante. A Microsoft informa que a falha pode surgir depois de uma atualização, e que desinstalar o driver para o Windows reinstalá-lo também é um caminho."
+    },
+    {
+      "pergunta": "Reinstalar o Windows resolve a falta de som?",
+      "resposta": "Raramente é necessário. Se o dispositivo de áudio aparece no Gerenciador de Dispositivos, o problema costuma ser de configuração ou de driver. Antes de formatar, siga a ordem acima e, se não resolver, procure a assistência."
+    }
+  ],
+  "fontes": [
+    {
+      "nome": "Fix sound or audio problems in Windows — Microsoft Support",
+      "url": "https://support.microsoft.com/en-us/windows/fix-sound-or-audio-problems-in-windows-73025246-b61c-40fb-671a-2535c7cd56c8",
+      "data": "consultado em dezembro de 2026"
+    },
+    {
+      "nome": "Fix missing or undetected audio output device in Windows — Microsoft Support",
+      "url": "https://support.microsoft.com/en-us/windows/hardware/audio/fix-missing-or-undetected-audio-output-device-in-windows",
+      "data": "consultado em dezembro de 2026"
+    }
+  ]
+}
