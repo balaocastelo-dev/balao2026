@@ -2,6 +2,22 @@
   "versao": 1,
   "artigos": [
     {
+      "slug": "como-saber-se-o-windows-esta-ativado",
+      "titulo": "Como saber se o Windows está ativado e o que cada mensagem quer dizer",
+      "resumo": "Em Configurações, Sistema, Ativação, o Windows 11 mostra se está ativado e se a licença está ligada à sua conta. Veja o que cada mensagem significa.",
+      "categoria": "guias",
+      "etiquetas": [
+        "windows",
+        "ativação",
+        "licença",
+        "seminovos"
+      ],
+      "capa": null,
+      "publicadoEm": "2026-12-13T21:00:00.000Z",
+      "minutos": 4,
+      "formato": "dica"
+    },
+    {
       "slug": "modelo-de-ia-no-pc-quando-a-placa-fica-curta",
       "titulo": "Modelo de IA no próprio PC: quando a placa fica curta e o que fazer",
       "resumo": "Quando o modelo de IA não cabe na memória da placa de vídeo, parte vai para a RAM e fica lento. Veja como perceber e as saídas, da versão menor à troca de placa.",
@@ -2405,5 +2421,5 @@
       "minutos": 10
     }
   ],
-  "atualizadoEm": "2026-12-12T23:25:36.243Z"
+  "atualizadoEm": "2026-12-12T23:25:41.505Z"
 }

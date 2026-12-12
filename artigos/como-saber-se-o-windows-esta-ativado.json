@@ -1,0 +1,171 @@
+{
+  "slug": "como-saber-se-o-windows-esta-ativado",
+  "titulo": "Como saber se o Windows está ativado e o que cada mensagem quer dizer",
+  "resumo": "Em Configurações, Sistema, Ativação, o Windows 11 mostra se está ativado e se a licença está ligada à sua conta. Veja o que cada mensagem significa.",
+  "categoria": "guias",
+  "etiquetas": [
+    "windows",
+    "ativação",
+    "licença",
+    "seminovos"
+  ],
+  "capa": null,
+  "publicadoEm": "2026-12-13T21:00:00.000Z",
+  "formato": "dica",
+  "roteiro": {
+    "fala": "Quer saber se o seu Windows está ativado? É rapidinho. Abra Configurações, entre em Sistema e depois em Ativação. Ali aparece o estado da licença. Se estiver ativado e ligado à sua conta Microsoft, ótimo. Se aparecer que não está ativado, anote o código do erro antes de qualquer coisa. E vale lembrar: quem troca a placa-mãe pode precisar ativar de novo.",
+    "titulo": "Seu Windows está ativado?",
+    "destaques": [
+      "Configurações > Sistema",
+      "Ativação",
+      "Ligue à conta Microsoft",
+      "Anote o código do erro"
+    ],
+    "legenda": "Seu Windows está ativado? Em poucos cliques dá para conferir e entender o que cada mensagem quer dizer. A dica completa está no blog.",
+    "hashtags": [
+      "windows",
+      "ativacao",
+      "dica",
+      "informatica",
+      "campinas"
+    ]
+  },
+  "seo": {
+    "titulo": "Como saber se o Windows está ativado"
+  },
+  "blocos": [
+    {
+      "tipo": "paragrafo",
+      "texto": "Para saber se o Windows 11 está ativado, abra o menu Iniciar, vá em Configurações, depois em Sistema e clique em Ativação. Ao lado de Estado de ativação aparece a resposta. O caminho é o que a Microsoft indica na própria página de suporte, e não exige instalar nada."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Um engano comum é achar que ativado quer dizer original. A Microsoft explica que a ativação apenas confere se a chave ou a licença digital vale para aquele computador; ela não avalia se a cópia do Windows é genuína. Por isso a mensagem merece atenção, principalmente em computador usado."
+    },
+    {
+      "tipo": "resumo",
+      "itens": [
+        "O estado da ativação fica em Configurações, Sistema, Ativação.",
+        "Ativado com licença digital vinculada à conta Microsoft é a situação mais tranquila.",
+        "Não ativado sempre vem com um código de erro: anote antes de mexer.",
+        "Troca de placa-mãe pode exigir nova ativação."
+      ]
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "O que cada mensagem quer dizer"
+    },
+    {
+      "tipo": "tabela",
+      "colunas": [
+        "Mensagem",
+        "O que significa",
+        "O que fazer"
+      ],
+      "linhas": [
+        [
+          "O Windows está ativado",
+          "Ativado, sem conta Microsoft vinculada",
+          "Vincular a conta Microsoft"
+        ],
+        [
+          "Ativado com uma licença digital",
+          "Ativado, licença ainda não ligada à sua conta",
+          "Vincular a conta Microsoft"
+        ],
+        [
+          "Licença digital vinculada à sua conta Microsoft",
+          "Ativado e com a licença ligada à conta",
+          "Nada a fazer"
+        ],
+        [
+          "O Windows não está ativado",
+          "Sem ativação, com uma mensagem de erro",
+          "Anotar o código e rodar o solucionador"
+        ]
+      ],
+      "titulo": "Mensagens da tela de Ativação no Windows 11",
+      "colunaDestaque": 2,
+      "fonte": {
+        "nome": "Activate Windows — Microsoft Support",
+        "url": "https://support.microsoft.com/en-us/windows/activation/activate-windows"
+      }
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Vincular a conta Microsoft à licença digital vale a pena. Segundo a Microsoft, é isso que permite reativar o Windows pelo Solucionador de problemas de ativação quando você faz uma troca grande de peça. A opção fica na mesma tela de Ativação, entrando como administrador do computador."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Quando aparece que não está ativado"
+    },
+    {
+      "tipo": "lista",
+      "ordenada": true,
+      "itens": [
+        "Anote o código de erro que aparece na tela de Ativação. Ele indica a causa.",
+        "Digite winver na pesquisa da barra de tarefas para confirmar a versão do Windows.",
+        "Rode o Solucionador de problemas de ativação, na própria tela de Ativação.",
+        "Se você tem a chave de produto, use a opção Alterar chave do produto."
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A Microsoft lista os códigos mais comuns. O 0xC004F211 indica que o Windows percebeu uma mudança de peça, e o 0xC004F213 indica que não encontrou chave no aparelho. Os dois costumam aparecer depois da troca da placa-mãe, porque a licença fica associada ao hardware do computador."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Quando essa conferência não basta"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Mas a tela de Ativação não resolve tudo. Se o Windows veio instalado de fábrica e a placa-mãe foi trocada, a Microsoft avisa que pode ser preciso comprar uma licença nova. Em computador seminovo, peça na compra a confirmação de como o Windows foi licenciado, e não só uma foto da tela de ativado."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Se o erro persiste mesmo com a chave em mãos, ou se a máquina passou por troca de peças que você não conhece, vale levar à [assistência técnica](/manutencao). E quem procura um computador já conferido pode olhar os [seminovos](/seminovos) da Balão da Informática Anchieta, no Cambuí, em Campinas, ligados antes da compra."
+    },
+    {
+      "tipo": "chamada",
+      "tema": "seminovos"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Em uma linha: Configurações, Sistema, Ativação, e vincule a licença à sua conta Microsoft."
+    }
+  ],
+  "perguntas": [
+    {
+      "pergunta": "Windows ativado quer dizer que é original?",
+      "resposta": "Não necessariamente. A Microsoft explica que a ativação só confere se a chave ou a licença digital vale para aquele hardware, e não avalia a autenticidade da cópia."
+    },
+    {
+      "pergunta": "Trocar a placa-mãe desativa o Windows?",
+      "resposta": "Pode desativar. A licença fica ligada ao hardware, e uma troca grande como a da placa-mãe pode exigir reativação. Com a licença digital vinculada à conta Microsoft, o Solucionador de problemas de ativação costuma ajudar."
+    },
+    {
+      "pergunta": "Onde vejo a versão do Windows instalada?",
+      "resposta": "Digite winver na pesquisa da barra de tarefas e abra o resultado. A janela mostra a versão e o número da compilação."
+    }
+  ],
+  "fontes": [
+    {
+      "nome": "Activate Windows — Microsoft Support",
+      "url": "https://support.microsoft.com/en-us/windows/activation/activate-windows",
+      "data": "consultado em dezembro de 2026"
+    },
+    {
+      "nome": "Get help with Windows activation errors — Microsoft Support",
+      "url": "https://support.microsoft.com/en-us/windows/activation/get-help-with-windows-activation-errors",
+      "data": "consultado em dezembro de 2026"
+    },
+    {
+      "nome": "Reactivating Windows after a hardware change — Microsoft Support",
+      "url": "https://support.microsoft.com/en-us/windows/activation/reactivating-windows-after-a-hardware-change",
+      "data": "consultado em dezembro de 2026"
+    }
+  ]
+}
