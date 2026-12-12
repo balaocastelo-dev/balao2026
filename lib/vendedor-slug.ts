@@ -84,6 +84,7 @@ export const SLUGS_RESERVADOS: readonly string[] = [
   "images",
   "imac",
   "iphone",
+  "kit-gamer",
   "livros",
   "llms.txt",
   "login",
