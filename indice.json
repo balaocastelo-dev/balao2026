@@ -2,6 +2,21 @@
   "versao": 1,
   "artigos": [
     {
+      "slug": "ia-para-estudar-como-usar-sem-terceirizar-o-aprendizado",
+      "titulo": "IA para estudar: como usar sem terceirizar o aprendizado",
+      "resumo": "IA ajuda a estudar quando explica, pergunta e corrige, e atrapalha quando entrega a resposta pronta. Veja como usar no dia a dia sem deixar de aprender.",
+      "categoria": "ia",
+      "etiquetas": [
+        "inteligência artificial",
+        "estudo",
+        "assistentes de ia",
+        "faculdade"
+      ],
+      "capa": null,
+      "publicadoEm": "2026-12-13T09:00:00.000Z",
+      "minutos": 7
+    },
+    {
       "slug": "computador-sem-som-o-que-conferir-antes-da-assistencia",
       "titulo": "Computador sem som: o que conferir antes de levar à assistência",
       "resumo": "Computador sem som quase sempre é saída errada, mudo ou driver. Veja a ordem certa de conferir no Windows e quando o problema é mesmo peça.",
@@ -2341,5 +2356,5 @@
       "minutos": 10
     }
   ],
-  "atualizadoEm": "2026-12-11T23:30:31.327Z"
+  "atualizadoEm": "2026-12-12T23:25:21.343Z"
 }
