@@ -1,30 +1,23 @@
 "use client";
 
-import { useRef, useState, type ReactNode } from "react";
+import { useEffect, useRef, useState, type ReactNode } from "react";
 import Image from "next/image";
-import { motion, useReducedMotion, useScroll, useTransform } from "framer-motion";
-import { ArrowUpRight, Instagram, MessageCircle, Play, Youtube } from "lucide-react";
+import Link from "next/link";
+import { MessageCircle, Play } from "lucide-react";
 
 import {
   ENDERECO,
-  CEP,
-  CNPJ,
-  GOOGLE_AVALIACOES,
-  HORARIO,
   INSTAGRAM,
   INSTAGRAM_NOME,
   linkDoModelo,
   linkDoSetup,
   LOJA,
-  MIDIA,
   MODELOS,
-  PARCELA_FORMATADA,
   PARCELAS,
-  PRECO_A_VISTA_FORMATADO,
-  reais,
+  PRECO_A_VISTA,
   TELEFONE_LOJA,
   TELEFONE_WHATSAPP,
-  TEMPO_DE_CASA,
+  VALOR_DA_PARCELA,
   VIDEOS_DIR,
   WHATSAPP,
   YOUTUBE,
@@ -33,100 +26,101 @@ import {
 } from "./dados";
 import estilos from "./kit-gamer.module.css";
 
-const CTA =
-  "inline-flex min-h-14 w-full items-center justify-center gap-2 bg-[#00E5FF] px-6 py-4 text-center text-base font-black text-[#041016] transition hover:bg-white hover:shadow-[0_0_32px_rgba(0,229,255,0.45)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#FF2BD6] sm:w-auto";
+const FOTOS: Record<string, string> = {
+  zyon: "/images/kit-gamer/real/zyon.jpg",
+  noel: "/images/kit-gamer/real/noel.jpg",
+  flash: "/images/kit-gamer/real/flash.jpg",
+  kayn: "/images/kit-gamer/real/kayn.jpg",
+  saturno: "/images/kit-gamer/real/saturno.jpg",
+  yone: "/images/kit-gamer/real/yone.jpg",
+  "office-i5": "/images/kit-gamer/real/office-i5.jpg",
+  "office-i7": "/images/kit-gamer/real/office-i7.jpg",
+};
 
-const MINI =
-  "mt-4 inline-flex min-h-12 w-full items-center justify-center gap-2 bg-[#00E5FF] px-3 py-3 text-center text-sm font-black text-[#041016] transition hover:bg-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#FF2BD6]";
+const HERO = "/images/kit-gamer/real/hero.jpg";
 
-const ENTREGA = [
-  "Pronta entrega em estoque",
-  "Retire hoje na loja — Av. Anchieta, 789, Cambuí",
-  "Entrega no mesmo dia em Campinas e região — pague na entrega",
-];
-
-const PECAS = [
-  {
-    indice: "01",
-    cor: "#00E5FF",
-    brilho: "0 22px 50px -24px rgba(0,229,255,0.9)",
-    titulo: "PC Gamer com Gabinete Aquário",
-    texto:
-      "Intel Core i5, 8GB de memória RAM, SSD 240GB, fonte 500W e gabinete aquário com vidro lateral e frontal. Windows 11 e Office 2021 Pro na versão trial.",
-  },
-  {
-    indice: "02",
-    cor: "#FF2BD6",
-    brilho: "0 22px 50px -24px rgba(255,43,214,0.85)",
-    titulo: "Monitor de 21\"",
-    texto: "Monitor de 21 polegadas, incluso no kit, para ligar junto com o PC no dia da retirada.",
-  },
-  {
-    indice: "03",
-    cor: "#C084FC",
-    brilho: "0 22px 50px -24px rgba(192,132,252,0.85)",
-    titulo: "Kit Teclado e Mouse Gamer",
-    texto: "Teclado e mouse gamer para usar no mesmo setup, sem comprar peça separada.",
-  },
+const NAV = [
+  { href: "#gamer", rotulo: "PCs Gamer" },
+  { href: "#office", rotulo: "Office" },
+  { href: "#videos", rotulo: "Vídeos" },
+  { href: "#loja", rotulo: "Loja" },
 ] as const;
 
-const FICHA: [string, string][] = [
-  ["Processador", "Intel Core i5"],
-  ["Memória", "8GB de RAM"],
-  ["Armazenamento", "SSD 240GB"],
-  ["Fonte", "500W"],
-  ["Gabinete", "Aquário, com vidro lateral e frontal"],
-  ["Sistema", "Windows 11 e Office 2021 Pro (versão trial)"],
-  ["Monitor", "21 polegadas"],
-  ["Periféricos", "Kit teclado e mouse gamer"],
-];
+const CHIPS = [
+  "Intel i5 • 8GB • SSD 240GB",
+  "Gabinete Aquário RGB",
+  "Monitor 21\" + Teclado e Mouse",
+] as const;
 
 const VIDEOS = [
   {
     id: "enzo",
     src: `${VIDEOS_DIR}/enzo.mp4`,
     poster: `${VIDEOS_DIR}/enzo-poster.jpg`,
-    titulo: "Enzo (filho do Thiago) — Vou comprar meu PC Gamer!",
-    legenda: "Vídeo real gravado na loja",
+    titulo: "Enzo",
+    fala: "Enzo na loja, vídeo real",
   },
   {
     id: "cliente",
     src: `${VIDEOS_DIR}/cliente.mp4`,
     poster: `${VIDEOS_DIR}/cliente-poster.jpg`,
-    titulo: "Cliente satisfeito na loja",
-    legenda: "Quem compra no Balão volta mais vezes",
+    titulo: "Cliente",
+    fala: "Cliente na loja, vídeo real",
   },
   {
     id: "tour",
     src: `${VIDEOS_DIR}/tour.mp4`,
     poster: `${VIDEOS_DIR}/tour-poster.jpg`,
-    titulo: "Tour pela loja no Cambuí",
-    legenda: "Av. Anchieta, 789 — loja física em Campinas",
+    titulo: "Tour da loja",
+    fala: "Tour pelo Balão no Cambuí, vídeo real",
   },
   {
     id: "vitrine",
     src: `${VIDEOS_DIR}/vitrine.mp4`,
     poster: `${VIDEOS_DIR}/vitrine-poster.jpg`,
-    titulo: "PCs Gamer reais em estoque",
-    legenda: "Gabinetes com vidro e RGB prontos pra retirada hoje",
+    titulo: "Vitrine",
+    fala: "PCs gamer na vitrine da loja, vídeo real",
   },
 ] as const;
 
-const REDES = [
-  { nome: "Instagram", conta: INSTAGRAM_NOME, href: INSTAGRAM, icone: Instagram },
-  { nome: "YouTube", conta: YOUTUBE_NOME, href: YOUTUBE, icone: Youtube },
-  { nome: "Avaliações no Google", conta: "Ver no Google", href: GOOGLE_AVALIACOES, icone: ArrowUpRight },
-] as const;
+type Filtro = "todos" | "gamer" | "office";
 
-function BotaoWhats({ children, className }: { children: ReactNode; className: string }) {
+const VERDE =
+  "inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-[#25D366] px-5 text-sm font-bold text-[#04210f] shadow-[0_10px_24px_-14px_rgba(22,163,74,0.95)] transition hover:bg-[#1ebe5a] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0F766E]";
+
+function precoCheio(valor: number) {
+  const numero = valor.toLocaleString("pt-BR", { maximumFractionDigits: 0 });
+  return `R$ ${numero}`;
+}
+
+function pecasVisiveis(modelo: ModeloPronto) {
+  return modelo.specs.filter(
+    (spec) => !spec.startsWith("Gabinete") && !spec.startsWith("Windows") && !spec.startsWith("Fonte"),
+  );
+}
+
+function BotaoWhats({
+  children,
+  href,
+  produto,
+  className,
+  ariaLabel,
+}: {
+  children: ReactNode;
+  href: string;
+  produto: string;
+  className?: string;
+  ariaLabel?: string;
+}) {
   return (
     <a
-      href={WHATSAPP}
+      href={href}
       target="_blank"
       rel="noopener noreferrer"
       data-whatsapp-origem="Kit Gamer Completo"
-      data-conversion-product="Kit Gamer Completo"
-      className={className}
+      data-conversion-product={produto}
+      aria-label={ariaLabel}
+      className={className ?? VERDE}
     >
       <MessageCircle className="h-5 w-5 shrink-0" aria-hidden />
       {children}
@@ -134,98 +128,25 @@ function BotaoWhats({ children, className }: { children: ReactNode; className: s
   );
 }
 
-function FotoDoHero() {
-  const quadro = useRef<HTMLDivElement>(null);
-  const parado = useReducedMotion();
-  const { scrollYProgress } = useScroll({
-    target: quadro,
-    offset: ["start start", "end start"],
-  });
-  const y = useTransform(scrollYProgress, [0, 1], [0, -28]);
-
+function Menu({ className }: { className: string }) {
   return (
-    <figure ref={quadro} className="relative">
-      <motion.div style={parado ? undefined : { y }}>
-        <Image
-          src={`${MIDIA}/hero.webp`}
-          alt="Kit Gamer Completo na bancada: PC com gabinete aquário, monitor de 21 polegadas, teclado e mouse gamer"
-          width={1280}
-          height={720}
-          priority
-          sizes="(min-width: 1024px) 58vw, 100vw"
-          className="h-auto w-full shadow-[0_30px_80px_-28px_rgba(0,0,0,0.85)]"
-        />
-      </motion.div>
-      <figcaption className="mt-3 text-sm font-bold text-[#C5CEDB]">
-        PC com gabinete aquário, monitor de 21&quot; e kit teclado e mouse.
-      </figcaption>
-    </figure>
+    <nav className={className} aria-label="Seções da página">
+      {NAV.map((item) => (
+        <a
+          key={item.href}
+          href={item.href}
+          className="whitespace-nowrap text-[#475569] transition hover:text-[#0F172A] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#7C3AED]"
+        >
+          {item.rotulo}
+        </a>
+      ))}
+    </nav>
   );
 }
 
-function Revela({
-  children,
-  className,
-  delay = 0,
-}: {
-  children: ReactNode;
-  className?: string;
-  delay?: number;
-}) {
-  const parado = useReducedMotion();
-  return (
-    <motion.div
-      className={`${estilos.revelar} ${className ?? ""}`}
-      initial={parado ? false : { opacity: 0, y: 22 }}
-      whileInView={{ opacity: 1, y: 0 }}
-      viewport={{ once: true, margin: "0px 0px -40px 0px" }}
-      transition={{ duration: 0.55, delay, ease: [0.22, 1, 0.36, 1] }}
-    >
-      {children}
-    </motion.div>
-  );
-}
-
-function PecaDoKit({
-  item,
-}: {
-  item: (typeof PECAS)[number];
-}) {
-  const parado = useReducedMotion();
-  return (
-    <motion.article
-      className={`${estilos.peca} border-t-2 pt-6`}
-      style={{ borderColor: item.cor }}
-      whileHover={parado ? undefined : { y: -4, boxShadow: item.brilho }}
-      transition={{ type: "spring", stiffness: 320, damping: 24 }}
-    >
-      <p className="text-4xl font-black leading-none" style={{ color: item.cor }}>
-        {item.indice}
-      </p>
-      <h3 className="mt-4 text-xl font-black leading-tight text-white">{item.titulo}</h3>
-      <p className="mt-3 text-sm leading-relaxed text-[#D5DDE8] sm:text-base">{item.texto}</p>
-    </motion.article>
-  );
-}
-
-function LinhaDaFicha({ rotulo, valor }: { rotulo: string; valor: string }) {
-  const parado = useReducedMotion();
-  return (
-    <motion.div
-      className="border-b border-white/10 py-4"
-      whileHover={parado ? undefined : { boxShadow: "0 0 28px rgba(0,229,255,0.22)" }}
-    >
-      <dt className="text-xs font-black uppercase tracking-[0.18em] text-[#9FB0C6]">{rotulo}</dt>
-      <dd className="mt-1 text-lg font-black text-white">{valor}</dd>
-    </motion.div>
-  );
-}
-
-function Provas() {
-  const trilho = useRef<HTMLDivElement>(null);
+function VideosReais() {
   const refs = useRef(new Map<string, HTMLVideoElement>());
   const [ativo, setAtivo] = useState<string | null>(null);
-  const parado = useReducedMotion();
 
   function registrar(id: string, el: HTMLVideoElement | null) {
     if (el) refs.current.set(id, el);
@@ -246,423 +167,356 @@ function Provas() {
     }
   }
 
-  function rolar(direcao: number) {
-    const el = trilho.current;
-    if (!el) return;
-    const card = el.querySelector("article");
-    const passo = card ? card.getBoundingClientRect().width + 16 : el.clientWidth * 0.8;
-    el.scrollBy({ left: direcao * passo, behavior: parado ? "auto" : "smooth" });
-  }
-
   return (
-    <div>
-      <div
-        ref={trilho}
-        className={`${estilos.trilho} flex snap-x snap-mandatory gap-4 overflow-x-auto pb-2 lg:grid lg:grid-cols-4 lg:gap-5 lg:overflow-visible lg:pb-0`}
-      >
-        {VIDEOS.map((item) => {
-          const tocando = ativo === item.id;
-          return (
-            <article key={item.id} className="w-[78%] shrink-0 snap-center lg:w-auto lg:min-w-0">
-              <div className="relative aspect-[9/16] overflow-hidden bg-black ring-1 ring-white/15">
-                <video
-                  ref={(el) => registrar(item.id, el)}
-                  src={item.src}
-                  poster={item.poster}
-                  playsInline
-                  controls={tocando}
-                  preload="none"
-                  onEnded={() => setAtivo((atual) => (atual === item.id ? null : atual))}
-                  className="h-full w-full object-cover"
-                />
-                {tocando ? null : (
-                  <button
-                    type="button"
-                    onClick={() => reproduzir(item.id)}
-                    className="absolute inset-0 flex items-center justify-center bg-black/25 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#00E5FF]"
-                    aria-label={`Reproduzir: ${item.titulo}. O áudio entra ao dar play.`}
-                  >
-                    <span
-                      className={`${estilos.play} flex h-16 w-16 items-center justify-center rounded-full bg-[#00E5FF] text-[#041016]`}
-                    >
-                      <Play className="ml-1 h-7 w-7" fill="currentColor" aria-hidden />
-                    </span>
-                  </button>
-                )}
-              </div>
-              <p className="mt-4 text-xs font-black uppercase tracking-[0.16em] text-[#00E5FF]">{item.legenda}</p>
-              <h3 className="mt-2 text-lg font-black leading-snug text-white">{item.titulo}</h3>
-              <BotaoWhats className={MINI}>
-                Quero um PC assim no WhatsApp
-              </BotaoWhats>
-            </article>
-          );
-        })}
-      </div>
-
-      <div className="mt-4 flex gap-3 lg:hidden">
-        <button
-          type="button"
-          onClick={() => rolar(-1)}
-          className="min-h-11 flex-1 border border-white/20 text-sm font-bold text-white"
-        >
-          Anterior
-        </button>
-        <button
-          type="button"
-          onClick={() => rolar(1)}
-          className="min-h-11 flex-1 border border-white/20 text-sm font-bold text-white"
-        >
-          Próximo
-        </button>
-      </div>
+    <div className="mt-8 grid grid-cols-2 gap-3 sm:gap-5 lg:grid-cols-4">
+      {VIDEOS.map((item) => {
+        const tocando = ativo === item.id;
+        return (
+          <article key={item.id} className="min-w-0">
+            <div className="relative aspect-[9/16] overflow-hidden rounded-2xl bg-[#F8FAFC] ring-1 ring-slate-200">
+              <video
+                ref={(el) => registrar(item.id, el)}
+                src={item.src}
+                poster={item.poster}
+                playsInline
+                controls={tocando}
+                preload="none"
+                onEnded={() => setAtivo((atual) => (atual === item.id ? null : atual))}
+                className="h-full w-full object-cover"
+              />
+              {tocando ? null : (
+                <button
+                  type="button"
+                  onClick={() => reproduzir(item.id)}
+                  className="absolute inset-0 flex items-center justify-center focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#06B6D4]"
+                  aria-label={`Reproduzir: ${item.fala}. O áudio entra ao dar play.`}
+                >
+                  <span className="flex h-14 w-14 items-center justify-center rounded-full bg-white text-[#0F172A] shadow-[0_10px_30px_-12px_rgba(15,23,42,0.45)] ring-2 ring-[#06B6D4]/30">
+                    <Play className="ml-0.5 h-6 w-6" fill="currentColor" aria-hidden />
+                  </span>
+                </button>
+              )}
+            </div>
+            <h3 className="mt-2.5 text-sm font-semibold leading-snug text-[#0F172A]">{item.titulo}</h3>
+          </article>
+        );
+      })}
     </div>
   );
 }
 
-const WHATS_VERDE =
-  "mt-5 inline-flex min-h-12 w-full items-center justify-center gap-2 bg-[#25D366] px-4 py-3 text-center text-sm font-black text-[#04210f] transition hover:bg-[#1ebe5a] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#00E5FF]";
-
-const ABAS = [
-  { id: "todos", rotulo: "Todos (8)" },
-  { id: "gamer", rotulo: "PCs Gamer (6)" },
-  { id: "office", rotulo: "PCs Office Completos (2)" },
-] as const;
-
 function CartaoModelo({ modelo }: { modelo: ModeloPronto }) {
-  const cor = modelo.grupo === "gamer" ? "#00E5FF" : "#FF2BD6";
+  const foto = FOTOS[modelo.id];
+  const oferta = modelo.id === "zyon";
+  const sistema = modelo.specs.find((spec) => spec.startsWith("Windows"));
+  const resumo = pecasVisiveis(modelo).slice(0, 4).join(" · ");
+
   return (
-    <article className="flex h-full flex-col border-t-2 pt-5" style={{ borderColor: cor }}>
-      <p className="text-[11px] font-black uppercase tracking-[0.14em]" style={{ color: cor }}>
-        PRONTA ENTREGA HOJE • REVISADO COM GARANTIA
-      </p>
-      <h3 className="mt-3 text-2xl font-black leading-tight text-white">{modelo.nome}</h3>
-      <ul className="mt-4 space-y-1.5">
-        {modelo.specs.map((spec) => (
-          <li key={spec} className="text-sm font-bold leading-snug text-[#D5DDE8]">
-            {spec}
-          </li>
-        ))}
-      </ul>
-      {modelo.nota ? <p className="mt-4 text-sm font-bold leading-relaxed text-white">{modelo.nota}</p> : null}
-      <p className="mt-5 text-3xl font-black leading-none tracking-tight text-white">{reais(modelo.aVista)}</p>
-      <p className="mt-2 text-sm font-bold text-[#E7EDF5]">à vista ou 12x de {reais(modelo.parcela)} sem juros</p>
-      {modelo.setup ? (
-        <div className="mt-4 border-l-2 border-[#C084FC] pl-3">
-          <p className="text-xs font-black uppercase tracking-[0.14em] text-[#C084FC]">+ Deixe seu Setup Completo</p>
-          <p className="mt-1 text-sm font-bold leading-relaxed text-[#E7EDF5]">
-            +{reais(modelo.setup.valor)} com 1 ano de garantia: {modelo.setup.itens}.
-          </p>
-          <a
-            href={linkDoSetup(modelo)}
-            target="_blank"
-            rel="noopener noreferrer"
-            data-whatsapp-origem="Kit Gamer Completo"
-            data-conversion-product={`${modelo.nome} com setup`}
-            className="mt-2 inline-flex text-sm font-black text-[#25D366] underline decoration-[#25D366]/50 underline-offset-2"
-          >
-            Pedir com o setup no WhatsApp
-          </a>
+    <article
+      className={`flex h-full flex-col overflow-hidden rounded-2xl bg-white ${
+        oferta
+          ? "shadow-[0_18px_40px_-28px_rgba(124,58,237,0.65)] ring-2 ring-[#7C3AED]/30"
+          : "shadow-sm ring-1 ring-slate-200"
+      }`}
+    >
+      <div className="relative aspect-square bg-[#F8FAFC]">
+        <Image
+          src={foto}
+          alt={`${modelo.nome} na loja Balão da Informática`}
+          fill
+          sizes="(min-width: 1024px) 280px, (min-width: 640px) 45vw, 92vw"
+          className="object-cover"
+        />
+        <div className="absolute left-3 top-3 flex flex-wrap gap-1.5">
+          {oferta ? (
+            <span className="rounded-full bg-white px-2 py-0.5 text-[10px] font-bold uppercase tracking-wide text-[#7C3AED] shadow-sm whitespace-nowrap">
+              OFERTA
+            </span>
+          ) : null}
+          <span className="rounded-full bg-white/95 px-2 py-0.5 text-[10px] font-bold uppercase tracking-wide text-[#0F172A] shadow-sm whitespace-nowrap">
+            {modelo.grupo === "gamer" ? "Gamer" : "Office"}
+          </span>
         </div>
-      ) : null}
-      <a
-        href={linkDoModelo(modelo.nome, modelo.aVista, modelo.parcela)}
-        target="_blank"
-        rel="noopener noreferrer"
-        data-whatsapp-origem="Kit Gamer Completo"
-        data-conversion-product={modelo.nome}
-        aria-label={`Quero o ${modelo.nome} por ${reais(modelo.aVista)} no WhatsApp`}
-        className={WHATS_VERDE}
-      >
-        <MessageCircle className="h-5 w-5 shrink-0" aria-hidden />
-        Quero este no WhatsApp
-      </a>
+      </div>
+
+      <div className="flex flex-1 flex-col p-4">
+        <h3 className="text-base font-bold leading-tight text-[#0F172A]">{modelo.nome}</h3>
+        <p className="mt-2 text-sm leading-relaxed text-[#475569]" title={modelo.specs.join(" · ")}>
+          {resumo}
+        </p>
+        {sistema ? <p className="mt-1.5 text-xs leading-relaxed text-[#64748B]">{sistema}</p> : null}
+        {modelo.setup ? (
+          <p className="mt-1.5 text-xs leading-relaxed text-[#64748B]" title={modelo.setup.itens}>
+            Setup opcional{" "}
+            <a
+              href={linkDoSetup(modelo)}
+              target="_blank"
+              rel="noopener noreferrer"
+              data-whatsapp-origem="Kit Gamer Completo"
+              data-conversion-product={`${modelo.nome} com setup`}
+              className="font-semibold text-[#6D28D9] underline-offset-2 hover:underline"
+            >
+              +{precoCheio(modelo.setup.valor)}
+            </a>
+          </p>
+        ) : null}
+        {modelo.nota ? <p className="mt-1.5 text-xs leading-relaxed text-[#64748B]">{modelo.nota}</p> : null}
+
+        <div className="mt-auto pt-4">
+          <p className="text-2xl font-black leading-none tracking-tight text-[#0F172A]">
+            {precoCheio(modelo.aVista)}
+            <span className="ml-1.5 text-sm font-semibold text-[#475569]">à vista</span>
+          </p>
+          <p className="mt-1.5 text-sm font-semibold text-[#6D28D9]">
+            12x de {precoCheio(modelo.parcela)}
+          </p>
+          <BotaoWhats
+            href={linkDoModelo(modelo.nome, modelo.aVista, modelo.parcela)}
+            produto={modelo.nome}
+            ariaLabel={`Quero o ${modelo.nome} por ${precoCheio(modelo.aVista)} no WhatsApp`}
+            className={`${VERDE} mt-3 w-full`}
+          >
+            WhatsApp
+          </BotaoWhats>
+        </div>
+      </div>
     </article>
   );
 }
 
-function VitrineProntaEntrega() {
-  const [filtro, setFiltro] = useState<(typeof ABAS)[number]["id"]>("todos");
+function Vitrine() {
+  const [filtro, setFiltro] = useState<Filtro>("todos");
+
+  useEffect(() => {
+    function ler() {
+      const hash = window.location.hash;
+      if (hash === "#gamer" || hash === "#office") setFiltro(hash.slice(1) as Filtro);
+      else if (hash === "#modelos") setFiltro("todos");
+    }
+    ler();
+    window.addEventListener("hashchange", ler);
+    return () => window.removeEventListener("hashchange", ler);
+  }, []);
+
+  function escolher(id: Filtro) {
+    setFiltro(id);
+    const hash = id === "todos" ? "#modelos" : `#${id}`;
+    if (window.location.hash !== hash) history.replaceState(null, "", hash);
+  }
+
   const lista = MODELOS.filter((modelo) => filtro === "todos" || modelo.grupo === filtro);
-  const gamer = lista.filter((modelo) => modelo.grupo === "gamer");
-  const office = lista.filter((modelo) => modelo.grupo === "office");
+  const nGamer = MODELOS.filter((modelo) => modelo.grupo === "gamer").length;
+  const nOffice = MODELOS.filter((modelo) => modelo.grupo === "office").length;
+  const abas: { id: Filtro; rotulo: string }[] = [
+    { id: "todos", rotulo: `Todos (${MODELOS.length})` },
+    { id: "gamer", rotulo: `PCs Gamer (${nGamer})` },
+    { id: "office", rotulo: `Office (${nOffice})` },
+  ];
 
   return (
-    <section className="border-t border-white/10" aria-labelledby="titulo-modelos" id="modelos">
-      <div className="mx-auto max-w-7xl px-4 py-14 sm:px-6 sm:py-16 lg:px-8">
-        <h2 id="titulo-modelos" className="text-2xl font-black tracking-tight sm:text-4xl">
-          Modelos Exatos à Pronta Entrega Hoje
-        </h2>
-        <p className="mt-3 max-w-3xl text-base leading-relaxed text-[#D5DDE8]">
-          O anúncio do topo é o Kit Gamer Completo (PC, monitor de 21&quot; e teclado e mouse) por {PRECO_A_VISTA_FORMATADO}.
-          Aqui estão as máquinas montadas na loja, cada uma com o preço dela.
-        </p>
-        <div className="mt-6 flex flex-col gap-2 sm:flex-row" role="tablist" aria-label="Filtrar modelos">
-          {ABAS.map((aba) => {
-            const ativa = filtro === aba.id;
-            return (
-              <button
-                key={aba.id}
-                type="button"
-                role="tab"
-                aria-selected={ativa}
-                onClick={() => setFiltro(aba.id)}
-                className={`min-h-11 px-4 text-sm font-black ${
-                  ativa ? "bg-[#00E5FF] text-[#041016]" : "border border-white/20 text-white"
-                }`}
-              >
-                {aba.rotulo}
-              </button>
-            );
-          })}
+    <section id="modelos" className="scroll-mt-36 bg-[#F8FAFC]" aria-labelledby="titulo-modelos">
+      <div id="gamer" className="scroll-mt-36" />
+      <div id="office" className="scroll-mt-36" />
+      <div className="mx-auto max-w-6xl px-4 py-14 sm:px-6 sm:py-16">
+        <div className="flex flex-col gap-5 lg:flex-row lg:items-end lg:justify-between">
+          <div>
+            <h2 id="titulo-modelos" className="text-3xl font-black tracking-tight text-[#0F172A] sm:text-4xl">
+              Modelos à pronta entrega
+            </h2>
+            <p className="mt-2 text-base text-[#475569]">Montados e testados na nossa loja.</p>
+          </div>
+          <div className="flex flex-wrap gap-2 lg:justify-end" role="tablist" aria-label="Filtrar modelos">
+            {abas.map((aba) => {
+              const ativa = filtro === aba.id;
+              return (
+                <button
+                  key={aba.id}
+                  type="button"
+                  role="tab"
+                  aria-selected={ativa}
+                  onClick={() => escolher(aba.id)}
+                  className={`min-h-10 rounded-full px-3.5 text-sm font-semibold transition focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#7C3AED] ${
+                    ativa
+                      ? "bg-white text-[#5B21B6] ring-2 ring-[#7C3AED]"
+                      : "bg-white text-[#475569] ring-1 ring-slate-200 hover:text-[#0F172A]"
+                  }`}
+                >
+                  {aba.rotulo}
+                </button>
+              );
+            })}
+          </div>
         </div>
 
-        {gamer.length > 0 ? (
-          <div className="mt-10" id="pcs-gamer">
-            <h3 className="text-lg font-black text-white">PCs Gamer ({gamer.length})</h3>
-            <p className="mt-2 max-w-3xl text-sm font-bold leading-relaxed text-[#C5CEDB]">
-              Gabinete aquário preto com vidro e fans RGB. Windows 11 Trial e Office 2019 Trial. O preço é do desktop.
-              O setup completo é opcional.
-            </p>
-            <div className="mt-8 grid gap-10 lg:grid-cols-3 lg:gap-8">
-              {gamer.map((modelo) => (
-                <CartaoModelo key={modelo.id} modelo={modelo} />
-              ))}
-            </div>
-          </div>
-        ) : null}
+        <div className="mt-8 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
+          {lista.map((modelo) => (
+            <CartaoModelo key={modelo.id} modelo={modelo} />
+          ))}
+        </div>
 
-        {office.length > 0 ? (
-          <div className="mt-14" id="pcs-office">
-            <h3 className="text-lg font-black text-white">PCs Office Completos ({office.length})</h3>
-            <div className="mt-8 grid gap-10 lg:grid-cols-2 lg:gap-8">
-              {office.map((modelo) => (
-                <CartaoModelo key={modelo.id} modelo={modelo} />
-              ))}
-            </div>
-          </div>
-        ) : null}
+        <p className="mt-6 text-xs leading-relaxed text-[#64748B]">
+          * Fotos reais de máquinas da nossa loja. Pequenas variações de gabinete ou periféricos podem ocorrer
+          conforme estoque do dia.
+        </p>
       </div>
     </section>
   );
 }
 
 export default function KitGamerLanding() {
+  const aVista = precoCheio(PRECO_A_VISTA);
+  const parcela = precoCheio(VALOR_DA_PARCELA);
+
   return (
-    <div className="bg-[#05060c] pb-28 text-white antialiased md:pb-0">
-      <header className="border-b border-white/10">
-        <div className="mx-auto flex max-w-7xl items-center justify-between gap-3 px-4 py-3 sm:px-6 lg:px-8">
-          <p className="min-w-0 text-[13px] font-black leading-tight sm:text-base">{LOJA}</p>
-          <p className="shrink-0 whitespace-nowrap text-[13px] font-bold text-white sm:text-sm">{TELEFONE_WHATSAPP}</p>
+    <div className={`${estilos.pagina} kitLimpo antialiased [color-scheme:light]`}>
+      <header className="sticky top-0 z-40 border-b border-slate-200/80 bg-white/95 backdrop-blur-md">
+        <div className="relative mx-auto flex max-w-6xl items-center justify-between gap-3 px-4 py-2.5">
+          <Link href="/" className="shrink-0" title="Balão da Informática">
+            <Image
+              src="/logo.png"
+              alt="Balão da Informática"
+              width={500}
+              height={154}
+              priority
+              className="h-9 w-auto min-[370px]:h-10 sm:h-11"
+            />
+          </Link>
+          <Menu className="absolute left-1/2 hidden -translate-x-1/2 items-center gap-6 text-sm font-semibold lg:flex" />
+          <BotaoWhats
+            href={WHATSAPP}
+            produto="Kit Gamer Completo"
+            ariaLabel="Chamar no WhatsApp"
+            className={`${VERDE} shrink-0 whitespace-nowrap px-2.5 text-xs min-[400px]:px-3 sm:px-5 sm:text-sm`}
+          >
+            <span className="hidden min-[360px]:inline">Chamar no </span>
+            WhatsApp
+          </BotaoWhats>
         </div>
+        <Menu className="flex items-center justify-center gap-5 border-t border-slate-100 px-4 py-2 text-[13px] font-semibold lg:hidden" />
       </header>
 
-      <section className="relative" aria-labelledby="titulo-kit">
-        <div className="pointer-events-none absolute inset-0 overflow-hidden" aria-hidden>
-          <div className={`${estilos.orbe} absolute -left-16 top-8 h-72 w-72 rounded-full bg-[#00E5FF]/30 blur-3xl`} />
-          <div
-            className={`${estilos.orbe} absolute bottom-0 left-1/4 h-64 w-64 rounded-full bg-[#FF2BD6]/25 blur-3xl`}
-            style={{ animationDelay: "-3.2s" }}
-          />
+      <section className="relative overflow-hidden bg-white" aria-labelledby="titulo-kit">
+        <div className="pointer-events-none absolute inset-0" aria-hidden>
+          <div className="absolute -right-16 top-0 h-72 w-72 rounded-full bg-[#06B6D4]/15 blur-3xl" />
+          <div className="absolute right-[12%] top-32 h-64 w-64 rounded-full bg-[#7C3AED]/10 blur-3xl" />
         </div>
 
-        <div className="relative mx-auto grid max-w-7xl gap-6 px-4 py-5 sm:gap-8 sm:px-6 sm:py-12 lg:grid-cols-[minmax(0,0.92fr)_minmax(0,1.08fr)] lg:grid-rows-[auto_auto] lg:items-center lg:gap-x-12 lg:gap-y-6 lg:px-8 lg:py-14">
-          <div className="lg:col-start-1 lg:row-start-1">
-            <p className="text-xs font-black uppercase tracking-[0.22em] text-[#00E5FF]">
-              Em estoque · Pronta entrega
+        <div className="relative mx-auto grid max-w-6xl items-center gap-8 px-4 py-8 sm:px-6 sm:py-12 lg:grid-cols-2 lg:gap-x-12 lg:py-16">
+          <div>
+            <p className="inline-flex items-center gap-1.5 rounded-full border border-[#7C3AED]/25 bg-white px-3 py-1 text-[11px] font-bold tracking-[0.12em] text-[#475569] shadow-[0_0_0_4px_rgba(6,182,212,0.06)]">
+              <span aria-hidden>⚡</span>
+              OFERTA DE HOJE • PRONTA ENTREGA
             </p>
             <h1
               id="titulo-kit"
-              className="mt-3 text-[2.7rem] font-black leading-[0.92] tracking-tight sm:text-6xl lg:text-7xl"
+              className="mt-4 text-[2.55rem] font-black leading-[0.95] tracking-tight text-[#0F172A] sm:text-6xl"
             >
-              <span className={estilos.palavra}>Kit</span>
-              <span className={estilos.palavra}>Gamer</span>
-              <span className={`${estilos.palavra} text-[#00E5FF]`}>Completo</span>
+              Kit Gamer{" "}
+              <span className="inline-block bg-gradient-to-r from-[#06B6D4] to-[#7C3AED] bg-clip-text text-transparent">
+                Completo
+              </span>
             </h1>
-            <p className="mt-4 max-w-xl text-base font-bold leading-relaxed text-[#D5DDE8] sm:text-lg">
-              PC com gabinete aquário, monitor de 21&quot; e kit teclado e mouse. Na {LOJA}, para sair com ele hoje.
+
+            <p className="mt-5 flex flex-wrap items-end gap-x-3 gap-y-1">
+              <span className="text-5xl font-black leading-none tracking-tight text-[#0F172A] sm:text-6xl">
+                <span className="sr-only">Preço à vista: </span>
+                {aVista}
+              </span>
+              <span className="pb-1 text-lg font-semibold text-[#475569]">à vista</span>
+            </p>
+            <p className="mt-2 text-base font-semibold text-[#6D28D9] sm:text-lg">
+              ou {PARCELAS}x de {parcela} sem juros
             </p>
 
-            <div className="mt-6" id="preco">
-              <p className="text-xs font-black uppercase tracking-[0.22em] text-[#FF2BD6]">À vista com desconto</p>
-              <p className="mt-1 whitespace-nowrap text-[2.6rem] font-black leading-none tracking-tight sm:text-6xl lg:text-7xl">
-                <span className="sr-only">Preço à vista com desconto: </span>
-                {PRECO_A_VISTA_FORMATADO}
-              </p>
-              <span className="mt-3 block h-1 w-24 bg-[#FF2BD6]" aria-hidden />
-              <p className="mt-3 text-base font-bold text-white sm:text-lg">
-                ou {PARCELAS}x de {PARCELA_FORMATADA} sem juros
-              </p>
-            </div>
-
-            <BotaoWhats className={`${CTA} mt-6`}>
-              Quero garantir o meu hoje
-              <ArrowUpRight className="h-5 w-5 shrink-0" aria-hidden />
-            </BotaoWhats>
-            <p className="mt-3 text-sm font-bold text-[#C5CEDB]">
-              Abre o WhatsApp {TELEFONE_WHATSAPP}
-            </p>
-          </div>
-
-          <div className="lg:col-start-2 lg:row-span-2 lg:row-start-1">
-            <FotoDoHero />
-          </div>
-
-          <ul className="space-y-2.5 lg:col-start-1 lg:row-start-2">
-            {ENTREGA.map((linha) => (
-              <li key={linha} className="flex gap-3 text-sm font-bold leading-snug text-[#E7EDF5] sm:text-base">
-                <span className="mt-1.5 h-2 w-2 shrink-0 bg-[#00E5FF]" aria-hidden />
-                {linha}
-              </li>
-            ))}
-          </ul>
-        </div>
-      </section>
-
-      <section className="border-t border-white/10" aria-labelledby="titulo-kit-itens">
-        <div className="mx-auto max-w-7xl px-4 py-14 sm:px-6 sm:py-16 lg:px-8">
-          <Revela>
-            <h2 id="titulo-kit-itens" className="text-2xl font-black tracking-tight sm:text-4xl">
-              O que vem no kit
-            </h2>
-            <p className="mt-3 max-w-2xl text-base leading-relaxed text-[#D5DDE8]">
-              Três peças, um preço. Nada além do que está escrito aqui.
-            </p>
-          </Revela>
-          <div className="mt-10 grid gap-10 lg:grid-cols-3 lg:gap-8">
-            {PECAS.map((item) => (
-              <PecaDoKit key={item.indice} item={item} />
-            ))}
-          </div>
-        </div>
-      </section>
-
-      <section className="border-t border-white/10" aria-labelledby="titulo-ficha" id="ficha">
-        <div className="mx-auto max-w-7xl px-4 py-14 sm:px-6 sm:py-16 lg:px-8">
-          <Revela>
-            <h2 id="titulo-ficha" className="text-2xl font-black tracking-tight sm:text-4xl">
-              Ficha do kit
-            </h2>
-          </Revela>
-          <dl className="mt-8 grid sm:grid-cols-2 sm:gap-x-12">
-            {FICHA.map(([rotulo, valor]) => (
-              <LinhaDaFicha key={rotulo} rotulo={rotulo} valor={valor} />
-            ))}
-          </dl>
-          <p className="mt-6 max-w-3xl border-l-2 border-[#FF2BD6] pl-4 text-base font-bold leading-relaxed text-white">
-            Windows 11 e Office 2021 Pro (versão trial). Não é licença definitiva.
-          </p>
-          <BotaoWhats className={`${CTA} mt-8`}>
-            Reservar este kit no WhatsApp
-            <ArrowUpRight className="h-5 w-5 shrink-0" aria-hidden />
-          </BotaoWhats>
-        </div>
-      </section>
-
-      <section className="border-t border-[#00E5FF]/40 bg-[#080a12]" aria-labelledby="titulo-preco">
-        <div className="mx-auto flex max-w-7xl flex-col gap-6 px-4 py-12 sm:px-6 lg:flex-row lg:items-center lg:justify-between lg:px-8">
-          <div>
-            <h2 id="titulo-preco" className="text-2xl font-black tracking-tight sm:text-3xl">
-              {PRECO_A_VISTA_FORMATADO} à vista com desconto
-            </h2>
-            <p className="mt-2 text-base font-bold text-[#D5DDE8] sm:text-lg">
-              ou {PARCELAS}x de {PARCELA_FORMATADA} sem juros. Pronta entrega em estoque.
-            </p>
-          </div>
-          <BotaoWhats className={CTA}>
-            Garantir por {PRECO_A_VISTA_FORMATADO}
-            <ArrowUpRight className="h-5 w-5 shrink-0" aria-hidden />
-          </BotaoWhats>
-        </div>
-      </section>
-
-      <VitrineProntaEntrega />
-
-      <section className="border-t border-white/10" aria-labelledby="titulo-videos" id="videos">
-        <div className="mx-auto max-w-7xl px-4 py-14 sm:px-6 sm:py-16 lg:px-8">
-          <Revela>
-            <h2 id="titulo-videos" className="text-2xl font-black tracking-tight sm:text-4xl">
-              Loja Real em Campinas — Veja Nossos Vídeos
-            </h2>
-            <p className="mt-3 max-w-2xl text-base leading-relaxed text-[#D5DDE8]">
-              Gravados na loja da Anchieta. No celular, deslize para o lado.
-            </p>
-          </Revela>
-          <div className="mt-8">
-            <Provas />
-          </div>
-
-          <div className="mt-12">
-            <h3 className="text-lg font-black sm:text-xl">Siga e confira nossas redes oficiais</h3>
-            <ul className="mt-4 flex flex-col divide-y divide-white/10 border-y border-white/10 sm:flex-row sm:divide-x sm:divide-y-0">
-              {REDES.map(({ nome, conta, href, icone: Icone }) => (
-                <li key={nome} className="min-w-0 flex-1">
-                  <a
-                    href={href}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="flex min-h-14 items-center justify-between gap-3 px-1 py-3 text-left transition hover:text-[#00E5FF] sm:justify-center sm:px-4"
-                  >
-                    <span>
-                      <span className="block text-sm font-black text-white">{nome}</span>
-                      <span className="block text-sm font-bold text-[#C5CEDB]">{conta}</span>
-                    </span>
-                    <Icone className="h-5 w-5 shrink-0 text-[#00E5FF]" aria-hidden />
-                  </a>
+            <ul className="mt-5 flex flex-wrap gap-2">
+              {CHIPS.map((chip) => (
+                <li
+                  key={chip}
+                  className="rounded-full border border-slate-200 bg-white px-3 py-1.5 text-sm font-medium text-[#0F172A]"
+                >
+                  {chip}
                 </li>
               ))}
             </ul>
+
+            <BotaoWhats href={WHATSAPP} produto="Kit Gamer Completo" className={`${VERDE} mt-6 w-full sm:w-auto`}>
+              Quero o meu no WhatsApp
+            </BotaoWhats>
+            <p className="mt-3 text-sm text-[#475569]">
+              Av. Anchieta, 789 – Cambuí • Retire hoje ou receba no mesmo dia em Campinas
+            </p>
           </div>
 
-          <div className="mt-10 border-t border-[#00E5FF]/40 pt-8">
-            <p className="text-xl font-black sm:text-2xl">Viu a loja. Agora garante o kit.</p>
-            <p className="mt-2 text-base font-bold text-[#D5DDE8]">
-              {PRECO_A_VISTA_FORMATADO} à vista com desconto ou {PARCELAS}x de {PARCELA_FORMATADA} sem juros.
-            </p>
-            <BotaoWhats className={`${CTA} mt-6`}>
-              Chamar no WhatsApp e reservar
-              <ArrowUpRight className="h-5 w-5 shrink-0" aria-hidden />
+          <figure className="relative">
+            <div className="rounded-2xl bg-gradient-to-br from-[#06B6D4]/70 via-white to-[#7C3AED]/60 p-[2px] shadow-[0_24px_50px_-28px_rgba(124,58,237,0.55)]">
+              <div className="overflow-hidden rounded-[14px] bg-white">
+                <Image
+                  src={HERO}
+                  alt="Setup gamer real na bancada da loja: PC com gabinete aquário, monitor, teclado e mouse"
+                  width={1280}
+                  height={800}
+                  priority
+                  sizes="(min-width: 1024px) 540px, 100vw"
+                  className="h-auto w-full"
+                />
+              </div>
+            </div>
+            <figcaption className="absolute bottom-3 left-3 max-w-[85%] rounded-full border border-slate-200/80 bg-white/95 px-3 py-1.5 text-[13px] font-bold text-[#0F172A] shadow-[0_10px_24px_-12px_rgba(15,23,42,0.45)]">
+              12x sem juros de {parcela} no cartão
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <Vitrine />
+
+      <section id="videos" className="scroll-mt-36 bg-white" aria-labelledby="titulo-videos">
+        <div className="mx-auto max-w-6xl px-4 py-14 sm:px-6 sm:py-16">
+          <h2 id="titulo-videos" className="text-3xl font-black tracking-tight text-[#0F172A] sm:text-4xl">
+            Direto da loja: vídeos reais
+          </h2>
+          <p className="mt-2 text-base text-[#475569]">Enzo, clientes e o tour pelo Balão no Cambuí.</p>
+          <VideosReais />
+          <div className="mt-8 flex justify-center">
+            <BotaoWhats href={WHATSAPP} produto="Kit Gamer Completo">
+              Falar com a loja no WhatsApp
             </BotaoWhats>
           </div>
         </div>
       </section>
 
-      <section className="border-t border-white/10" aria-labelledby="titulo-loja" id="loja">
-        <div className="mx-auto max-w-7xl px-4 py-14 sm:px-6 sm:py-16 lg:px-8">
-          <h2 id="titulo-loja" className="text-2xl font-black tracking-tight sm:text-4xl">
-            {LOJA}
-          </h2>
-          <p className="mt-3 text-base font-bold text-[#D5DDE8]">{TEMPO_DE_CASA}.</p>
-          <address className="mt-6 space-y-2 text-base font-bold not-italic text-white">
-            <p>{ENDERECO}</p>
-            <p>CEP {CEP}</p>
-            <p>Telefone {TELEFONE_LOJA}</p>
-            <p>WhatsApp {TELEFONE_WHATSAPP}</p>
-            <p className="text-[#C5CEDB]">{HORARIO}</p>
-            <p className="text-sm text-[#C5CEDB]">CNPJ {CNPJ}</p>
-          </address>
-          <ul className="mt-6 space-y-2">
-            {ENTREGA.map((linha) => (
-              <li key={linha} className="text-base font-bold text-white">
-                {linha}
-              </li>
-            ))}
-          </ul>
-          <BotaoWhats className={`${CTA} mt-8`}>
-            Quero retirar hoje
-            <ArrowUpRight className="h-5 w-5 shrink-0" aria-hidden />
-          </BotaoWhats>
+      <footer id="loja" className="scroll-mt-36 border-t border-slate-200 bg-white">
+        <div className="mx-auto max-w-6xl px-4 py-10 sm:px-6">
+          <p className="text-sm leading-relaxed text-[#475569] sm:text-base">
+            <span className="font-semibold text-[#0F172A]">{LOJA}</span>
+            {" • "}
+            {ENDERECO}
+            {" • "}
+            {TELEFONE_LOJA}
+            {" • WhatsApp "}
+            {TELEFONE_WHATSAPP}
+          </p>
+          <p className="mt-3 flex flex-wrap gap-x-4 gap-y-2 text-sm font-semibold">
+            <a
+              href={INSTAGRAM}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-[#0F172A] underline-offset-2 hover:underline"
+            >
+              Instagram {INSTAGRAM_NOME}
+            </a>
+            <a
+              href={YOUTUBE}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-[#0F172A] underline-offset-2 hover:underline"
+            >
+              YouTube {YOUTUBE_NOME}
+            </a>
+          </p>
         </div>
-      </section>
+      </footer>
 
-      <div
-        className="fixed inset-x-0 bottom-0 z-50 border-t border-[#00E5FF]/50 bg-[#05060c]/95 px-3 pt-3 backdrop-blur-md md:hidden"
-        style={{ paddingBottom: "max(0.75rem, env(safe-area-inset-bottom))" }}
-      >
-        <BotaoWhats className={`${estilos.pulso} ${CTA}`}>
-          Garantir o meu hoje · {PRECO_A_VISTA_FORMATADO}
-        </BotaoWhats>
-      </div>
     </div>
   );
 }

@@ -12,10 +12,10 @@ import {
 } from "./dados";
 
 const canonical = "https://www.balao.info/kit-gamer";
-const imagem = "https://www.balao.info/images/kit-gamer/hero-og.jpg";
+const imagem = "https://www.balao.info/images/kit-gamer/real/hero.jpg";
 
 export const viewport: Viewport = {
-  themeColor: "#05060c",
+  themeColor: "#FFFFFF",
 };
 
 export const metadata: Metadata = {
@@ -40,7 +40,7 @@ export const metadata: Metadata = {
     siteName: LOJA,
     title: `Kit Gamer Completo · ${PRECO_A_VISTA_FORMATADO} à vista ou ${PARCELAS}x de ${PARCELA_FORMATADA}`,
     description: `PC com gabinete aquário, monitor de 21" e kit teclado e mouse. Em estoque na ${LOJA}. Retire hoje no Cambuí ou receba no mesmo dia em Campinas e região.`,
-    images: [{ url: imagem, width: 1280, height: 720, alt: "Kit Gamer Completo na Balão da Informática Anchieta" }],
+    images: [{ url: imagem, width: 1280, height: 800, alt: "Setup gamer real na bancada da Balão da Informática Anchieta" }],
   },
   twitter: {
     card: "summary_large_image",
