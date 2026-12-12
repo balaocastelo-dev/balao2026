@@ -2,6 +2,23 @@
   "versao": 1,
   "artigos": [
     {
+      "slug": "defeito-no-pc-comprado-a-distancia-como-relatar-para-a-loja",
+      "titulo": "Defeito no PC comprado à distância: como relatar o problema para a loja",
+      "resumo": "Seu PC comprado de outra cidade deu defeito? Veja o que anotar, como gravar o problema e o que mandar para a loja antes de despachar o computador de volta.",
+      "categoria": "guias",
+      "etiquetas": [
+        "compra à distância",
+        "garantia",
+        "defeito",
+        "assistência",
+        "computador"
+      ],
+      "capa": null,
+      "publicadoEm": "2026-12-13T12:00:00.000Z",
+      "minutos": 7,
+      "formato": "brasil"
+    },
+    {
       "slug": "ia-para-estudar-como-usar-sem-terceirizar-o-aprendizado",
       "titulo": "IA para estudar: como usar sem terceirizar o aprendizado",
       "resumo": "IA ajuda a estudar quando explica, pergunta e corrige, e atrapalha quando entrega a resposta pronta. Veja como usar no dia a dia sem deixar de aprender.",
@@ -2356,5 +2373,5 @@
       "minutos": 10
     }
   ],
-  "atualizadoEm": "2026-12-12T23:25:21.343Z"
+  "atualizadoEm": "2026-12-12T23:25:26.641Z"
 }

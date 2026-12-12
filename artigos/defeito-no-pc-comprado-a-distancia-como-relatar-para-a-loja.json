@@ -1,0 +1,230 @@
+{
+  "slug": "defeito-no-pc-comprado-a-distancia-como-relatar-para-a-loja",
+  "titulo": "Defeito no PC comprado à distância: como relatar o problema para a loja",
+  "resumo": "Seu PC comprado de outra cidade deu defeito? Veja o que anotar, como gravar o problema e o que mandar para a loja antes de despachar o computador de volta.",
+  "categoria": "guias",
+  "etiquetas": [
+    "compra à distância",
+    "garantia",
+    "defeito",
+    "assistência",
+    "computador"
+  ],
+  "capa": null,
+  "publicadoEm": "2026-12-13T12:00:00.000Z",
+  "formato": "brasil",
+  "seo": {
+    "titulo": "Defeito no PC comprado à distância: como relatar"
+  },
+  "blocos": [
+    {
+      "tipo": "paragrafo",
+      "texto": "Quando um computador comprado de uma loja em outra cidade dá defeito, a primeira reação costuma ser embalar e mandar de volta. Mas, na compra à distância, quem relata o problema é você, pelo WhatsApp ou por e-mail, e a qualidade desse relato decide quanto tempo o conserto vai levar."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O engano comum é escrever só que o computador parou de funcionar. A loja não vê a máquina e precisa de detalhes para separar o que é configuração, que se resolve por mensagem, do que é peça, que exige o envio. Um relato com o que aconteceu, um vídeo do defeito e o código de erro, quando houver, encurta esse caminho."
+    },
+    {
+      "tipo": "resumo",
+      "itens": [
+        "Anote quando o defeito começou, o que você fazia e com que frequência ele se repete.",
+        "Grave o problema: a tela pelo próprio Windows, ou o computador inteiro pelo celular.",
+        "Em tela azul, anote o código de parada que aparece embaixo da mensagem.",
+        "Avise a loja por escrito e dentro do prazo de reclamação do Código de Defesa do Consumidor."
+      ]
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "O que anotar antes de falar com a loja"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Comece pelo básico, ainda com o problema fresco na memória: em que dia o defeito apareceu, o que você estava fazendo, se ele acontece sempre ou só às vezes, e se algo mudou antes, como uma atualização, um programa novo ou uma peça trocada. Essas quatro respostas costumam dizer mais do que qualquer descrição longa."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Anote também o que você já tentou. Reiniciou, trocou a tomada, desligou um periférico? Isso evita que a loja peça de novo um teste já feito. E tenha à mão a nota fiscal, o número de série e a conversa da compra, como explica o artigo sobre [o que guardar depois da compra à distância](/blog/o-que-guardar-depois-da-compra-a-distancia-nota-serie-conversa)."
+    },
+    {
+      "tipo": "tabela",
+      "colunas": [
+        "Defeito",
+        "O que registrar",
+        "Como registrar"
+      ],
+      "linhas": [
+        [
+          "Não liga",
+          "Luzes, ventoinhas e bipes ao apertar o botão",
+          "Vídeo pelo celular, com som"
+        ],
+        [
+          "Tela azul",
+          "Código de parada e o que você fazia",
+          "Foto da tela pelo celular"
+        ],
+        [
+          "Trava ou reinicia",
+          "Frequência e o programa aberto",
+          "Anotações e vídeo da tela"
+        ],
+        [
+          "Barulho ou cheiro",
+          "Quando começa e de onde vem",
+          "Vídeo com som, sem abrir o gabinete"
+        ],
+        [
+          "Programa com erro",
+          "A mensagem exata",
+          "Captura de tela pelo Windows"
+        ]
+      ],
+      "titulo": "O que mandar para a loja, conforme o defeito",
+      "colunaDestaque": 2
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Como gravar o defeito para a loja ver"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Se o computador liga e o problema aparece na tela, o próprio Windows grava. Segundo a Microsoft, na Ferramenta de Captura, o atalho tecla do Windows mais Shift mais S tira uma foto de um trecho da tela, e tecla do Windows mais Shift mais R grava um vídeo da área escolhida, que fica salvo na pasta Gravações de Tela."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Se o defeito acontece antes do Windows abrir, ou se o computador nem liga, use o celular. Filme em plano aberto, mostrando o gabinete e o monitor, e aperte o botão de ligar durante a gravação. Deixe o som ligado: bipes, estalos e ventoinhas em ritmo estranho ajudam o técnico a saber por onde começar."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Mas não force o defeito para conseguir o vídeo. Se o computador desliga sozinho, esquenta demais ou solta cheiro de queimado, pare de ligar. Um vídeo da primeira vez basta, e insistir pode transformar um defeito simples em dano maior."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Tela azul: o código que vale ouro"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Quando o Windows encontra um erro grave, ele mostra a mensagem de que o dispositivo encontrou um problema e precisa reiniciar. A Microsoft explica que, na parte de baixo da tela, aparece um código de parada, como MEMORY_MANAGEMENT, e às vezes o nome do arquivo que estava rodando. Fotografe essa tela com o celular antes que ela suma."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Segundo a Microsoft, quando o erro aparece uma vez e some após reiniciar, normalmente não é preciso fazer nada. O caso muda quando o mesmo código se repete. Aí ele aponta para um driver, uma peça ou um programa, e é a informação mais útil que você pode mandar. O artigo sobre [tela azul no Windows](/blog/tela-azul-no-windows-causas-e-o-que-anotar) detalha o que observar."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "O que conferir em casa e onde parar"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Alguns testes simples podem ser feitos sem risco: conferir se os cabos estão bem encaixados, trocar a tomada, desligar periféricos que você conectou depois da compra e ver se o problema continua. A própria Microsoft recomenda, em caso de erro após instalar algo novo, remover o que foi acrescentado e testar de novo."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Mas a regra é parar antes de abrir o gabinete. Não desmonte peças, não abra a fonte de alimentação e não tente consertar sozinho. Além do risco de choque, mexer por dentro pode complicar a análise da garantia. Se o defeito aparece logo na entrega, o artigo sobre [o que conferir na caixa quando o computador chega](/blog/o-que-conferir-na-caixa-quando-o-computador-chega-de-outro-estado) mostra o que registrar."
+    },
+    {
+      "tipo": "pros-contras",
+      "pros": [
+        "Problemas de configuração e de programa podem se resolver sem envio.",
+        "Você não fica dias sem o computador por algo que se ajusta à distância.",
+        "Se o envio for necessário, a loja já sabe o que procurar ao receber."
+      ],
+      "contras": [
+        "Defeito de peça sempre exige que o equipamento chegue a um técnico.",
+        "Testes demais em casa podem atrasar o conserto de um defeito evidente.",
+        "Exige tempo para gravar, anotar e responder às perguntas da loja."
+      ],
+      "titulo": "Tentar resolver por mensagem antes de despachar o computador"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Prazos: avise por escrito e não deixe para depois"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O Código de Defesa do Consumidor vale em qualquer estado. Segundo o Procon do Paraná, o prazo para reclamar de defeito aparente em produto durável, como um computador, é de 90 dias a partir da entrega. Se a loja não resolver o defeito em até 30 dias, o consumidor pode escolher entre a troca, a devolução do valor pago ou o abatimento no preço."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O mesmo órgão lembra que, na compra feita fora da loja, como pela internet ou por telefone, há sete dias para desistir. Por isso, avise o defeito por escrito assim que ele aparecer, e guarde a mensagem. Garantia oferecida pela loja ou pelo fabricante vem somada à da lei, como explica o artigo sobre [garantia de PC usado em outro estado](/blog/garantia-de-pc-comprado-em-campinas-usado-em-outro-estado)."
+    },
+    {
+      "tipo": "chamada",
+      "tema": "manutencao"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "O que mandar na primeira mensagem"
+    },
+    {
+      "tipo": "lista",
+      "ordenada": true,
+      "itens": [
+        "Seu nome, o número do pedido ou da nota fiscal e o número de série do equipamento.",
+        "Uma frase com o defeito e quando ele começou.",
+        "O que você estava fazendo e com que frequência acontece.",
+        "O vídeo ou a foto do problema, e o código de erro, se houver.",
+        "O que você já testou em casa."
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Com isso, a loja consegue responder na primeira troca de mensagens se dá para resolver à distância ou se o equipamento precisa voltar. Se precisar, combine por escrito como será o envio e embale o computador com o mesmo cuidado da chegada, de preferência na caixa original."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Como a Balão da Informática Anchieta atende quem está longe"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A Balão da Informática Anchieta é uma loja física de informática no Cambuí, em Campinas, que envia computadores e notebooks para todo o Brasil. O atendimento pelo WhatsApp é feito por pessoas da equipe, que podem ver o vídeo, ler o código de erro e orientar o próximo passo com você."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A loja tem [assistência técnica](/manutencao) no mesmo endereço, com diagnóstico, troca de peça e conserto, e monta [computadores sob medida](/montagempc) para quem compra à distância. Em uma linha: antes de despachar o computador, mande para a loja o relato, o vídeo e o código de erro."
+    }
+  ],
+  "perguntas": [
+    {
+      "pergunta": "Posso abrir o gabinete para ver o que aconteceu?",
+      "resposta": "O melhor é não abrir. Além do risco de choque em algumas partes, mexer por dentro pode dificultar a análise do defeito. Grave o problema e fale com a loja antes."
+    },
+    {
+      "pergunta": "Como gravar a tela do computador sem instalar nada?",
+      "resposta": "No Windows, a Ferramenta de Captura grava um vídeo da tela com o atalho tecla do Windows mais Shift mais R, segundo a Microsoft. A gravação fica na pasta Gravações de Tela."
+    },
+    {
+      "pergunta": "Qual o prazo para reclamar de defeito em computador?",
+      "resposta": "Para defeito aparente em produto durável, o prazo do Código de Defesa do Consumidor é de 90 dias a partir da entrega, segundo o Procon do Paraná. Avise por escrito e guarde a mensagem."
+    },
+    {
+      "pergunta": "Toda tela azul é defeito de peça?",
+      "resposta": "Não. Segundo a Microsoft, a causa pode ser uma peça, um driver ou um programa. Se o erro aparece uma vez e some após reiniciar, normalmente não é preciso fazer nada; se o mesmo código se repete, anote e avise a loja."
+    }
+  ],
+  "fontes": [
+    {
+      "nome": "Use Snipping Tool to capture screenshots — Microsoft Support",
+      "url": "https://support.microsoft.com/en-us/windows/apps/use-snipping-tool-to-capture-screenshots",
+      "data": "consultado em dezembro de 2026"
+    },
+    {
+      "nome": "Troubleshooting Windows unexpected restarts and stop code errors — Microsoft Support",
+      "url": "https://support.microsoft.com/en-us/windows/experience/performance-optimization/troubleshooting-windows-unexpected-restarts-and-stop-code-errors",
+      "data": "consultado em dezembro de 2026"
+    },
+    {
+      "nome": "Dicas e Direitos: Prazos para Reclamação — Procon-PR",
+      "url": "https://www.procon.pr.gov.br/Pagina/Dicas-e-Direitos-Prazos-para-Reclamacao",
+      "data": "consultado em dezembro de 2026"
+    }
+  ]
+}
