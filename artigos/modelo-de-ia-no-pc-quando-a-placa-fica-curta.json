@@ -1,0 +1,220 @@
+{
+  "slug": "modelo-de-ia-no-pc-quando-a-placa-fica-curta",
+  "titulo": "Modelo de IA no próprio PC: quando a placa fica curta e o que fazer",
+  "resumo": "Quando o modelo de IA não cabe na memória da placa de vídeo, parte vai para a RAM e fica lento. Veja como perceber e as saídas, da versão menor à troca de placa.",
+  "categoria": "ia",
+  "etiquetas": [
+    "ia local",
+    "placa de vídeo",
+    "memória",
+    "ollama",
+    "pc para ia"
+  ],
+  "capa": null,
+  "publicadoEm": "2026-12-13T18:00:00.000Z",
+  "formato": "highend",
+  "seo": {
+    "titulo": "Modelo de IA no PC: quando a placa fica curta"
+  },
+  "blocos": [
+    {
+      "tipo": "paragrafo",
+      "texto": "Você baixou um modelo de IA para rodar no próprio computador e ele responde devagar, palavra por palavra, mesmo com uma placa de vídeo boa. Na maioria das vezes, o motivo é simples: o modelo não coube inteiro na memória da placa, e o programa passou uma parte para a memória RAM e para o processador."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O engano comum é achar que a solução é sempre trocar a placa. Antes disso, há saídas que custam pouco ou nada: uma versão menor do mesmo modelo, uma janela de contexto mais curta ou um ajuste no programa. A troca de placa faz sentido quando o modelo que você precisa realmente não cabe, mesmo depois desses ajustes."
+    },
+    {
+      "tipo": "resumo",
+      "itens": [
+        "O sinal de placa curta é o modelo dividido entre a placa e o processador, o que o Ollama mostra no comando ollama ps.",
+        "Versões quantizadas, com menos bits por peso, ocupam bem menos memória com perda pequena de qualidade.",
+        "A janela de contexto também consome memória, e pode ser reduzida ou comprimida.",
+        "Quando nada disso basta, a saída é uma placa com mais memória, não uma placa mais rápida."
+      ]
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Como saber se a placa ficou curta"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O programa de IA mais usado para rodar modelos em casa, o Ollama, tem um comando que responde a essa pergunta. Segundo a documentação, ao digitar ollama ps no terminal, a coluna Processor mostra onde o modelo foi carregado. 100% GPU quer dizer que ele coube inteiro na placa; 100% CPU, que está todo na memória do sistema."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O caso intermediário é o que mais aparece: uma divisão como 48%/52% CPU/GPU, que a documentação cita como exemplo. Isso quer dizer que parte do modelo ficou na RAM. O computador funciona, mas cada palavra gerada depende do trecho que está fora da placa, e a velocidade costuma cair bastante em relação ao modelo inteiro na memória dela."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "No llama.cpp, o motor por trás de vários desses programas, a mesma ideia aparece na opção de camadas na placa, a --n-gpu-layers. Por padrão ela fica em automático, e outra opção, a --fit, ajusta as configurações para caber na memória disponível, deixando uma margem livre. Ou seja: o programa evita o erro, mas pode fazer isso jogando parte do trabalho para o processador."
+    },
+    {
+      "tipo": "tabela",
+      "colunas": [
+        "Coluna Processor",
+        "Onde está o modelo",
+        "O que esperar"
+      ],
+      "linhas": [
+        [
+          "100% GPU",
+          "Inteiro na memória da placa",
+          "A melhor velocidade que a placa oferece"
+        ],
+        [
+          "Divisão CPU/GPU",
+          "Parte na placa, parte na RAM",
+          "Funciona, mas mais devagar"
+        ],
+        [
+          "100% CPU",
+          "Todo na memória do sistema",
+          "Bem mais lento, depende do processador"
+        ]
+      ],
+      "titulo": "O que o ollama ps mostra e o que significa",
+      "colunaDestaque": 2,
+      "fonte": {
+        "nome": "Local FAQ — Ollama",
+        "url": "https://docs.ollama.com/faq"
+      }
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Primeira saída: uma versão menor do mesmo modelo"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Quase todo modelo aberto é distribuído em várias versões quantizadas. Quantizar é guardar cada peso do modelo com menos bits. A página do formato GGUF no Hugging Face, o site onde esses modelos ficam, lista os tipos: o F16 usa 16 bits por peso, o Q8_0 usa 8 bits e o Q4_K fica em cerca de 4,5 bits por peso."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Na prática, a conta aproximada é esta: a memória que os pesos ocupam acompanha o número de bits. Um arquivo em Q4_K ocupa pouco mais de um quarto do mesmo modelo em F16. É por isso que muita gente roda em casa modelos que, na versão completa, só caberiam em placas de servidor. O tamanho exato aparece na página de cada arquivo, antes de baixar."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Mas há um custo. Quanto menos bits, maior a perda de precisão, e a documentação do Ollama observa que o efeito varia conforme o modelo e a tarefa. Em geral, versões de 4 a 5 bits são o meio-termo mais usado; abaixo disso, a qualidade costuma cair de forma visível. Se a resposta piorar demais, volte um degrau antes de pensar em hardware."
+    },
+    {
+      "tipo": "pros-contras",
+      "pros": [
+        "Não custa nada: é só baixar outro arquivo do mesmo modelo.",
+        "Libera memória para o modelo caber inteiro na placa.",
+        "Costuma manter a qualidade aceitável nas versões de 4 a 5 bits."
+      ],
+      "contras": [
+        "Versões com poucos bits perdem precisão de forma perceptível.",
+        "O efeito varia de um modelo para outro e precisa ser conferido no uso.",
+        "Não resolve se o modelo que você precisa é grande demais até na versão menor."
+      ],
+      "titulo": "Usar uma versão quantizada em vez de trocar a placa"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Segunda saída: o contexto também ocupa a placa"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Além dos pesos, a placa guarda o contexto, que é a memória da conversa ou do documento que o modelo está lendo. Quanto maior a janela de contexto, mais memória ela consome. O Ollama usa por padrão uma janela de 4.096 tokens, e quem aumenta esse número para ler documentos longos pode ver o modelo deixar de caber."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A documentação do Ollama descreve dois ajustes. O primeiro é o Flash Attention, que reduz o uso de memória conforme o contexto cresce e é ligado automaticamente quando a placa permite. O segundo é comprimir o cache do contexto: no tipo q8_0, ele usa cerca de metade da memória do padrão f16, com perda de precisão que a própria documentação descreve como muito pequena."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Mas o ajuste tem limite. Se o seu uso é ler contratos, relatórios ou código extenso, o contexto grande é justamente o que você precisa, e cortar a janela tira a utilidade. Nesse caso, a conta tem de considerar os pesos e o contexto juntos, e a placa precisa de folga para os dois."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Terceira saída: memória do sistema e outros programas"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Quando o modelo divide a carga com o processador, a memória RAM passa a fazer parte do trabalho. Ter RAM suficiente evita que o Windows recorra ao disco, o que deixaria tudo ainda mais lento. O artigo sobre [quanta memória RAM você precisa](/blog/quanta-memoria-ram-voce-precisa-8-16-ou-32-gb) ajuda a dimensionar o sistema."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Outro ponto é o que mais está usando a placa. Jogos, editores de vídeo e até o navegador com aceleração ocupam memória dela. O Ollama, segundo a documentação, mantém o modelo carregado por cinco minutos depois do uso, e o comando ollama stop libera a memória na hora. O artigo sobre [jogar e rodar IA local no mesmo PC](/blog/jogar-e-rodar-ia-local-no-mesmo-pc-o-que-os-dois-usos-disputam) detalha essa disputa."
+    },
+    {
+      "tipo": "chamada",
+      "tema": "ia-local"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Quando a troca de placa é a resposta"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Se o modelo que você precisa não cabe nem na versão quantizada razoável, com o contexto que o trabalho pede, a saída é uma placa com mais memória. Para IA local, a quantidade de memória da placa pesa mais do que a velocidade dela, como explica o artigo sobre [PC para IA local com RTX](/blog/pc-para-ia-local-com-rtx-o-que-a-memoria-da-placa-decide)."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Antes de trocar, confira o resto da máquina: a fonte precisa aguentar a placa nova, o gabinete precisa ter espaço e a refrigeração precisa dar conta do uso prolongado. Modelos também ocupam bastante disco, e o artigo sobre [SSD em PC de IA local](/blog/ssd-em-pc-de-render-e-de-ia-local-espaco-de-trabalho) mostra como organizar esse espaço."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Como a Balão da Informática Anchieta ajuda nessa escolha"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A Balão da Informática Anchieta é uma loja física de informática no Cambuí, em Campinas, e envia computadores para todo o Brasil. A loja tem uma seleção de [computadores para rodar IA local](/ia-local) e de [máquinas de maior desempenho](/premium), e monta computador sob medida, com a placa escolhida pelo modelo que você quer usar."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Quem já tem o computador e quer saber se vale trocar só a placa pode conversar com a equipe pelo WhatsApp, levando o nome do modelo, o tamanho do arquivo e o que o ollama ps mostra. Em uma linha: tente a versão menor e o contexto certo primeiro; troque a placa quando o modelo que você precisa não couber de jeito nenhum."
+    },
+    {
+      "tipo": "chamada",
+      "tema": "montagem"
+    }
+  ],
+  "perguntas": [
+    {
+      "pergunta": "Como sei se o modelo está rodando na placa de vídeo?",
+      "resposta": "No Ollama, o comando ollama ps mostra a coluna Processor. 100% GPU indica que o modelo está inteiro na placa; uma divisão entre CPU e GPU indica que parte ficou na memória do sistema."
+    },
+    {
+      "pergunta": "Modelo quantizado é muito pior que o original?",
+      "resposta": "Depende do modelo e de quantos bits a versão usa. Versões de 4 a 5 bits costumam ser o meio-termo mais usado. Abaixo disso, a perda de qualidade tende a aparecer mais."
+    },
+    {
+      "pergunta": "Mais memória RAM resolve a falta de memória na placa?",
+      "resposta": "Ajuda o modelo a rodar dividido, sem recorrer ao disco, mas não deixa a velocidade igual à do modelo inteiro na placa. A RAM é um apoio, não substitui a memória da placa."
+    },
+    {
+      "pergunta": "Aumentar o contexto deixa o modelo mais pesado?",
+      "resposta": "Sim. A janela de contexto ocupa memória da placa além dos pesos do modelo. O Flash Attention e o cache comprimido reduzem esse gasto, segundo a documentação do Ollama."
+    },
+    {
+      "pergunta": "Duas placas de vídeo somam a memória para a IA?",
+      "resposta": "O Ollama pode espalhar um modelo entre várias placas quando ele não cabe em uma só, segundo a documentação. Mas a empresa diz que o melhor desempenho é com o modelo inteiro em uma placa, e duas placas pedem fonte e gabinete compatíveis."
+    }
+  ],
+  "fontes": [
+    {
+      "nome": "Local FAQ — Ollama",
+      "url": "https://docs.ollama.com/faq",
+      "data": "consultado em dezembro de 2026"
+    },
+    {
+      "nome": "llama.cpp HTTP Server README — ggml-org no GitHub",
+      "url": "https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md",
+      "data": "consultado em dezembro de 2026"
+    },
+    {
+      "nome": "GGUF — Hugging Face Hub documentation",
+      "url": "https://huggingface.co/docs/hub/gguf",
+      "data": "consultado em dezembro de 2026"
+    }
+  ]
+}
