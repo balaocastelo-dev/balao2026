@@ -67,6 +67,7 @@ async function paginas(): Promise<MetadataRoute.Sitemap> {
     '/iphone',
     '/android',
     '/acer-aspire-go-15',
+    '/kit-gamer',
     '/toner',
     '/livros',
     '/vitrine',
