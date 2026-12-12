@@ -2,6 +2,21 @@
   "versao": 1,
   "artigos": [
     {
+      "slug": "windows-11-atualizacoes-extras-dezembro-2026-iis-bluetooth",
+      "titulo": "Windows 11 ganha duas atualizações extras em dezembro: IIS e Bluetooth",
+      "resumo": "A Microsoft liberou em 10 e 11 de dezembro duas atualizações extras do Windows 11: uma fecha falha explorada no IIS, a outra volta as chamadas por Bluetooth.",
+      "categoria": "noticias",
+      "etiquetas": [
+        "windows 11",
+        "atualização",
+        "segurança",
+        "bluetooth"
+      ],
+      "capa": null,
+      "publicadoEm": "2026-12-13T15:00:00.000Z",
+      "minutos": 3
+    },
+    {
       "slug": "defeito-no-pc-comprado-a-distancia-como-relatar-para-a-loja",
       "titulo": "Defeito no PC comprado à distância: como relatar o problema para a loja",
       "resumo": "Seu PC comprado de outra cidade deu defeito? Veja o que anotar, como gravar o problema e o que mandar para a loja antes de despachar o computador de volta.",
@@ -2373,5 +2388,5 @@
       "minutos": 10
     }
   ],
-  "atualizadoEm": "2026-12-12T23:25:26.641Z"
+  "atualizadoEm": "2026-12-12T23:25:31.784Z"
 }

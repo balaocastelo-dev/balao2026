@@ -1,0 +1,101 @@
+{
+  "slug": "windows-11-atualizacoes-extras-dezembro-2026-iis-bluetooth",
+  "titulo": "Windows 11 ganha duas atualizações extras em dezembro: IIS e Bluetooth",
+  "resumo": "A Microsoft liberou em 10 e 11 de dezembro duas atualizações extras do Windows 11: uma fecha falha explorada no IIS, a outra volta as chamadas por Bluetooth.",
+  "categoria": "noticias",
+  "etiquetas": [
+    "windows 11",
+    "atualização",
+    "segurança",
+    "bluetooth"
+  ],
+  "capa": null,
+  "publicadoEm": "2026-12-13T15:00:00.000Z",
+  "seo": {
+    "titulo": "Windows 11: atualizações extras de dezembro (IIS e Bluetooth)"
+  },
+  "blocos": [
+    {
+      "tipo": "paragrafo",
+      "texto": "Depois da atualização mensal de 8 de dezembro de 2026, a Microsoft liberou mais duas atualizações fora do calendário para o Windows 11. A primeira, de 10 de dezembro, corrige uma falha de segurança no IIS, o servidor de sites do Windows, que já estava sendo usada em ataques. A segunda, de 11 de dezembro, resolve um defeito que impedia chamadas por fone Bluetooth."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "As duas são cumulativas, ou seja, trazem junto as correções de 8 de dezembro. Quem instalar a mais recente fica com tudo de uma vez, e a Microsoft lembra que a proteção só vale depois de reiniciar o computador."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "O que a Microsoft anunciou"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A atualização de 10 de dezembro, a KB5143579, vale para o Windows 11 nas versões 24H2, 25H2 e 26H2. Segundo a página da Microsoft, ela fecha a falha CVE-2026-105519, que permitia a um invasor, sem senha, contornar restrições de acesso de aplicações hospedadas no IIS. O guia de segurança da empresa marca a falha como crítica, já divulgada publicamente e já explorada."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A Microsoft explica que o ataque só funciona quando a aplicação usa um tipo específico de login do ASP.NET, a ferramenta usada para criar sites no Windows. Nesses casos, conforme a configuração, o invasor pode expor dados, abrir funções protegidas, derrubar o serviço ou, no pior cenário, executar código no servidor. A SecurityWeek informa que a agência de segurança dos Estados Unidos incluiu a falha na lista de falhas exploradas."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A atualização de 11 de dezembro, a KB5143899, não é de segurança. Ela corrige um problema que surgiu com a atualização de 8 de dezembro: alguns computadores pareavam com o celular, mas não conseguiam fazer nem receber chamadas pelo perfil de viva-voz do Bluetooth, inclusive no aplicativo Vincular ao Celular. Caixas de som e fones usados só para ouvir não foram afetados, segundo a Microsoft."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "O que isso muda para você"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "**Para quem usa o computador em casa:** o IIS não vem ligado por padrão no Windows 11, como lembra o site TechSpot, então o risco da falha é baixo para a maioria. Ainda assim, a Microsoft recomenda instalar. Abra Configurações, Windows Update, clique em Verificar se há atualizações e reinicie quando for pedido."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "**Para quem atende chamadas pelo computador:** se o fone Bluetooth parou de funcionar em ligações depois da atualização de dezembro, a KB5143899 é a correção. Ela chega sozinha pelo Windows Update. Se o problema continuar depois de instalada, vale conferir o pareamento e o driver, e o guia sobre [Windows Update parado](/blog/windows-update-parado-esperar-ou-reiniciar) ajuda se a instalação travar."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "**Para empresas com servidor Windows:** quem hospeda sites ou sistemas internos no IIS deve tratar a atualização como urgente, começando pelos servidores expostos à internet. A Microsoft também orienta conferir sinais de invasão. Se a empresa não tem quem cuide disso, a [assistência técnica](/manutencao) pode ajudar a verificar se os computadores estão recebendo as atualizações."
+    },
+    {
+      "tipo": "chamada",
+      "tema": "manutencao"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "O que ainda não se sabe"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A Microsoft não informou quantos servidores foram atacados nem quem está por trás das invasões. Também segue em aberto um problema conhecido que afeta a sincronização de arquivos pelo Autodesk Desktop Connector, usado com o Revit; a empresa diz que está investigando. A Balão da Informática Anchieta, no Cambuí, em Campinas, atende atualização, diagnóstico e upgrade, e vende [computadores](/categoria/computadores) novos e seminovos. Em uma linha: deixe o Windows Update terminar e reinicie o computador."
+    }
+  ],
+  "fontes": [
+    {
+      "nome": "December 10, 2026 — KB5143579 (OS Builds 26300.10251, 26200.10251 and 26100.10251) Out-of-band — Microsoft Support",
+      "url": "https://support.microsoft.com/help/5143579",
+      "data": "publicado em 10 de dezembro de 2026"
+    },
+    {
+      "nome": "December 11, 2026 — KB5143899 (OS Builds 26300.10253, 26200.10253 and 26100.10253) Out-of-band — Microsoft Support",
+      "url": "https://support.microsoft.com/help/5143899",
+      "data": "publicado em 11 de dezembro de 2026"
+    },
+    {
+      "nome": "CVE-2026-105519, Microsoft Internet Information Services Remote Code Execution Vulnerability — Microsoft Security Response Center",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105519",
+      "data": "publicado em 10 de dezembro de 2026"
+    },
+    {
+      "nome": "Microsoft Ships Out-of-Band Fix for Another Exploited IIS Flaw — SecurityWeek",
+      "url": "https://www.securityweek.com/microsoft-ships-out-of-band-fix-for-another-exploited-iis-flaw/",
+      "data": "publicado em 11 de dezembro de 2026"
+    },
+    {
+      "nome": "Microsoft issues emergency IIS fix days after Patch Tuesday — TechSpot",
+      "url": "https://www.techspot.com/news/114931-microsoft-issues-emergency-iis-fix-days-after-patch.html",
+      "data": "publicado em 11 de dezembro de 2026"
+    }
+  ]
+}
