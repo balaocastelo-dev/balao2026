@@ -13,11 +13,15 @@ import {
   HORARIO,
   INSTAGRAM,
   INSTAGRAM_NOME,
+  linkDoModelo,
+  linkDoSetup,
   LOJA,
   MIDIA,
+  MODELOS,
   PARCELA_FORMATADA,
   PARCELAS,
   PRECO_A_VISTA_FORMATADO,
+  reais,
   TELEFONE_LOJA,
   TELEFONE_WHATSAPP,
   TEMPO_DE_CASA,
@@ -25,6 +29,7 @@ import {
   WHATSAPP,
   YOUTUBE,
   YOUTUBE_NOME,
+  type ModeloPronto,
 } from "./dados";
 import estilos from "./kit-gamer.module.css";
 
@@ -315,6 +320,133 @@ function Provas() {
   );
 }
 
+const WHATS_VERDE =
+  "mt-5 inline-flex min-h-12 w-full items-center justify-center gap-2 bg-[#25D366] px-4 py-3 text-center text-sm font-black text-[#04210f] transition hover:bg-[#1ebe5a] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#00E5FF]";
+
+const ABAS = [
+  { id: "todos", rotulo: "Todos (8)" },
+  { id: "gamer", rotulo: "PCs Gamer (6)" },
+  { id: "office", rotulo: "PCs Office Completos (2)" },
+] as const;
+
+function CartaoModelo({ modelo }: { modelo: ModeloPronto }) {
+  const cor = modelo.grupo === "gamer" ? "#00E5FF" : "#FF2BD6";
+  return (
+    <article className="flex h-full flex-col border-t-2 pt-5" style={{ borderColor: cor }}>
+      <p className="text-[11px] font-black uppercase tracking-[0.14em]" style={{ color: cor }}>
+        PRONTA ENTREGA HOJE • REVISADO COM GARANTIA
+      </p>
+      <h3 className="mt-3 text-2xl font-black leading-tight text-white">{modelo.nome}</h3>
+      <ul className="mt-4 space-y-1.5">
+        {modelo.specs.map((spec) => (
+          <li key={spec} className="text-sm font-bold leading-snug text-[#D5DDE8]">
+            {spec}
+          </li>
+        ))}
+      </ul>
+      {modelo.nota ? <p className="mt-4 text-sm font-bold leading-relaxed text-white">{modelo.nota}</p> : null}
+      <p className="mt-5 text-3xl font-black leading-none tracking-tight text-white">{reais(modelo.aVista)}</p>
+      <p className="mt-2 text-sm font-bold text-[#E7EDF5]">à vista ou 12x de {reais(modelo.parcela)} sem juros</p>
+      {modelo.setup ? (
+        <div className="mt-4 border-l-2 border-[#C084FC] pl-3">
+          <p className="text-xs font-black uppercase tracking-[0.14em] text-[#C084FC]">+ Deixe seu Setup Completo</p>
+          <p className="mt-1 text-sm font-bold leading-relaxed text-[#E7EDF5]">
+            +{reais(modelo.setup.valor)} com 1 ano de garantia: {modelo.setup.itens}.
+          </p>
+          <a
+            href={linkDoSetup(modelo)}
+            target="_blank"
+            rel="noopener noreferrer"
+            data-whatsapp-origem="Kit Gamer Completo"
+            data-conversion-product={`${modelo.nome} com setup`}
+            className="mt-2 inline-flex text-sm font-black text-[#25D366] underline decoration-[#25D366]/50 underline-offset-2"
+          >
+            Pedir com o setup no WhatsApp
+          </a>
+        </div>
+      ) : null}
+      <a
+        href={linkDoModelo(modelo.nome, modelo.aVista, modelo.parcela)}
+        target="_blank"
+        rel="noopener noreferrer"
+        data-whatsapp-origem="Kit Gamer Completo"
+        data-conversion-product={modelo.nome}
+        aria-label={`Quero o ${modelo.nome} por ${reais(modelo.aVista)} no WhatsApp`}
+        className={WHATS_VERDE}
+      >
+        <MessageCircle className="h-5 w-5 shrink-0" aria-hidden />
+        Quero este no WhatsApp
+      </a>
+    </article>
+  );
+}
+
+function VitrineProntaEntrega() {
+  const [filtro, setFiltro] = useState<(typeof ABAS)[number]["id"]>("todos");
+  const lista = MODELOS.filter((modelo) => filtro === "todos" || modelo.grupo === filtro);
+  const gamer = lista.filter((modelo) => modelo.grupo === "gamer");
+  const office = lista.filter((modelo) => modelo.grupo === "office");
+
+  return (
+    <section className="border-t border-white/10" aria-labelledby="titulo-modelos" id="modelos">
+      <div className="mx-auto max-w-7xl px-4 py-14 sm:px-6 sm:py-16 lg:px-8">
+        <h2 id="titulo-modelos" className="text-2xl font-black tracking-tight sm:text-4xl">
+          Modelos Exatos à Pronta Entrega Hoje
+        </h2>
+        <p className="mt-3 max-w-3xl text-base leading-relaxed text-[#D5DDE8]">
+          O anúncio do topo é o Kit Gamer Completo (PC, monitor de 21&quot; e teclado e mouse) por {PRECO_A_VISTA_FORMATADO}.
+          Aqui estão as máquinas montadas na loja, cada uma com o preço dela.
+        </p>
+        <div className="mt-6 flex flex-col gap-2 sm:flex-row" role="tablist" aria-label="Filtrar modelos">
+          {ABAS.map((aba) => {
+            const ativa = filtro === aba.id;
+            return (
+              <button
+                key={aba.id}
+                type="button"
+                role="tab"
+                aria-selected={ativa}
+                onClick={() => setFiltro(aba.id)}
+                className={`min-h-11 px-4 text-sm font-black ${
+                  ativa ? "bg-[#00E5FF] text-[#041016]" : "border border-white/20 text-white"
+                }`}
+              >
+                {aba.rotulo}
+              </button>
+            );
+          })}
+        </div>
+
+        {gamer.length > 0 ? (
+          <div className="mt-10" id="pcs-gamer">
+            <h3 className="text-lg font-black text-white">PCs Gamer ({gamer.length})</h3>
+            <p className="mt-2 max-w-3xl text-sm font-bold leading-relaxed text-[#C5CEDB]">
+              Gabinete aquário preto com vidro e fans RGB. Windows 11 Trial e Office 2019 Trial. O preço é do desktop.
+              O setup completo é opcional.
+            </p>
+            <div className="mt-8 grid gap-10 lg:grid-cols-3 lg:gap-8">
+              {gamer.map((modelo) => (
+                <CartaoModelo key={modelo.id} modelo={modelo} />
+              ))}
+            </div>
+          </div>
+        ) : null}
+
+        {office.length > 0 ? (
+          <div className="mt-14" id="pcs-office">
+            <h3 className="text-lg font-black text-white">PCs Office Completos ({office.length})</h3>
+            <div className="mt-8 grid gap-10 lg:grid-cols-2 lg:gap-8">
+              {office.map((modelo) => (
+                <CartaoModelo key={modelo.id} modelo={modelo} />
+              ))}
+            </div>
+          </div>
+        ) : null}
+      </div>
+    </section>
+  );
+}
+
 export default function KitGamerLanding() {
   return (
     <div className="bg-[#05060c] pb-28 text-white antialiased md:pb-0">
@@ -443,6 +575,8 @@ export default function KitGamerLanding() {
           </BotaoWhats>
         </div>
       </section>
+
+      <VitrineProntaEntrega />
 
       <section className="border-t border-white/10" aria-labelledby="titulo-videos" id="videos">
         <div className="mx-auto max-w-7xl px-4 py-14 sm:px-6 sm:py-16 lg:px-8">

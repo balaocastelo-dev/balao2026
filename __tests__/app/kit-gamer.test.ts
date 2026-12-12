@@ -4,7 +4,7 @@ import path from "node:path";
 import { describe, expect, it } from "vitest";
 import { NextRequest } from "next/server";
 import { slugReservado } from "@/lib/vendedor-slug";
-import { PARCELA_FORMATADA, PRECO_A_VISTA_FORMATADO } from "@/app/kit-gamer/dados";
+import { linkDoModelo, MODELOS, PARCELA_FORMATADA, PRECO_A_VISTA_FORMATADO, reais } from "@/app/kit-gamer/dados";
 
 const raiz = path.resolve(__dirname, "../..");
 
@@ -75,5 +75,48 @@ describe("landing /kit-gamer", () => {
     expect(landing).toContain("pague na entrega");
     expect(landing).toContain("Retire hoje na loja");
     expect(landing).toContain("Pronta entrega em estoque");
+  });
+
+  it("trava os 8 modelos à pronta entrega, sem inventar peça", () => {
+    expect(MODELOS).toHaveLength(8);
+    expect(MODELOS.filter((m) => m.grupo === "gamer")).toHaveLength(6);
+    expect(MODELOS.filter((m) => m.grupo === "office")).toHaveLength(2);
+
+    const porId = Object.fromEntries(MODELOS.map((m) => [m.id, m]));
+    expect(reais(porId.zyon.aVista)).toBe("R$ 1.999,00");
+    expect(porId.zyon.parcela).toBe(199);
+    expect(porId.zyon.setup?.valor).toBe(999);
+    expect(porId.zyon.specs.join(" ")).toContain("GT 730 4GB");
+    expect(porId.zyon.specs.join(" ")).toContain("Office 2019");
+
+    expect(reais(porId.noel.aVista)).toBe("R$ 2.199,00");
+    expect(porId.noel.specs.join(" ").toLowerCase()).not.toContain("placa de vídeo");
+    expect(reais(porId.flash.aVista)).toBe("R$ 2.499,00");
+    expect(porId.flash.setup?.valor).toBe(799);
+    expect(porId.flash.setup?.itens).toContain("Monitor 19\"");
+    expect(reais(porId.kayn.aVista)).toBe("R$ 3.299,00");
+    expect(porId.kayn.specs.join(" ")).toContain("GTX 1050 Ti");
+    expect(reais(porId.saturno.aVista)).toBe("R$ 3.499,00");
+    expect(porId.saturno.specs.join(" ")).toContain("RX 550");
+    expect(reais(porId.yone.aVista)).toBe("R$ 3.999,00");
+    expect(porId.yone.parcela).toBe(399);
+    expect(porId.yone.specs.join(" ").toLowerCase()).not.toContain("placa de vídeo");
+
+    expect(reais(porId["office-i5"].aVista)).toBe("R$ 2.399,00");
+    expect(porId["office-i5"].parcela).toBe(239);
+    expect(porId["office-i5"].nota).toContain("12 meses de garantia");
+    expect(porId["office-i7"].aVista).toBe(2999);
+    expect(porId["office-i7"].specs.join(" ")).toContain("Fonte 200W");
+    expect(porId["office-i5"].setup).toBeUndefined();
+
+    const link = linkDoModelo(porId.zyon.nome, porId.zyon.aVista, porId.zyon.parcela);
+    const texto = decodeURIComponent(link.split("text=")[1]);
+    expect(link.startsWith("https://wa.me/5519987510267?text=")).toBe(true);
+    expect(texto).toContain("Desktop Gamer ZYON");
+    expect(texto).toContain("R$ 1.999,00");
+    expect(landing).toContain("Modelos Exatos à Pronta Entrega Hoje");
+    expect(landing).toContain("PRONTA ENTREGA HOJE • REVISADO COM GARANTIA");
+    expect(landing).toContain("PCs Gamer (6)");
+    expect(landing).toContain("PCs Office Completos (2)");
   });
 });
