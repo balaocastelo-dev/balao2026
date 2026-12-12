@@ -46,7 +46,7 @@ describe("landing /kit-gamer", () => {
     expect(ler("app/sitemap.ts")).toContain("'/kit-gamer'");
   });
 
-  it("mostra os quatro vídeos reais, a entrega de hoje e as redes oficiais", () => {
+  it("mostra os quatro vídeos reais, as fotos da loja e as redes oficiais", () => {
     for (const arquivo of [
       "public/kit-gamer/videos/enzo.mp4",
       "public/kit-gamer/videos/enzo-poster.jpg",
@@ -56,11 +56,25 @@ describe("landing /kit-gamer", () => {
       "public/kit-gamer/videos/tour-poster.jpg",
       "public/kit-gamer/videos/vitrine.mp4",
       "public/kit-gamer/videos/vitrine-poster.jpg",
-      "public/images/kit-gamer/hero.webp",
-      "public/images/kit-gamer/hero-og.jpg",
+      "public/images/kit-gamer/real/hero.jpg",
+      "public/images/kit-gamer/real/zyon.jpg",
+      "public/images/kit-gamer/real/noel.jpg",
+      "public/images/kit-gamer/real/flash.jpg",
+      "public/images/kit-gamer/real/kayn.jpg",
+      "public/images/kit-gamer/real/saturno.jpg",
+      "public/images/kit-gamer/real/yone.jpg",
+      "public/images/kit-gamer/real/office-i5.jpg",
+      "public/images/kit-gamer/real/office-i7.jpg",
     ]) {
       expect(fs.existsSync(path.join(raiz, arquivo)), arquivo).toBe(true);
     }
+    expect(landing).toContain("/images/kit-gamer/real/hero.jpg");
+    expect(landing).toContain("/logo.png");
+    expect(landing).not.toContain("hero.webp");
+    expect(landing).not.toContain("hero-og");
+    expect(landing).not.toContain("hero-kit-gamer");
+    expect(pagina).toContain("/images/kit-gamer/real/hero.jpg");
+    expect(pagina).not.toContain("hero-og.jpg");
     expect(landing).toContain("enzo.mp4");
     expect(landing).toContain("cliente.mp4");
     expect(landing).toContain("tour.mp4");
@@ -68,13 +82,15 @@ describe("landing /kit-gamer", () => {
     expect(dados).toContain('VIDEOS_DIR = "/kit-gamer/videos"');
     expect(landing).toContain("playsInline");
     expect(landing).toContain('preload="none"');
-    expect(landing).toContain("Quero um PC assim no WhatsApp");
+    expect(landing).toContain("Falar com a loja no WhatsApp");
+    expect(landing).toContain("Quero o meu no WhatsApp");
+    expect(landing).toContain("Chamar no WhatsApp");
     expect(dados).toContain("https://www.instagram.com/balaoanchieta/");
     expect(dados).toContain("https://www.youtube.com/@balaodainformatica_anchieta");
     expect(dados).toContain("https://g.page/r/CRDiroCe65RREAE/review");
-    expect(landing).toContain("pague na entrega");
-    expect(landing).toContain("Retire hoje na loja");
-    expect(landing).toContain("Pronta entrega em estoque");
+    expect(landing).toContain("Retire hoje ou receba no mesmo dia em Campinas");
+    expect(landing).toContain("bg-white");
+    expect(landing).not.toContain("#05060c");
   });
 
   it("trava os 8 modelos à pronta entrega, sem inventar peça", () => {
@@ -114,9 +130,13 @@ describe("landing /kit-gamer", () => {
     expect(link.startsWith("https://wa.me/5519987510267?text=")).toBe(true);
     expect(texto).toContain("Desktop Gamer ZYON");
     expect(texto).toContain("R$ 1.999,00");
-    expect(landing).toContain("Modelos Exatos à Pronta Entrega Hoje");
-    expect(landing).toContain("PRONTA ENTREGA HOJE • REVISADO COM GARANTIA");
-    expect(landing).toContain("PCs Gamer (6)");
-    expect(landing).toContain("PCs Office Completos (2)");
+    expect(landing).toContain("Modelos à pronta entrega");
+    expect(landing).toContain("Montados e testados na nossa loja.");
+    expect(landing).toContain("PCs Gamer (${nGamer})");
+    expect(landing).toContain("Office (${nOffice})");
+    expect(landing).toContain("Todos (${MODELOS.length})");
+    expect(landing).toContain("/images/kit-gamer/real/zyon.jpg");
+    expect(landing).toContain("/images/kit-gamer/real/office-i7.jpg");
+    expect(landing).toContain("aspect-square");
   });
 });

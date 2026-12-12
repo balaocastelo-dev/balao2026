@@ -95,6 +95,8 @@ certificados", "uma das maiores redes do Brasil", "Inscrição Estadual 000.000.
 (sac@balaodainformatica.com.br), depoimentos inventados da página Apple, laboratório de sala limpa na
 recuperação de dados, percentuais e prazos da consignação, preços no texto.
 
+A landing de anúncio `/kit-gamer` não usa este molde. Visual, fotos reais e preços: `docs/kit-gamer.md`.
+
 ## Para conferir com o Thiago
 
 - A página `/wendell/apple` diz que a assistência é especializada e independente, sem falar em nome do fabricante.
