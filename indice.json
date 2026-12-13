@@ -2,6 +2,21 @@
   "versao": 1,
   "artigos": [
     {
+      "slug": "firefox-162-corrige-114-falhas-de-seguranca",
+      "titulo": "Firefox 162 corrige 114 falhas de segurança: hora de atualizar",
+      "resumo": "A Mozilla lançou o Firefox 162 em 8 de dezembro com 114 correções de segurança, 61 de impacto alto. Veja como atualizar e o que fazer se o navegador travar.",
+      "categoria": "noticias",
+      "etiquetas": [
+        "segurança",
+        "navegador",
+        "atualização",
+        "windows"
+      ],
+      "capa": null,
+      "publicadoEm": "2026-12-14T15:00:00.000Z",
+      "minutos": 2
+    },
+    {
       "slug": "notebook-para-receber-em-casa-o-que-a-ficha-nao-mostra",
       "titulo": "Notebook para receber em casa: o que a ficha não mostra",
       "resumo": "Processador, memória e SSD estão na ficha. Teclado, tela, carregador e upgrade, não. Veja o que perguntar antes de comprar um notebook que vai chegar pelo correio.",
@@ -2453,5 +2468,5 @@
       "minutos": 10
     }
   ],
-  "atualizadoEm": "2026-12-13T23:30:56.284Z"
+  "atualizadoEm": "2026-12-13T23:31:01.557Z"
 }

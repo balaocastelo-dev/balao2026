@@ -1,0 +1,83 @@
+{
+  "slug": "firefox-162-corrige-114-falhas-de-seguranca",
+  "titulo": "Firefox 162 corrige 114 falhas de segurança: hora de atualizar",
+  "resumo": "A Mozilla lançou o Firefox 162 em 8 de dezembro com 114 correções de segurança, 61 de impacto alto. Veja como atualizar e o que fazer se o navegador travar.",
+  "categoria": "noticias",
+  "etiquetas": [
+    "segurança",
+    "navegador",
+    "atualização",
+    "windows"
+  ],
+  "capa": null,
+  "publicadoEm": "2026-12-14T15:00:00.000Z",
+  "blocos": [
+    {
+      "tipo": "paragrafo",
+      "texto": "A Mozilla liberou o **Firefox 162** em 8 de dezembro de 2026. O boletim de segurança da empresa lista **114 falhas corrigidas** nesta versão: 61 de impacto alto, 33 de impacto moderado e 20 de impacto baixo. Nenhuma aparece como crítica, a classificação mais grave da Mozilla, e o boletim não menciona ataques em andamento. Mesmo assim, a atualização vale para todo mundo que usa o navegador."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "O que a Mozilla publicou"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Segundo o boletim MFSA 2026-136, as falhas ficam em partes variadas do navegador, como o desenho de gráficos na página, o cache de rede, o banco de dados local e o isolamento entre sites. Várias são do tipo que permite escapar da área protegida do navegador, a chamada sandbox, que existe justamente para conter um site malicioso. Parte delas foi relatada pela equipe de segurança da OpenAI."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "No mesmo dia, a Mozilla publicou correções para as versões de suporte estendido, o **Firefox ESR 153.9** e o **ESR 115.47**, usadas principalmente em empresas, e para o **Thunderbird 162**, o programa de e-mail da fundação. As notas da versão 162 também trazem novidades menores, como a importação de favoritos do navegador Arc."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "As notas listam um problema ainda sem solução: alguns usuários de Windows podem ver o Firefox parar de responder ao abrir, depois de atualizar para a versão 162. A Mozilla diz que está investigando o caso. O boletim não informa quantos computadores são afetados."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "O que isso muda para você"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "**Se você usa o Firefox**, atualize. Abra o menu, vá em Ajuda e depois em Sobre o Firefox: o navegador procura a versão nova, baixa e pede para reiniciar. Ao final, a janela deve mostrar a versão 162. Em computador da empresa, a atualização pode depender da equipe de informática, que costuma usar a versão ESR."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "**Se o Firefox travar ao abrir depois da atualização**, não reinstale o sistema nem apague o perfil do navegador às pressas, porque o perfil guarda favoritos e senhas salvas. Reinicie o computador e tente de novo. Se continuar, use outro navegador enquanto a Mozilla não publica a correção, e acompanhe as notas da versão."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "**Se você usa outro navegador**, a lição é a mesma: navegador desatualizado é uma das portas mais comuns para ataque. O Chrome também recebeu um pacote grande de correções neste mês, como contamos no artigo sobre o [Chrome 159](/blog/chrome-159-corrige-273-falhas-de-seguranca). Deixar a atualização automática ligada resolve a maior parte do problema."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "**Se o computador está lento demais para atualizar** ou o navegador trava mesmo depois das tentativas, o problema pode estar no sistema ou no disco, e não no Firefox. A [assistência técnica](/manutencao) da Balão da Informática Anchieta, no Cambuí, em Campinas, faz o diagnóstico e indica o que precisa ser corrigido."
+    },
+    {
+      "tipo": "chamada",
+      "tema": "manutencao"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A decisão em uma linha: atualize o Firefox para a versão 162 hoje e, se ele travar ao abrir, use outro navegador até a correção sair."
+    }
+  ],
+  "fontes": [
+    {
+      "nome": "Security Vulnerabilities fixed in Firefox 162 (MFSA 2026-136) — Mozilla",
+      "url": "https://www.mozilla.org/en-US/security/advisories/mfsa2026-136/",
+      "data": "8 de dezembro de 2026"
+    },
+    {
+      "nome": "Firefox 162.0 Release Notes — Mozilla",
+      "url": "https://www.firefox.com/en-US/firefox/162.0/releasenotes/",
+      "data": "8 de dezembro de 2026"
+    },
+    {
+      "nome": "Mozilla Foundation Security Advisories — Mozilla",
+      "url": "https://www.mozilla.org/en-US/security/advisories/",
+      "data": "consultado em dezembro de 2026"
+    }
+  ]
+}
