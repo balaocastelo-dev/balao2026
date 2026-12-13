@@ -1,0 +1,250 @@
+{
+  "slug": "notebook-para-receber-em-casa-o-que-a-ficha-nao-mostra",
+  "titulo": "Notebook para receber em casa: o que a ficha não mostra",
+  "resumo": "Processador, memória e SSD estão na ficha. Teclado, tela, carregador e upgrade, não. Veja o que perguntar antes de comprar um notebook que vai chegar pelo correio.",
+  "categoria": "guias",
+  "etiquetas": [
+    "compra à distância",
+    "notebook",
+    "envio",
+    "seminovos"
+  ],
+  "capa": null,
+  "publicadoEm": "2026-12-14T12:00:00.000Z",
+  "formato": "brasil",
+  "blocos": [
+    {
+      "tipo": "paragrafo",
+      "texto": "Você mora fora de Campinas, encontrou um notebook que parece certo e vai comprar sem pegar o aparelho na mão. A ficha técnica mostra o processador, a memória e o SSD, e tudo parece bater com o que você precisa. Só que o notebook vai chegar em casa pronto, e algumas coisas que mais pesam no dia a dia não aparecem nessa ficha."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O engano comum é achar que dois notebooks com a mesma configuração são iguais. Não são. O teclado pode não ter o Ç, a tela pode ser escura para usar perto da janela, a memória pode estar soldada e o carregador pode ser de um tipo que você não tem em casa. Tudo isso se resolve com perguntas certas antes de pagar."
+    },
+    {
+      "tipo": "resumo",
+      "itens": [
+        "Pergunte o **padrão do teclado** (ABNT2 tem a tecla Ç) e peça uma foto dele.",
+        "Na tela, a resolução não basta: pergunte o **tipo de painel** e o brilho informado pelo fabricante.",
+        "Confirme se a memória é **soldada ou em pente**, e se sobra encaixe para o SSD: isso decide o upgrade.",
+        "Confira o **carregador**: potência e tipo de conector, porque nem todo carregador USB-C serve."
+      ]
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "O teclado: o detalhe que só aparece quando você digita"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Muitos notebooks vendidos no Brasil vêm com teclado no padrão ABNT2, que tem a tecla Ç e os acentos no lugar que o brasileiro espera. Aparelhos importados ou de outros lotes podem vir no padrão americano, sem o Ç. Dá para usar, mas quem digita muito sente a diferença todos os dias, e a troca do teclado depois custa tempo."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Peça uma foto do teclado inteiro, de cima, com boa luz. Confira a tecla Ç ao lado do L, o formato da tecla Enter e se há teclado numérico, se você usa planilha. Pergunte também se o teclado tem iluminação, caso você trabalhe à noite. Mas não se apegue à foto de anúncio: peça a do aparelho que vai ser enviado."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "A tela: resolução é só o começo"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A ficha costuma dizer o tamanho e a resolução, como 15,6 polegadas e Full HD. O que ela muitas vezes não diz é o tipo de painel e o brilho. Painéis IPS e OLED costumam ter cores mais fiéis e ângulo de visão melhor que painéis TN. O brilho, medido em nits, diz se a tela aguenta um ambiente claro."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Pergunte o tipo de painel e o brilho que o fabricante informa para aquele modelo exato. Se o notebook é seminovo, peça uma foto da tela ligada em fundo branco e outra em fundo preto: manchas, pontos e áreas mais claras nas bordas aparecem assim. O artigo sobre [mancha na tela do notebook](/blog/tela-do-notebook-com-mancha-defeito-ou-pressao) mostra o que é defeito e o que é normal."
+    },
+    {
+      "tipo": "tabela",
+      "colunas": [
+        "A ficha mostra",
+        "O que ela não mostra",
+        "O que pedir na conversa"
+      ],
+      "linhas": [
+        [
+          "Processador e geração",
+          "Se o notebook esquenta e faz barulho no uso pesado",
+          "Como o modelo se comporta em uso contínuo"
+        ],
+        [
+          "Memória: 8 GB, 16 GB",
+          "Se é soldada ou em pente, e se há encaixe livre",
+          "Foto ou confirmação de quantos encaixes existem"
+        ],
+        [
+          "SSD e capacidade",
+          "Se há segundo encaixe para outro SSD",
+          "Confirmação do encaixe livre"
+        ],
+        [
+          "Tamanho e resolução da tela",
+          "Tipo de painel e brilho",
+          "Tipo de painel e foto da tela ligada"
+        ],
+        [
+          "Teclado",
+          "Padrão ABNT2 ou americano",
+          "Foto do teclado do aparelho enviado"
+        ],
+        [
+          "Bateria",
+          "Estado atual, no caso de seminovo",
+          "Relatório de bateria do Windows"
+        ]
+      ],
+      "titulo": "O que a ficha diz e o que perguntar",
+      "colunaDestaque": 2
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Memória, SSD e o upgrade que você talvez queira fazer"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Em muitos notebooks finos, a memória vem soldada na placa e não pode ser ampliada. Em outros, há um ou dois encaixes de pente. Se hoje você compra com 8 GB e pensa em ir para 16 GB depois, essa diferença decide se o plano é possível. Quem mora longe da loja também se poupa de descobrir isso só na hora do upgrade."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O mesmo vale para o armazenamento. Alguns modelos têm um segundo encaixe para SSD, e isso facilita aumentar o espaço sem trocar o disco do sistema. Pergunte quantos encaixes de memória e de SSD o modelo tem e quantos estão livres. Mas lembre: ampliar depois exige abrir o notebook, o que é trabalho para a assistência."
+    },
+    {
+      "tipo": "destaque",
+      "tom": "atencao",
+      "texto": "Em notebook seminovo, peça à loja o relatório de bateria do Windows, que compara a capacidade de fábrica com a capacidade atual. A bateria é a peça que mais se desgasta com o uso, e o número da ficha vale para a bateria nova, não para a que está no aparelho.",
+      "titulo": "Seminovo pede o relatório de bateria"
+    },
+    {
+      "tipo": "chamada",
+      "tema": "notebooks"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Carregador e portas: o que vai ligar no notebook em casa"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A ficha diz que há uma porta USB-C, mas não diz tudo o que ela faz. Em alguns notebooks ela carrega a bateria, liga um monitor e transfere dados; em outros, só transfere dados. O USB-IF, entidade que mantém o padrão USB, explica que a especificação USB Power Delivery permite entregar até 240 W pelo cabo USB-C, desde a revisão 3.1."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Na prática, isso quer dizer que carregadores USB-C variam muito de potência. Pergunte qual carregador vem na caixa, qual a potência dele e se o notebook aceita carregar por USB-C. Se você pretende usar o carregador do celular numa emergência, saiba que ele costuma ter potência menor e pode carregar devagar ou não carregar. O artigo sobre [o carregador do notebook](/blog/como-saber-se-o-carregador-do-notebook-e-o-problema) ajuda a separar defeito de incompatibilidade."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Nas portas, conte o que você liga todo dia: mouse, pen drive, monitor, cabo de rede, cartão de memória. Notebook fino costuma ter menos portas e pede adaptador. E, se a internet de casa é sem fio, pergunte o padrão do Wi-Fi. No Windows, o comando netsh wlan show drivers mostra se a placa é Wi-Fi 6 ou Wi-Fi 7, conforme o Suporte da Microsoft."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Novo ou seminovo, escolhido sem ver"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O notebook novo chega lacrado e com a ficha do fabricante como referência, o que simplifica a conferência. O seminovo pode trazer uma configuração melhor pelo mesmo uso, mas cada aparelho tem a sua história. Por isso, no seminovo, as fotos do aparelho real e o relatório de bateria pesam mais do que qualquer ficha."
+    },
+    {
+      "tipo": "pros-contras",
+      "pros": [
+        "Pode trazer uma configuração mais forte para o mesmo tipo de uso.",
+        "Fotos e relatórios do aparelho real mostram exatamente o que vai chegar.",
+        "A loja pode testar o aparelho antes de embalar."
+      ],
+      "contras": [
+        "Bateria e tela já têm uso, e isso muda de aparelho para aparelho.",
+        "Pede mais perguntas e mais fotos na conversa.",
+        "Detalhes estéticos, como riscos, só aparecem bem em foto boa."
+      ],
+      "titulo": "Comprar notebook seminovo à distância"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Um bom caminho é escrever, antes de falar com a loja, a lista do que você precisa: uso principal, onde vai trabalhar, se digita muito, se liga monitor, se quer fazer upgrade. Com essa lista, as perguntas se fazem quase sozinhas, e a conversa vira o registro do que foi combinado."
+    },
+    {
+      "tipo": "lista",
+      "ordenada": false,
+      "itens": [
+        "Qual é o padrão do teclado? Pode mandar uma foto?",
+        "Qual é o tipo de painel da tela e o brilho informado?",
+        "A memória é soldada ou em pente? Há encaixe livre?",
+        "Há segundo encaixe para SSD?",
+        "Qual carregador acompanha, e o notebook carrega por USB-C?",
+        "No seminovo: pode mandar o relatório de bateria e fotos dos cantos e da tela ligada?"
+      ]
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "O que a lei e a conversa garantem quando o notebook chega"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O Ministério da Justiça lembra que o artigo 49 do Código de Defesa do Consumidor garante o direito de desistir de uma compra feita fora da loja, como pela internet ou pelo telefone, dentro do prazo previsto, contado a partir do recebimento. O Decreto do Comércio Eletrônico também pede que o vendedor informe com clareza as características essenciais do produto."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Por isso, as respostas que você recebeu na conversa valem como registro. Guarde as mensagens, as fotos e a nota fiscal. Quando o notebook chegar, compare o teclado, a tela, o carregador e a configuração com o que foi combinado. O guia sobre [o que perguntar antes de fechar](/blog/comprar-notebook-a-distancia-o-que-perguntar-antes-de-fechar) complementa esta lista."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Como comprar o notebook da Balão da Informática Anchieta sem ir à loja"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A Balão da Informática Anchieta é uma loja física no Cambuí, em Campinas, e envia notebooks para todo o Brasil. O atendimento no WhatsApp é feito por pessoas da equipe, que podem responder as perguntas desta lista e mandar fotos do aparelho que vai ser enviado. Veja a seleção de [notebooks](/notebooks) e de [seminovos](/seminovos)."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Se depois você quiser ampliar a memória ou o SSD, a [assistência técnica](/manutencao) da loja faz o upgrade no mesmo endereço. Antes de pedir, combine na conversa o que está incluído e como o equipamento será embalado para a viagem."
+    },
+    {
+      "tipo": "chamada",
+      "tema": "seminovos"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A decisão em uma linha: antes de pagar, pergunte o que a ficha não mostra, e guarde cada resposta."
+    }
+  ],
+  "perguntas": [
+    {
+      "pergunta": "Como sei se o teclado do notebook tem Ç?",
+      "resposta": "Pergunte se o teclado é ABNT2, o padrão brasileiro, e peça uma foto do teclado do aparelho que vai ser enviado. A tecla Ç fica ao lado do L."
+    },
+    {
+      "pergunta": "Dá para aumentar a memória de qualquer notebook?",
+      "resposta": "Não. Em muitos modelos finos a memória é soldada na placa. Pergunte antes da compra se a memória é em pente e se há encaixe livre."
+    },
+    {
+      "pergunta": "Posso carregar o notebook com o carregador do celular?",
+      "resposta": "Só se o notebook aceitar carga por USB-C, e mesmo assim o carregador do celular costuma ter potência menor. A carga pode ficar lenta ou não acontecer com o notebook ligado."
+    },
+    {
+      "pergunta": "O que pedir na compra de notebook seminovo à distância?",
+      "resposta": "Fotos do aparelho real, inclusive da tela ligada em fundo branco e preto, e o relatório de bateria do Windows. Com isso você sabe o estado da tela e da bateria antes de pagar."
+    }
+  ],
+  "fontes": [
+    {
+      "nome": "Consumidor tem direito ao arrependimento em compras on-line — Ministério da Justiça e Segurança Pública",
+      "url": "https://www.gov.br/mj/pt-br/assuntos/noticias/consumidor-tem-direito-ao-arrependimento-em-compras-on-line",
+      "data": "atualizado em outubro de 2026, consultado em dezembro de 2026"
+    },
+    {
+      "nome": "USB Charger (USB Power Delivery) — USB-IF",
+      "url": "https://www.usb.org/usb-charger-pd",
+      "data": "consultado em dezembro de 2026"
+    },
+    {
+      "nome": "Faster and more secure Wi-Fi in Windows — Suporte da Microsoft",
+      "url": "https://support.microsoft.com/en-us/windows/experience/connectivity-networking/faster-and-more-secure-wi-fi-in-windows",
+      "data": "consultado em dezembro de 2026"
+    }
+  ]
+}

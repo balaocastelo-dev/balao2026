@@ -2,6 +2,22 @@
   "versao": 1,
   "artigos": [
     {
+      "slug": "notebook-para-receber-em-casa-o-que-a-ficha-nao-mostra",
+      "titulo": "Notebook para receber em casa: o que a ficha não mostra",
+      "resumo": "Processador, memória e SSD estão na ficha. Teclado, tela, carregador e upgrade, não. Veja o que perguntar antes de comprar um notebook que vai chegar pelo correio.",
+      "categoria": "guias",
+      "etiquetas": [
+        "compra à distância",
+        "notebook",
+        "envio",
+        "seminovos"
+      ],
+      "capa": null,
+      "publicadoEm": "2026-12-14T12:00:00.000Z",
+      "minutos": 8,
+      "formato": "brasil"
+    },
+    {
       "slug": "roteador-wi-fi-6-ou-wi-fi-7-quando-vale-trocar",
       "titulo": "Roteador Wi-Fi 6 ou Wi-Fi 7: quando vale trocar",
       "resumo": "Wi-Fi 7 só faz diferença quando o roteador, o notebook e o celular falam a mesma língua. Veja como conferir seus aparelhos e quando a troca compensa.",
@@ -2437,5 +2453,5 @@
       "minutos": 10
     }
   ],
-  "atualizadoEm": "2026-12-13T23:30:45.906Z"
+  "atualizadoEm": "2026-12-13T23:30:56.284Z"
 }
