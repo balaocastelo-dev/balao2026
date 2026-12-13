@@ -1,0 +1,177 @@
+{
+  "slug": "ssd-novo-nao-aparece-no-windows-como-inicializar",
+  "titulo": "SSD novo não aparece no Windows: como inicializar o disco",
+  "resumo": "SSD novo instalado e sumido do Explorador de Arquivos? Quase sempre ele só precisa ser inicializado e formatado no Gerenciamento de Disco. Veja o passo a passo.",
+  "categoria": "hardware",
+  "etiquetas": [
+    "ssd",
+    "armazenamento",
+    "windows",
+    "upgrade"
+  ],
+  "capa": null,
+  "publicadoEm": "2026-12-14T21:00:00.000Z",
+  "formato": "dica",
+  "roteiro": {
+    "fala": "Instalou um SSD novo e ele não aparece no Explorador de Arquivos? Calma, quase sempre não é defeito. Disco novo vem em branco e precisa ser preparado pelo Windows. Clique com o botão direito no Iniciar, abra o Gerenciamento de Disco, ache o disco que aparece como não inicializado e inicialize. Depois crie um volume novo no espaço livre. Só um cuidado: faça isso apenas em disco novo, porque inicializar apaga tudo o que estiver nele.",
+    "titulo": "SSD novo sumido? Inicialize",
+    "destaques": [
+      "Disco novo vem em branco",
+      "Gerenciamento de Disco",
+      "Inicializar e criar volume",
+      "Só em disco sem dados"
+    ],
+    "legenda": "Instalou um SSD novo e ele não aparece no Windows? Quase sempre falta só inicializar e formatar. Veja o passo a passo completo na dica do blog.",
+    "hashtags": [
+      "ssd",
+      "windows",
+      "upgrade",
+      "dicas",
+      "informatica",
+      "campinas"
+    ]
+  },
+  "blocos": [
+    {
+      "tipo": "paragrafo",
+      "texto": "Se você instalou um **SSD novo** e ele não aparece no Explorador de Arquivos, quase sempre não é defeito. Disco novo sai de fábrica em branco, e o Windows só mostra a unidade depois que ela é **inicializada** e formatada. Isso se resolve em poucos minutos pelo **Gerenciamento de Disco**, que já vem no Windows, sem instalar nada."
+    },
+    {
+      "tipo": "resumo",
+      "itens": [
+        "Disco novo não aparece no Explorador até ser **inicializado** e ganhar um volume com letra.",
+        "O caminho é o **Gerenciamento de Disco**, aberto com permissão de administrador.",
+        "O estilo de partição padrão é o **GPT**, o recomendado para computadores atuais.",
+        "**Inicializar apaga o que houver no disco**: faça só em disco novo ou sem dados que importem."
+      ]
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Como inicializar o SSD pelo Gerenciamento de Disco"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A Microsoft descreve o processo em poucos passos. Você precisa de uma conta de administrador no computador. Antes de começar, confira se o disco que vai mexer é mesmo o novo: o tamanho dele, em GB, ajuda a reconhecer."
+    },
+    {
+      "tipo": "lista",
+      "ordenada": true,
+      "itens": [
+        "Clique com o botão direito no botão **Iniciar** e escolha **Gerenciamento de Disco**. Se pedir permissão, confirme.",
+        "Procure o disco marcado como **Não inicializado** ou **Desconhecido**. Se ele estiver **Offline**, clique com o botão direito nele e escolha **Online**.",
+        "Clique com o botão direito no disco e escolha **Inicializar Disco**. Confira se é o disco certo e mantenha o estilo **GPT**.",
+        "Depois, clique com o botão direito no espaço **Não alocado** e escolha **Novo Volume Simples**.",
+        "Aceite o tamanho máximo, escolha uma letra para a unidade e o sistema de arquivos NTFS, e conclua."
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Pronto: a unidade nova aparece no Explorador de Arquivos com a letra que você escolheu. Segundo a Microsoft, alguns tipos de pen drive e disco USB não passam pela inicialização: eles só são formatados e recebem uma letra."
+    },
+    {
+      "tipo": "destaque",
+      "tom": "atencao",
+      "texto": "A própria Microsoft avisa que a inicialização apaga todos os dados do disco. Se o disco que sumiu era um disco antigo, com arquivos, não inicialize. Nesse caso o problema é outro, e a prioridade é não perder o que está nele.",
+      "titulo": "Inicializar apaga o disco"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "O que cada situação costuma indicar"
+    },
+    {
+      "tipo": "tabela",
+      "colunas": [
+        "O que você vê",
+        "O que costuma ser",
+        "O que fazer"
+      ],
+      "linhas": [
+        [
+          "Disco novo como Não inicializado",
+          "Disco em branco, sem defeito",
+          "Inicializar e criar volume"
+        ],
+        [
+          "Disco com espaço Não alocado",
+          "Já inicializado, sem volume",
+          "Criar Novo Volume Simples"
+        ],
+        [
+          "Volume sem letra",
+          "Unidade pronta, sem letra atribuída",
+          "Alterar letra e caminho da unidade"
+        ],
+        [
+          "Disco antigo como Não inicializado",
+          "Possível problema no disco",
+          "Não inicializar; procurar assistência"
+        ],
+        [
+          "Disco nem aparece na lista",
+          "Encaixe, cabo ou configuração",
+          "Conferir instalação ou levar ao técnico"
+        ]
+      ],
+      "titulo": "O que aparece no Gerenciamento de Disco",
+      "colunaDestaque": 2,
+      "fonte": {
+        "nome": "Microsoft Learn",
+        "url": "https://learn.microsoft.com/en-us/windows-server/storage/disk-management/initialize-new-disks"
+      }
+    },
+    {
+      "tipo": "chamada",
+      "tema": "upgrade"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Quando esta dica não resolve"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Se o SSD nem aparece no Gerenciamento de Disco, a inicialização não é o problema. Pode ser o encaixe mal firmado, um cabo de dados solto, em SSD de 2,5 polegadas, ou uma configuração da placa-mãe. Em algumas placas, usar um encaixe M.2 desativa outra porta. Abrir o gabinete de novo pede cuidado: desligue da tomada antes."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Se o disco que sumiu é antigo e tem arquivos, não tente consertar sozinho com programas de partição: cada tentativa pode piorar a situação. A [recuperação de dados](/recuperacaodados) da Balão da Informática Anchieta, no Cambuí, em Campinas, avalia o disco antes de qualquer gravação. Para instalar o SSD novo com segurança, a [assistência técnica](/manutencao) da loja faz o upgrade. Se ainda não sabe que disco o seu PC usa hoje, veja [como saber se o computador tem SSD ou HD](/blog/como-saber-se-o-computador-tem-ssd-ou-hd)."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A decisão em uma linha: SSD novo que não aparece pede inicialização no Gerenciamento de Disco; disco antigo com arquivos pede um técnico, não um clique."
+    }
+  ],
+  "perguntas": [
+    {
+      "pergunta": "Inicializar o SSD apaga os dados?",
+      "resposta": "Sim. A inicialização apaga tudo o que houver no disco. Por isso ela é feita só em disco novo ou em disco cujos dados você não precisa mais."
+    },
+    {
+      "pergunta": "Escolho GPT ou MBR ao inicializar?",
+      "resposta": "GPT, o padrão do Windows atual. O MBR só faz sentido em computadores muito antigos que não aceitam GPT."
+    },
+    {
+      "pergunta": "O SSD não aparece nem no Gerenciamento de Disco. E agora?",
+      "resposta": "Aí o problema costuma estar na instalação: encaixe, cabo ou configuração da placa-mãe. Desligue o computador da tomada antes de conferir, ou leve a um técnico."
+    }
+  ],
+  "fontes": [
+    {
+      "nome": "Initialize new disks — Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/windows-server/storage/disk-management/initialize-new-disks",
+      "data": "consultado em dezembro de 2026"
+    },
+    {
+      "nome": "Create and format a hard disk partition — Suporte da Microsoft",
+      "url": "https://support.microsoft.com/en-us/windows/create-and-format-a-hard-disk-partition-bbb8e185-1bda-ecd1-3465-c9728f7d7d2e",
+      "data": "consultado em dezembro de 2026"
+    },
+    {
+      "nome": "Overview of Disk Management — Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/windows-server/storage/disk-management/overview-of-disk-management",
+      "data": "consultado em dezembro de 2026"
+    }
+  ]
+}

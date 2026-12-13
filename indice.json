@@ -2,6 +2,22 @@
   "versao": 1,
   "artigos": [
     {
+      "slug": "ssd-novo-nao-aparece-no-windows-como-inicializar",
+      "titulo": "SSD novo não aparece no Windows: como inicializar o disco",
+      "resumo": "SSD novo instalado e sumido do Explorador de Arquivos? Quase sempre ele só precisa ser inicializado e formatado no Gerenciamento de Disco. Veja o passo a passo.",
+      "categoria": "hardware",
+      "etiquetas": [
+        "ssd",
+        "armazenamento",
+        "windows",
+        "upgrade"
+      ],
+      "capa": null,
+      "publicadoEm": "2026-12-14T21:00:00.000Z",
+      "minutos": 4,
+      "formato": "dica"
+    },
+    {
       "slug": "pc-gamer-com-monitor-o-que-casar-na-compra-a-distancia",
       "titulo": "PC gamer com monitor: o que casar quando a compra é fechada à distância",
       "resumo": "Monitor e placa de vídeo precisam combinar em resolução, taxa de atualização, sincronização e cabo. Veja o que acertar no pedido quando você não pode testar antes.",
@@ -2484,5 +2500,5 @@
       "minutos": 10
     }
   ],
-  "atualizadoEm": "2026-12-13T23:31:06.527Z"
+  "atualizadoEm": "2026-12-13T23:31:12.362Z"
 }
