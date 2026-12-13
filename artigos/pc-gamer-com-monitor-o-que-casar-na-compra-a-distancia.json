@@ -1,0 +1,234 @@
+{
+  "slug": "pc-gamer-com-monitor-o-que-casar-na-compra-a-distancia",
+  "titulo": "PC gamer com monitor: o que casar quando a compra é fechada à distância",
+  "resumo": "Monitor e placa de vídeo precisam combinar em resolução, taxa de atualização, sincronização e cabo. Veja o que acertar no pedido quando você não pode testar antes.",
+  "categoria": "hardware",
+  "etiquetas": [
+    "pc gamer",
+    "monitor",
+    "placa de vídeo",
+    "compra à distância"
+  ],
+  "capa": null,
+  "publicadoEm": "2026-12-14T18:00:00.000Z",
+  "formato": "highend",
+  "seo": {
+    "titulo": "PC gamer com monitor: o que casar na compra à distância"
+  },
+  "blocos": [
+    {
+      "tipo": "paragrafo",
+      "texto": "Você vai comprar um PC gamer e um monitor juntos, sem estar na loja, e quer que os dois conversem bem quando a caixa chegar. A pergunta mais comum é se o monitor de alta taxa de atualização combina com a placa de vídeo escolhida. A resposta depende de quatro coisas que precisam ser casadas antes de fechar o pedido, e não depois."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O engano comum é escolher o melhor monitor que cabe no orçamento e a placa de vídeo por outro critério. Quando os dois não combinam, sobra potência de um lado e falta do outro: um monitor 4K com uma placa de entrada, ou uma placa forte presa num monitor de 60 Hz. O ponto de equilíbrio está na resolução, na taxa de atualização, na sincronização e no cabo."
+    },
+    {
+      "tipo": "resumo",
+      "itens": [
+        "A **resolução** do monitor define quanto a placa de vídeo precisa trabalhar: quanto mais pixels, mais placa.",
+        "A **taxa de atualização**, em Hz, só vale quando a placa consegue entregar quadros suficientes para ela.",
+        "A **sincronização adaptativa** (G-SYNC Compatible ou FreeSync) evita imagem rasgada quando os quadros variam.",
+        "O **cabo e a porta** precisam aguentar a resolução e a taxa juntas: confirme isso no pedido."
+      ]
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Resolução: o primeiro ponto a casar com a placa"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Cada salto de resolução multiplica o trabalho da placa de vídeo. Um monitor Full HD tem cerca de dois milhões de pixels; um QHD, perto de 3,7 milhões; um 4K, mais de oito milhões. A mesma placa que sobra em Full HD pode ficar no limite em 4K no mesmo jogo, com a mesma configuração de qualidade."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Por isso a regra prática é escolher a resolução pelo que a placa sustenta nos jogos que você joga, e não pelo tamanho da tela. Placas de entrada costumam se dar bem em Full HD; as intermediárias, em QHD; e as mais fortes são as que encaram 4K com folga. Mas jogo competitivo leve roda bem em resolução alta até em placa intermediária."
+    },
+    {
+      "tipo": "tabela",
+      "colunas": [
+        "Resolução",
+        "Pixels aproximados",
+        "Faixa de placa de vídeo",
+        "Observação"
+      ],
+      "linhas": [
+        [
+          "Full HD (1920 × 1080)",
+          "2,1 milhões",
+          "Entrada e intermediária",
+          "Bom par para monitor de alta taxa de atualização"
+        ],
+        [
+          "QHD (2560 × 1440)",
+          "3,7 milhões",
+          "Intermediária e alta",
+          "Ponto de equilíbrio comum entre imagem e fluidez"
+        ],
+        [
+          "4K (3840 × 2160)",
+          "8,3 milhões",
+          "Alta",
+          "Pede placa forte e, muitas vezes, recursos como DLSS ou FSR"
+        ],
+        [
+          "Ultrawide QHD (3440 × 1440)",
+          "5 milhões",
+          "Intermediária alta e alta",
+          "Confira se os seus jogos aceitam a tela larga"
+        ]
+      ],
+      "titulo": "Resolução do monitor e faixa de placa que costuma casar",
+      "colunaDestaque": 2
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Taxa de atualização: quando os 144 Hz e os 240 Hz fazem sentido"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A taxa de atualização diz quantas vezes por segundo o monitor redesenha a imagem. Um monitor de 144 Hz só mostra 144 imagens por segundo se a placa entregar 144 quadros. Se a placa entrega bem menos no jogo que você mais joga, parte da capacidade do monitor fica sem uso, e o dinheiro rende mais em outra peça."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Para jogo competitivo, como tiro em primeira pessoa, taxas altas costumam fazer diferença na sensação de resposta, e aí vale priorizar Hz mesmo em resolução menor. Para jogos de história e de mundo aberto, um monitor QHD de taxa intermediária tende a equilibrar melhor. O artigo sobre [PC gamer equilibrado](/blog/pc-gamer-equilibrado-quando-a-placa-passa-do-resto) aprofunda essa conta."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Sincronização adaptativa: G-SYNC Compatible e FreeSync"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Quando a placa entrega um número de quadros que varia o tempo todo, a imagem pode aparecer rasgada na horizontal, o chamado tearing, ou travar em pequenos soluços. A sincronização adaptativa faz o monitor acompanhar o ritmo da placa. A Nvidia chama o selo dela de G-SYNC, e a AMD, de FreeSync. O padrão aberto da VESA se chama Adaptive-Sync."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A Nvidia explica que um monitor **G-SYNC Compatible** não usa processador da Nvidia, mas foi validado por ela para entregar uma taxa variável básica sem rasgos. Os níveis G-SYNC e G-SYNC Ultimate passam por testes mais amplos. Do lado da AMD, o FreeSync tem três níveis: FreeSync, FreeSync Premium e FreeSync Premium Pro, este último voltado a jogos em HDR."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Um recurso que vale conferir é a **compensação de quadros baixos**, a LFC. Segundo a AMD, ela mantém a sincronização funcionando quando os quadros caem abaixo do mínimo da faixa do monitor, repetindo quadros para caber na faixa. A página da AMD indica LFC em todos os níveis atuais de FreeSync para monitores. Pergunte qual selo o monitor tem e qual a faixa de taxa variável."
+    },
+    {
+      "tipo": "destaque",
+      "tom": "dica",
+      "texto": "Placa Nvidia pede um monitor com G-SYNC ou G-SYNC Compatible para ter a sincronização validada. Placa AMD trabalha com o FreeSync. Muitos monitores trazem os dois selos. Confira os dois no anúncio do modelo exato, e não só na linha do fabricante.",
+      "titulo": "Selo do monitor e marca da placa"
+    },
+    {
+      "tipo": "chamada",
+      "tema": "pc-gamer"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Cabo e porta: onde o par quebra sem avisar"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Resolução e taxa altas ao mesmo tempo exigem banda no cabo. O HDMI Forum explica que o cabo **Ultra High Speed HDMI** foi criado junto com a especificação HDMI 2.1 e atende sistemas de até 48 Gbps. Um cabo HDMI antigo pode limitar o monitor a uma taxa menor sem mostrar nenhum erro: a imagem aparece, mas abaixo do que você comprou."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Na maioria das placas de vídeo de PC, a porta DisplayPort é o caminho mais comum para monitor de alta taxa. Confira quais portas a placa e o monitor têm em comum e qual cabo vem na caixa do monitor. O artigo [HDMI ou DisplayPort](/blog/hdmi-ou-displayport-qual-cabo-usar) mostra a diferença em detalhe. A especificação HDMI 2.1 também prevê taxa variável, o VRR."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Depois de ligar, ainda é preciso escolher a taxa certa no Windows. Em Configurações, Sistema, Tela, Tela avançada, o campo de taxa de atualização mostra o que está em uso. Alguns monitores começam em 60 Hz até alguém mudar essa opção, e isso dá a impressão de que o monitor não entrega o que promete."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "O que combinar no pedido quando você não pode testar"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Na compra à distância, a conversa substitui o teste no balcão. Escreva o que você joga, a resolução e a taxa que quer usar, e peça que a loja confirme que a placa sustenta esse par nos seus jogos, dentro do que dá para afirmar sem promessa de número. Peça também que o modelo exato do monitor e do cabo fique escrito no pedido."
+    },
+    {
+      "tipo": "lista",
+      "ordenada": true,
+      "itens": [
+        "Resolução e taxa de atualização do monitor, com o modelo exato.",
+        "Selo de sincronização: G-SYNC Compatible, FreeSync ou os dois, e a faixa de taxa variável.",
+        "Portas em comum entre placa e monitor, e qual delas vai ser usada.",
+        "Cabo que acompanha o monitor e se ele atende a taxa desejada.",
+        "Fonte do PC com margem para a placa escolhida."
+      ]
+    },
+    {
+      "tipo": "pros-contras",
+      "pros": [
+        "A loja confere se placa, porta e cabo combinam antes de enviar.",
+        "Um único registro de compra para os dois equipamentos.",
+        "Menos risco de faltar cabo ou de chegar um par desequilibrado."
+      ],
+      "contras": [
+        "O monitor viaja junto e pede embalagem própria e cuidado na entrega.",
+        "Você fica preso às opções de monitor disponíveis naquele momento.",
+        "Se um dos itens tiver defeito, a conversa sobre o pedido envolve os dois."
+      ],
+      "titulo": "Comprar PC gamer e monitor no mesmo pedido"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Como montar o par com a Balão da Informática Anchieta"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A Balão da Informática Anchieta é uma loja física no Cambuí, em Campinas, que monta PC gamer sob medida e envia para todo o Brasil. Na seleção de [PC gamer](/pcgamer) e de [monitores](/categoria/computadores-monitores-monitor-gamer), você pode pedir à equipe, pelo WhatsApp, que confira o casamento entre placa, monitor, porta e cabo antes de fechar."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Se o PC é sob medida, a [montagem](/montagempc) já pode partir da resolução e da taxa que você quer usar, o que evita gastar em placa demais ou de menos. O atendimento é feito por pessoas da equipe, e o que for combinado fica registrado na conversa."
+    },
+    {
+      "tipo": "chamada",
+      "tema": "montagem"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A decisão em uma linha: escolha primeiro a resolução e a taxa que você vai usar, e só então a placa, o selo de sincronização e o cabo."
+    }
+  ],
+  "perguntas": [
+    {
+      "pergunta": "Monitor de 144 Hz funciona com qualquer placa de vídeo?",
+      "resposta": "Funciona, mas só mostra 144 imagens por segundo se a placa entregar esse número de quadros no jogo. Com placa mais fraca, o monitor fica com capacidade sobrando."
+    },
+    {
+      "pergunta": "Monitor FreeSync funciona com placa Nvidia?",
+      "resposta": "Muitos funcionam. A Nvidia valida modelos com o selo G-SYNC Compatible. Se o monitor não tem esse selo, a sincronização pode até funcionar, mas sem a validação da Nvidia."
+    },
+    {
+      "pergunta": "Qual cabo usar para monitor gamer de alta taxa?",
+      "resposta": "Normalmente DisplayPort, ou HDMI com cabo Ultra High Speed quando monitor e placa usam HDMI 2.1. Confira as portas dos dois equipamentos antes."
+    },
+    {
+      "pergunta": "Meu monitor novo parece lento. O que conferir primeiro?",
+      "resposta": "No Windows, em Configurações, Sistema, Tela, Tela avançada, veja a taxa de atualização em uso. Alguns monitores começam em 60 Hz até essa opção ser alterada."
+    }
+  ],
+  "fontes": [
+    {
+      "nome": "G-SYNC Monitors — Nvidia",
+      "url": "https://www.nvidia.com/en-us/geforce/products/g-sync-monitors/",
+      "data": "consultado em dezembro de 2026"
+    },
+    {
+      "nome": "AMD FreeSync Technology — AMD",
+      "url": "https://www.amd.com/en/products/graphics/technologies/freesync.html",
+      "data": "consultado em dezembro de 2026"
+    },
+    {
+      "nome": "HDMI Specification Overview (versões 2.1 e 2.2) — HDMI Forum",
+      "url": "https://www.hdmi.org/spec/hdmi2_1",
+      "data": "consultado em dezembro de 2026"
+    }
+  ]
+}

@@ -2,6 +2,22 @@
   "versao": 1,
   "artigos": [
     {
+      "slug": "pc-gamer-com-monitor-o-que-casar-na-compra-a-distancia",
+      "titulo": "PC gamer com monitor: o que casar quando a compra é fechada à distância",
+      "resumo": "Monitor e placa de vídeo precisam combinar em resolução, taxa de atualização, sincronização e cabo. Veja o que acertar no pedido quando você não pode testar antes.",
+      "categoria": "hardware",
+      "etiquetas": [
+        "pc gamer",
+        "monitor",
+        "placa de vídeo",
+        "compra à distância"
+      ],
+      "capa": null,
+      "publicadoEm": "2026-12-14T18:00:00.000Z",
+      "minutos": 8,
+      "formato": "highend"
+    },
+    {
       "slug": "firefox-162-corrige-114-falhas-de-seguranca",
       "titulo": "Firefox 162 corrige 114 falhas de segurança: hora de atualizar",
       "resumo": "A Mozilla lançou o Firefox 162 em 8 de dezembro com 114 correções de segurança, 61 de impacto alto. Veja como atualizar e o que fazer se o navegador travar.",
@@ -2468,5 +2484,5 @@
       "minutos": 10
     }
   ],
-  "atualizadoEm": "2026-12-13T23:31:01.557Z"
+  "atualizadoEm": "2026-12-13T23:31:06.527Z"
 }
