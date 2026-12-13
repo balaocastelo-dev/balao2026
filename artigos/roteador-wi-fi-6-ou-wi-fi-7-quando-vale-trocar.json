@@ -1,0 +1,252 @@
+{
+  "slug": "roteador-wi-fi-6-ou-wi-fi-7-quando-vale-trocar",
+  "titulo": "Roteador Wi-Fi 6 ou Wi-Fi 7: quando vale trocar",
+  "resumo": "Wi-Fi 7 só faz diferença quando o roteador, o notebook e o celular falam a mesma língua. Veja como conferir seus aparelhos e quando a troca compensa.",
+  "categoria": "guias",
+  "etiquetas": [
+    "wi-fi",
+    "roteador",
+    "rede",
+    "internet",
+    "notebook"
+  ],
+  "capa": null,
+  "publicadoEm": "2026-12-14T09:00:00.000Z",
+  "blocos": [
+    {
+      "tipo": "paragrafo",
+      "texto": "Você está pensando em trocar o roteador e ficou na dúvida entre um modelo **Wi-Fi 6** e um **Wi-Fi 7**. A pergunta faz sentido: o Wi-Fi 7 é a geração mais nova, aparece em cada vez mais caixas e promete mais velocidade e menos atraso. Mas a etiqueta da caixa, sozinha, não diz se a troca vai melhorar o seu dia a dia."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O engano comum é achar que o roteador novo acelera tudo o que está ligado nele. Não acelera. O ganho do Wi-Fi 7 só aparece nos aparelhos que também são Wi-Fi 7, e ainda depende do plano de internet, da casa e da faixa de 6 GHz liberada no Brasil. Para muita gente, um bom Wi-Fi 6 continua resolvendo; para outras, a troca já compensa."
+    },
+    {
+      "tipo": "resumo",
+      "itens": [
+        "O Wi-Fi 7 traz canais mais largos na faixa de 6 GHz e o uso de **mais de uma faixa ao mesmo tempo**, mas só nos aparelhos compatíveis.",
+        "No Windows, o comando **netsh wlan show drivers** mostra se a placa de rede do computador chega ao Wi-Fi 6 ou ao Wi-Fi 7.",
+        "A Anatel limitou o Wi-Fi a uma parte menor da faixa de 6 GHz, o que reduz o número de canais largos disponíveis aqui.",
+        "Se a internet cai em um cômodo só, o problema costuma ser posição e cobertura, não a geração do roteador."
+      ]
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "O que o Wi-Fi 7 muda em relação ao Wi-Fi 6"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O Wi-Fi 6 chegou em 2018, segundo a Wi-Fi Alliance, a entidade que certifica os aparelhos. O foco dele foi atender muitos aparelhos ao mesmo tempo: uma técnica chamada OFDMA divide o canal entre vários dispositivos, e o MU-MIMO deixa o roteador conversar com mais de um aparelho de uma vez. Ele também usa canais de até 160 MHz e uma modulação mais densa, a 1024-QAM."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O Wi-Fi 7 foi apresentado em 2024. A Wi-Fi Alliance lista como novidades principais os canais de **320 MHz na faixa de 6 GHz**, o dobro da largura máxima do Wi-Fi 6, e a **operação em múltiplos links**, chamada MLO, que deixa o aparelho usar duas faixas ao mesmo tempo. Há ainda a modulação 4K-QAM, que coloca mais dados no mesmo pedaço do espectro."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Na prática, o MLO é o recurso que mais conversa com o uso de casa. Se uma faixa fica congestionada, o aparelho continua pela outra, o que tende a deixar chamadas de vídeo e jogos on-line mais estáveis. Mas, de novo, só quando o celular ou o notebook também têm Wi-Fi 7. Um aparelho Wi-Fi 6 ligado num roteador Wi-Fi 7 continua funcionando como Wi-Fi 6."
+    },
+    {
+      "tipo": "tabela",
+      "colunas": [
+        "Recurso",
+        "Wi-Fi 6",
+        "Wi-Fi 7"
+      ],
+      "linhas": [
+        [
+          "Ano de apresentação",
+          "2018",
+          "2024"
+        ],
+        [
+          "Faixas",
+          "2,4 GHz e 5 GHz (6 GHz na versão 6E)",
+          "2,4 GHz, 5 GHz e 6 GHz"
+        ],
+        [
+          "Largura máxima de canal",
+          "160 MHz",
+          "320 MHz, só na faixa de 6 GHz"
+        ],
+        [
+          "Usar duas faixas ao mesmo tempo (MLO)",
+          "Não",
+          "Sim, com aparelho compatível"
+        ],
+        [
+          "Modulação",
+          "1024-QAM",
+          "4K-QAM"
+        ],
+        [
+          "Nome técnico do padrão",
+          "802.11ax",
+          "802.11be"
+        ]
+      ],
+      "titulo": "Wi-Fi 6 e Wi-Fi 7 lado a lado",
+      "colunaDestaque": 2,
+      "fonte": {
+        "nome": "Wi-Fi Alliance e Suporte da Microsoft",
+        "url": "https://www.wi-fi.org/discover-wi-fi/wi-fi-certified-7"
+      }
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "A faixa de 6 GHz no Brasil e o que ela muda aqui"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Os canais mais largos do Wi-Fi 7 moram na faixa de 6 GHz. Em agosto de 2026, o Conselho Diretor da Anatel aprovou, por unanimidade, restringir o uso de equipamentos de rede local sem fio à parte de 5.925 MHz a 6.425 MHz. A parte de cima da faixa foi destinada a serviços como a telefonia móvel, segundo o acórdão publicado pela agência."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Isso deixa 500 MHz para o Wi-Fi na faixa de 6 GHz. Pela conta simples, cabe um canal de 320 MHz e pouco mais, ou alguns canais de 160 MHz. Em apartamento, com vizinhos usando a mesma faixa, isso pesa. Mas a faixa de 6 GHz continua liberada para o Wi-Fi, e o MLO funciona também combinando 5 GHz e 2,4 GHz."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O que isso quer dizer para a compra: o Wi-Fi 7 não perde o sentido no Brasil, mas o ganho máximo que aparece nas propagandas de fora tende a ser mais difícil de alcançar aqui. Vale escolher pelo que o roteador entrega de estabilidade e cobertura, e não só pelo número de velocidade impresso na caixa."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Como saber se seus aparelhos aproveitam o Wi-Fi 7"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Antes de comprar o roteador, confira os aparelhos que mais usam a rede. O Suporte da Microsoft explica que, no Windows 11, o Wi-Fi 7 exige a versão 24H2 ou mais nova, além de uma placa de rede e de um roteador compatíveis. Em computador com Windows mais antigo ou placa de rede antiga, o roteador novo vai trabalhar no padrão anterior."
+    },
+    {
+      "tipo": "lista",
+      "ordenada": true,
+      "itens": [
+        "Abra o **Prompt de Comando** ou o **Terminal** do Windows.",
+        "Digite **netsh wlan show drivers** e tecle Enter.",
+        "Procure a linha **Tipos de rádio com suporte** (*Radio types supported*).",
+        "Se aparecer **802.11be**, a placa é Wi-Fi 7. Se o mais alto for **802.11ax**, é Wi-Fi 6 ou 6E. Se parar em 802.11ac, é Wi-Fi 5.",
+        "No celular, procure na ficha do fabricante o termo Wi-Fi 7 ou 802.11be."
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Depois de ligado ao roteador Wi-Fi 7, o Windows mostra se o MLO está ativo. Em Configurações, Rede e Internet, Wi-Fi, abra as propriedades da sua rede e veja o campo da faixa de rede. Se ele mostrar duas faixas juntas, como 5 GHz e 6 GHz, a conexão está usando mais de um link, conforme a Microsoft descreve."
+    },
+    {
+      "tipo": "destaque",
+      "tom": "dica",
+      "texto": "Faça uma lista dos aparelhos que mais usam a internet: o notebook do trabalho, o PC de jogo, a TV e os celulares. Se nenhum deles for Wi-Fi 7, um roteador Wi-Fi 6 de boa qualidade tende a entregar o mesmo resultado hoje. O Wi-Fi 7 passa a valer quando os aparelhos novos chegarem.",
+      "titulo": "Conte os aparelhos antes de escolher"
+    },
+    {
+      "tipo": "chamada",
+      "tema": "upgrade"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Quando o problema não é o roteador"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Muita troca de roteador acontece por causa de um sintoma que outro roteador não resolve. Se a internet fica lenta em todos os aparelhos ao mesmo tempo, inclusive no cabo, o gargalo costuma estar no plano contratado ou na operadora. Nenhuma geração de Wi-Fi entrega mais do que chega pela fibra."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Se o sinal some só no quarto do fundo, a causa mais comum é distância e parede. As faixas de 5 GHz e 6 GHz são mais rápidas, mas atravessam menos obstáculos que a de 2,4 GHz. Mudar o roteador de lugar, ou usar uma rede em malha com mais de um ponto, resolve mais do que trocar a geração. O artigo sobre [Wi-Fi fraco em um cômodo](/blog/wi-fi-fraco-em-um-comodo-o-que-testar) mostra o que testar primeiro."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Também vale olhar o próprio roteador antes de condenar. Uma luz de internet apagada ou piscando diferente pode indicar problema na linha, não no aparelho. O guia sobre [as luzes do roteador](/blog/luz-piscando-no-roteador-o-que-significa) ajuda a separar uma coisa da outra. E, no computador de mesa, o adaptador de rede pode ser o elo fraco, mesmo com roteador novo."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Quando vale trocar e quando vale esperar"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Vale trocar agora quando o roteador atual é Wi-Fi 5 ou mais antigo, quando a casa tem muitos aparelhos disputando a rede, ou quando você já tem notebook e celular Wi-Fi 7 e sente quedas em chamada de vídeo ou jogo on-line. Nesses casos, o ganho de estabilidade tende a aparecer logo."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Vale esperar quando o roteador atual já é Wi-Fi 6, funciona bem e os aparelhos da casa ainda não são Wi-Fi 7. Mas isso não vale se o roteador for o da operadora e estiver dando problema: aí a primeira conversa é com a operadora, que pode trocar o aparelho dentro do próprio contrato."
+    },
+    {
+      "tipo": "pros-contras",
+      "pros": [
+        "Já serve para os aparelhos que você vai comprar nos próximos anos.",
+        "Usa a faixa de 6 GHz e o MLO, que ajudam na estabilidade.",
+        "Mantém compatibilidade com aparelhos Wi-Fi 6, Wi-Fi 5 e mais antigos."
+      ],
+      "contras": [
+        "Aparelhos que não são Wi-Fi 7 não ganham os recursos novos.",
+        "A faixa de 6 GHz disponível no Brasil ficou menor.",
+        "Não resolve internet lenta que vem do plano ou da operadora."
+      ],
+      "titulo": "Comprar um roteador Wi-Fi 7 agora"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Uma saída intermediária é comprar o roteador pela cobertura de que a casa precisa e deixar a geração em segundo plano. Uma casa grande costuma ganhar mais com dois pontos de rede em malha Wi-Fi 6 do que com um único roteador Wi-Fi 7 no canto da sala."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Placa de rede, notebook e onde a Balão da Informática Anchieta ajuda"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Se o roteador já é novo e o computador continua sem aproveitar, a peça que falta pode ser a placa de rede. Em muitos PCs de mesa dá para instalar ou trocar o adaptador Wi-Fi, e em parte dos notebooks o módulo sem fio também pode ser substituído. A [assistência técnica](/manutencao) da Balão da Informática Anchieta, no Cambuí, em Campinas, faz esse diagnóstico e o upgrade."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Se a troca for do computador inteiro, confira o padrão de Wi-Fi na ficha antes de fechar. Na seleção de [notebooks](/notebooks) da loja, você pode pedir à equipe que confirme se o modelo é Wi-Fi 6 ou Wi-Fi 7 e ver o aparelho ligado antes de pagar."
+    },
+    {
+      "tipo": "chamada",
+      "tema": "notebooks"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A decisão em uma linha: troque para Wi-Fi 7 quando seus aparelhos também forem Wi-Fi 7; antes disso, um bom Wi-Fi 6 bem posicionado costuma bastar."
+    }
+  ],
+  "perguntas": [
+    {
+      "pergunta": "Roteador Wi-Fi 7 funciona com celular e notebook mais antigos?",
+      "resposta": "Funciona. O Wi-Fi 7 é compatível com as gerações anteriores, e o aparelho antigo se conecta no padrão dele. Ele só não ganha os recursos novos, como o MLO e os canais de 320 MHz."
+    },
+    {
+      "pergunta": "Como saber se meu notebook tem Wi-Fi 6 ou Wi-Fi 7?",
+      "resposta": "No Windows, abra o Prompt de Comando e digite netsh wlan show drivers. Na linha de tipos de rádio, 802.11be indica Wi-Fi 7 e 802.11ax indica Wi-Fi 6 ou 6E."
+    },
+    {
+      "pergunta": "O Wi-Fi 7 aumenta a velocidade da minha internet?",
+      "resposta": "Não aumenta o que o plano entrega. Ele melhora a conexão entre o roteador e os aparelhos compatíveis. Se o plano é o limite, a internet continua com a mesma velocidade."
+    },
+    {
+      "pergunta": "A decisão da Anatel sobre os 6 GHz impede o Wi-Fi 7 no Brasil?",
+      "resposta": "Não. A Anatel manteve a parte de 5.925 MHz a 6.425 MHz para o Wi-Fi. O que muda é que sobra menos espaço para canais muito largos nessa faixa."
+    }
+  ],
+  "fontes": [
+    {
+      "nome": "Wi-Fi (MAC/PHY): Wi-Fi 7, Wi-Fi 6 e gerações anteriores — Wi-Fi Alliance",
+      "url": "https://www.wi-fi.org/discover-wi-fi/wi-fi-certified-7",
+      "data": "consultado em dezembro de 2026"
+    },
+    {
+      "nome": "Faster and more secure Wi-Fi in Windows — Suporte da Microsoft",
+      "url": "https://support.microsoft.com/en-us/windows/experience/connectivity-networking/faster-and-more-secure-wi-fi-in-windows",
+      "data": "consultado em dezembro de 2026"
+    },
+    {
+      "nome": "Acórdão nº 203, de 12 de agosto de 2026 (faixa de 6 GHz) — Anatel",
+      "url": "https://sei.anatel.gov.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=18053265&id_orgao_publicacao=0",
+      "data": "agosto de 2026"
+    }
+  ]
+}

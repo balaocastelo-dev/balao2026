@@ -2,6 +2,22 @@
   "versao": 1,
   "artigos": [
     {
+      "slug": "roteador-wi-fi-6-ou-wi-fi-7-quando-vale-trocar",
+      "titulo": "Roteador Wi-Fi 6 ou Wi-Fi 7: quando vale trocar",
+      "resumo": "Wi-Fi 7 só faz diferença quando o roteador, o notebook e o celular falam a mesma língua. Veja como conferir seus aparelhos e quando a troca compensa.",
+      "categoria": "guias",
+      "etiquetas": [
+        "wi-fi",
+        "roteador",
+        "rede",
+        "internet",
+        "notebook"
+      ],
+      "capa": null,
+      "publicadoEm": "2026-12-14T09:00:00.000Z",
+      "minutos": 9
+    },
+    {
       "slug": "como-saber-se-o-windows-esta-ativado",
       "titulo": "Como saber se o Windows está ativado e o que cada mensagem quer dizer",
       "resumo": "Em Configurações, Sistema, Ativação, o Windows 11 mostra se está ativado e se a licença está ligada à sua conta. Veja o que cada mensagem significa.",
@@ -2421,5 +2437,5 @@
       "minutos": 10
     }
   ],
-  "atualizadoEm": "2026-12-12T23:25:41.505Z"
+  "atualizadoEm": "2026-12-13T23:30:45.906Z"
 }
