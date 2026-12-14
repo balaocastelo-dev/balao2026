@@ -2,6 +2,22 @@
   "versao": 1,
   "artigos": [
     {
+      "slug": "ios-27-3-e-macos-27-3-correcoes-de-seguranca-dezembro",
+      "titulo": "iOS 27.3 e macOS 27.3 chegam com mais de cem correções de segurança",
+      "resumo": "A Apple liberou em 14 de dezembro o iOS 27.3, o macOS 27.3 e correções para versões anteriores. Veja quem deve atualizar e como fazer.",
+      "categoria": "noticias",
+      "etiquetas": [
+        "iphone",
+        "mac",
+        "atualização",
+        "segurança",
+        "apple"
+      ],
+      "capa": null,
+      "publicadoEm": "2026-12-15T15:00:00.000Z",
+      "minutos": 4
+    },
+    {
       "slug": "o-que-perguntar-no-whatsapp-antes-de-comprar-computador-sem-ir-a-loja",
       "titulo": "O que perguntar no WhatsApp antes de comprar um computador sem ir à loja",
       "resumo": "Vai comprar um computador pelo WhatsApp, sem passar na loja? Veja as perguntas sobre a empresa, a máquina, o pagamento e o envio que evitam surpresa.",
@@ -2533,5 +2549,5 @@
       "minutos": 10
     }
   ],
-  "atualizadoEm": "2026-12-14T23:33:14.358Z"
+  "atualizadoEm": "2026-12-14T23:33:19.532Z"
 }

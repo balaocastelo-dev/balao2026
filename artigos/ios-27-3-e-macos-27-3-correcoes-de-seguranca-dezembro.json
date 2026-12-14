@@ -1,0 +1,152 @@
+{
+  "slug": "ios-27-3-e-macos-27-3-correcoes-de-seguranca-dezembro",
+  "titulo": "iOS 27.3 e macOS 27.3 chegam com mais de cem correções de segurança",
+  "resumo": "A Apple liberou em 14 de dezembro o iOS 27.3, o macOS 27.3 e correções para versões anteriores. Veja quem deve atualizar e como fazer.",
+  "categoria": "noticias",
+  "etiquetas": [
+    "iphone",
+    "mac",
+    "atualização",
+    "segurança",
+    "apple"
+  ],
+  "capa": null,
+  "publicadoEm": "2026-12-15T15:00:00.000Z",
+  "seo": {
+    "titulo": "iOS 27.3 e macOS 27.3: mais de cem correções de segurança"
+  },
+  "blocos": [
+    {
+      "tipo": "paragrafo",
+      "texto": "A Apple liberou na segunda-feira, 14 de dezembro de 2026, o iOS 27.3, o iPadOS 27.3 e o macOS Golden Gate 27.3, junto com versões de correção para quem ainda usa sistemas anteriores. Só no iOS 27.3, a página de segurança da Apple lista mais de cem falhas corrigidas. A recomendação é instalar assim que possível."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O engano comum é tratar a atualização como opcional porque ela também traz recursos novos. As correções de segurança vêm no mesmo pacote: quem adia para não mexer no aparelho fica com as falhas abertas. Nas notas publicadas, a Apple não informa que alguma delas tenha sido usada em ataques, mas a lista é longa."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "O que a Apple publicou"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Segundo a página de lançamentos de segurança da Apple, as atualizações do dia 14 cobrem iPhone, iPad, Mac, Apple TV, Apple Watch e Vision Pro. O iOS 27.3 vale para o iPhone 11 em diante. Para quem permaneceu na versão 26 do sistema, a Apple lista o iOS 26.7.4, também para o iPhone 11 em diante."
+    },
+    {
+      "tipo": "tabela",
+      "colunas": [
+        "Aparelho e sistema",
+        "Atualização liberada em 14 de dezembro"
+      ],
+      "linhas": [
+        [
+          "iPhone 11 ou mais novo, no iOS 27",
+          "iOS 27.3"
+        ],
+        [
+          "iPhone 11 ou mais novo, que ficou no iOS 26",
+          "iOS 26.7.4"
+        ],
+        [
+          "iPad compatível, no iPadOS 27 ou 26",
+          "iPadOS 27.3 ou iPadOS 26.7.4"
+        ],
+        [
+          "Mac com macOS Golden Gate",
+          "macOS Golden Gate 27.3"
+        ],
+        [
+          "Mac com macOS Tahoe",
+          "macOS Tahoe 26.7.4 e Safari 27.3"
+        ],
+        [
+          "Mac com macOS Sequoia",
+          "macOS Sequoia 15.8.4 e Safari 27.3"
+        ]
+      ],
+      "titulo": "Qual atualização vale para o seu aparelho",
+      "fonte": {
+        "nome": "Apple security releases — Suporte da Apple, 14 de dezembro de 2026",
+        "url": "https://support.apple.com/en-us/100100"
+      }
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "As descrições da Apple são curtas, como de costume. Boa parte das falhas do iOS 27.3 envolve conteúdo da web preparado para atacar, que poderia corromper a memória do aparelho, e aplicativos que poderiam acessar dados sensíveis do usuário. O site 9to5Mac contou mais de 125 falhas no iOS 27.3 e chamou a lista de uma das mais longas que já viu."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Além das correções, o iOS 27.3 traz recursos novos, como o app Saúde redesenhado e mudanças na Siri com inteligência artificial, segundo as notas de versão reproduzidas pelo MacRumors. Parte desses recursos só funciona nos modelos mais novos de iPhone, mas as correções de segurança valem para todos os aparelhos da lista."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "O que isso muda para você"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "**Para quem tem iPhone 11 ou mais novo:** abra Ajustes, Geral, Atualização de Software e instale. Antes, vale ter uma cópia recente dos seus dados; o artigo sobre [backup do iPhone e do Mac](/blog/backup-do-iphone-e-do-mac-o-minimo-para-nao-perder-fotos) mostra o mínimo. A Apple lembra que, depois de instalada, a atualização do iOS não pode ser desfeita."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "**Para quem usa Mac:** o caminho é Ajustes do Sistema, Geral, Atualização de Software. Quem está no macOS Tahoe ou no Sequoia recebe a correção da própria versão, sem precisar migrar para o Golden Gate agora. Nesses dois sistemas, o Safari é atualizado à parte, na versão 27.3, e a atualização aparece na mesma tela."
+    },
+    {
+      "tipo": "chamada",
+      "tema": "apple"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "**Para quem vai comprar um iPhone ou Mac usado:** confira se o aparelho aceita a versão atual do sistema e se a atualização instala sem erro. Aparelho que sai da lista de compatíveis deixa de receber correções. Nos [seminovos](/seminovos), você pode ver o equipamento ligado e conferir a versão antes de pagar."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "**Para quem tem iPhone anterior ao 11:** esses modelos não aparecem nas atualizações do dia 14. Pela mesma página da Apple, a correção mais recente para iPhone XS, XS Max e XR foi o iOS 18.7.12, de 9 de novembro. Se o aparelho guarda dados importantes, é hora de planejar a troca."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "O que ainda não se sabe"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A Apple não detalha quantos aparelhos estavam expostos nem quando cada falha foi descoberta; as notas só dizem o que foi consertado e em quais sistemas. Também não há data anunciada para a próxima atualização. Se a instalação não aparecer ou travar no meio, a [assistência de iPhone, iPad e Mac](/reparoapple) consegue verificar o aparelho."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A Balão da Informática Anchieta, no Cambuí, em Campinas, tem assistência técnica para iPhone, iPad e Mac e vende aparelhos seminovos. Em uma linha: se o seu aparelho está na lista, atualize hoje, com o backup em dia."
+    },
+    {
+      "tipo": "chamada",
+      "tema": "seminovos"
+    }
+  ],
+  "fontes": [
+    {
+      "nome": "Apple security releases — Suporte da Apple",
+      "url": "https://support.apple.com/en-us/100100",
+      "data": "14 de dezembro de 2026"
+    },
+    {
+      "nome": "About the security content of iOS 27.3 and iPadOS 27.3 — Suporte da Apple",
+      "url": "https://support.apple.com/en-us/150141",
+      "data": "14 de dezembro de 2026"
+    },
+    {
+      "nome": "About the security content of macOS Golden Gate 27.3 — Suporte da Apple",
+      "url": "https://support.apple.com/en-us/150143",
+      "data": "14 de dezembro de 2026"
+    },
+    {
+      "nome": "iOS 27.3 has fixes for 100+ security issues on iPhone — 9to5Mac",
+      "url": "https://9to5mac.com/2026/12/14/ios-27-3-has-fixes-for-100-security-issues-on-iphone-details-here/",
+      "data": "14 de dezembro de 2026"
+    },
+    {
+      "nome": "Apple Shares iOS 27.3 Release Notes With List of All New Features — MacRumors",
+      "url": "https://www.macrumors.com/2026/12/14/ios-27-3-release-notes/",
+      "data": "14 de dezembro de 2026"
+    }
+  ]
+}
