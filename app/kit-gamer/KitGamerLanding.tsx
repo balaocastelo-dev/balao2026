@@ -26,17 +26,6 @@ import {
 } from "./dados";
 import estilos from "./kit-gamer.module.css";
 
-const FOTOS: Record<string, string> = {
-  zyon: "/images/kit-gamer/real/zyon.jpg",
-  noel: "/images/kit-gamer/real/noel.jpg",
-  flash: "/images/kit-gamer/real/flash.jpg",
-  kayn: "/images/kit-gamer/real/kayn.jpg",
-  saturno: "/images/kit-gamer/real/saturno.jpg",
-  yone: "/images/kit-gamer/real/yone.jpg",
-  "office-i5": "/images/kit-gamer/real/office-i5.jpg",
-  "office-i5-6a": "/images/kit-gamer/real/office-i5-6a.jpg",
-};
-
 const HERO = "/images/kit-gamer/real/hero.jpg";
 
 const NAV = [
@@ -206,7 +195,8 @@ function VideosReais() {
 }
 
 function CartaoModelo({ modelo }: { modelo: ModeloPronto }) {
-  const foto = FOTOS[modelo.id];
+  const [fotoAtiva, setFotoAtiva] = useState(0);
+  const foto = modelo.fotos[fotoAtiva] ?? modelo.fotos[0];
   const oferta = modelo.id === "zyon";
   const sistema = modelo.specs.find((spec) => spec.startsWith("Windows"));
   const resumo = pecasVisiveis(modelo).slice(0, 4).join(" · ");
@@ -238,6 +228,32 @@ function CartaoModelo({ modelo }: { modelo: ModeloPronto }) {
           </span>
         </div>
       </div>
+
+      {modelo.fotos.length > 1 ? (
+        <div
+          className="flex gap-2 overflow-x-auto px-4 pt-3"
+          role="group"
+          aria-label={`Fotos reais do ${modelo.nome}`}
+        >
+          {modelo.fotos.map((src, indice) => (
+            <button
+              key={src}
+              type="button"
+              onClick={() => setFotoAtiva(indice)}
+              aria-label={`Ver foto ${indice + 1} de ${modelo.fotos.length} do ${modelo.nome}`}
+              aria-pressed={indice === fotoAtiva}
+              className={`relative h-14 w-14 shrink-0 overflow-hidden rounded-lg transition focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#7C3AED] ${
+                indice === fotoAtiva ? "ring-2 ring-[#7C3AED]" : "opacity-70 ring-1 ring-slate-200 hover:opacity-100"
+              }`}
+            >
+              <Image src={src} alt="" fill sizes="56px" className="object-cover" />
+            </button>
+          ))}
+          <span className="self-center whitespace-nowrap text-[11px] font-semibold text-[#64748B]">
+            {modelo.fotos.length} fotos reais
+          </span>
+        </div>
+      ) : null}
 
       <div className="flex flex-1 flex-col p-4">
         <h3 className="text-base font-bold leading-tight text-[#0F172A]">{modelo.nome}</h3>

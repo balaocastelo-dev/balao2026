@@ -56,6 +56,8 @@ export type ModeloPronto = {
   setup?: SetupOpcional;
   /** Texto extra que não é spec de peça. */
   nota?: string;
+  /** Fotos reais da máquina na loja (frames do vídeo do Thiago). A primeira é a principal. */
+  fotos: readonly string[];
 };
 
 const GABINETE_GAMER = "Gabinete aquário preto, com vidro e fans RGB";
@@ -65,6 +67,7 @@ const SETUP_COMPLETO = "Monitor LED 24\", teclado RGB, mouse, headset e mousepad
 export const MODELOS: readonly ModeloPronto[] = [
   {
     id: "zyon",
+    fotos: ["/images/kit-gamer/real/zyon.jpg", "/images/kit-gamer/real/zyon-2.jpg", "/images/kit-gamer/real/zyon-3.jpg", "/images/kit-gamer/real/zyon-4.jpg"],
     nome: "Desktop Gamer ZYON",
     grupo: "gamer",
     specs: ["Intel Core i5 3ª geração", "8GB DDR3", "SSD 240GB", "Placa de vídeo GT 730 4GB", GABINETE_GAMER, SISTEMA_GAMER],
@@ -74,6 +77,7 @@ export const MODELOS: readonly ModeloPronto[] = [
   },
   {
     id: "noel",
+    fotos: ["/images/kit-gamer/real/noel.jpg", "/images/kit-gamer/real/noel-2.jpg", "/images/kit-gamer/real/noel-3.jpg", "/images/kit-gamer/real/noel-4.jpg"],
     nome: "Desktop Gamer NOEL",
     grupo: "gamer",
     specs: ["Intel Core i5 6ª geração", "8GB DDR4", "SSD 128GB", GABINETE_GAMER, SISTEMA_GAMER],
@@ -83,6 +87,7 @@ export const MODELOS: readonly ModeloPronto[] = [
   },
   {
     id: "flash",
+    fotos: ["/images/kit-gamer/real/flash.jpg", "/images/kit-gamer/real/flash-2.jpg", "/images/kit-gamer/real/flash-3.jpg", "/images/kit-gamer/real/flash-4.jpg"],
     nome: "Desktop Gamer FLASH",
     grupo: "gamer",
     specs: ["Intel Core i3 9100F", "16GB DDR4", "SSD SATA 240GB", "Placa de vídeo GTX 1650 4GB", GABINETE_GAMER, SISTEMA_GAMER],
@@ -92,6 +97,7 @@ export const MODELOS: readonly ModeloPronto[] = [
   },
   {
     id: "kayn",
+    fotos: ["/images/kit-gamer/real/kayn.jpg", "/images/kit-gamer/real/kayn-2.jpg", "/images/kit-gamer/real/kayn-3.jpg", "/images/kit-gamer/real/kayn-4.jpg"],
     nome: "Desktop Gamer KAYN",
     grupo: "gamer",
     specs: ["Intel Core i7 7ª geração", "8GB DDR4", "SSD SATA 480GB", "Placa de vídeo GTX 1050 Ti", GABINETE_GAMER, SISTEMA_GAMER],
@@ -101,6 +107,7 @@ export const MODELOS: readonly ModeloPronto[] = [
   },
   {
     id: "saturno",
+    fotos: ["/images/kit-gamer/real/saturno.jpg", "/images/kit-gamer/real/saturno-2.jpg", "/images/kit-gamer/real/saturno-3.jpg", "/images/kit-gamer/real/saturno-4.jpg"],
     nome: "Desktop Gamer SATURNO",
     grupo: "gamer",
     specs: ["Intel Core i5 6ª geração", "16GB DDR4", "SSD 240GB", "Placa de vídeo RX 550", GABINETE_GAMER, SISTEMA_GAMER],
@@ -110,6 +117,7 @@ export const MODELOS: readonly ModeloPronto[] = [
   },
   {
     id: "yone",
+    fotos: ["/images/kit-gamer/real/yone.jpg", "/images/kit-gamer/real/yone-2.jpg", "/images/kit-gamer/real/yone-3.jpg", "/images/kit-gamer/real/yone-4.jpg"],
     nome: "Desktop Gamer YONE",
     grupo: "gamer",
     specs: ["Intel Core i5 10ª geração", "16GB DDR4", "SSD 480GB", GABINETE_GAMER, SISTEMA_GAMER],
@@ -119,6 +127,7 @@ export const MODELOS: readonly ModeloPronto[] = [
   },
   {
     id: "office-i5",
+    fotos: ["/images/kit-gamer/real/office-i5.jpg", "/images/kit-gamer/real/office-i5-2.jpg", "/images/kit-gamer/real/office-i5-3.jpg", "/images/kit-gamer/real/office-i5-4.jpg"],
     nome: "Desktop Office Completo i5",
     grupo: "office",
     specs: [
@@ -137,6 +146,7 @@ export const MODELOS: readonly ModeloPronto[] = [
   },
   {
     id: "office-i5-6a",
+    fotos: ["/images/kit-gamer/real/office-i5-6a.jpg", "/images/kit-gamer/real/office-i5-6a-2.jpg", "/images/kit-gamer/real/office-i5-6a-3.jpg", "/images/kit-gamer/real/office-i5-6a-4.jpg"],
     nome: "Desktop Office Completo i5 6ª geração",
     grupo: "office",
     specs: [

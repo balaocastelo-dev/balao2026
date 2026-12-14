@@ -142,8 +142,17 @@ describe("landing /kit-gamer", () => {
     expect(landing).toContain("PCs Gamer (${nGamer})");
     expect(landing).toContain("Office (${nOffice})");
     expect(landing).toContain("Todos (${MODELOS.length})");
-    expect(landing).toContain("/images/kit-gamer/real/zyon.jpg");
-    expect(landing).toContain("/images/kit-gamer/real/office-i5-6a.jpg");
+    expect(landing).toContain("modelo.fotos");
+    expect(landing).toContain("fotos reais");
+    expect(dados).toContain("/images/kit-gamer/real/zyon.jpg");
+    expect(dados).toContain("/images/kit-gamer/real/office-i5-6a.jpg");
+    for (const modelo of MODELOS) {
+      expect(modelo.fotos.length, modelo.id).toBeGreaterThanOrEqual(3);
+      expect(modelo.fotos.length, modelo.id).toBeLessThanOrEqual(5);
+      for (const foto of modelo.fotos) {
+        expect(fs.existsSync(path.join(raiz, "public", foto)), foto).toBe(true);
+      }
+    }
     expect(landing).toContain("aspect-square");
   });
 });
