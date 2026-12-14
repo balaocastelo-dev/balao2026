@@ -1,0 +1,196 @@
+{
+  "slug": "bateria-de-notebook-estufada-o-que-fazer",
+  "titulo": "Bateria de notebook estufada: o que fazer agora e o que nunca fazer",
+  "resumo": "Touchpad levantado ou carcaça abrindo podem ser bateria estufada. Veja como reconhecer, o que fazer na hora e por que a troca é trabalho de técnico.",
+  "categoria": "assistencia",
+  "etiquetas": [
+    "bateria",
+    "notebook",
+    "manutenção",
+    "segurança"
+  ],
+  "capa": null,
+  "publicadoEm": "2026-12-15T21:00:00.000Z",
+  "formato": "dica",
+  "roteiro": {
+    "fala": "Notebook com o touchpad levantado, a tampa de baixo abrindo ou balançando na mesa? Pode ser bateria estufada. Faça assim: salve o que estiver aberto, desligue e tire o carregador da tomada. Deixe o notebook numa superfície dura, longe de sofá e de cama. Não aperte a carcaça, não fure e não tente tirar a bateria sozinho. E não continue usando só porque ainda liga. Leve para um técnico trocar a bateria.",
+    "titulo": "Bateria estufada: desligue já",
+    "destaques": [
+      "Touchpad levantado é sinal",
+      "Desligue e tire da tomada",
+      "Não aperte nem fure",
+      "Troca com um técnico"
+    ],
+    "legenda": "Bateria de notebook estufada não melhora sozinha. Veja os sinais, o que fazer na hora e o que nunca fazer. A dica completa está no blog.",
+    "hashtags": [
+      "notebook",
+      "bateria",
+      "assistenciatecnica",
+      "seguranca",
+      "informatica",
+      "campinas"
+    ]
+  },
+  "seo": {
+    "titulo": "Bateria de notebook estufada: o que fazer e o que evitar"
+  },
+  "blocos": [
+    {
+      "tipo": "paragrafo",
+      "texto": "Se o touchpad do seu notebook ficou alto, a tampa de baixo abriu uma fresta ou o aparelho começou a balançar na mesa, a bateria pode estar estufada. A resposta direta: salve o que puder, desligue o notebook, tire o carregador da tomada e não volte a usá-lo até a bateria ser trocada por um técnico."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O engano comum é achar que dá para continuar usando enquanto ele ainda liga, ou apertar a carcaça de volta no lugar. A bateria estufada não volta ao normal. A HP recomenda parar de usar o notebook até a troca e desconectá-lo da tomada; a Dell orienta parar de usar e de carregar, e não perfurar, amassar nem tentar consertar a bateria."
+    },
+    {
+      "tipo": "resumo",
+      "itens": [
+        "Touchpad levantado, teclado estufado, fresta na carcaça ou notebook que balança são os sinais mais comuns.",
+        "Desligue, tire da tomada e deixe o notebook numa superfície dura, longe de sofá, cama e papel.",
+        "Não aperte, não fure e não tente tirar a bateria interna em casa.",
+        "A solução é a troca da bateria, feita por um técnico."
+      ]
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Como saber se a bateria estufou"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A bateria de íon-lítio, o tipo usado nos notebooks, pode inchar com o desgaste: gases se formam dentro das células e empurram a carcaça por dentro. Segundo a HP, isso faz parte da degradação normal ao longo do tempo. Como a bateria fica embaixo do teclado e do touchpad, os sinais costumam aparecer ali primeiro:"
+    },
+    {
+      "tipo": "lista",
+      "ordenada": false,
+      "itens": [
+        "O touchpad fica elevado, duro ou deixa de clicar direito.",
+        "O teclado parece estufado no meio ou algumas teclas ficam presas.",
+        "Aparece uma fresta entre a tampa de baixo e o resto da carcaça.",
+        "O notebook balança quando está apoiado numa mesa plana.",
+        "A tela não fecha alinhada, ou a tampa força a dobradiça."
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Mas nem toda fresta é bateria: parafuso solto ou dobradiça quebrada também abrem a carcaça. Em casa, não dá para ter certeza sem abrir, e abrir é justamente o que não se deve fazer. Na dúvida, trate como bateria estufada e pare de usar até alguém conferir."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "O que fazer agora, na ordem"
+    },
+    {
+      "tipo": "lista",
+      "ordenada": true,
+      "itens": [
+        "Salve o que estiver aberto e desligue o notebook pelo sistema.",
+        "Tire o carregador da tomada e do notebook.",
+        "Apoie o notebook fechado numa superfície dura, como uma mesa, longe de cama, sofá, papel e tecido.",
+        "Não aperte a carcaça para fechar a fresta, não coloque peso em cima e não tente furar ou tirar a bateria.",
+        "Leve o notebook a uma assistência técnica para a troca da bateria."
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "tom": "atencao",
+      "texto": "Não toque no notebook, afaste as pessoas do lugar e, se houver fogo, chame o Corpo de Bombeiros. Não jogue água em equipamento ligado à tomada.",
+      "titulo": "Se esquentar, soltar cheiro ou fumaça"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Se você mora em outra cidade e pensou em mandar o notebook pelo correio, combine antes com quem vai consertar. A Dell orienta não despachar bateria estufada ou danificada sem autorização e instruções da transportadora. A bateria velha também não vai para o lixo comum: quem faz a troca dá o destino certo."
+    },
+    {
+      "tipo": "chamada",
+      "tema": "manutencao"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Perigoso ou não? Os fabricantes não falam igual"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A HP diz que a bateria estufada não é, por si só, um problema de segurança, e que o risco é para o próprio notebook: a pressão pode deformar a carcaça e afetar touchpad, teclado e tela. A Dell, na página de garantia de baterias, trata a bateria estufada como questão de segurança e pede para mantê-la longe de material inflamável."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Na prática, as duas orientações levam ao mesmo lugar: parar de usar, desconectar da tomada e trocar a bateria. A diferença de tom não muda o que você faz. Seguir a orientação mais cautelosa custa pouco e protege a placa e o resto do aparelho."
+    },
+    {
+      "tipo": "tabela",
+      "colunas": [
+        "Faça",
+        "Não faça"
+      ],
+      "linhas": [
+        [
+          "Desligue e tire da tomada",
+          "Continuar usando porque ainda liga"
+        ],
+        [
+          "Apoie numa superfície dura",
+          "Deixar sobre cama, sofá ou almofada"
+        ],
+        [
+          "Leve para um técnico trocar",
+          "Apertar a carcaça para fechar a fresta"
+        ],
+        [
+          "Deixe o técnico descartar a bateria",
+          "Furar, dobrar ou jogar a bateria no lixo"
+        ]
+      ],
+      "titulo": "Faça e não faça com a bateria estufada",
+      "fonte": {
+        "nome": "HP Notebook PCs — Swelling or deformation of notebook battery, e Dell Laptop Battery Warranty and Support",
+        "url": "https://support.hp.com/us-en/document/ish_4158581-4158704-16"
+      }
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Onde termina o que dá para fazer em casa"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Em casa, o seu papel termina em desligar, desconectar e guardar o notebook num lugar seguro. Tirar a tampa e a bateria interna é trabalho de técnico, porque uma ferramenta pode furar a célula estufada. A [assistência técnica](/manutencao) da Balão da Informática Anchieta, no Cambuí, em Campinas, troca a bateria e confere se o touchpad e a placa sofreram com a pressão."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Se o notebook já é antigo e a troca não compensar, vale comparar com os [notebooks](/notebooks) novos e seminovos da loja. E, para entender o desgaste normal antes de a bateria chegar a esse ponto, leia [quando trocar a bateria que dura pouco](/blog/bateria-de-notebook-durando-pouco-quando-trocar). Em uma linha: bateria estufada é para desligar hoje e trocar, não para esperar."
+    },
+    {
+      "tipo": "chamada",
+      "tema": "notebooks"
+    }
+  ],
+  "perguntas": [
+    {
+      "pergunta": "Posso usar o notebook só na tomada, sem tirar a bateria estufada?",
+      "resposta": "Não. A HP e a Dell orientam parar de usar o notebook e desconectá-lo da tomada até a troca. Ligado na tomada, ele continua carregando a bateria estufada."
+    },
+    {
+      "pergunta": "A bateria estufada pode voltar ao normal?",
+      "resposta": "Não. O inchaço vem do gás formado dentro das células com o desgaste, e ele não some. A solução é a troca da bateria."
+    },
+    {
+      "pergunta": "Posso tirar a bateria sozinho para usar o notebook sem ela?",
+      "resposta": "Na maioria dos notebooks atuais a bateria é interna, e a Dell pede para não perfurar nem amassar a bateria e, na dúvida, procurar o suporte. Uma ferramenta pode furar a célula estufada. Deixe para um técnico."
+    }
+  ],
+  "fontes": [
+    {
+      "nome": "HP Notebook PCs — Swelling or deformation of notebook battery — HP Support",
+      "url": "https://support.hp.com/us-en/document/ish_4158581-4158704-16",
+      "data": "dezembro de 2026"
+    },
+    {
+      "nome": "Dell Laptop Battery Warranty and Support — Dell",
+      "url": "https://www.dell.com/support/contents/en-us/article/warranty/laptop-battery-warranty-support",
+      "data": "dezembro de 2026"
+    }
+  ]
+}
