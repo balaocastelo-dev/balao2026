@@ -2,6 +2,23 @@
   "versao": 1,
   "artigos": [
     {
+      "slug": "memoria-em-workstation-quando-32-gb-deixa-de-bastar",
+      "titulo": "Memória em workstation: quando 32 GB deixa de ser o ponto de partida",
+      "resumo": "Memória em workstation se escolhe pelo tamanho do projeto. Veja o que Autodesk, Adobe e Blender recomendam e quando 64 GB começa a fazer diferença.",
+      "categoria": "hardware",
+      "etiquetas": [
+        "workstation",
+        "memória ram",
+        "renderização",
+        "edição de vídeo",
+        "arquitetura"
+      ],
+      "capa": null,
+      "publicadoEm": "2026-12-15T18:00:00.000Z",
+      "minutos": 7,
+      "formato": "highend"
+    },
+    {
       "slug": "ios-27-3-e-macos-27-3-correcoes-de-seguranca-dezembro",
       "titulo": "iOS 27.3 e macOS 27.3 chegam com mais de cem correções de segurança",
       "resumo": "A Apple liberou em 14 de dezembro o iOS 27.3, o macOS 27.3 e correções para versões anteriores. Veja quem deve atualizar e como fazer.",
@@ -2549,5 +2566,5 @@
       "minutos": 10
     }
   ],
-  "atualizadoEm": "2026-12-14T23:33:19.532Z"
+  "atualizadoEm": "2026-12-14T23:33:25.751Z"
 }

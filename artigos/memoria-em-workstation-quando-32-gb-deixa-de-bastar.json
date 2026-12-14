@@ -1,0 +1,225 @@
+{
+  "slug": "memoria-em-workstation-quando-32-gb-deixa-de-bastar",
+  "titulo": "Memória em workstation: quando 32 GB deixa de ser o ponto de partida",
+  "resumo": "Memória em workstation se escolhe pelo tamanho do projeto. Veja o que Autodesk, Adobe e Blender recomendam e quando 64 GB começa a fazer diferença.",
+  "categoria": "hardware",
+  "etiquetas": [
+    "workstation",
+    "memória ram",
+    "renderização",
+    "edição de vídeo",
+    "arquitetura"
+  ],
+  "capa": null,
+  "publicadoEm": "2026-12-15T18:00:00.000Z",
+  "formato": "highend",
+  "seo": {
+    "titulo": "Memória em workstation: quando 32 GB deixa de bastar"
+  },
+  "blocos": [
+    {
+      "tipo": "paragrafo",
+      "texto": "Se você vai montar ou trocar uma workstation para render, edição de vídeo ou projeto, a memória RAM é uma das primeiras decisões. Hoje as recomendações dos programas já partem de 32 GB, e a dúvida passa a ser outra: quando 32 GB deixam de ser suficientes e vale começar com 64 GB ou mais."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O engano comum é escolher a memória pela fama do processador ou da placa de vídeo. Quem decide é o tamanho do que você abre: o modelo do Revit, a cena do Blender, a timeline em 4K. Projeto pequeno roda bem com 32 GB; projeto grande, com vários programas abertos, costuma pedir 64 GB."
+    },
+    {
+      "tipo": "resumo",
+      "itens": [
+        "As recomendações atuais de Blender, Premiere e Revit já colocam 32 GB como faixa de trabalho, e não como luxo.",
+        "A Autodesk liga a memória ao tamanho do arquivo do Revit: 32 GB para modelos de até cerca de 600 MB, 64 GB para os de até cerca de 1 GB.",
+        "Quando a memória acaba, o Windows usa o disco no lugar dela e tudo fica lento, mesmo com processador forte.",
+        "Planeje os encaixes: dois módulos de 32 GB deixam espaço para crescer; quatro de 16 GB, não."
+      ]
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Por que 32 GB virou a faixa de trabalho"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A página de requisitos do Blender lista 8 GB como mínimo e 32 GB como recomendado, tanto no Windows quanto no Linux e no Mac. A Adobe pede 16 GB para editar vídeo em HD no Premiere e 32 GB ou mais para 4K. A Autodesk, no Revit 2027, separa três configurações, e a intermediária já começa em 32 GB."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Recomendado, nesses documentos, quer dizer o computador em que o programa trabalha sem engasgar num uso típico. O mínimo só garante que ele abre. Para uma workstation, máquina comprada para produzir, o ponto de partida sensato é o recomendado, e não o mínimo."
+    },
+    {
+      "tipo": "tabela",
+      "colunas": [
+        "Programa",
+        "Mínimo",
+        "Faixa recomendada",
+        "O que puxa para cima"
+      ],
+      "linhas": [
+        [
+          "Blender",
+          "8 GB",
+          "32 GB",
+          "Cenas grandes, simulações e caches"
+        ],
+        [
+          "Adobe Premiere (Windows)",
+          "8 GB",
+          "16 GB em HD; 32 GB ou mais em 4K",
+          "Resolução, efeitos e outros programas abertos"
+        ],
+        [
+          "Revit 2027",
+          "16 GB (modelo de até cerca de 300 MB)",
+          "32 GB (até cerca de 600 MB); 64 GB (até cerca de 1 GB)",
+          "Tamanho do arquivo do modelo"
+        ]
+      ],
+      "titulo": "O que os fabricantes dos programas recomendam",
+      "colunaDestaque": 2,
+      "fonte": {
+        "nome": "Requisitos do Blender, da Adobe Premiere e do Revit 2027 — páginas oficiais",
+        "url": "https://www.autodesk.com/support/technical/article/caas/sfdcarticles/sfdcarticles/System-requirements-for-Revit-2027-products.html"
+      }
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Mas a tabela vale para um programa por vez. Na vida real, quem edita vídeo deixa o navegador, o programa de áudio e o de imagem abertos; quem faz projeto abre o Revit, o render e a planilha. Cada um soma o seu consumo, e é essa soma que você precisa comparar com a memória instalada."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Quando 64 GB passa a fazer sentido"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A Autodesk é a mais direta: no Revit 2027, a configuração de desempenho, para modelos grandes e complexos, pede 64 GB ou mais, o que costuma bastar para uma sessão de edição de um modelo de até cerca de 1 GB em disco. A própria página avisa que modelos variam e que abrir um arquivo de versão antiga pode pedir mais memória na conversão."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "No vídeo, a Adobe não fixa um teto, mas o 32 GB ou mais para 4K deixa claro que a necessidade cresce com a resolução. Timeline longa em 4K, várias câmeras, efeitos pesados e o After Effects aberto junto são os casos em que 64 GB costumam aparecer. No Blender, simulação de fluidos, tecidos e cenas com muita textura são os que mais consomem."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Outros sinais de que 64 GB fazem sentido: você roda máquinas virtuais junto com o trabalho, trabalha com fotografia em lote de arquivos muito grandes ou usa o mesmo computador para treinar ou rodar modelos de IA. Mas, se os seus projetos são pequenos e você trabalha com um programa por vez, 32 GB bem configurados atendem e o dinheiro rende mais em outra peça."
+    },
+    {
+      "tipo": "pros-contras",
+      "pros": [
+        "Folga para projetos grandes e vários programas abertos",
+        "Evita que o Windows recorra ao disco no meio do render",
+        "Dura mais antes de pedir upgrade"
+      ],
+      "contras": [
+        "Não acelera nada se o seu projeto cabe em 32 GB",
+        "Tira verba da placa de vídeo, do SSD ou do processador",
+        "Com quatro módulos, a placa-mãe pode reduzir a velocidade da memória"
+      ],
+      "titulo": "Começar a workstation com 64 GB"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Como saber se a sua memória está curta"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "No Windows, abra o Gerenciador de Tarefas, vá em Desempenho e clique em Memória. Trabalhe normalmente, com o projeto maior aberto, e observe o uso. Se ele encosta no total com frequência, o sistema começa a usar o disco como extensão da memória, o que chamamos de paginação, e o programa fica lento mesmo com o processador folgado."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O passo a passo completo está no artigo sobre [como ver quanta memória RAM o computador tem](/blog/como-ver-quanta-memoria-ram-o-computador-tem). Mas cuidado com a leitura: o Windows usa memória livre como cache e mostra uso alto mesmo sem falta. O sinal real é o travamento quando você abre o arquivo grande ou troca de programa."
+    },
+    {
+      "tipo": "chamada",
+      "tema": "montagem"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Capacidade primeiro, velocidade depois"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Entre mais memória e memória mais rápida, a capacidade vem primeiro: memória que falta trava o trabalho, enquanto a diferença de velocidade aparece pouco no dia a dia. Depois de acertar a quantidade, vale garantir o modo de dois canais e o perfil de velocidade ligado, como explicam os artigos sobre [dual channel](/blog/dual-channel-por-que-duas-memorias-rendem-mais) e [XMP e EXPO](/blog/xmp-e-expo-memoria-rodando-abaixo-da-velocidade)."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Na hora de montar, a quantidade de módulos importa. Dois módulos de 32 GB entregam 64 GB e ainda deixam dois encaixes livres. Quatro módulos de 16 GB entregam o mesmo total, mas lotam a placa e, em muitas plataformas, rodam abaixo da velocidade que dois rodariam. Confira no manual da placa-mãe a velocidade suportada com cada número de módulos."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Memória do sistema e memória da placa de vídeo não se somam"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A memória RAM do computador e a memória da placa de vídeo são coisas separadas. O Blender recomenda 8 GB de memória na placa, e a Autodesk pede de 6 GB a 8 GB nas configurações intermediária e de desempenho do Revit. Faltar memória na placa não se resolve colocando mais RAM, e o contrário também vale."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Se a sua workstation também vai rodar IA local, a conta da placa de vídeo é outra e pesa mais, como mostra o artigo sobre [PC para IA local com RTX](/blog/pc-para-ia-local-com-rtx-o-que-a-memoria-da-placa-decide). Para render e edição, vale também olhar o disco de trabalho, assunto do guia sobre [SSD em PC de render e de IA local](/blog/ssd-em-pc-de-render-e-de-ia-local-espaco-de-trabalho)."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Workstation montada para o seu programa"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A Balão da Informática Anchieta, no Cambuí, em Campinas, monta computador sob medida e envia para todo o Brasil. Para workstation, o pedido começa pelo programa e pelo tamanho dos seus projetos, e a memória sai dessa conta. Veja as opções de [maior desempenho](/premium) ou peça uma [montagem sob medida](/montagempc); a equipe responde pelo WhatsApp."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Na loja, dá para ver o computador ligado e testar antes de pagar, e a assistência técnica no mesmo endereço faz upgrade de memória depois. Em uma linha: com projetos pequenos, 32 GB bastam; com modelo grande, 4K pesado ou vários programas abertos, comece em 64 GB."
+    },
+    {
+      "tipo": "chamada",
+      "tema": "upgrade"
+    }
+  ],
+  "perguntas": [
+    {
+      "pergunta": "32 GB de memória são suficientes para o Revit?",
+      "resposta": "Depende do tamanho do modelo. A Autodesk diz que 32 GB costumam bastar para editar um modelo de até cerca de 600 MB em disco. Acima disso, até cerca de 1 GB, a recomendação passa para 64 GB."
+    },
+    {
+      "pergunta": "Quanta memória preciso para editar vídeo em 4K?",
+      "resposta": "A Adobe recomenda 32 GB ou mais para 4K no Premiere. Se você deixa outros programas abertos ou usa efeitos pesados, 64 GB dão mais folga."
+    },
+    {
+      "pergunta": "É melhor dois módulos de 32 GB ou quatro de 16 GB?",
+      "resposta": "Normalmente dois de 32 GB. O total é o mesmo, mas sobram encaixes para um upgrade futuro, e em muitas placas-mãe quatro módulos rodam em velocidade menor."
+    },
+    {
+      "pergunta": "Mais memória RAM ajuda o render na placa de vídeo?",
+      "resposta": "Não diretamente. O render na placa de vídeo usa a memória da própria placa. A RAM ajuda a montar a cena e a manter os programas abertos."
+    },
+    {
+      "pergunta": "Dá para começar com 32 GB e aumentar depois?",
+      "resposta": "Dá, se a placa-mãe tiver encaixes livres e você comprar módulos iguais aos instalados. Por isso vale montar com dois módulos e deixar dois encaixes vazios."
+    }
+  ],
+  "fontes": [
+    {
+      "nome": "System requirements for Revit 2027 products — Autodesk",
+      "url": "https://www.autodesk.com/support/technical/article/caas/sfdcarticles/sfdcarticles/System-requirements-for-Revit-2027-products.html",
+      "data": "outubro de 2026"
+    },
+    {
+      "nome": "System Requirements for Blender — Blender",
+      "url": "https://www.blender.org/download/requirements/",
+      "data": "dezembro de 2026"
+    },
+    {
+      "nome": "Adobe Premiere technical requirements — Adobe",
+      "url": "https://helpx.adobe.com/premiere/desktop/get-started/technical-requirements/adobe-premiere-pro-technical-requirements.html",
+      "data": "dezembro de 2026"
+    },
+    {
+      "nome": "Processor, memory, and GPU recommendations for Premiere — Adobe",
+      "url": "https://helpx.adobe.com/premiere/desktop/get-started/technical-requirements/processor-memory-and-gpu-recommendations.html",
+      "data": "janeiro de 2026"
+    }
+  ]
+}
