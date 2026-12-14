@@ -64,7 +64,7 @@ describe("landing /kit-gamer", () => {
       "public/images/kit-gamer/real/saturno.jpg",
       "public/images/kit-gamer/real/yone.jpg",
       "public/images/kit-gamer/real/office-i5.jpg",
-      "public/images/kit-gamer/real/office-i7.jpg",
+      "public/images/kit-gamer/real/office-i5-6a.jpg",
     ]) {
       expect(fs.existsSync(path.join(raiz, arquivo)), arquivo).toBe(true);
     }
@@ -108,8 +108,12 @@ describe("landing /kit-gamer", () => {
     expect(reais(porId.noel.aVista)).toBe("R$ 2.199,00");
     expect(porId.noel.specs.join(" ").toLowerCase()).not.toContain("placa de vídeo");
     expect(reais(porId.flash.aVista)).toBe("R$ 2.499,00");
-    expect(porId.flash.setup?.valor).toBe(799);
-    expect(porId.flash.setup?.itens).toContain("Monitor 19\"");
+    expect(porId.flash.setup?.valor).toBe(999);
+    expect(porId.flash.setup?.itens).toContain("Monitor LED 24\"");
+    expect(porId.flash.specs.join(" ")).toContain("Intel Core i3 9100F");
+    expect(porId.flash.specs.join(" ")).toContain("16GB DDR4");
+    expect(porId.flash.specs.join(" ")).toContain("SSD SATA 240GB");
+    expect(porId.flash.specs.join(" ")).toContain("GTX 1650 4GB");
     expect(reais(porId.kayn.aVista)).toBe("R$ 3.299,00");
     expect(porId.kayn.specs.join(" ")).toContain("GTX 1050 Ti");
     expect(reais(porId.saturno.aVista)).toBe("R$ 3.499,00");
@@ -121,8 +125,11 @@ describe("landing /kit-gamer", () => {
     expect(reais(porId["office-i5"].aVista)).toBe("R$ 2.399,00");
     expect(porId["office-i5"].parcela).toBe(239);
     expect(porId["office-i5"].nota).toContain("12 meses de garantia");
-    expect(porId["office-i7"].aVista).toBe(2999);
-    expect(porId["office-i7"].specs.join(" ")).toContain("Fonte 200W");
+    expect(porId["office-i5-6a"].aVista).toBe(2999);
+    expect(porId["office-i5-6a"].specs.join(" ")).toContain("Fonte 200W");
+    expect(porId["office-i5-6a"].nome).toContain("i5 6ª geração");
+    expect(porId["office-i5-6a"].specs.join(" ")).toContain("16GB DDR4");
+    expect(porId["office-i5-6a"].specs.join(" ")).toContain("SSD 240GB");
     expect(porId["office-i5"].setup).toBeUndefined();
 
     const link = linkDoModelo(porId.zyon.nome, porId.zyon.aVista, porId.zyon.parcela);
@@ -136,7 +143,7 @@ describe("landing /kit-gamer", () => {
     expect(landing).toContain("Office (${nOffice})");
     expect(landing).toContain("Todos (${MODELOS.length})");
     expect(landing).toContain("/images/kit-gamer/real/zyon.jpg");
-    expect(landing).toContain("/images/kit-gamer/real/office-i7.jpg");
+    expect(landing).toContain("/images/kit-gamer/real/office-i5-6a.jpg");
     expect(landing).toContain("aspect-square");
   });
 });

@@ -60,8 +60,7 @@ export type ModeloPronto = {
 
 const GABINETE_GAMER = "Gabinete aquário preto, com vidro e fans RGB";
 const SISTEMA_GAMER = "Windows 11 Trial e Office 2019 Trial";
-const SETUP_21 = "Monitor 21\", teclado e mouse gamer, headset gamer e mousepad";
-const SETUP_FLASH = "Monitor 19\", teclado e mouse gamer, headset, cabo de rede, cabo de força e mousepad";
+const SETUP_COMPLETO = "Monitor LED 24\", teclado RGB, mouse, headset e mousepad";
 
 export const MODELOS: readonly ModeloPronto[] = [
   {
@@ -71,7 +70,7 @@ export const MODELOS: readonly ModeloPronto[] = [
     specs: ["Intel Core i5 3ª geração", "8GB DDR3", "SSD 240GB", "Placa de vídeo GT 730 4GB", GABINETE_GAMER, SISTEMA_GAMER],
     aVista: 1999,
     parcela: 199,
-    setup: { valor: 999, itens: SETUP_21 },
+    setup: { valor: 999, itens: SETUP_COMPLETO },
   },
   {
     id: "noel",
@@ -80,16 +79,16 @@ export const MODELOS: readonly ModeloPronto[] = [
     specs: ["Intel Core i5 6ª geração", "8GB DDR4", "SSD 128GB", GABINETE_GAMER, SISTEMA_GAMER],
     aVista: 2199,
     parcela: 219,
-    setup: { valor: 999, itens: SETUP_21 },
+    setup: { valor: 999, itens: SETUP_COMPLETO },
   },
   {
     id: "flash",
     nome: "Desktop Gamer FLASH",
     grupo: "gamer",
-    specs: ["Intel Core i5 3ª geração", "16GB de RAM", "SSD 120GB", "Placa de vídeo GTX 1050 4GB", GABINETE_GAMER, SISTEMA_GAMER],
+    specs: ["Intel Core i3 9100F", "16GB DDR4", "SSD SATA 240GB", "Placa de vídeo GTX 1650 4GB", GABINETE_GAMER, SISTEMA_GAMER],
     aVista: 2499,
     parcela: 249,
-    setup: { valor: 799, itens: SETUP_FLASH },
+    setup: { valor: 999, itens: SETUP_COMPLETO },
   },
   {
     id: "kayn",
@@ -98,7 +97,7 @@ export const MODELOS: readonly ModeloPronto[] = [
     specs: ["Intel Core i7 7ª geração", "8GB DDR4", "SSD SATA 480GB", "Placa de vídeo GTX 1050 Ti", GABINETE_GAMER, SISTEMA_GAMER],
     aVista: 3299,
     parcela: 329,
-    setup: { valor: 999, itens: SETUP_21 },
+    setup: { valor: 999, itens: SETUP_COMPLETO },
   },
   {
     id: "saturno",
@@ -107,7 +106,7 @@ export const MODELOS: readonly ModeloPronto[] = [
     specs: ["Intel Core i5 6ª geração", "16GB DDR4", "SSD 240GB", "Placa de vídeo RX 550", GABINETE_GAMER, SISTEMA_GAMER],
     aVista: 3499,
     parcela: 349,
-    setup: { valor: 999, itens: SETUP_21 },
+    setup: { valor: 999, itens: SETUP_COMPLETO },
   },
   {
     id: "yone",
@@ -116,7 +115,7 @@ export const MODELOS: readonly ModeloPronto[] = [
     specs: ["Intel Core i5 10ª geração", "16GB DDR4", "SSD 480GB", GABINETE_GAMER, SISTEMA_GAMER],
     aVista: 3999,
     parcela: 399,
-    setup: { valor: 999, itens: SETUP_21 },
+    setup: { valor: 999, itens: SETUP_COMPLETO },
   },
   {
     id: "office-i5",
@@ -137,13 +136,13 @@ export const MODELOS: readonly ModeloPronto[] = [
     nota: "Máquina promocional, com 12 meses de garantia. Monitor, teclado, mouse e caixa de som já estão no preço.",
   },
   {
-    id: "office-i7",
-    nome: "Desktop Office Completo i7",
+    id: "office-i5-6a",
+    nome: "Desktop Office Completo i5 6ª geração",
     grupo: "office",
     specs: [
-      "Intel Core i7 3ª geração",
-      "16GB DDR3",
-      "SSD 480GB",
+      "Intel Core i5 6ª geração",
+      "16GB DDR4",
+      "SSD 240GB",
       "Fonte 200W",
       "Gabinete Office",
       "Monitor 21\"",

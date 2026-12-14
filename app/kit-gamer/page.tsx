@@ -22,7 +22,7 @@ export const metadata: Metadata = {
   title: {
     absolute: `Kit Gamer Completo por ${PRECO_A_VISTA_FORMATADO} à vista | ${LOJA}`,
   },
-  description: `Kit Gamer Completo em estoque na ${LOJA}: PC com gabinete aquário, monitor de 21" e kit teclado e mouse. ${PRECO_A_VISTA_FORMATADO} à vista com desconto ou ${PARCELAS}x de ${PARCELA_FORMATADA} sem juros. Retire hoje na ${ENDERECO}.`,
+  description: `Desktop Gamer ZYON à pronta entrega na ${LOJA}: Intel Core i5 3ª geração, 8GB DDR3, SSD 240GB e GT 730 4GB. ${PRECO_A_VISTA_FORMATADO} à vista ou ${PARCELAS}x de ${PARCELA_FORMATADA} sem juros. Setup completo opcional por mais R$ 999,00. Retire hoje na ${ENDERECO}.`,
   keywords: [
     "kit gamer completo",
     "kit gamer campinas",
@@ -39,13 +39,13 @@ export const metadata: Metadata = {
     url: canonical,
     siteName: LOJA,
     title: `Kit Gamer Completo · ${PRECO_A_VISTA_FORMATADO} à vista ou ${PARCELAS}x de ${PARCELA_FORMATADA}`,
-    description: `PC com gabinete aquário, monitor de 21" e kit teclado e mouse. Em estoque na ${LOJA}. Retire hoje no Cambuí ou receba no mesmo dia em Campinas e região.`,
-    images: [{ url: imagem, width: 1280, height: 800, alt: "Setup gamer real na bancada da Balão da Informática Anchieta" }],
+    description: `Desktop Gamer ZYON à pronta entrega na ${LOJA}: i5 3ª geração, 8GB DDR3, SSD 240GB e GT 730 4GB. Setup completo opcional por mais R$ 999,00. Retire hoje no Cambuí ou receba no mesmo dia em Campinas e região.`,
+    images: [{ url: imagem, width: 1280, height: 800, alt: "PCs gamer reais à pronta entrega na Balão da Informática Anchieta" }],
   },
   twitter: {
     card: "summary_large_image",
     title: `Kit Gamer Completo | ${PRECO_A_VISTA_FORMATADO} | ${LOJA}`,
-    description: `Intel Core i5, 8GB, SSD 240GB, fonte 500W, monitor de 21" e kit teclado e mouse. ${PRECO_A_VISTA_FORMATADO} à vista ou ${PARCELAS}x de ${PARCELA_FORMATADA} sem juros.`,
+    description: `Desktop Gamer ZYON: Intel Core i5 3ª geração, 8GB DDR3, SSD 240GB e GT 730 4GB. ${PRECO_A_VISTA_FORMATADO} à vista ou ${PARCELAS}x de ${PARCELA_FORMATADA} sem juros. Setup completo opcional por mais R$ 999,00.`,
     images: [imagem],
   },
 };
@@ -58,7 +58,7 @@ const jsonLd = {
       "@id": `${canonical}#produto`,
       name: "Kit Gamer Completo",
       description:
-        "Kit com PC gamer (Intel Core i5, 8GB de RAM, SSD 240GB, fonte 500W, gabinete aquário com vidro lateral e frontal, Windows 11 e Office 2021 Pro na versão trial), monitor de 21 polegadas e kit teclado e mouse gamer. Pronta entrega na Balão da Informática Anchieta.",
+        "Desktop Gamer ZYON à pronta entrega na Balão da Informática Anchieta: Intel Core i5 3ª geração, 8GB DDR3, SSD 240GB, placa de vídeo GT 730 4GB, Windows 11 e Office 2019 na versão trial. Produto revisado e com garantia de 1 ano contra defeitos. Setup completo opcional por mais R$ 999,00 (monitor LED 24 polegadas, teclado RGB, mouse, headset e mousepad).",
       image: imagem,
       sku: "KIT-GAMER-COMPLETO",
       offers: {

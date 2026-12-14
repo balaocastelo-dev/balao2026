@@ -34,7 +34,7 @@ const FOTOS: Record<string, string> = {
   saturno: "/images/kit-gamer/real/saturno.jpg",
   yone: "/images/kit-gamer/real/yone.jpg",
   "office-i5": "/images/kit-gamer/real/office-i5.jpg",
-  "office-i7": "/images/kit-gamer/real/office-i7.jpg",
+  "office-i5-6a": "/images/kit-gamer/real/office-i5-6a.jpg",
 };
 
 const HERO = "/images/kit-gamer/real/hero.jpg";
@@ -49,7 +49,7 @@ const NAV = [
 const CHIPS = [
   "Intel i5 • 8GB • SSD 240GB",
   "Gabinete Aquário RGB",
-  "Monitor 21\" + Teclado e Mouse",
+  "Produto revisado • Garantia de 1 ano",
 ] as const;
 
 const VIDEOS = [
@@ -355,8 +355,7 @@ function Vitrine() {
         </div>
 
         <p className="mt-6 text-xs leading-relaxed text-[#64748B]">
-          * Fotos reais de máquinas da nossa loja. Pequenas variações de gabinete ou periféricos podem ocorrer
-          conforme estoque do dia.
+          * Fotos reais das máquinas e das placas na nossa loja. Produto revisado e com garantia de 1 ano contra defeitos.
         </p>
       </div>
     </section>
@@ -452,7 +451,7 @@ export default function KitGamerLanding() {
               <div className="overflow-hidden rounded-[14px] bg-white">
                 <Image
                   src={HERO}
-                  alt="Setup gamer real na bancada da loja: PC com gabinete aquário, monitor, teclado e mouse"
+                  alt="PCs gamer reais à pronta entrega na loja Balão da Informática Anchieta, com as placas de cada modelo"
                   width={1280}
                   height={800}
                   priority
