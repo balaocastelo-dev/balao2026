@@ -1,0 +1,243 @@
+{
+  "slug": "o-que-perguntar-no-whatsapp-antes-de-comprar-computador-sem-ir-a-loja",
+  "titulo": "O que perguntar no WhatsApp antes de comprar um computador sem ir à loja",
+  "resumo": "Vai comprar um computador pelo WhatsApp, sem passar na loja? Veja as perguntas sobre a empresa, a máquina, o pagamento e o envio que evitam surpresa.",
+  "categoria": "guias",
+  "etiquetas": [
+    "compra à distância",
+    "whatsapp",
+    "computador",
+    "segurança",
+    "garantia"
+  ],
+  "capa": null,
+  "publicadoEm": "2026-12-15T12:00:00.000Z",
+  "formato": "brasil",
+  "seo": {
+    "titulo": "O que perguntar no WhatsApp antes de comprar um computador"
+  },
+  "blocos": [
+    {
+      "tipo": "paragrafo",
+      "texto": "Se você mora longe da loja e vai comprar um computador conversando pelo WhatsApp, a conversa é tudo o que você tem: é nela que você confere a empresa, a configuração, o pagamento e o envio. Perguntar certo antes de pagar evita a maior parte dos problemas de uma compra feita sem ver a máquina."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O engano comum é perguntar só o preço e a parcela e deixar o resto para depois. Golpe e compra mal feita costumam aparecer justamente no que não foi perguntado: quem é a empresa, qual peça exata vai na máquina, em nome de quem está a conta e o que acontece se a caixa chegar amassada. São perguntas simples, e uma loja séria responde todas."
+    },
+    {
+      "tipo": "resumo",
+      "itens": [
+        "Confirme a empresa antes do computador: nome, CNPJ, endereço físico e canais oficiais.",
+        "Peça a configuração por escrito, peça por peça, com o modelo exato de cada componente.",
+        "Pague em nome da empresa, nunca de pessoa física, e guarde a conversa e os comprovantes.",
+        "Combine antes de pagar como a máquina será embalada, enviada e atendida se der problema."
+      ]
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Primeiro, confirme quem está do outro lado"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Antes de falar de computador, confirme a loja. O Decreto 7.962, que regula o comércio eletrônico, obriga quem vende por meio eletrônico a mostrar o nome empresarial, o CNPJ e o endereço físico. Se o vendedor não informa esses dados na conversa, ou fica desconfortável quando você pergunta, esse já é um sinal para parar."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Com o CNPJ em mãos, a consulta no site da Receita Federal mostra o ramo de atuação, os sócios e a data de abertura da empresa, como lembra a Agência Brasil em reportagem sobre golpes de fim de ano. O Procon-SP orienta buscar os canais oficiais da empresa, conferir endereço e telefone e pesquisar a reputação em sites de busca e com conhecidos."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Mas CNPJ válido não basta sozinho: segundo especialistas ouvidos pela Agência Brasil, há golpes montados sobre empresas abertas só para isso. Por isso, compare o número do WhatsApp com o que aparece no site e nas redes oficiais da loja, e desconfie de quem chamou você primeiro com uma oferta que você não procurou."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "As perguntas sobre a máquina"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Na compra à distância, a ficha técnica substitui o seu olho. Peça a configuração completa por escrito, peça por peça, e não aceite descrições vagas como placa de vídeo boa ou SSD rápido. O artigo sobre [como ler a configuração de um PC pronto](/blog/como-ler-a-configuracao-de-um-pc-pronto-a-distancia) ajuda a entender cada linha que você receber."
+    },
+    {
+      "tipo": "tabela",
+      "colunas": [
+        "Pergunta",
+        "Por que importa",
+        "Resposta que deveria vir"
+      ],
+      "linhas": [
+        [
+          "Qual o modelo exato do processador e da placa de vídeo?",
+          "O nome da família esconde versões bem diferentes",
+          "Marca, série e modelo completos"
+        ],
+        [
+          "Quanta memória e em quantos módulos?",
+          "Dois módulos rendem mais que um e deixam espaço para crescer",
+          "Total, número de módulos e velocidade"
+        ],
+        [
+          "Qual SSD, de que tipo e capacidade?",
+          "SSD NVMe e SATA têm desempenho diferente",
+          "Modelo, tipo e capacidade"
+        ],
+        [
+          "Qual fonte e com qual potência?",
+          "Fonte fraca ou sem procedência derruba o resto",
+          "Marca, modelo, potência e selo de eficiência"
+        ],
+        [
+          "O sistema vem instalado e ativado?",
+          "Licença faz diferença no uso e no suporte",
+          "Versão do Windows e se está ativado"
+        ],
+        [
+          "A máquina é nova ou seminova?",
+          "Muda o que você deve conferir e a garantia",
+          "Condição de cada peça, por escrito"
+        ]
+      ],
+      "titulo": "O que perguntar sobre o computador"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Peça também fotos e um vídeo curto da máquina ligada, mostrando a tela de informações do sistema. Se for seminovo, o guia sobre [fotos e testes para pedir na conversa](/blog/seminovo-enviado-para-outro-estado-fotos-e-testes-para-pedir) lista o que solicitar. Mas lembre que foto comprova pouco sozinha: vale mais a configuração escrita, que depois serve para conferir o que chegou."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Pagamento, nota fiscal e o que fica por escrito"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Pergunte em nome de quem está a conta ou a chave Pix. Os especialistas ouvidos pela Agência Brasil são diretos: se o pagamento é para uma loja e a conta está em nome de pessoa física, desconfie. A mesma reportagem sugere o cartão virtual temporário, oferecido por muitos bancos, que só vale para aquela compra."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Peça a nota fiscal com a descrição das peças e, se possível, o número de série da máquina. O Decreto 7.962 manda o fornecedor apresentar um resumo do contrato antes da compra e confirmar o pedido logo depois. Na prática, peça a configuração, as condições de envio e a garantia na mesma conversa, e guarde tudo, como explica o artigo sobre [o que guardar depois da compra](/blog/o-que-guardar-depois-da-compra-a-distancia-nota-serie-conversa)."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Também vale saber que a compra feita fora do estabelecimento, como pela internet ou pelo telefone, tem o direito de arrependimento previsto no artigo 49 do Código de Defesa do Consumidor. Mas não conte com ele para escolher às cegas: devolver um computador para outro estado dá trabalho, e a melhor proteção continua sendo perguntar bem antes de pagar."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Envio e chegada: combine antes de pagar"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Pergunte como a máquina será embalada e se a placa de vídeo vai presa ou com algum apoio dentro do gabinete, já que ela é a peça que mais sofre na viagem. Pergunte também como será o envio, se haverá código de rastreamento e com quem falar se a caixa chegar com avaria. O guia sobre [envio de PC montado para outro estado](/blog/como-funciona-o-envio-de-pc-montado-para-outro-estado) mostra como esse cuidado costuma funcionar."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Combine ainda o que fazer na entrega: fotografar a caixa fechada, filmar a abertura e só depois ligar. O artigo sobre [o que conferir na caixa quando o computador chega](/blog/o-que-conferir-na-caixa-quando-o-computador-chega-de-outro-estado) tem o passo a passo. Mas não aceite promessa vaga sobre transporte: o que a loja combinou precisa estar na conversa."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Garantia e suporte quando você mora longe"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Pergunte qual é a garantia, o que ela cobre e, principalmente, como ela funciona para quem está em outro estado: se o defeito é resolvido por orientação à distância, se a máquina precisa voltar e como fica o transporte nesse caso. A garantia de quem compra longe é igual na lei, mas o caminho para usá-la muda, como explica o artigo sobre [garantia de PC comprado em Campinas](/blog/garantia-de-pc-comprado-em-campinas-usado-em-outro-estado)."
+    },
+    {
+      "tipo": "pros-contras",
+      "pros": [
+        "Você fala com uma pessoa e tira dúvidas da configuração antes de pagar",
+        "A conversa fica registrada e serve de prova do que foi combinado",
+        "Dá para comprar de uma loja física em outra cidade"
+      ],
+      "contras": [
+        "Golpistas também usam o WhatsApp e copiam nomes de lojas",
+        "Você não vê a máquina antes, só fotos e vídeos",
+        "Devolver ou consertar à distância envolve transporte"
+      ],
+      "titulo": "Comprar o computador pelo WhatsApp, sem ir à loja"
+    },
+    {
+      "tipo": "chamada",
+      "tema": "montagem"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Sinais para parar a conversa"
+    },
+    {
+      "tipo": "lista",
+      "ordenada": false,
+      "itens": [
+        "O vendedor não informa CNPJ e endereço, ou muda de assunto quando você pergunta.",
+        "A conta para pagamento está em nome de pessoa física.",
+        "A oferta tem prazo de minutos ou desconto muito acima do normal.",
+        "A configuração não vem por escrito, só um nome genérico de modelo.",
+        "Pedem código recebido por SMS, senha ou para instalar programa de acesso remoto."
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A pressa é a ferramenta favorita do golpe, segundo o Procon-SP e os especialistas da reportagem: oferta que some em poucos minutos e pedido urgente de dados. Uma loja séria aceita esperar você conferir a empresa e a configuração. Se algo der errado, o Procon-SP orienta avisar o banco na hora e registrar boletim de ocorrência."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Como a Balão da Informática Anchieta atende quem está longe"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A Balão da Informática Anchieta é uma loja física no Cambuí, em Campinas, que monta computador sob medida e envia computador e notebook para todo o Brasil. O atendimento no WhatsApp é feito por pessoas da equipe, que respondem às perguntas deste guia. Veja as opções de [montagem sob medida](/montagempc) e de [PC gamer](/pcgamer)."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Quem pode passar na loja vê o computador ligado e testa antes de pagar, e a assistência técnica fica no mesmo endereço. Para quem está em outro estado, as perguntas acima continuam valendo, inclusive com a gente. Em uma linha: confirme a empresa, peça tudo por escrito e só pague quando cada resposta estiver na conversa."
+    },
+    {
+      "tipo": "chamada",
+      "tema": "geral"
+    }
+  ],
+  "perguntas": [
+    {
+      "pergunta": "Como confirmar que a loja do WhatsApp existe de verdade?",
+      "resposta": "Peça nome empresarial, CNPJ e endereço físico, consulte o CNPJ no site da Receita Federal e confira se o número do WhatsApp é o mesmo do site e das redes oficiais da loja."
+    },
+    {
+      "pergunta": "É seguro pagar com Pix numa compra pelo WhatsApp?",
+      "resposta": "Só se a chave estiver no nome da empresa que você conferiu. Conta em nome de pessoa física é sinal de alerta. O cartão virtual temporário é uma alternativa mais protegida."
+    },
+    {
+      "pergunta": "O que precisa estar por escrito antes de pagar?",
+      "resposta": "A configuração peça por peça, a condição de nova ou seminova, a forma de envio, a garantia e como ela funciona para quem mora em outro estado."
+    },
+    {
+      "pergunta": "Posso desistir de uma compra feita pelo WhatsApp?",
+      "resposta": "A compra feita fora da loja tem o direito de arrependimento do artigo 49 do Código de Defesa do Consumidor. Mesmo assim, pergunte antes como a loja faz a devolução quando o comprador está longe."
+    }
+  ],
+  "fontes": [
+    {
+      "nome": "Decreto nº 7.962, de 15 de março de 2013 — Planalto",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/decreto/d7962.htm",
+      "data": "dezembro de 2026"
+    },
+    {
+      "nome": "Lei nº 8.078 (Código de Defesa do Consumidor) — Planalto",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+      "data": "dezembro de 2026"
+    },
+    {
+      "nome": "Compras de Natal de última hora exigem atenção contra golpes online — Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/compras-de-natal-de-ultima-hora-exigem-atencao-contra-golpes-online",
+      "data": "12 de dezembro de 2026"
+    },
+    {
+      "nome": "Procon-SP alerta para os cuidados com golpes virtuais o ano todo — Agência SP",
+      "url": "https://www.agenciasp.sp.gov.br/justica-e-cidadania/1o-de-abril-procon-sp-alerta-para-os-cuidados-com-golpes-virtuais-o-ano-todo/",
+      "data": "1º de abril de 2026"
+    }
+  ]
+}

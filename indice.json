@@ -2,6 +2,23 @@
   "versao": 1,
   "artigos": [
     {
+      "slug": "o-que-perguntar-no-whatsapp-antes-de-comprar-computador-sem-ir-a-loja",
+      "titulo": "O que perguntar no WhatsApp antes de comprar um computador sem ir à loja",
+      "resumo": "Vai comprar um computador pelo WhatsApp, sem passar na loja? Veja as perguntas sobre a empresa, a máquina, o pagamento e o envio que evitam surpresa.",
+      "categoria": "guias",
+      "etiquetas": [
+        "compra à distância",
+        "whatsapp",
+        "computador",
+        "segurança",
+        "garantia"
+      ],
+      "capa": null,
+      "publicadoEm": "2026-12-15T12:00:00.000Z",
+      "minutos": 8,
+      "formato": "brasil"
+    },
+    {
       "slug": "tela-do-iphone-trincada-por-que-nao-vale-esperar",
       "titulo": "Tela do iPhone trincada: por que não vale esperar para consertar",
       "resumo": "Tela do iPhone trincada não é só estética: o vidro pode ferir, a proteção contra água enfraquece e o toque pode falhar. Veja quando consertar e o que perguntar.",
@@ -2516,5 +2533,5 @@
       "minutos": 10
     }
   ],
-  "atualizadoEm": "2026-12-14T23:33:07.133Z"
+  "atualizadoEm": "2026-12-14T23:33:14.358Z"
 }
