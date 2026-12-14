@@ -1,0 +1,238 @@
+{
+  "slug": "tela-do-iphone-trincada-por-que-nao-vale-esperar",
+  "titulo": "Tela do iPhone trincada: por que não vale esperar para consertar",
+  "resumo": "Tela do iPhone trincada não é só estética: o vidro pode ferir, a proteção contra água enfraquece e o toque pode falhar. Veja quando consertar e o que perguntar.",
+  "categoria": "apple",
+  "etiquetas": [
+    "iphone",
+    "tela",
+    "assistência",
+    "apple",
+    "conserto"
+  ],
+  "capa": null,
+  "publicadoEm": "2026-12-15T09:00:00.000Z",
+  "seo": {
+    "titulo": "Tela do iPhone trincada: por que não vale esperar"
+  },
+  "blocos": [
+    {
+      "tipo": "paragrafo",
+      "texto": "Se a tela do seu iPhone trincou numa queda e o aparelho continua funcionando, a tentação é deixar o conserto para depois. A trinca parece só um problema de aparência, e o celular segue ligando, tocando e abrindo os aplicativos. Mas a tela do iPhone trincada costuma piorar, e esperar pode transformar uma troca de tela em um conserto maior."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O engano comum é achar que, se o toque funciona, a trinca é inofensiva. A própria Apple, nas informações de segurança do iPhone, orienta não usar o aparelho com o vidro trincado, porque ele pode causar ferimentos. Além disso, a trinca abre caminho para umidade e poeira e pode avançar até o painel. A resposta curta: vale consertar logo, e fazer o backup antes."
+    },
+    {
+      "tipo": "resumo",
+      "itens": [
+        "A Apple orienta não usar o iPhone com o vidro trincado, porque ele pode ferir.",
+        "A resistência à água não é permanente e diminui com desgaste e danos; com a tela trincada, não conte com ela.",
+        "Manchas, linhas ou toque falhando indicam que o painel foi atingido, e aí o conserto não espera.",
+        "Faça o backup antes do conserto e pergunte que tipo de tela vai ser usada."
+      ]
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "O que a trinca muda no iPhone além da aparência"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O vidro da frente faz mais do que proteger a imagem. Ele fecha o aparelho junto com a vedação que segura água e poeira e fica sobre a câmera frontal e os sensores, no alto da tela. Quando ele trinca, a primeira consequência é física: lascas podem se soltar e cortar o dedo ou o rosto, o motivo de a Apple pedir para não usar o iPhone assim."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A segunda é a vedação. Segundo a Apple, a resistência a respingos, água e poeira do iPhone não é uma condição permanente e pode diminuir com o desgaste normal. Uma trinca é um caminho a mais para a umidade entrar. E o dano causado por líquido não é coberto pela garantia da Apple, que também não cobre dano acidental."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A terceira é o próprio painel. Uma trinca pequena num canto pode passar meses parada, mas costuma crescer com pancadas leves, pressão no bolso e mudanças de temperatura. Quando ela chega à camada de imagem, aparecem manchas, linhas ou áreas que não respondem ao toque. Mas nem toda trinca evolui igual, e é por isso que vale olhar o seu caso de perto."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Como avaliar o tamanho do problema"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Antes de decidir, olhe a tela com calma, com o brilho alto, e teste o toque em todos os cantos. A tabela abaixo ajuda a separar o que pode esperar alguns dias do que pede conserto já. Em qualquer linha, faça o backup antes de mais nada, como mostra o guia sobre [backup do iPhone e do Mac](/blog/backup-do-iphone-e-do-mac-o-minimo-para-nao-perder-fotos)."
+    },
+    {
+      "tipo": "tabela",
+      "colunas": [
+        "O que você vê",
+        "O que costuma indicar",
+        "O que fazer"
+      ],
+      "linhas": [
+        [
+          "Trinca fina num canto, imagem e toque normais",
+          "Só o vidro foi atingido, por enquanto",
+          "Backup, proteger a trinca e agendar o conserto"
+        ],
+        [
+          "Trinca com lascas ou vidro esfarelando",
+          "Risco de corte e de a trinca crescer rápido",
+          "Parar de usar com o rosto e o dedo na área e consertar logo"
+        ],
+        [
+          "Manchas, linhas coloridas ou área preta",
+          "O painel de imagem foi atingido",
+          "Backup imediato e conserto o quanto antes"
+        ],
+        [
+          "Toque falhando ou tocando sozinho",
+          "Dano no painel ou na camada de toque",
+          "Backup imediato e conserto o quanto antes"
+        ],
+        [
+          "Trinca sobre a câmera frontal e os sensores",
+          "Face ID e câmera de selfie podem ser afetados",
+          "Testar o Face ID e levar para avaliação"
+        ],
+        [
+          "Tela trincada e o aparelho molhou",
+          "Líquido pode ter entrado pela trinca",
+          "Desligar, não carregar e levar para avaliação"
+        ]
+      ],
+      "titulo": "O que você vê na tela trincada e o que fazer"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Se o iPhone molhou com a tela trincada, a Apple orienta não carregar o aparelho enquanto ele não estiver completamente seco e esperar pelo menos cinco horas antes de conectar o cabo. Com a trinca, porém, a água pode ter chegado por dentro, e secar por fora não basta. Nesse caso, desligue e leve para avaliação, como no guia sobre [líquido no notebook](/blog/derramou-liquido-no-notebook-o-que-fazer)."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Peça de qualidade ou paralela: o que muda na tela nova"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Na maioria dos iPhones, o vidro e o painel formam uma peça só, e o conserto costuma ser a troca do conjunto da tela. É aí que entra a escolha da peça. A Apple recomenda que a troca seja feita por técnico treinado, com tela genuína, e lista o que pode acontecer com uma tela não genuína."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Pela lista da Apple, uma tela não genuína pode ter toque que não responde em partes da tela ou registra toques no lugar errado, True Tone que não funciona, cor desajustada, brilho máximo menor e consumo de bateria acima do normal. Mas nem toda troca com peça não genuína dá todos esses problemas: o ponto é saber o que está sendo instalado, e não ser surpreendido depois."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Depois do conserto, você pode conferir no próprio aparelho. Em Ajustes, Geral, Sobre, o iPhone mostra o Histórico de Peças e Serviços quando houve reparo. Se a troca usou peça genuína e o processo da Apple, aparece Genuína ao lado de Tela. Se não aparecer Genuína, pergunte ao técnico que peça foi usada e guarde essa resposta."
+    },
+    {
+      "tipo": "pros-contras",
+      "pros": [
+        "Evita cortes com lascas de vidro",
+        "Reduz o risco de umidade e poeira entrarem pela trinca",
+        "Evita que a trinca chegue ao painel e encareça o conserto",
+        "Você escolhe a hora do conserto, em vez de a tela escolher por você"
+      ],
+      "contras": [
+        "Exige ficar sem o aparelho durante o reparo",
+        "Se o iPhone já está perto de ser trocado, o conserto pode não compensar",
+        "Troca com peça de procedência duvidosa pode trazer outros defeitos"
+      ],
+      "titulo": "Consertar a tela trincada agora"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "O que fazer até o conserto"
+    },
+    {
+      "tipo": "lista",
+      "ordenada": true,
+      "itens": [
+        "Faça o backup agora, pelo iCloud ou pelo computador, antes que o toque piore.",
+        "Cubra a trinca com uma película para segurar lascas até o conserto, sem apertar a tela.",
+        "Evite usar o aparelho encostado no rosto se a trinca passa pela parte de cima.",
+        "Mantenha o iPhone longe de água, chuva e umidade: a vedação não é mais confiável.",
+        "Anote o que já não funciona, como Face ID, câmera frontal ou partes do toque, para informar o técnico."
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Mas não tente desmontar o iPhone em casa. A Apple lembra que abrir o aparelho pode danificá-lo, tirar a resistência à água e causar ferimentos, e que reparo feito por pessoa sem treinamento pode afetar a segurança e o funcionamento. Trocar a tela é trabalho de bancada, com ferramenta e cola próprias."
+    },
+    {
+      "tipo": "chamada",
+      "tema": "apple"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Garantia, AppleCare e o que perguntar antes do conserto"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A garantia limitada da Apple cobre defeitos de fabricação por um ano, mas não cobre dano acidental, que é o caso de quase toda trinca. Quem tem um plano AppleCare tem cobertura para quedas, com uma taxa de serviço. Fora disso, o conserto é pago, e vale comparar o orçamento com o valor do aparelho."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Antes de deixar o iPhone, pergunte que tipo de tela vai ser instalada, se o Face ID, o True Tone e a câmera frontal serão testados depois da troca, como a vedação será refeita e qual é a garantia do serviço. A Apple, por exemplo, garante os próprios reparos por 90 dias ou pelo restante da garantia, o que for maior. Uma assistência séria responde a tudo isso por escrito."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Onde consertar o seu iPhone em Campinas"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A Balão da Informática Anchieta tem assistência técnica no Cambuí, em Campinas, que também atende iPhone, iPad e Mac. Você leva o aparelho, entende o que foi atingido, só o vidro ou também o painel, e decide com o orçamento na mão. Veja a página da [assistência de iPhone, iPad e Mac](/reparoapple)."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Se o seu iPhone já está perto do fim da vida útil e o conserto não compensar, a loja também vende aparelhos [seminovos](/seminovos), que você pode ver ligados antes de pagar. E, se a bateria também está fraca, leia o guia sobre [bateria do iPhone durando pouco](/blog/iphone-bateria-durando-pouco-quando-trocar). Em uma linha: tela trincada não melhora com o tempo; faça o backup e conserte logo."
+    },
+    {
+      "tipo": "chamada",
+      "tema": "seminovos"
+    }
+  ],
+  "perguntas": [
+    {
+      "pergunta": "Posso continuar usando o iPhone com a tela trincada?",
+      "resposta": "A Apple orienta não usar o iPhone com o vidro trincado, porque ele pode causar ferimentos. Se precisar usar até o conserto, cubra a trinca com uma película e evite encostar no rosto."
+    },
+    {
+      "pergunta": "A tela trincada deixa entrar água no iPhone?",
+      "resposta": "Pode deixar. A Apple diz que a resistência à água não é permanente e diminui com o desgaste. Com o vidro trincado, trate o aparelho como se não tivesse proteção contra água."
+    },
+    {
+      "pergunta": "A garantia da Apple cobre tela trincada?",
+      "resposta": "Normalmente não. A garantia limitada cobre defeitos de fabricação e não cobre dano acidental. Quem tem AppleCare tem cobertura para quedas, com taxa de serviço."
+    },
+    {
+      "pergunta": "Como saber se a tela trocada é original?",
+      "resposta": "Em Ajustes, Geral, Sobre, o iPhone mostra o Histórico de Peças e Serviços quando houve reparo. Com peça genuína e processo da Apple, aparece Genuína ao lado de Tela."
+    },
+    {
+      "pergunta": "Vale trocar só o vidro da tela do iPhone?",
+      "resposta": "Na maioria dos modelos, o vidro e o painel formam uma peça só, e o conserto costuma ser a troca do conjunto. Pergunte ao técnico como ele faz no seu modelo e que peça vai usar."
+    }
+  ],
+  "fontes": [
+    {
+      "nome": "Important safety information for iPhone — Suporte da Apple",
+      "url": "https://support.apple.com/guide/iphone/important-safety-information-iph301fc905/ios",
+      "data": "dezembro de 2026"
+    },
+    {
+      "nome": "About splash, water, and dust resistance of iPhone 7 and later — Suporte da Apple",
+      "url": "https://support.apple.com/en-us/108039",
+      "data": "dezembro de 2026"
+    },
+    {
+      "nome": "About genuine iPhone displays — Suporte da Apple",
+      "url": "https://support.apple.com/en-us/103256",
+      "data": "dezembro de 2026"
+    },
+    {
+      "nome": "Apple Service and Repair for iPhone — Suporte da Apple",
+      "url": "https://support.apple.com/iphone/repair",
+      "data": "dezembro de 2026"
+    }
+  ]
+}

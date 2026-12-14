@@ -2,6 +2,22 @@
   "versao": 1,
   "artigos": [
     {
+      "slug": "tela-do-iphone-trincada-por-que-nao-vale-esperar",
+      "titulo": "Tela do iPhone trincada: por que não vale esperar para consertar",
+      "resumo": "Tela do iPhone trincada não é só estética: o vidro pode ferir, a proteção contra água enfraquece e o toque pode falhar. Veja quando consertar e o que perguntar.",
+      "categoria": "apple",
+      "etiquetas": [
+        "iphone",
+        "tela",
+        "assistência",
+        "apple",
+        "conserto"
+      ],
+      "capa": null,
+      "publicadoEm": "2026-12-15T09:00:00.000Z",
+      "minutos": 8
+    },
+    {
       "slug": "ssd-novo-nao-aparece-no-windows-como-inicializar",
       "titulo": "SSD novo não aparece no Windows: como inicializar o disco",
       "resumo": "SSD novo instalado e sumido do Explorador de Arquivos? Quase sempre ele só precisa ser inicializado e formatado no Gerenciamento de Disco. Veja o passo a passo.",
@@ -2500,5 +2516,5 @@
       "minutos": 10
     }
   ],
-  "atualizadoEm": "2026-12-13T23:31:12.362Z"
+  "atualizadoEm": "2026-12-14T23:33:07.133Z"
 }
