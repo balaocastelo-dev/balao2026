@@ -1,9 +1,11 @@
 import type { PaginaDeCaptacao } from "../tipos";
 import { android } from "./android";
+import { assistencia } from "./assistencia";
 import { assistenciagames } from "./assistenciagames";
 import { carregadores } from "./carregadores";
 import { comoComprar } from "./como-comprar";
 import { consignacao } from "./consignacao";
+import { empresas } from "./empresas";
 import { envioEEntrega } from "./envio-e-entrega";
 import { formatacao } from "./formatacao";
 import { imac } from "./imac";
@@ -39,6 +41,8 @@ import { wendellApple } from "./wendell-apple";
  */
 export const PAGINAS: Record<string, PaginaDeCaptacao> = Object.fromEntries(
   [
+    empresas,
+    assistencia,
     manutencao,
     upgradeSsd,
     android,

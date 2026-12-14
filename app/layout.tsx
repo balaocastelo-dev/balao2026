@@ -178,7 +178,11 @@ export default async function RootLayout({
 }>) {
   const gtmId = process.env.NEXT_PUBLIC_GTM_ID;
   const gaId = process.env.NEXT_PUBLIC_GA_ID;
-  const metaPixelId = process.env.NEXT_PUBLIC_META_PIXEL_ID;
+  // Pixel "Balão da Informática Anchieta" (Gerenciador de Eventos, criado em
+  // 14/12/2026). O ID é público — aparece no código-fonte de qualquer site
+  // com Pixel — e fica como padrão para não depender de variável na Vercel;
+  // NEXT_PUBLIC_META_PIXEL_ID continua podendo sobrescrever.
+  const metaPixelId = process.env.NEXT_PUBLIC_META_PIXEL_ID || "4791085147791161";
   const googleAdsId = "AW-18292094494";
   const googleAdsDaCampanha = "AW-304683664";
   const googleTagIds = Array.from(

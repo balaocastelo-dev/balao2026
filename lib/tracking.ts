@@ -193,6 +193,13 @@ export function trackLeadEvent(
     if (typeof window.gtag === "function") {
       window.gtag("event", standardEvent, standardPayload);
     }
+
+    // Eventos padrão do Meta Pixel, para otimizar campanha por contato/lead.
+    // Só dispara se o Pixel estiver configurado (NEXT_PUBLIC_META_PIXEL_ID);
+    // sem ele, window.fbq não existe e nada acontece.
+    if (typeof window.fbq === "function") {
+      window.fbq("track", standardEvent === "generate_lead" ? "Lead" : "Contact", standardPayload);
+    }
   }
 
   persistTrackingEvent(event, cleanPayload(eventPayload));
