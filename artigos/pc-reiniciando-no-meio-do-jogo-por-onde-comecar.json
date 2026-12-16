@@ -1,0 +1,213 @@
+{
+  "slug": "pc-reiniciando-no-meio-do-jogo-por-onde-comecar",
+  "titulo": "PC reiniciando no meio do jogo: por onde começar",
+  "resumo": "PC reiniciando no meio do jogo costuma ser fonte, temperatura ou driver. Veja como separar as causas pelo Windows e onde parar antes de abrir o gabinete.",
+  "categoria": "assistencia",
+  "etiquetas": [
+    "pc gamer",
+    "reinicialização",
+    "fonte",
+    "diagnóstico",
+    "windows"
+  ],
+  "capa": null,
+  "publicadoEm": "2026-12-17T09:00:00.000Z",
+  "blocos": [
+    {
+      "tipo": "paragrafo",
+      "texto": "O PC reiniciando no meio do jogo é um dos defeitos mais irritantes: a partida vai bem, a tela apaga e, segundos depois, o computador já está ligando de novo, sem aviso. Às vezes aparece uma tela azul rápida; muitas vezes, nem isso. E fora do jogo, navegando ou trabalhando, ele parece perfeito."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O engano comum é concluir que o problema é o jogo, ou que basta formatar. Na maioria dos casos, o jogo só é o momento em que o computador pede o máximo da fonte, da placa de vídeo e da refrigeração ao mesmo tempo. Por isso a investigação começa pelo próprio Windows, que costuma registrar pistas do que aconteceu, e só depois vai para o hardware."
+    },
+    {
+      "tipo": "resumo",
+      "itens": [
+        "Jogo é carga pesada: **fonte, temperatura e driver** são os suspeitos mais comuns.",
+        "Comece pelo **Visualizador de Eventos**: o evento 41 com código zero aponta para energia; com código preenchido, para erro do sistema ou de driver.",
+        "Desfaça **overclock** e **perfil de memória** antes de suspeitar de peça.",
+        "Abrir a fonte de alimentação **nunca** é tarefa caseira: ela guarda energia mesmo desligada."
+      ]
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "O que o Windows registrou na hora da reinicialização"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Quando o computador desliga sem passar pelo desligamento normal, o Windows grava um registro na inicialização seguinte. Segundo a documentação da Microsoft, é o evento de número 41, da origem Kernel-Power, com a mensagem de que o sistema reiniciou sem desligar corretamente. Para ver, digite **Visualizador de Eventos** no menu Iniciar, abra **Logs do Windows > Sistema** e procure os eventos 41 nos horários em que o jogo caiu."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O detalhe que importa é o campo **BugcheckCode**. A Microsoft explica que, quando a reinicialização vem de um erro de parada (a famosa tela azul), o código do erro aparece ali, em número decimal. Quando o código é zero, ou quando o evento nem é gravado, a página aponta outra direção: algo impediu o Windows de registrar o erro, e uma das causas listadas é **fonte fraca ou com defeito**. Em português claro: a energia caiu antes de o sistema conseguir anotar qualquer coisa."
+    },
+    {
+      "tipo": "tabela",
+      "colunas": [
+        "O que aparece",
+        "O que costuma indicar",
+        "Próximo passo"
+      ],
+      "linhas": [
+        [
+          "Evento 41 com BugcheckCode preenchido",
+          "Erro de parada: driver, memória ou sistema",
+          "Anotar o código e conferir drivers e memória"
+        ],
+        [
+          "Evento 41 com BugcheckCode zero",
+          "Queda de energia sem tempo de registrar o erro",
+          "Suspeitar da fonte, da tomada e da temperatura"
+        ],
+        [
+          "Nenhum evento 41",
+          "Desligamento abrupto demais para gravar",
+          "Mesma linha da energia: fonte e alimentação"
+        ],
+        [
+          "PowerButtonTimestamp preenchido",
+          "Alguém segurou o botão de ligar",
+          "Não é defeito; descarte esse registro"
+        ]
+      ],
+      "titulo": "Como ler o evento 41",
+      "fonte": {
+        "nome": "Microsoft Learn — Event ID 41",
+        "url": "https://learn.microsoft.com/en-us/troubleshoot/windows-client/performance/event-id-41-restart"
+      },
+      "nota": "O código aparece em decimal; a Microsoft orienta converter para hexadecimal antes de pesquisar."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Se houver código, anote-o e o nome do arquivo que aparece na tela azul, quando aparecer. O artigo sobre [tela azul no Windows](/blog/tela-azul-no-windows-causas-e-o-que-anotar) explica como ler essas mensagens. Mas guarde uma ressalva: um único evento isolado diz pouco. O que vale é o padrão, a mesma situação se repetindo."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Primeiro suspeito: a fonte e a energia da tomada"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Durante o jogo, a placa de vídeo e o processador puxam muito mais energia do que no uso comum, e essa demanda varia muito rápido. Uma fonte no limite, envelhecida ou de qualidade duvidosa pode aguentar o dia a dia e desarmar justamente nesses picos. O sintoma clássico é o que descrevemos: apaga de uma vez, sem tela azul, e o evento 41 aparece com código zero."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O que dá para conferir em casa, com o computador desligado e sem abrir nada: se a placa de vídeo é mais nova que a fonte (troca de placa sem rever a fonte é um gatilho frequente), se o PC está ligado em régua ou extensão velha junto com outros aparelhos e se o problema some com outra tomada. A página do [selo 80 Plus](/blog/selo-80-plus-o-que-muda-de-bronze-para-gold) ajuda a entender o que a etiqueta da fonte diz e o que ela não garante."
+    },
+    {
+      "tipo": "destaque",
+      "tom": "atencao",
+      "texto": "Não abra a fonte de alimentação. Os capacitores dentro dela podem guardar carga perigosa mesmo com o cabo fora da tomada. Testar fonte sob carga é trabalho de bancada, com equipamento próprio.",
+      "titulo": "Onde parar"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Mas não troque a fonte por palpite. Se o evento 41 traz um código de erro, a energia provavelmente não é a culpada, e uma fonte nova não vai resolver."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Temperatura: quando o computador se desliga para se proteger"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Processador e placa de vídeo têm proteção térmica: se passam do limite, reduzem a velocidade e, no extremo, o computador desliga. Num gabinete com poeira acumulada, ventoinha parada ou pasta térmica ressecada, isso acontece justamente depois de alguns minutos de jogo, quando o calor se acumula. Um sinal útil: se o defeito demora para aparecer e piora em dias quentes, a temperatura entra na lista."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Para acompanhar sem instalar nada, o Gerenciador de Tarefas mostra a temperatura da placa de vídeo em muitos computadores, como explicamos em [como conferir a temperatura do computador](/blog/como-conferir-a-temperatura-do-computador-sem-instalar-nada). Se a temperatura dispara pouco antes de o PC reiniciar, a próxima etapa é limpeza e, se for o caso, troca da [pasta térmica](/blog/pasta-termica-de-quanto-em-quanto-tempo-trocar)."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Mas superaquecimento costuma dar aviso antes: queda de desempenho, ventoinha no máximo, travadinhas. Se o PC apaga em segundos, com ele ainda frio, a temperatura perde força como explicação."
+    },
+    {
+      "tipo": "chamada",
+      "tema": "manutencao"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Driver, overclock e perfil de memória: o que desfazer antes de culpar a peça"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Do lado do software, a Microsoft recomenda, nas reinicializações com código de erro, conferir o Gerenciador de Dispositivos em busca de aparelhos com ponto de exclamação, atualizar drivers, instalar as atualizações do Windows e manter de 10% a 15% do disco livre. No jogo, o driver da placa de vídeo é o primeiro da fila: instale a versão atual do site do fabricante da placa e, se o problema começou depois de uma atualização, teste a anterior."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Depois, desfaça o que tira o computador do padrão de fábrica. Overclock no processador ou na placa de vídeo, mesmo o automático de alguns programas, e perfis de memória ativados na configuração da placa-mãe (o XMP ou o EXPO) aumentam a exigência sobre as peças. Se o PC fica estável com tudo no padrão, você achou o caminho. Se você acabou de instalar uma peça nova, a Microsoft também sugere removê-la para testar."
+    },
+    {
+      "tipo": "pros-contras",
+      "pros": [
+        "Ler o Visualizador de Eventos e anotar códigos não tem risco.",
+        "Atualizar driver e desfazer overclock resolve uma parte dos casos.",
+        "Trocar de tomada e tirar a régua velha do caminho é imediato."
+      ],
+      "contras": [
+        "Fonte só se testa direito sob carga, em bancada.",
+        "Peça com defeito intermitente pode passar em testes curtos.",
+        "Trocar peça por palpite custa caro e nem sempre resolve."
+      ],
+      "titulo": "Investigar em casa ou levar direto"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Mas não reinstale o Windows como primeira medida. Se o problema é de hardware, ele volta igual no sistema novo, e você perde tempo e, se não tiver backup, arquivos."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Quando levar para a assistência e o que anotar"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Se você já atualizou o driver, voltou tudo para o padrão, trocou de tomada e o PC continua reiniciando, a investigação passa a pedir ferramentas: teste de fonte sob carga, troca temporária de placa de vídeo e de memória, checagem da refrigeração. Leve anotado em quais jogos acontece, depois de quanto tempo, se houve tela azul e o que o evento 41 mostrou. Isso encurta o diagnóstico."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Na Balão da Informática Anchieta, no Cambuí, em Campinas, a [assistência técnica](/manutencao) faz esse diagnóstico em bancada, com o computador em carga, e indica a peça certa antes de qualquer troca. Se a conclusão for que a placa de vídeo ficou grande demais para a fonte, a loja também tem [fontes](/categoria/hardware-fontes) e monta a combinação equilibrada."
+    },
+    {
+      "tipo": "chamada",
+      "tema": "pc-gamer"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Em uma linha: leia o evento 41 primeiro, porque é ele que diz se o caminho é a energia ou o sistema."
+    }
+  ],
+  "perguntas": [
+    {
+      "pergunta": "PC reiniciando só no jogo pode ser vírus?",
+      "resposta": "É pouco provável. Reinicialização ligada a carga pesada aponta para energia, temperatura ou driver. Vale manter o antivírus em dia, mas o diagnóstico começa pelo evento 41."
+    },
+    {
+      "pergunta": "Fonte nova resolve sempre?",
+      "resposta": "Não. Se o evento 41 traz um código de erro, a causa costuma ser driver, memória ou sistema. A fonte é a suspeita principal quando o código é zero ou o evento não aparece."
+    },
+    {
+      "pergunta": "Formatar o computador resolve?",
+      "resposta": "Só quando a causa é software. Se o defeito é de hardware, ele volta depois da formatação. Faça backup e esgote os outros passos antes."
+    },
+    {
+      "pergunta": "Posso continuar jogando enquanto investigo?",
+      "resposta": "Evite. Desligamentos bruscos repetidos podem corromper arquivos abertos. Salve o que importa e faça o backup antes de novos testes."
+    }
+  ],
+  "fontes": [
+    {
+      "nome": "Advanced troubleshooting for Event ID 41 — Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/troubleshoot/windows-client/performance/event-id-41-restart",
+      "data": "dezembro de 2026"
+    },
+    {
+      "nome": "Troubleshooting Windows unexpected restarts and stop code errors — Suporte da Microsoft",
+      "url": "https://support.microsoft.com/en-us/windows/troubleshooting-windows-unexpected-restarts-and-stop-code-errors-60b01860-58f2-be66-7516-5c45a66ae3c6",
+      "data": "dezembro de 2026"
+    }
+  ]
+}

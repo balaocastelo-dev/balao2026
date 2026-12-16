@@ -2,6 +2,22 @@
   "versao": 1,
   "artigos": [
     {
+      "slug": "pc-reiniciando-no-meio-do-jogo-por-onde-comecar",
+      "titulo": "PC reiniciando no meio do jogo: por onde começar",
+      "resumo": "PC reiniciando no meio do jogo costuma ser fonte, temperatura ou driver. Veja como separar as causas pelo Windows e onde parar antes de abrir o gabinete.",
+      "categoria": "assistencia",
+      "etiquetas": [
+        "pc gamer",
+        "reinicialização",
+        "fonte",
+        "diagnóstico",
+        "windows"
+      ],
+      "capa": null,
+      "publicadoEm": "2026-12-17T09:00:00.000Z",
+      "minutos": 7
+    },
+    {
       "slug": "bateria-de-notebook-estufada-o-que-fazer",
       "titulo": "Bateria de notebook estufada: o que fazer agora e o que nunca fazer",
       "resumo": "Touchpad levantado ou carcaça abrindo podem ser bateria estufada. Veja como reconhecer, o que fazer na hora e por que a troca é trabalho de técnico.",
@@ -2582,5 +2598,5 @@
       "minutos": 10
     }
   ],
-  "atualizadoEm": "2026-12-14T23:33:31.006Z"
+  "atualizadoEm": "2026-12-16T23:26:37.848Z"
 }
