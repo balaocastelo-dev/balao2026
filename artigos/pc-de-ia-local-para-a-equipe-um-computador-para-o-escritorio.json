@@ -1,0 +1,217 @@
+{
+  "slug": "pc-de-ia-local-para-a-equipe-um-computador-para-o-escritorio",
+  "titulo": "PC de IA local para a equipe: um computador servindo o escritório",
+  "resumo": "Um PC de IA local pode atender a equipe inteira pela rede interna. Veja o que muda na memória da placa, quando várias pessoas usam ao mesmo tempo.",
+  "categoria": "ia",
+  "etiquetas": [
+    "ia local",
+    "escritório",
+    "memória da placa de vídeo",
+    "ollama",
+    "rede"
+  ],
+  "capa": null,
+  "publicadoEm": "2026-12-17T18:00:00.000Z",
+  "formato": "highend",
+  "seo": {
+    "titulo": "PC de IA local para a equipe do escritório"
+  },
+  "blocos": [
+    {
+      "tipo": "paragrafo",
+      "texto": "Um PC de IA local para a equipe é uma ideia que aparece cedo em escritórios pequenos: em vez de cada pessoa depender de um serviço na nuvem, um computador mais forte roda o modelo de inteligência artificial e todo mundo usa a partir da própria mesa. Os dados ficam dentro do escritório, e só uma máquina precisa de placa de vídeo forte."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O engano comum é dimensionar esse computador como se fosse para uma pessoa só, multiplicado por nada. Na prática, quando várias pessoas perguntam ao mesmo tempo, a memória da placa de vídeo é dividida entre as conversas, e é ela, mais que a velocidade, que decide quantas pessoas o computador atende bem. Este guia mostra como pensar essa máquina."
+    },
+    {
+      "tipo": "resumo",
+      "itens": [
+        "Um programa como o **Ollama** pode atender outros computadores da rede, desde que configurado para isso.",
+        "Cada pedido simultâneo **ocupa mais memória**: a documentação dá o exemplo de um contexto de 2 mil tokens que vira 8 mil com quatro pedidos ao mesmo tempo.",
+        "Por padrão, o Ollama atende **um pedido por vez** por modelo na maioria das placas; os outros esperam na fila.",
+        "Deixe o acesso **só na rede interna** e planeje disco para os modelos, que somam dezenas a centenas de gigabytes."
+      ]
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Como um computador atende a equipe pela rede"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Programas de IA local, como o Ollama, funcionam como um pequeno servidor. No Windows, segundo a documentação do próprio Ollama, ele roda em segundo plano e responde no endereço local do computador, na porta 11434. Do jeito que vem, só o próprio computador consegue usar."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Para outras máquinas do escritório acessarem, a documentação explica como mudar a variável **OLLAMA_HOST** para que o programa escute na rede, e não só localmente. A partir daí, os outros computadores usam um aplicativo de conversa ou uma integração apontando para o endereço do PC de IA. Mas atenção: abrir para a rede interna é uma coisa; deixar a porta exposta para a internet é outra, e não deve ser feito sem proteção de acesso configurada por quem entende de rede."
+    },
+    {
+      "tipo": "destaque",
+      "tom": "atencao",
+      "texto": "O computador de IA deve ser acessível só dentro do escritório. Não redirecione a porta dele no roteador para a internet: qualquer pessoa de fora poderia usar a máquina e ver o que a equipe envia.",
+      "titulo": "Rede interna, não internet"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Memória da placa: o que muda quando várias pessoas usam ao mesmo tempo"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Para uma pessoa, a conta é conhecida: o modelo precisa caber na memória da placa de vídeo, e sobra um pouco para o contexto, que é a quantidade de texto que o modelo considera de cada vez. O artigo sobre [o que a memória da placa decide](/blog/pc-para-ia-local-com-rtx-o-que-a-memoria-da-placa-decide) explica essa parte. Para a equipe, entra uma segunda conta."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A documentação do Ollama descreve que, quando o modelo atende pedidos em paralelo, o contexto é multiplicado pelo número de pedidos simultâneos. O exemplo dado é direto: um contexto de 2 mil tokens com quatro pedidos ao mesmo tempo vira um contexto de 8 mil tokens, com a memória adicional correspondente. A própria página resume: mais pedidos em paralelo exigem mais memória."
+    },
+    {
+      "tipo": "tabela",
+      "colunas": [
+        "Ajuste",
+        "O que faz",
+        "Padrão segundo a documentação"
+      ],
+      "linhas": [
+        [
+          "OLLAMA_NUM_PARALLEL",
+          "Quantos pedidos cada modelo atende ao mesmo tempo",
+          "1 na maioria das placas; no Mac, escolhido pela memória disponível"
+        ],
+        [
+          "OLLAMA_MAX_LOADED_MODELS",
+          "Quantos modelos ficam carregados juntos, se couberem",
+          "3 por placa de vídeo, ou 3 sem placa"
+        ],
+        [
+          "OLLAMA_MAX_QUEUE",
+          "Quantos pedidos esperam na fila antes de recusar",
+          "512"
+        ],
+        [
+          "OLLAMA_CONTEXT_LENGTH",
+          "Tamanho padrão do contexto",
+          "4.096 tokens"
+        ]
+      ],
+      "titulo": "Os ajustes do Ollama que pesam num computador compartilhado",
+      "fonte": {
+        "nome": "Ollama — FAQ",
+        "url": "https://docs.ollama.com/faq"
+      },
+      "nota": "Os padrões podem mudar entre versões; confira a documentação da versão instalada."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Na prática, isso significa que existem duas formas de atender a equipe. Com um pedido por vez, a memória fica toda para uma conversa, e as outras pessoas esperam na fila: cada resposta é rápida, mas pode haver espera. Com vários pedidos em paralelo, todo mundo é atendido junto, mas cada conversa ocupa memória extra. Se a soma não couber na placa, a documentação explica que os pedidos ficam na fila até haver espaço."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Mas não exagere no paralelo. Num escritório de poucas pessoas, raramente todas perguntam no mesmo segundo, e uma fila curta costuma ser imperceptível."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "O que dimensionar além da placa de vídeo"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Disco é o primeiro ponto. A página do Ollama para Windows avisa que os modelos podem ocupar de dezenas a centenas de gigabytes e mostra como guardá-los em outra unidade, pela variável **OLLAMA_MODELS**. Num computador compartilhado, em que cada pessoa pode querer um modelo diferente, um SSD dedicado aos modelos evita encher o disco do sistema. O artigo sobre [SSD em PC de IA local](/blog/ssd-em-pc-de-render-e-de-ia-local-espaco-de-trabalho) aprofunda isso."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Rede é o segundo. Para texto, o volume de dados entre as mesas e o PC de IA é pequeno; o que importa é a máquina estar no cabo, e não no Wi-Fi, para ficar estável. Requisitos de sistema são o terceiro: a documentação lista Windows 10 22H2 ou mais novo e, para placas Nvidia, driver 551.61 ou mais novo."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "E há a rotina. Um computador que atende a equipe precisa ficar ligado no horário de trabalho, com refrigeração que aguente horas de uso contínuo e uma fonte com folga. O guia sobre [fonte e refrigeração num PC de alto desempenho](/blog/fonte-e-refrigeracao-pc-de-alto-desempenho) vale aqui também."
+    },
+    {
+      "tipo": "pros-contras",
+      "pros": [
+        "Só uma máquina precisa de placa de vídeo com muita memória.",
+        "Os dados ficam num computador só, dentro do escritório.",
+        "Atualizar modelos e programas é feito em um lugar."
+      ],
+      "contras": [
+        "Se o computador para, a IA para para todos.",
+        "Horários de pico podem formar fila.",
+        "Exige alguém responsável por manter e proteger a máquina."
+      ],
+      "titulo": "Um PC de IA para todos ou uma placa em cada mesa"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Mas esse modelo não serve para todo escritório. Se cada pessoa usa IA para tarefas pesadas o dia inteiro, com contextos longos, uma máquina compartilhada vira gargalo, e pode fazer mais sentido distribuir a carga."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Quando um PC compartilhado não é a melhor saída"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Há três sinais de que a máquina única não basta. O primeiro: modelos diferentes ao mesmo tempo, que não cabem juntos na memória da placa e ficam se revezando. O segundo: contextos muito longos, como documentos inteiros, que multiplicam a memória por pedido. O terceiro: quando a equipe depende da IA para o atendimento ao cliente e não pode esperar. Nesses casos, vale conversar sobre placa com mais memória ou sobre mais de uma máquina."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Também vale lembrar que nem toda tarefa precisa de IA local. O artigo [IA no computador ou IA na nuvem](/blog/ia-no-computador-ou-ia-na-nuvem-o-que-muda) compara os dois caminhos."
+    },
+    {
+      "tipo": "chamada",
+      "tema": "ia-local"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Montar o PC de IA da equipe com a Balão da Informática Anchieta"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A Balão da Informática Anchieta, loja física no Cambuí, em Campinas, tem uma seleção de [computadores para rodar IA local](/ia-local) e de [workstations de maior desempenho](/premium), e monta a máquina sob medida a partir do uso da equipe: quantas pessoas, quais modelos e com que contexto."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A loja envia para todo o Brasil, e você pode ver o computador ligado e testar antes de pagar, se estiver em Campinas. Leve para a conversa o número de pessoas que vão usar ao mesmo tempo e o tipo de tarefa; é isso que define a memória da placa."
+    },
+    {
+      "tipo": "chamada",
+      "tema": "montagem"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Em uma linha: para a equipe, dimensione a memória da placa pelo número de conversas simultâneas, e não só pelo tamanho do modelo."
+    }
+  ],
+  "perguntas": [
+    {
+      "pergunta": "Qualquer computador da rede consegue usar o PC de IA?",
+      "resposta": "Sim, desde que o programa de IA esteja configurado para escutar na rede e os computadores estejam na mesma rede interna. Cada um usa um aplicativo apontando para o endereço do PC de IA."
+    },
+    {
+      "pergunta": "Quantas pessoas um PC de IA atende?",
+      "resposta": "Depende da memória da placa, do tamanho do modelo e do contexto. Cada pedido simultâneo ocupa memória extra; quando não cabe, os pedidos esperam na fila."
+    },
+    {
+      "pergunta": "Posso acessar o PC de IA de casa?",
+      "resposta": "Não abra a porta dele para a internet. Se precisar de acesso remoto, use uma solução de acesso seguro configurada por quem entende de rede."
+    },
+    {
+      "pergunta": "Preciso de um SSD só para os modelos?",
+      "resposta": "É recomendável. Os modelos podem somar de dezenas a centenas de gigabytes, e o Ollama permite guardá-los em outra unidade."
+    }
+  ],
+  "fontes": [
+    {
+      "nome": "FAQ — Documentação do Ollama",
+      "url": "https://docs.ollama.com/faq",
+      "data": "dezembro de 2026"
+    },
+    {
+      "nome": "Windows — Documentação do Ollama",
+      "url": "https://docs.ollama.com/windows",
+      "data": "dezembro de 2026"
+    }
+  ]
+}
