@@ -2,6 +2,22 @@
   "versao": 1,
   "artigos": [
     {
+      "slug": "bluetooth-sumiu-do-windows-o-que-conferir",
+      "titulo": "Bluetooth sumiu do Windows? Modo avião, chave e driver vêm primeiro",
+      "resumo": "Bluetooth sumiu do Windows? Na maioria das vezes é modo avião, chave desligada ou driver. Veja a ordem certa de conferir e quando é defeito de peça.",
+      "categoria": "assistencia",
+      "etiquetas": [
+        "bluetooth",
+        "windows",
+        "driver",
+        "notebook"
+      ],
+      "capa": null,
+      "publicadoEm": "2026-12-17T21:00:00.000Z",
+      "minutos": 4,
+      "formato": "dica"
+    },
+    {
       "slug": "pc-de-ia-local-para-a-equipe-um-computador-para-o-escritorio",
       "titulo": "PC de IA local para a equipe: um computador servindo o escritório",
       "resumo": "Um PC de IA local pode atender a equipe inteira pela rede interna. Veja o que muda na memória da placa, quando várias pessoas usam ao mesmo tempo.",
@@ -2646,5 +2662,5 @@
       "minutos": 10
     }
   ],
-  "atualizadoEm": "2026-12-16T23:26:56.676Z"
+  "atualizadoEm": "2026-12-16T23:27:15.581Z"
 }

@@ -1,0 +1,148 @@
+{
+  "slug": "bluetooth-sumiu-do-windows-o-que-conferir",
+  "titulo": "Bluetooth sumiu do Windows? Modo avião, chave e driver vêm primeiro",
+  "resumo": "Bluetooth sumiu do Windows? Na maioria das vezes é modo avião, chave desligada ou driver. Veja a ordem certa de conferir e quando é defeito de peça.",
+  "categoria": "assistencia",
+  "etiquetas": [
+    "bluetooth",
+    "windows",
+    "driver",
+    "notebook"
+  ],
+  "capa": null,
+  "publicadoEm": "2026-12-17T21:00:00.000Z",
+  "formato": "dica",
+  "roteiro": {
+    "fala": "O Bluetooth sumiu do seu computador? Antes de levar para o conserto, confira três coisas. Primeiro, veja se o modo avião não ficou ligado. Depois, se o notebook tem uma chave ou tecla de Bluetooth, confira se ela está ativa. Por último, abra o Gerenciador de Dispositivos e atualize o driver do Bluetooth. Se ele nem aparece lá, aí pode ser peça, e vale trazer para a gente olhar.",
+    "titulo": "Bluetooth sumiu? Confira isso",
+    "destaques": [
+      "Modo avião desligado",
+      "Chave de Bluetooth ativa",
+      "Atualize o driver"
+    ],
+    "legenda": "Bluetooth sumiu do Windows? Na maioria das vezes não é defeito. Veja a ordem certa de conferir. A dica completa está no blog.",
+    "hashtags": [
+      "bluetooth",
+      "windows",
+      "notebook",
+      "informatica",
+      "campinas"
+    ]
+  },
+  "seo": {
+    "titulo": "Bluetooth sumiu do Windows: modo avião, chave e driver"
+  },
+  "blocos": [
+    {
+      "tipo": "paragrafo",
+      "texto": "Quando o Bluetooth sumiu do Windows, a causa mais comum é simples: modo avião ligado, uma chave ou tecla de Bluetooth desativada, ou um driver que deixou de funcionar depois de uma atualização. Conferir essas três coisas, nessa ordem, resolve boa parte dos casos sem abrir nada."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O engano comum é concluir de cara que a peça queimou. Antes disso, vale uma pergunta básica que a própria Microsoft coloca como primeiro passo: o seu computador tem Bluetooth? Muitos computadores de mesa não têm, e o recurso nunca existiu ali."
+    },
+    {
+      "tipo": "resumo",
+      "itens": [
+        "Confira se o computador **tem Bluetooth** na ficha técnica.",
+        "Desligue o **modo avião** e confira a chave ou tecla de Bluetooth do notebook.",
+        "Rode o **solucionador de problemas** do Windows.",
+        "Atualize ou reinstale o **driver** pelo Gerenciador de Dispositivos ou pelo site do fabricante do computador."
+      ]
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "A ordem certa de conferir"
+    },
+    {
+      "tipo": "lista",
+      "ordenada": true,
+      "itens": [
+        "**Veja se o computador tem Bluetooth.** A Microsoft lembra que alguns aparelhos não têm. Procure pelo modelo exato, como mostramos em [como identificar o modelo do notebook](/blog/como-identificar-o-modelo-exato-do-notebook).",
+        "**Desligue o modo avião.** Clique nos ícones de rede, som ou bateria no canto da barra de tarefas e confira o botão Modo avião.",
+        "**Confira a chave física.** Alguns notebooks têm chave ou tecla de função para o Bluetooth.",
+        "**Ligue e desligue o Bluetooth** em Configurações > Bluetooth e dispositivos.",
+        "**Rode o solucionador de problemas** em Configurações > Sistema > Solução de problemas > Outros solucionadores.",
+        "**Atualize o driver** no Gerenciador de Dispositivos, na seção Bluetooth.",
+        "**Reinstale o adaptador**: desinstale o dispositivo, desligue o computador, ligue de novo e deixe o Windows reinstalar."
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Sobre o driver, a Microsoft diz que um driver desatualizado ou incompatível é uma das causas mais comuns de problema de Bluetooth, principalmente depois de atualizar o Windows. Se o Windows não achar um driver novo, a orientação é baixar do site do fabricante do computador. A Intel, que fabrica muitos adaptadores, recomenda o mesmo: procurar primeiro o fabricante do computador, que pode ter um driver ajustado para aquele modelo."
+    },
+    {
+      "tipo": "chamada",
+      "tema": "manutencao"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Quando é defeito de peça e a dica não basta"
+    },
+    {
+      "tipo": "tabela",
+      "colunas": [
+        "O que você vê",
+        "O que costuma ser"
+      ],
+      "linhas": [
+        [
+          "Bluetooth aparece, mas não conecta",
+          "Aparelho descarregado, longe ou pareamento antigo"
+        ],
+        [
+          "Sumiu depois de atualizar o Windows",
+          "Driver incompatível"
+        ],
+        [
+          "Não aparece nem no Gerenciador de Dispositivos",
+          "Adaptador desativado na BIOS ou com defeito"
+        ],
+        [
+          "Wi-Fi e Bluetooth sumiram juntos",
+          "Placa de rede sem fio, que costuma reunir os dois"
+        ]
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Se o Bluetooth não aparece nem no Gerenciador de Dispositivos, nem em Outros dispositivos, a dica de casa chegou ao limite. Pode ser o adaptador desativado na configuração da placa-mãe ou uma placa sem fio com defeito. Em computador de mesa sem Bluetooth, um adaptador USB costuma resolver."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Mas não abra o notebook para mexer na placa sem fio: as antenas são finas e se soltam fácil. Na Balão da Informática Anchieta, no Cambuí, em Campinas, a [assistência técnica](/manutencao) faz o diagnóstico e, se for o caso, troca a peça. Se o problema é um computador que nunca teve Bluetooth, a loja ajuda a escolher entre adaptador e um [notebook](/notebooks) que já venha com o recurso."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Em uma linha: modo avião, chave e driver primeiro; só depois pense em peça."
+    }
+  ],
+  "perguntas": [
+    {
+      "pergunta": "Todo computador tem Bluetooth?",
+      "resposta": "Não. Muitos computadores de mesa não têm. Confira a ficha técnica do modelo; se não tiver, um adaptador USB costuma resolver."
+    },
+    {
+      "pergunta": "O Bluetooth sumiu depois da atualização do Windows. O que faço?",
+      "resposta": "Atualize o driver pelo Gerenciador de Dispositivos ou baixe o mais recente do site do fabricante do computador. A Microsoft aponta driver incompatível como causa comum nesse caso."
+    },
+    {
+      "pergunta": "Se o Wi-Fi também sumiu, é o mesmo problema?",
+      "resposta": "Muitas vezes sim, porque os dois costumam ficar na mesma placa sem fio. Se reinstalar o driver não resolver, leve à assistência."
+    }
+  ],
+  "fontes": [
+    {
+      "nome": "Fix Bluetooth problems in Windows — Suporte da Microsoft",
+      "url": "https://support.microsoft.com/en-us/windows/fix-bluetooth-problems-in-windows-723e092f-03fa-858b-5c80-131ec3fba75c",
+      "data": "dezembro de 2026"
+    },
+    {
+      "nome": "Download Software and Drivers for Intel Wireless Bluetooth — Intel",
+      "url": "https://www.intel.com/content/www/us/en/support/articles/000005489.html",
+      "data": "dezembro de 2026"
+    }
+  ]
+}
