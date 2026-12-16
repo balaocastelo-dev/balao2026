@@ -1,0 +1,90 @@
+{
+  "slug": "chrome-159-nova-atualizacao-236-correcoes-de-seguranca",
+  "titulo": "Chrome 159 recebe nova atualização com 236 correções de segurança",
+  "resumo": "O Google liberou em 15 de dezembro uma atualização do Chrome 159 com 236 correções de segurança, 22 críticas. Veja como conferir e atualizar o navegador.",
+  "categoria": "noticias",
+  "etiquetas": [
+    "chrome",
+    "segurança",
+    "atualização",
+    "navegador"
+  ],
+  "capa": null,
+  "publicadoEm": "2026-12-17T15:00:00.000Z",
+  "seo": {
+    "titulo": "Chrome 159 ganha nova atualização com 236 correções"
+  },
+  "blocos": [
+    {
+      "tipo": "paragrafo",
+      "texto": "Em 15 de dezembro de 2026, o Google publicou uma nova atualização do Chrome 159 para computador. A versão 159.0.8154.107/.108, para Windows e Mac, e 159.0.8154.107, para Linux, traz 236 correções de segurança, segundo a nota oficial do canal estável. A liberação acontece aos poucos, ao longo de dias ou semanas."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O ponto que chama atenção é o tamanho: não se trata de uma versão nova, e sim de uma atualização da mesma versão 159, que já tinha chegado com uma leva grande de correções, como contamos em [Chrome 159 chega com 273 correções](/blog/chrome-159-corrige-273-falhas-de-seguranca)."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "O que o Google anunciou"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A lista publicada pelo Google classifica 22 das falhas como críticas, o nível mais alto da escala do Chrome, e 196 como altas. A maior parte das críticas é do tipo uso após liberação de memória (use after free, em inglês): um erro na forma como o programa reaproveita a memória, que em alguns casos pode ser explorado para rodar código no computador da vítima. Várias delas estão em partes ligadas aos gráficos da web, como o Tint e o Dawn, usados pelo WebGPU."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A nota do Google não diz que alguma dessas falhas esteja sendo usada em ataques. O site Chrome Geek, que analisou a lista, chega à mesma leitura e informa que a versão para Android começou a ser liberada no mesmo dia, com as mesmas correções. Nos Chromebooks, segundo a mesma publicação, o canal estável do ChromeOS ainda estava no Chrome 158, e a correção deve chegar numa atualização posterior do sistema."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "No dia seguinte, 16 de dezembro, o Google começou a liberar o Chrome 160 para uma pequena parte dos usuários de Windows e Mac, no que chama de lançamento estável antecipado. Para a maioria das pessoas, a atualização a instalar agora continua sendo a do Chrome 159."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "O que isso muda para você"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "**Para quem usa o Chrome no computador:** atualize. A Ajuda do Google Chrome explica que o navegador costuma se atualizar sozinho quando é fechado e aberto de novo. Para conferir na hora, abra o menu de três pontos, vá em **Ajuda > Sobre o Google Chrome** e, se aparecer, clique em **Reiniciar**. As abas abertas voltam depois; as janelas anônimas, não."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "**Para quem deixa o navegador aberto por dias:** é justamente o caso em que a atualização fica pendente. Feche e abra o Chrome ao fim do dia, ou faça a conferência acima."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "**Para quem usa Android:** abra a Play Store, procure o Chrome e toque em Atualizar, se a opção aparecer. Como a liberação é gradual, pode levar alguns dias."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "**Para quem tem um computador antigo:** se a página Sobre o Google Chrome avisa que o sistema não recebe mais atualizações, o navegador fica sem essas correções. Nesse caso, o problema é o computador, e não o Chrome. A [assistência técnica](/manutencao) da Balão da Informática Anchieta, no Cambuí, em Campinas, ajuda a avaliar se vale atualizar a máquina, e a loja tem [notebooks](/notebooks) e [seminovos](/seminovos) para quem precisa trocar."
+    },
+    {
+      "tipo": "chamada",
+      "tema": "manutencao"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O que ainda não se sabe: o Google costuma manter os detalhes técnicos das falhas fechados até que a maioria dos usuários esteja atualizada, e as recompensas de boa parte delas ainda aparecem como a definir. A decisão, por enquanto, é simples: confira a versão do Chrome hoje."
+    }
+  ],
+  "fontes": [
+    {
+      "nome": "Stable Channel Update for Desktop (15/12/2026) — Chrome Releases, Google",
+      "url": "https://chromereleases.googleblog.com/2026/12/",
+      "data": "dezembro de 2026"
+    },
+    {
+      "nome": "Chrome 159 Update Fixes 236 Security Bugs, 22 of Them Critical — Chrome Geek",
+      "url": "https://www.chromegeek.com/chrome-159-security-update-236-fixes/",
+      "data": "dezembro de 2026"
+    },
+    {
+      "nome": "Atualizar o Google Chrome — Ajuda do Google Chrome",
+      "url": "https://support.google.com/chrome/answer/95414?hl=pt-BR",
+      "data": "dezembro de 2026"
+    }
+  ]
+}

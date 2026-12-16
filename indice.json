@@ -2,6 +2,21 @@
   "versao": 1,
   "artigos": [
     {
+      "slug": "chrome-159-nova-atualizacao-236-correcoes-de-seguranca",
+      "titulo": "Chrome 159 recebe nova atualização com 236 correções de segurança",
+      "resumo": "O Google liberou em 15 de dezembro uma atualização do Chrome 159 com 236 correções de segurança, 22 críticas. Veja como conferir e atualizar o navegador.",
+      "categoria": "noticias",
+      "etiquetas": [
+        "chrome",
+        "segurança",
+        "atualização",
+        "navegador"
+      ],
+      "capa": null,
+      "publicadoEm": "2026-12-17T15:00:00.000Z",
+      "minutos": 3
+    },
+    {
       "slug": "placa-de-video-no-pc-que-viaja-cuidado-na-caixa",
       "titulo": "Placa de vídeo no PC que viaja: por que a caixa do montado pede cuidado",
       "resumo": "A placa de vídeo é a peça que mais sofre quando um PC montado viaja. Veja o que combinar antes do envio e o que conferir quando a caixa chegar.",
@@ -2614,5 +2629,5 @@
       "minutos": 10
     }
   ],
-  "atualizadoEm": "2026-12-16T23:26:47.024Z"
+  "atualizadoEm": "2026-12-16T23:26:52.050Z"
 }
