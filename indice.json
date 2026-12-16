@@ -2,6 +2,22 @@
   "versao": 1,
   "artigos": [
     {
+      "slug": "placa-de-video-no-pc-que-viaja-cuidado-na-caixa",
+      "titulo": "Placa de vídeo no PC que viaja: por que a caixa do montado pede cuidado",
+      "resumo": "A placa de vídeo é a peça que mais sofre quando um PC montado viaja. Veja o que combinar antes do envio e o que conferir quando a caixa chegar.",
+      "categoria": "hardware",
+      "etiquetas": [
+        "envio",
+        "placa de vídeo",
+        "compra à distância",
+        "pc montado"
+      ],
+      "capa": null,
+      "publicadoEm": "2026-12-17T12:00:00.000Z",
+      "minutos": 7,
+      "formato": "brasil"
+    },
+    {
       "slug": "pc-reiniciando-no-meio-do-jogo-por-onde-comecar",
       "titulo": "PC reiniciando no meio do jogo: por onde começar",
       "resumo": "PC reiniciando no meio do jogo costuma ser fonte, temperatura ou driver. Veja como separar as causas pelo Windows e onde parar antes de abrir o gabinete.",
@@ -2598,5 +2614,5 @@
       "minutos": 10
     }
   ],
-  "atualizadoEm": "2026-12-16T23:26:37.848Z"
+  "atualizadoEm": "2026-12-16T23:26:47.024Z"
 }

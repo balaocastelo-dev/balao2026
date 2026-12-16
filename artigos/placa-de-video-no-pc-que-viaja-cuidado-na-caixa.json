@@ -1,0 +1,235 @@
+{
+  "slug": "placa-de-video-no-pc-que-viaja-cuidado-na-caixa",
+  "titulo": "Placa de vídeo no PC que viaja: por que a caixa do montado pede cuidado",
+  "resumo": "A placa de vídeo é a peça que mais sofre quando um PC montado viaja. Veja o que combinar antes do envio e o que conferir quando a caixa chegar.",
+  "categoria": "hardware",
+  "etiquetas": [
+    "envio",
+    "placa de vídeo",
+    "compra à distância",
+    "pc montado"
+  ],
+  "capa": null,
+  "publicadoEm": "2026-12-17T12:00:00.000Z",
+  "formato": "brasil",
+  "seo": {
+    "titulo": "Placa de vídeo no PC que viaja: cuidados no envio"
+  },
+  "blocos": [
+    {
+      "tipo": "paragrafo",
+      "texto": "Quem compra um PC gamer de outra cidade quase sempre se preocupa com a placa de vídeo: é a peça mais cara, a mais pesada e a que faz o computador valer a compra. A preocupação tem fundamento. Num computador montado que viaja de caminhão por centenas de quilômetros, a placa de vídeo é justamente a peça que mais sofre com cada solavanco."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O engano comum é achar que uma caixa grande e bem fechada resolve tudo. A caixa protege por fora; o risco da placa está dentro do gabinete, onde ela fica presa por uma ponta só. Por isso o envio de um PC montado começa com uma conversa sobre como a placa vai viajar, e termina com uma conferência simples quando a caixa chega."
+    },
+    {
+      "tipo": "resumo",
+      "itens": [
+        "A placa de vídeo fica presa ao **slot** e ao gabinete por uma ponta só; o peso dela força o encaixe a cada solavanco.",
+        "Fabricantes e montadoras recomendam **tirar a placa** ou **travá-la** com suporte e espuma no transporte.",
+        "Combine **antes de pagar** como a placa vai viajar: instalada e travada ou em caixa separada.",
+        "Na chegada, **fotografe antes de abrir** e confira o encaixe da placa antes de ligar."
+      ]
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Por que a placa de vídeo é a peça que mais sofre no caminho"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Dentro do gabinete, a placa de vídeo fica deitada, encaixada no slot PCI Express da placa-mãe e parafusada na traseira. A outra ponta, a mais distante, fica solta no ar. Com placas cada vez maiores, isso já causa um problema parado, conhecido como **sag**: a ponta solta cede com o tempo. A NZXT, fabricante de gabinetes, descreve o fenômeno e explica que ele força o slot e a própria placa."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "No transporte, esse esforço se multiplica. A Corsair, em seu guia de como transportar um PC gamer, explica que, se o computador sacode, o peso da placa faz o conjunto flexionar, forçando o slot PCI Express e o conector da própria placa, e que, se algum dos dois quebrar, o conserto é quase impossível. Pela mesma lógica, a fabricante cita os coolers de ar grandes e pesados, que podem causar dano parecido."
+    },
+    {
+      "tipo": "tabela",
+      "colunas": [
+        "Peça",
+        "Risco no transporte",
+        "Cuidado comum"
+      ],
+      "linhas": [
+        [
+          "Placa de vídeo",
+          "Força o slot e o próprio conector com o peso",
+          "Tirar e embalar à parte, ou travar com suporte e espuma"
+        ],
+        [
+          "Cooler de ar grande",
+          "Alavanca sobre o processador e a placa-mãe",
+          "Espuma ao redor ou remoção, conforme o tamanho"
+        ],
+        [
+          "Water cooler",
+          "Menor esforço sobre a placa-mãe",
+          "Conferir mangueiras e fixação do radiador na chegada"
+        ],
+        [
+          "Gabinete com vidro",
+          "Painel pode trincar com impacto",
+          "Espuma nas laterais e caixa dupla"
+        ],
+        [
+          "Cabos internos",
+          "Conector pode se soltar parcialmente",
+          "Organizar e prender antes de fechar"
+        ]
+      ],
+      "titulo": "O que pesa no PC que viaja",
+      "fonte": {
+        "nome": "Corsair — How To Transport a Gaming PC Safely",
+        "url": "https://www.corsair.com/us/en/explorer/gamer/gaming-pcs/how-to-transport-a-gaming-pc-safely/"
+      }
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "As duas formas de mandar a placa: instalada e travada ou em caixa separada"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Há dois caminhos aceitos. O primeiro é o que a Corsair chama de mínimo para transportar um PC com segurança: **tirar a placa** e mandá-la à parte, de preferência na caixa original dela. A NZXT dá a mesma orientação para quem vai mudar o computador de lugar. Do outro lado, você recoloca a placa no slot, aparafusa e liga os cabos de energia."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O segundo caminho é mandar a placa instalada, mas **travada**. Montadoras de workstation, como a Puget Systems, enviam os computadores com espuma ou travas internas que imobilizam as peças, e o próprio guia de reembalagem da empresa pede para recolocar essa espuma antes de qualquer novo envio. Um suporte que apoia a ponta solta da placa, somado à espuma dentro do gabinete, reduz o esforço sobre o slot."
+    },
+    {
+      "tipo": "pros-contras",
+      "pros": [
+        "O computador chega pronto para ligar, sem abrir o gabinete.",
+        "Não há risco de você encaixar a placa errado em casa.",
+        "Os cabos de energia já chegam conectados e organizados."
+      ],
+      "contras": [
+        "Depende de boa trava interna e de espuma dentro do gabinete.",
+        "Um impacto forte ainda transmite esforço ao slot.",
+        "Você precisa retirar a espuma interna antes de ligar."
+      ],
+      "titulo": "Placa instalada e travada no envio"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Qual é melhor depende de você. Quem nunca abriu um gabinete tende a preferir receber tudo instalado e travado. Quem já trocou uma placa costuma aceitar bem a placa à parte. Mas uma regra vale para os dois: a forma de envio é combinada antes do pagamento, e não descoberta quando a caixa chega."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "O que perguntar antes de pagar"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Na conversa com a loja, faça perguntas objetivas, e guarde as respostas por escrito. O artigo sobre [como funciona o envio de um PC montado](/blog/como-funciona-o-envio-de-pc-montado-para-outro-estado) mostra o caminho completo da caixa; aqui, o foco é a placa:"
+    },
+    {
+      "tipo": "lista",
+      "ordenada": true,
+      "itens": [
+        "**A placa vai instalada ou em caixa separada?** Se for instalada, pergunte como ela fica travada.",
+        "**Há espuma ou trava dentro do gabinete?** Se houver, peça para avisarem onde está, para você tirar antes de ligar.",
+        "**O cooler do processador é de ar ou água?** Cooler de ar grande também pede cuidado.",
+        "**A caixa é dupla ou tem espuma nos cantos?** A Puget Systems, por exemplo, usa caixa interna, caixa externa e cantoneiras de espuma.",
+        "**O computador foi testado ligado antes de embalar?** Peça foto ou vídeo do teste."
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Mas não peça para a loja improvisar. Se a forma de envio proposta parece arriscada, é melhor discutir as opções do que aceitar algo combinado às pressas."
+    },
+    {
+      "tipo": "chamada",
+      "tema": "pc-gamer"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Na chegada: o que conferir antes de ligar"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Quando a caixa chegar, **fotografe antes de abrir**: as seis faces, qualquer amassado, a etiqueta. Depois abra com calma, tire o gabinete pelas laterais (nunca puxando pelo vidro) e procure a espuma ou trava interna que a loja avisou. A lista completa do que olhar está no artigo sobre [o que conferir na caixa quando o computador chega](/blog/o-que-conferir-na-caixa-quando-o-computador-chega-de-outro-estado)."
+    },
+    {
+      "tipo": "lista",
+      "ordenada": true,
+      "itens": [
+        "Olhe a placa de vídeo pelo vidro: ela deve estar paralela à placa-mãe, sem ponta caída.",
+        "Confira se os cabos de energia da placa estão firmes até o fim do conector.",
+        "Se a placa veio à parte, instale com o computador fora da tomada e encaixe até a trava do slot fechar.",
+        "Ligue com o monitor no conector da placa de vídeo, não no da placa-mãe.",
+        "Se algo parecer fora do lugar, não force: fotografe e fale com a loja antes de ligar."
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "tom": "atencao",
+      "texto": "Placa meio fora do slot ou cabo de energia frouxo podem causar mau contato e até dano. Na dúvida, pare e fotografe: é mais fácil resolver com a loja antes de ligar do que depois.",
+      "titulo": "Não ligue com peça solta"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Mas não precisa desconfiar de tudo. Se a caixa chegou inteira, a espuma estava no lugar e a placa está alinhada, o caminho normal é ligar e usar."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Comprar da Balão da Informática Anchieta sem ir até Campinas"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A Balão da Informática Anchieta é uma loja física no Cambuí, em Campinas, que monta PC sob medida e envia computadores para todo o Brasil. Na conversa pelo WhatsApp, atendida por pessoas da equipe, você pode combinar como a placa de vídeo vai viajar e tirar as dúvidas sobre a configuração dos [PCs gamer](/pcgamer) ou da [montagem sob medida](/montagempc)."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "E, se o computador chegar com algum problema, o artigo sobre [como relatar um defeito no PC comprado à distância](/blog/defeito-no-pc-comprado-a-distancia-como-relatar-para-a-loja) mostra o que reunir para a conversa andar rápido."
+    },
+    {
+      "tipo": "chamada",
+      "tema": "montagem"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Em uma linha: combine antes de pagar como a placa de vídeo vai viajar, e confira o encaixe dela antes de ligar."
+    }
+  ],
+  "perguntas": [
+    {
+      "pergunta": "É seguro mandar PC gamer com a placa de vídeo instalada?",
+      "resposta": "Pode ser, desde que a placa esteja travada, com suporte e espuma dentro do gabinete. Sem trava, o peso dela força o slot a cada solavanco."
+    },
+    {
+      "pergunta": "Se a placa vier separada, é difícil instalar?",
+      "resposta": "Para quem já abriu um gabinete, é simples: encaixar até a trava fechar, aparafusar e ligar os cabos de energia. Quem nunca fez pode preferir receber tudo instalado."
+    },
+    {
+      "pergunta": "Preciso tirar alguma coisa de dentro do gabinete antes de ligar?",
+      "resposta": "Se a loja colocou espuma ou trava interna, sim. Pergunte antes do envio onde ela fica e tire tudo antes de ligar o computador."
+    },
+    {
+      "pergunta": "A caixa chegou amassada. Posso ligar o PC?",
+      "resposta": "Fotografe a caixa antes de abrir e confira por dentro antes de ligar. Se a placa de vídeo ou outra peça estiver fora do lugar, fale com a loja antes."
+    }
+  ],
+  "fontes": [
+    {
+      "nome": "How To Transport a Gaming PC and Monitor Safely — Corsair",
+      "url": "https://www.corsair.com/us/en/explorer/gamer/gaming-pcs/how-to-transport-a-gaming-pc-safely/",
+      "data": "dezembro de 2026"
+    },
+    {
+      "nome": "GPU Sag: How to Spot It and Fix It — NZXT",
+      "url": "https://nzxt.com/blogs/news/gpu-sag-fix",
+      "data": "dezembro de 2026"
+    },
+    {
+      "nome": "Re-packaging your Puget System — Puget Systems",
+      "url": "https://www.pugetsystems.com/support/guides/re-packaging-your-puget-system-2282/",
+      "data": "dezembro de 2026"
+    }
+  ]
+}
