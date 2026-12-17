@@ -2,6 +2,21 @@
   "versao": 1,
   "artigos": [
     {
+      "slug": "fonte-atx-3-1-conector-12v-2x6-o-que-saber",
+      "titulo": "Fonte ATX 3.1 e conector 12V-2x6: o que saber antes de trocar a placa de vídeo",
+      "resumo": "Entenda o que muda do padrão ATX 3.0 para o ATX 3.1, como o conector 12V-2x6 evita mau contato na placa de vídeo e quando trocar a fonte.",
+      "categoria": "hardware",
+      "etiquetas": [
+        "fonte",
+        "placa de vídeo",
+        "upgrade",
+        "hardware"
+      ],
+      "capa": null,
+      "publicadoEm": "2026-12-18T09:00:00.000Z",
+      "minutos": 8
+    },
+    {
       "slug": "bluetooth-sumiu-do-windows-o-que-conferir",
       "titulo": "Bluetooth sumiu do Windows? Modo avião, chave e driver vêm primeiro",
       "resumo": "Bluetooth sumiu do Windows? Na maioria das vezes é modo avião, chave desligada ou driver. Veja a ordem certa de conferir e quando é defeito de peça.",
@@ -2662,5 +2677,5 @@
       "minutos": 10
     }
   ],
-  "atualizadoEm": "2026-12-16T23:27:15.581Z"
+  "atualizadoEm": "2026-12-17T23:27:13.397Z"
 }

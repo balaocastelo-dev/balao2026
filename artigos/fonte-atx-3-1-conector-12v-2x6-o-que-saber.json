@@ -1,0 +1,224 @@
+{
+  "slug": "fonte-atx-3-1-conector-12v-2x6-o-que-saber",
+  "titulo": "Fonte ATX 3.1 e conector 12V-2x6: o que saber antes de trocar a placa de vídeo",
+  "resumo": "Entenda o que muda do padrão ATX 3.0 para o ATX 3.1, como o conector 12V-2x6 evita mau contato na placa de vídeo e quando trocar a fonte.",
+  "categoria": "hardware",
+  "etiquetas": [
+    "fonte",
+    "placa de vídeo",
+    "upgrade",
+    "hardware"
+  ],
+  "capa": null,
+  "publicadoEm": "2026-12-18T09:00:00.000Z",
+  "seo": {
+    "titulo": "Fonte ATX 3.1 e 12V-2x6: o que saber antes do upgrade"
+  },
+  "blocos": [
+    {
+      "tipo": "paragrafo",
+      "texto": "Na hora de trocar a placa de vídeo por um modelo mais recente, duas siglas costumam aparecer nas especificações da fonte: **ATX 3.1** e **12V-2x6**. Muitas vezes o gabinete já tem uma fonte com boa potência nominal, mas o conector novo gera dúvida sobre compatibilidade, adaptadores e segurança elétrica."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O engano mais comum é achar que o cabo 12V-2x6 substituiu fisicamente o antigo 12VHPWR e exige jogar fora tudo o que já existia. Na prática, o cabo e o plugue mantêm o mesmo formato de 16 pinos; o que mudou foi o desenho interno do encaixe na placa e na fonte para cortar a entrega de energia alta quando o plugue fica mal encaixado."
+    },
+    {
+      "tipo": "resumo",
+      "itens": [
+        "O conector 12V-2x6 revisa o 12VHPWR dentro dos padrões PCIe CEM 5.1 e Intel ATX 3.1, com pinos de energia mais longos e pinos de detecção mais curtos.",
+        "Cabos 12VHPWR e 12V-2x6 são fisicamente intercambiáveis, mas a proteção contra mau encaixe depende do soquete novo na placa e na fonte.",
+        "Fontes ATX 3.0 continuam seguras quando o cabo é encaixado até o fim, sem dobras bruscas perto do plugue.",
+        "Antes de comprar adaptadores ou trocar a fonte, confira a potência recomendada pelo fabricante da placa de vídeo e os cabos nativos disponíveis."
+      ]
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "O que mudou do 12VHPWR para o 12V-2x6"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Tanto o 12VHPWR quanto o 12V-2x6 são conectores de 16 pinos: doze pinos conduzem a corrente principal de 12 volts e quatro pinos menores, chamados de *sense pins* (pinos de detecção), informam à placa de vídeo quanta potência a fonte permite puxar. O primeiro surgiu com o padrão PCIe CEM 5.0 e o ATX 3.0; o segundo chegou em setembro de 2023 com o PCIe CEM 5.1 e o ATX 3.1."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A revisão foi motivada por casos de superaquecimento quando o plugue ficava parcialmente solto. No soquete 12V-2x6, os pinos condutores ficaram mais longos para garantir contato firme primeiro, enquanto os quatro pinos de detecção ficaram mais curtos e recuados. Se o usuário não empurrar o plugue até o travamento completo, os pinos de detecção não encostam e a placa não recebe sinal para puxar potência máxima."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Mas essa melhoria não resolve tudo sozinha: ela atua no soquete da placa de vídeo e no soquete da fonte modular. Um cabo novo ligado a dois soquetes antigos não ganha os pinos recuados, assim como uma fonte ATX 3.1 ainda exige encaixe reto e sem tensão lateral para funcionar como projetado."
+    },
+    {
+      "tipo": "tabela",
+      "colunas": [
+        "Característica",
+        "ATX 3.0 / 12VHPWR",
+        "ATX 3.1 / 12V-2x6"
+      ],
+      "linhas": [
+        [
+          "Especificação de referência",
+          "Intel ATX 3.0 e PCIe CEM 5.0",
+          "Intel ATX 3.1 e PCIe CEM 5.1"
+        ],
+        [
+          "Formato do conector",
+          "16 pinos (12 de energia + 4 de detecção)",
+          "16 pinos (12 de energia + 4 de detecção)"
+        ],
+        [
+          "Pinos de detecção (sense)",
+          "Comprimento padrão no soquete",
+          "Mais curtos e recuados no soquete"
+        ],
+        [
+          "Pinos de energia no soquete",
+          "Comprimento padrão",
+          "Mais longos para contato antecipado"
+        ],
+        [
+          "Compatibilidade de cabo",
+          "Encaixa em 12V-2x6",
+          "Encaixa em 12VHPWR"
+        ]
+      ],
+      "titulo": "Comparação técnica entre ATX 3.0 (12VHPWR) e ATX 3.1 (12V-2x6)",
+      "fonte": {
+        "nome": "NZXT — 12V-2x6 vs 12VHPWR",
+        "url": "https://nzxt.com/blogs/news/12v-2x6-vs-12vhpwr"
+      },
+      "nota": "A revisão altera principalmente o soquete na placa e na fonte; os cabos mantêm o mesmo formato físico."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "O que o padrão ATX 3.1 muda além do cabo"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O padrão ATX 3.0 já havia preparado as fontes para lidar com picos curtos de consumo das placas modernas, chamados de *excursões de potência*, quando a placa pede muito mais corrente por frações de segundo do que a média nominal. O ATX 3.1 mantém essa exigência de estabilidade elétrica e acrescenta novos níveis de sinalização nos pinos de detecção, incluindo faixas de 150 W e 0 W sustentados."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Outro ajuste discreto da especificação ATX 3.1 envolve o tempo de sustentação (*hold-up time*), que define por quantos milissegundos a fonte mantém as tensões estáveis durante uma microqueda da rede elétrica. A especificação tornou o mínimo mais flexível em relação ao ATX 3.0, o que facilita o projeto de fontes mais compactas, embora modelos de boa construção continuem entregando margem confortável."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Por isso, olhar apenas para o selo ATX 3.1 na caixa não substitui avaliar a qualidade interna da fonte. Eficiência energética e componentes confiáveis continuam pesando tanto quanto o conector novo, como explicamos no guia sobre o [selo 80 Plus e a diferença entre Bronze e Gold](/blog/selo-80-plus-o-que-muda-de-bronze-para-gold)."
+    },
+    {
+      "tipo": "chamada",
+      "tema": "placas-de-video"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Quando vale trocar a fonte ou usar adaptador"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Se você já possui uma fonte ATX 2.x de boa qualidade com potência suficiente para a nova placa, a maioria das placas de vídeo traz na caixa um adaptador que converte dois ou três cabos PCIe de 8 pinos em um conector de 16 pinos. Esse arranjo funciona, desde que cada ramo do adaptador receba um cabo independente vindo da fonte, evitando dividir toda a carga em um único cabo com duas pontas."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Mas o adaptador ocupa bastante espaço entre a placa e a tampa lateral do gabinete. Em gabinetes estreitos, a tampa pode pressionar o conjunto e forçar o plugue para baixo, justamente o cenário que favorece o mau contato. Nesses casos, migrar para uma fonte ATX 3.1 com cabo nativo reduz o volume de fios e deixa a instalação mais limpa."
+    },
+    {
+      "tipo": "pros-contras",
+      "pros": [
+        "Um único cabo sai direto da fonte para a placa de vídeo, reduzindo conexões intermediárias.",
+        "Menor volume de fios perto da tampa lateral, facilitando o fechamento do gabinete.",
+        "Projeto já dimensionado para picos rápidos de consumo das placas mais recentes.",
+        "Soquete revisado nos modelos ATX 3.1 ajuda a impedir potência total em caso de encaixe incompleto."
+      ],
+      "contras": [
+        "Exige investir em uma fonte nova mesmo quando a atual ainda tem potência nominal suficiente.",
+        "Cabos modulares não são padronizados entre marcas: nunca reutilize cabos antigos em uma fonte nova.",
+        "Em gabinetes muito estreitos, o cabo nativo ainda pede cuidado com o raio de curvatura."
+      ],
+      "titulo": "Cabo nativo em fonte ATX 3.1 versus adaptador em fonte antiga"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Como conectar o cabo de 16 pinos sem risco"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Independentemente de a fonte ser ATX 3.0 ou ATX 3.1, o cuidado na montagem decide quase tudo. Antes de plugar, desligue o computador da tomada, verifique se não há poeira ou pino torto no soquete e alinhe o conector perfeitamente reto com a placa de vídeo. Empurre até ouvir o clique da trava e confirme visualmente que não existe fresta entre o plugue e o soquete."
+    },
+    {
+      "tipo": "lista",
+      "ordenada": true,
+      "itens": [
+        "Encaixe o plugue de 16 pinos fora de ângulo forçado e confirme que a trava lateral fechou por completo.",
+        "Deixe um trecho reto de cabo saindo do conector antes de iniciar qualquer curva em direção à tampa traseira.",
+        "Não dobre o cabo para os lados depois que ele já estiver plugado; molde a curva antes e só então encaixe.",
+        "Verifique também o encaixe na extremidade da fonte modular, que pode soltar durante a organização dos cabos."
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "tom": "atencao",
+      "texto": "Fontes de alimentação armazenam carga elétrica perigosa em capacitores mesmo fora da tomada. Nunca tente abrir a carcaça ou adaptar pinos manualmente. Se o computador desligar sob carga ou o conector aquecer de forma anormal, desligue o equipamento e leve para avaliação técnica.",
+      "titulo": "Nunca abra a fonte nem misture cabos modulares"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "O que conferir antes de escolher a combinação certa"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Antes de fechar a compra de uma das [placas de vídeo](/categoria/hardware-placa-de-video-vga) mais atuais ou de trocar a fonte, vale cruzar três informações: a potência recomendada pelo fabricante da placa, o espaço livre entre a lateral da placa e o vidro do gabinete, e a lista real de cabos nativos da fonte. Em upgrades mais fortes, olhar a [seleção de fontes](/categoria/hardware-fontes) junto com o gabinete evita surpresas na hora de fechar a tampa."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Na **Balão da Informática Anchieta**, no Cambuí, em Campinas, você pode tirar essa dúvida com a equipe no balcão ou pelo WhatsApp antes de comprar, ou contar com a [montagem de PC sob medida](/montagempc) e a assistência técnica para instalar a placa e a fonte nova com os testes feitos antes de levar o equipamento para casa."
+    },
+    {
+      "tipo": "chamada",
+      "tema": "upgrade"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Se a sua fonte atual já está no limite de potência ou obriga a espremer adaptadores contra a tampa do gabinete, trocar para uma fonte ATX 3.1 com cabo 12V-2x6 nativo é o caminho mais seguro para o upgrade."
+    }
+  ],
+  "perguntas": [
+    {
+      "pergunta": "Posso usar um cabo 12VHPWR de fonte ATX 3.0 numa placa com conector 12V-2x6?",
+      "resposta": "Sim. O formato do plugue de 16 pinos é o mesmo e os cabos são compatíveis entre si. Como o soquete da placa já traz os pinos de detecção recuados, você ainda aproveita essa proteção na ponta da placa, desde que o cabo fique encaixado até o clique final."
+    },
+    {
+      "pergunta": "Toda placa de vídeo nova exige fonte ATX 3.1?",
+      "resposta": "Não. Muitos modelos intermediários ainda usam o conector tradicional PCIe de 8 pinos, e placas com entrada de 16 pinos costumam acompanhar adaptador na caixa. A fonte ATX 3.1 se torna mais interessante quando a fonte antiga não tem potência recomendada ou quando você prefere um cabo único sem adaptadores."
+    },
+    {
+      "pergunta": "Posso aproveitar os cabos modulares da minha fonte antiga numa fonte ATX 3.1 nova?",
+      "resposta": "Não. A pinagem do lado que encaixa na fonte não é universal, mesmo entre modelos da mesma marca. Misturar cabos modulares pode causar curto-circuito e danificar a placa-mãe ou a placa de vídeo; use sempre apenas os cabos que vieram com a fonte nova."
+    },
+    {
+      "pergunta": "Como saber se o cabo 12V-2x6 ficou bem encaixado?",
+      "resposta": "O plugue deve entrar reto até a trava fazer clique e não pode sobrar espaço visível entre a borda do conector do cabo e o soquete da placa. Depois de fechar a tampa lateral do gabinete, vale conferir se o vidro ou a chapa não está empurrando o cabo para baixo."
+    }
+  ],
+  "fontes": [
+    {
+      "nome": "12V-2x6 vs 12VHPWR: What Changed and How to Plug In — NZXT",
+      "url": "https://nzxt.com/blogs/news/12v-2x6-vs-12vhpwr",
+      "data": "dezembro de 2026"
+    },
+    {
+      "nome": "ATX v3.1 & PCIe CEM 5.1 are official! — Hardware Busters",
+      "url": "https://hwbusters.com/psus/atx-v3-1-pcie-cem-5-1-are-official/",
+      "data": "setembro de 2023"
+    },
+    {
+      "nome": "ATX power supply versions — Hardware Book",
+      "url": "https://www.hardwarebook.info/ATX_Versions",
+      "data": "dezembro de 2026"
+    }
+  ]
+}
