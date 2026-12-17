@@ -1,47 +1,53 @@
 import Image from "next/image";
 import { barlowCondensada as display } from "@/lib/fontes/locais";
-import { ArrowRight, BadgeCheck, Gamepad2, ShieldCheck, Sparkles } from "lucide-react";
+import { AppWindow, ArrowRight, BadgeCheck, Cpu, Gpu, HardDrive, MemoryStick, ShieldCheck } from "lucide-react";
 import JsonLd from "@/components/JsonLd";
 import { SITE_CONFIG } from "@/lib/config";
 
 /**
- * Destaque da home: kit PlayStation 5 + jogo GTA 6.
+ * Destaque da home: PC Gamer AMD Ryzen 5 5500 + RTX 2060 12 GB.
  *
  * Histórico do bloco: MacBook Pro M5 → MacBook M2 → Avell Storm 480 →
- * Acer Aspire Go 15 → PC gamer → este kit.
+ * Acer Aspire Go 15 → PC gamer → kit PlayStation 5 + jogo GTA 6 → este PC.
  *
- * Preço à vista R$ 5.999 (5999.00 BRL) ou 12x de R$ 599. O botão abre o
- * WhatsApp da loja com a mensagem do kit. A página do Acer Aspire Go 15
- * continua no ar; só saiu da vitrine da home.
+ * Preço R$ 2.999,00 à vista (2999.00 BRL) ou 12x de R$ 299 no cartão de
+ * crédito (a mesma regra das promoções da loja: parcela = preço ÷ 10, como
+ * o Desktop Office de R$ 2.999 do /kit-gamer). Com garantia da loja.
+ * O botão abre o WhatsApp da loja com a mensagem do PC.
  *
  * O fundo é a arte de Vice City já usada neste destaque
- * (public/images/pc-gamer-gta6/fundo-vice-city.webp). A foto do console é
- * public/images/prizes/ps5.jpg. Não há arte oficial do jogo neste bloco.
+ * (public/images/pc-gamer-gta6/fundo-vice-city.webp). A foto é a do gabinete
+ * gamer da loja, já usada neste bloco em novembro
+ * (public/images/pc-gamer-gta6/gabinete.webp): é ilustrativa, porque o
+ * gabinete deste PC não foi informado.
  */
 
 const MENSAGEM =
-  "Olá! Quero o PlayStation 5 com o jogo GTA 6, por R$ 5.999 à vista ou 12x de R$ 599.";
+  "Olá! Quero o PC Gamer Ryzen 5 5500 (16 GB, RTX 2060 12 GB, SSD 480 GB, Windows 11 Pro), por R$ 2.999,00 à vista ou 12x de R$ 299 no cartão de crédito, com garantia.";
 
 const WHATSAPP = `https://wa.me/${SITE_CONFIG.whatsapp.number}?text=${encodeURIComponent(MENSAGEM)}`;
 
-const FOTO = "/images/prizes/ps5.jpg";
-const PRECO_A_VISTA = "5999.00";
+const FOTO = "/images/pc-gamer-gta6/gabinete.webp";
+const PRECO_A_VISTA = "2999.00";
 const URL_DA_OFERTA = "https://www.balao.info/";
 
-const itensDoKit = [
-  { icon: Gamepad2, texto: "Console PlayStation 5" },
-  { icon: Sparkles, texto: "Jogo GTA 6" },
+const especificacoes = [
+  { icon: Cpu, texto: "AMD Ryzen 5 5500" },
+  { icon: MemoryStick, texto: "16 GB DDR4 3200" },
+  { icon: Gpu, texto: "RTX 2060 12 GB" },
+  { icon: HardDrive, texto: "SSD 480 GB" },
+  { icon: AppWindow, texto: "Windows 11 Pro" },
 ];
 
 const schemaDaOferta = {
   "@context": "https://schema.org",
   "@type": "Product",
-  name: "PlayStation 5 + jogo GTA 6",
+  name: "PC Gamer Ryzen 5 5500 + RTX 2060 12 GB",
   description:
-    "Kit com console PlayStation 5 e o jogo GTA 6 na Balão da Informática Anchieta, em Campinas. R$ 5.999 à vista ou 12x de R$ 599.",
+    "PC gamer com AMD Ryzen 5 5500, 16 GB de RAM DDR4, NVIDIA GeForce RTX 2060 12 GB, SSD de 480 GB e Windows 11 Pro na Balão da Informática Anchieta, em Campinas. R$ 2.999,00 à vista ou 12x de R$ 299 no cartão de crédito, com garantia da loja.",
   image: `${URL_DA_OFERTA.replace(/\/$/, "")}${FOTO}`,
-  brand: { "@type": "Brand", name: "PlayStation" },
-  category: "Console e jogo",
+  brand: { "@type": "Brand", name: "Balão da Informática" },
+  category: "PC gamer",
   offers: {
     "@type": "Offer",
     url: URL_DA_OFERTA,
@@ -58,12 +64,12 @@ const schemaDaOferta = {
   },
 };
 
-export default function HomePs5Gta6Destaque() {
+export default function HomePcGamerRyzen5Destaque() {
   return (
     <div className="rounded-[2.5rem] bg-gradient-to-r from-[#FF3D8B] via-[#7B2CBF] to-[#FF8A3D] p-[3px] shadow-2xl shadow-[#7B2CBF]/40">
       <JsonLd data={schemaDaOferta} />
       <section
-        aria-labelledby="destaque-ps5-gta6"
+        aria-labelledby="destaque-pc-gamer-ryzen5"
         className="group relative isolate overflow-hidden rounded-[2.3rem] bg-[#140816]"
       >
         <Image
@@ -89,23 +95,18 @@ export default function HomePs5Gta6Destaque() {
               aria-hidden="true"
               className="pointer-events-none absolute left-1/2 top-[52%] h-[72%] w-[78%] -translate-x-1/2 -translate-y-1/2 rounded-full bg-[radial-gradient(ellipse_at_center,rgba(255,61,139,0.62)_0%,rgba(123,44,191,0.42)_46%,transparent_72%)] blur-2xl"
             />
-            <div className="absolute inset-4 z-10 flex items-center justify-center sm:inset-8 lg:inset-6">
-              <div className="w-full max-w-[680px] overflow-hidden rounded-[1.75rem] bg-[#f4f1ea] shadow-[0_26px_40px_rgba(0,0,0,0.5)]">
-                <Image
-                  src={FOTO}
-                  alt="Console PlayStation 5 branco com controle DualSense, kit da Balão da Informática Anchieta com o jogo GTA 6"
-                  width={800}
-                  height={533}
-                  sizes="(max-width: 1023px) 100vw, 55vw"
-                  className="h-auto w-full"
-                />
-              </div>
-            </div>
+            <Image
+              src={FOTO}
+              alt="PC gamer com gabinete de vidro e fans RGB, montado pela Balão da Informática Anchieta (foto ilustrativa)"
+              fill
+              sizes="(max-width: 1023px) 100vw, 55vw"
+              className="z-10 object-contain object-bottom p-1 drop-shadow-[0_26px_30px_rgba(0,0,0,0.55)] sm:p-2 lg:object-center lg:p-3"
+            />
             <div
               className={`${display.className} absolute right-4 top-4 z-20 inline-flex items-center gap-1.5 rounded-full border border-[#2EE6D6]/80 bg-black/70 px-3 py-1.5 text-sm font-bold uppercase italic tracking-[0.14em] text-[#2EE6D6] shadow-[0_0_18px_rgba(46,230,214,0.35)] backdrop-blur-sm sm:right-6 sm:top-6 sm:text-base`}
             >
               <span className="h-2 w-2 rounded-full bg-[#FF3D8B] shadow-[0_0_10px_#FF3D8B]" aria-hidden="true" />
-              PS5 + GTA VI
+              PC Gamer RTX 2060
             </div>
           </div>
 
@@ -122,22 +123,23 @@ export default function HomePs5Gta6Destaque() {
               </div>
 
               <h2
-                id="destaque-ps5-gta6"
+                id="destaque-pc-gamer-ryzen5"
                 className={`${display.className} mt-4 text-center text-[2.35rem] font-extrabold uppercase italic leading-[0.88] tracking-tight text-white sm:text-6xl lg:text-5xl xl:text-6xl`}
               >
-                <span className="block drop-shadow-[0_4px_16px_rgba(0,0,0,0.65)]">PlayStation 5</span>
+                <span className="block drop-shadow-[0_4px_16px_rgba(0,0,0,0.65)]">PC Gamer</span>
                 <span className="mt-1 block">
                   <span className="box-decoration-clone bg-gradient-to-r from-[#FF3D8B] via-[#7B2CBF] to-[#FF8A3D] px-2 py-0.5 text-white">
-                    + jogo GTA 6
+                    Ryzen 5 5500 + RTX 2060
                   </span>
                 </span>
               </h2>
               <p className="mx-auto mt-3 max-w-xl text-center text-base font-bold leading-snug text-white sm:text-lg">
-                Console PlayStation 5 com o jogo GTA 6, na Balão da Informática Anchieta.
+                PC gamer com AMD Ryzen 5 5500, 16 GB de RAM, RTX 2060 12 GB e SSD de 480 GB, na Balão da
+                Informática Anchieta.
               </p>
 
               <ul className="mt-5 flex flex-wrap justify-center gap-2">
-                {itensDoKit.map(({ icon: Icon, texto }) => (
+                {especificacoes.map(({ icon: Icon, texto }) => (
                   <li
                     key={texto}
                     className="inline-flex items-center gap-1.5 rounded-full border border-white/20 bg-black/55 px-3 py-1.5 text-xs font-bold text-white sm:gap-2 sm:px-3.5 sm:py-2 sm:text-sm"
@@ -151,18 +153,20 @@ export default function HomePs5Gta6Destaque() {
               <div className="mt-5 border-t border-white/15 pt-5">
                 <p className={`${display.className} text-5xl font-extrabold italic leading-none tracking-tight text-white sm:text-6xl`}>
                   <span className="sr-only">Preço à vista </span>
-                  R$ 5.999
+                  R$ 2.999,00
                 </p>
                 <p className="mt-1 text-[11px] font-black uppercase tracking-widest text-[#2EE6D6]">à vista</p>
-                <p className="mt-1 text-lg font-bold text-[#FFB088] sm:text-xl">ou 12x de R$ 599</p>
+                <p className="mt-1 text-lg font-bold text-[#FFB088] sm:text-xl">
+                  ou 12x de R$ 299 no cartão de crédito
+                </p>
               </div>
 
               <div className="mt-5 flex flex-col items-center gap-2 border-t border-white/15 pt-5 text-center">
                 <ShieldCheck size={26} className="shrink-0 text-[#FF8A3D]" aria-hidden="true" />
                 <div>
-                  <p className="text-base font-black text-white sm:text-lg">Garantia da loja</p>
+                  <p className="text-base font-black text-white sm:text-lg">Com garantia da loja</p>
                   <p className="mt-1 text-sm leading-relaxed text-slate-100">
-                    O kit está na vitrine da Balão da Informática Anchieta, na Av. Anchieta, 789, Cambuí,
+                    O PC está na vitrine da Balão da Informática Anchieta, na Av. Anchieta, 789, Cambuí,
                     Campinas. Venha ver ou chame no WhatsApp{" "}
                     <span className="whitespace-nowrap">(19) 98751-0267</span>.
                   </p>
@@ -174,7 +178,7 @@ export default function HomePs5Gta6Destaque() {
                 target="_blank"
                 rel="noopener noreferrer"
                 data-track="banner"
-                data-track-label="destaque-ps5"
+                data-track-label="destaque-pc-gamer-ryzen5"
                 className="mx-auto mt-6 inline-flex w-auto max-w-full items-center justify-center gap-2 whitespace-nowrap rounded-2xl bg-[#E60012] px-4 py-4 text-sm font-black uppercase tracking-wider text-white shadow-lg shadow-red-950/60 transition-colors after:absolute after:inset-0 after:z-30 after:content-[''] hover:bg-red-700 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-white/80 group-hover:bg-red-700 sm:gap-2.5 sm:px-8 sm:py-5 sm:text-lg"
               >
                 <span className="relative h-7 w-[23px] shrink-0 overflow-hidden sm:h-8 sm:w-[26px]" aria-hidden="true">

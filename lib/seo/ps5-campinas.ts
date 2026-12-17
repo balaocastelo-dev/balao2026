@@ -4,8 +4,8 @@
  * ("PlayStation 5 em Campinas") era igual nas três, e o Google misturava.
  *
  * A canônica é a de consoles. É onde se compra o aparelho, e é nela que cabe
- * a oferta já publicada na home (HomePs5Gta6Destaque): PS5 + GTA 6 por
- * R$ 5.999 ou 12x de R$ 599.
+ * a oferta do kit PS5 + GTA 6 por R$ 5.999 ou 12x de R$ 599 (desde
+ * 17/12/2026 o destaque da home é o PC Gamer Ryzen 5 5500).
  *
  * Jogos e controles não são a mesma página: listam outros produtos. Não há
  * 301 nem canonical cruzado. O que muda é o título, o H1 e um link para a
@@ -54,7 +54,7 @@ const CONSOLES: AjustePs5 = {
   h2: "PS5 em Campinas, com pronta entrega no Cambuí",
   paragrafos: [
     "Na Balão da Informática Anchieta, o PS5 em Campinas está na loja do Cambuí, na Av. Anchieta, 789, para ver e retirar.",
-    `O kit da loja junta o console PlayStation 5 e o jogo GTA 6 por ${PRECO_PS5_GTA6_A_VISTA} ou ${PRECO_PS5_GTA6_PARCELAS}. É a mesma oferta do destaque da página inicial.`,
+    `O kit da loja junta o console PlayStation 5 e o jogo GTA 6 por ${PRECO_PS5_GTA6_A_VISTA} ou ${PRECO_PS5_GTA6_PARCELAS}.`,
     "Horário: segunda a quinta, das 8h às 18h; sexta, das 8h às 17h; sábado, das 8h às 13h. WhatsApp (19) 98751-0267.",
   ],
 };

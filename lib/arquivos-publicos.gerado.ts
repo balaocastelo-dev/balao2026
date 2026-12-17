@@ -976,6 +976,7 @@ export const ARQUIVOS_PUBLICOS: readonly string[] = [
   "/images/kit-gamer/real/office-i5-6a-4.jpg",
   "/images/kit-gamer/real/office-i5-6a.jpg",
   "/images/kit-gamer/real/office-i5.jpg",
+  "/images/kit-gamer/real/office-i7.jpg",
   "/images/kit-gamer/real/saturno-2.jpg",
   "/images/kit-gamer/real/saturno-3.jpg",
   "/images/kit-gamer/real/saturno-4.jpg",
