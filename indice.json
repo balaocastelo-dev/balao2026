@@ -2,6 +2,21 @@
   "versao": 1,
   "artigos": [
     {
+      "slug": "amd-adrenalin-26-12-1-suporte-dxcgc-ia-e-correcoes",
+      "titulo": "AMD Adrenalin 26.12.1 traz suporte a DXCGC para IA e dez correções",
+      "resumo": "Lançado em 16 de dezembro de 2026, o driver AMD Adrenalin 26.12.1 estreia suporte ao compilador de IA DXCGC da Microsoft e corrige dez falhas.",
+      "categoria": "noticias",
+      "etiquetas": [
+        "amd",
+        "placa de vídeo",
+        "driver",
+        "ia"
+      ],
+      "capa": null,
+      "publicadoEm": "2026-12-18T15:00:00.000Z",
+      "minutos": 3
+    },
+    {
       "slug": "caixa-amassada-na-entrega-do-computador-o-que-fotografar",
       "titulo": "Caixa amassada na entrega do computador: o que fotografar antes de ligar",
       "resumo": "Saiba quando recusar ou registrar ressalva se a caixa do computador chegar amassada em outro estado, e quais fotos fazer antes de ligar.",
@@ -2693,5 +2708,5 @@
       "minutos": 10
     }
   ],
-  "atualizadoEm": "2026-12-17T23:27:18.813Z"
+  "atualizadoEm": "2026-12-17T23:27:24.036Z"
 }

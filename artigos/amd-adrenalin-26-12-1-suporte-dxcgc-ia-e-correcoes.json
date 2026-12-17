@@ -1,0 +1,83 @@
+{
+  "slug": "amd-adrenalin-26-12-1-suporte-dxcgc-ia-e-correcoes",
+  "titulo": "AMD Adrenalin 26.12.1 traz suporte a DXCGC para IA e dez correções",
+  "resumo": "Lançado em 16 de dezembro de 2026, o driver AMD Adrenalin 26.12.1 estreia suporte ao compilador de IA DXCGC da Microsoft e corrige dez falhas.",
+  "categoria": "noticias",
+  "etiquetas": [
+    "amd",
+    "placa de vídeo",
+    "driver",
+    "ia"
+  ],
+  "capa": null,
+  "publicadoEm": "2026-12-18T15:00:00.000Z",
+  "seo": {
+    "titulo": "AMD Adrenalin 26.12.1 traz DXCGC e dez correções"
+  },
+  "blocos": [
+    {
+      "tipo": "paragrafo",
+      "texto": "A AMD liberou em 16 de dezembro de 2026 o **AMD Software: Adrenalin Edition 26.12.1** como versão recomendada com certificação WHQL para Windows, substituindo a versão 26.11.2. A atualização traz o primeiro suporte em driver de varejo ao **Microsoft DirectX Compute Graph Compiler (DXCGC)**, voltado à execução de modelos de inteligência artificial no próprio computador, além de suporte a novos jogos e dez correções de falhas."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "O que entra na versão 26.12.1"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Segundo o comunicado oficial da AMD, o suporte ao DXCGC chega inicialmente para um grupo restrito de hardware: placas **Radeon RX 9070 e RX 9060**, modelos profissionais **Radeon AI PRO R9700, R9700S e R9600D**, e processadores **AMD Ryzen AI MAX e MAX+**. Com o recurso, desenvolvedores podem usar o DirectX Agility SDK 1.620 ou superior para rodar o modelo de IA Aion Instruct."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Em jogos, o driver adiciona suporte oficial para *Rayman Legends Retold*, *Warhammer 40,000: Dawn of War 4* e *Silver Palace*. A lista de dez correções ataca problemas práticos relatados por usuários: falha ao abrir *Crimson Desert* em placas RX 6000, travamentos intermitentes de driver no OBS e em *Delta Force* nas RX 7000, vazamento de memória no kernel ao abrir e fechar aplicativos repetidamente a partir da série RX 5000 e engasgos iniciais em *Overwatch 2* nas séries RX 5000 e RX 6000."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A atualização também corrige corrupção visual preta em *Call of Duty: Modern Warfare Remastered* nas RX 9000, quedas de quadros em vídeo no YouTube em tela cheia no navegador Naver Whale com FreeSync ativo e fechamentos em *Cyberpunk 2077* ao combinar FSR, Anti-Lag, geração de quadros e vídeo em monitor secundário nas RX 9000. Segundo o levantamento do NTCompatible, seis problemas conhecidos seguem em aberto, e as gerações Polaris e Vega continuam atendidas por um ramo separado de driver."
+    },
+    {
+      "tipo": "chamada",
+      "tema": "placas-de-video"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "O que isso muda para você"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Para quem já usa placas Radeon das séries RX 5000, RX 6000, RX 7000 ou RX 9000, o principal motivo para atualizar é a estabilidade — especialmente se você enfrentava travamentos no OBS, falhas em *Delta Force* ou fechamentos repetidos de aplicativos. Mas quem está com o PC estável e não usa esses jogos ou o DXCGC pode esperar alguns dias para ver se surge algum ajuste pontual antes de instalar."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Para quem está pesquisando [placas de vídeo](/categoria/hardware-placa-de-video-vga) ou montando um equipamento voltado para [rodar IA local](/ia-local), o suporte ao DXCGC confirma que recursos novos de inteligência artificial no Windows estão chegando primeiro às arquiteturas mais recentes. Se precisar de ajuda para atualizar drivers com limpeza segura ou diagnosticar travamentos de vídeo, a equipe da Balão da Informática Anchieta atende em nossa [assistência técnica](/manutencao) no Cambuí, em Campinas."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Vale atualizar para o Adrenalin 26.12.1 agora se você sofre com uma das falhas corrigidas ou quer testar o DXCGC em hardware compatível; caso contrário, não há pressa."
+    }
+  ],
+  "perguntas": [
+    {
+      "pergunta": "Minha placa Radeon RX 6000 ou RX 7000 recebe o recurso DXCGC nesta atualização?",
+      "resposta": "Não. Segundo a AMD, o suporte ao DXCGC no Adrenalin 26.12.1 está limitado às séries Radeon RX 9070 e RX 9060, às placas Radeon AI PRO R9700, R9700S e R9600D e aos processadores Ryzen AI MAX e MAX+. As séries RX 5000, RX 6000 e RX 7000 recebem as correções de estabilidade e suporte aos jogos."
+    },
+    {
+      "pergunta": "Placas Radeon antigas das linhas RX 400, RX 500 e Vega usam esse mesmo pacote?",
+      "resposta": "Não. A AMD mantém essas gerações em um ramo separado de driver, voltado a correções específicas sem os recursos novos da linha principal."
+    }
+  ],
+  "fontes": [
+    {
+      "nome": "AMD Software: Adrenalin 26.12.1 is now available! — AMD Gaming",
+      "url": "https://www.amdgaming.com/t/amd-software-adrenalin-26-12-1-is-now-available/2555",
+      "data": "dezembro de 2026"
+    },
+    {
+      "nome": "AMD Software Adrenalin 26.12.1 Driver: First Retail DXCGC AI Support + 10 Bug Fixes — NTCompatible",
+      "url": "https://www.ntcompatible.com/story/amd-software-adrenalin-26121-driver-first-retail-dxcgc-ai-support-10-bug-fixes/",
+      "data": "dezembro de 2026"
+    }
+  ]
+}
