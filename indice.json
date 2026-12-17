@@ -2,6 +2,22 @@
   "versao": 1,
   "artigos": [
     {
+      "slug": "dois-monitores-numa-workstation-placa-e-mesa",
+      "titulo": "Dois monitores numa workstation: o que a placa e a mesa precisam aguentar",
+      "resumo": "Entenda o que placa de vídeo, saídas DisplayPort e HDMI, padrão VESA e a própria mesa precisam suportar ao montar uma workstation com dois monitores.",
+      "categoria": "hardware",
+      "etiquetas": [
+        "workstation",
+        "monitor",
+        "placa de vídeo",
+        "hardware"
+      ],
+      "capa": null,
+      "publicadoEm": "2026-12-18T18:00:00.000Z",
+      "minutos": 8,
+      "formato": "highend"
+    },
+    {
       "slug": "amd-adrenalin-26-12-1-suporte-dxcgc-ia-e-correcoes",
       "titulo": "AMD Adrenalin 26.12.1 traz suporte a DXCGC para IA e dez correções",
       "resumo": "Lançado em 16 de dezembro de 2026, o driver AMD Adrenalin 26.12.1 estreia suporte ao compilador de IA DXCGC da Microsoft e corrige dez falhas.",
@@ -2708,5 +2724,5 @@
       "minutos": 10
     }
   ],
-  "atualizadoEm": "2026-12-17T23:27:24.036Z"
+  "atualizadoEm": "2026-12-17T23:27:28.815Z"
 }
