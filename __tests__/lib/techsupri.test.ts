@@ -137,7 +137,7 @@ describe("TechSupri", () => {
     const p = montarProduto(item, fonte);
     expect(p.availability).toBe("Pronta entrega");
     expect(p.supplier).toBe("TechSupri");
-    expect(p.venda.pix).toBe(37.5); // 15 + 150%
+    expect(p.venda.pix).toBe(62.25); // 15 + 150%, depois + 66% da pronta entrega (17/12)
     expect(p.category).toBe("Informática/Cabos e Adaptadores");
   });
 

@@ -538,7 +538,8 @@ export async function gravarPagina(fonte: Fonte, itens: ItemDeOrigem[], agora: s
           venda: vendaDoProduto(
             { pix: anterior, cartao: cartaoAnterior, parcelas },
             margemDoProduto(fonte, { nome: item.nome, categoria: produto.category, preco: anterior }),
-            { nome: produto.name, categoria: produto.category }
+            { nome: produto.name, categoria: produto.category },
+            fonte.pronta_entrega === true
           ),
         };
         saida.retidos++;
@@ -633,7 +634,8 @@ export async function recalcularMargem(fonte: Fonte): Promise<number> {
     const venda = vendaDoProduto(
       { pix: num(l.origem_pix), cartao: num(l.origem_cartao) || num(l.origem_pix), parcelas: num(l.origem_parcelas) },
       margem,
-      { nome: String(l.name ?? ""), categoria: String(l.category ?? "") }
+      { nome: String(l.name ?? ""), categoria: String(l.category ?? "") },
+      fonte.pronta_entrega === true
     );
     return { id: String(l.id), price: venda.price, price_card: venda.price_card, installment: venda.installment, discount_pix: venda.discount_pix };
   });
@@ -744,7 +746,7 @@ export async function aceitarRetidos(fonte: Fonte, ids?: string[]): Promise<numb
     const venda = vendaDoProduto({ pix, cartao, parcelas: num(l.origem_parcelas) }, margem, {
       nome: String(l.name ?? ""),
       categoria: String(l.category ?? ""),
-    });
+    }, fonte.pronta_entrega === true);
     const queda = decidirQueda(
       { preco: parsePriceToNumber(l.price), preco_anterior: numOuNulo(l.preco_anterior), queda_em: txtOuNulo(l.queda_em) },
       venda.pix,

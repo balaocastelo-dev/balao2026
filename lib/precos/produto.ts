@@ -163,7 +163,7 @@ export function montarProduto(item: ItemDeOrigem, fonte: RegrasDaFonte): Produto
   const category = categoriaNoSite(item, fonte);
   // A margem por categoria é pela categoria do SITE (a que aparece no painel).
   const margem = margemDoProduto(fonte, { nome: item.nome, categoria: category, preco: item.pix });
-  const venda = vendaDoProduto({ pix: item.pix, cartao: item.cartao, parcelas: item.parcelas }, margem, { nome: name, categoria: category });
+  const venda = vendaDoProduto({ pix: item.pix, cartao: item.cartao, parcelas: item.parcelas }, margem, { nome: name, categoria: category }, fonte.pronta_entrega === true);
 
   const specs: Record<string, string> = {};
   if (marca) specs["Marca"] = marca;

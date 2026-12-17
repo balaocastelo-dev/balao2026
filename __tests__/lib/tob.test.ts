@@ -106,7 +106,7 @@ describe("produtos da TOB", () => {
     const p = montarProduto(pc, fonte);
     expect(p.availability).toBe("Pronta entrega");
     expect(p.supplier).toBe("TOB Distribuição");
-    expect(p.venda.price).toBe("984,09"); // 756,99 + 30% (margem da categoria)
+    expect(p.venda.price).toBe("1.633,59"); // 756,99 + 30% (margem da categoria), depois + 66% da pronta entrega (17/12)
   });
 });
 
