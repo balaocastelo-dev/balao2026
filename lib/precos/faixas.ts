@@ -12,6 +12,7 @@
 // vender abaixo do custo); o produto fica com o preço da margem.
 // ============================================================
 
+import { aplicarReajusteProntaEntrega } from "./reajuste-pronta-entrega";
 import { arredondar, calcularVenda, formatarNumero, PARCELAS_DA_LOJA, type PrecoDeOrigem, type PrecoDeVenda } from "./calculo";
 
 export interface FaixaDeVenda {
@@ -75,7 +76,10 @@ export function aplicarFaixa(venda: PrecoDeVenda, faixa: FaixaDeVenda | null, cu
 export function vendaDoProduto(
   origem: PrecoDeOrigem,
   margem: number,
-  produto: { nome: string; categoria: string }
+  produto: { nome: string; categoria: string },
+  /** Fonte de fornecedor local (selo "Pronta entrega"): leva o reajuste de 66% de 17/12/2026. */
+  prontaEntrega = false
 ): PrecoDeVenda {
-  return aplicarFaixa(calcularVenda(origem, margem), faixaDoProduto(produto.nome, produto.categoria), origem.pix);
+  const venda = aplicarFaixa(calcularVenda(origem, margem), faixaDoProduto(produto.nome, produto.categoria), origem.pix);
+  return aplicarReajusteProntaEntrega(venda, prontaEntrega);
 }

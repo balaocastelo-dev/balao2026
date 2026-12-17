@@ -52,7 +52,7 @@ describe("margem por categoria", () => {
     )!;
     const p = montarProduto(item, fonte);
     expect(p.category).toBe("Celular & Smartphone/Suportes");
-    expect(p.venda.price).toBe("37,50"); // 12,50 + 200%
+    expect(p.venda.price).toBe("62,25"); // 12,50 + 200%, depois + 66% da pronta entrega (17/12)
     expect(p.availability).toBe("Pronta entrega");
     expect(p.supplier).toBe("Robson");
   });
