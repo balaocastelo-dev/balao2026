@@ -2,6 +2,22 @@
   "versao": 1,
   "artigos": [
     {
+      "slug": "como-ver-saude-da-bateria-iphone-e-macbook",
+      "titulo": "Saúde da bateria do iPhone e do MacBook: como ver e quando trocar",
+      "resumo": "Veja onde conferir a capacidade máxima e os ciclos de carga no iPhone e no MacBook, e entenda quando o desgaste já pede troca da bateria.",
+      "categoria": "apple",
+      "etiquetas": [
+        "apple",
+        "bateria",
+        "iphone",
+        "macbook"
+      ],
+      "capa": null,
+      "publicadoEm": "2026-12-18T21:00:00.000Z",
+      "minutos": 4,
+      "formato": "dica"
+    },
+    {
       "slug": "dois-monitores-numa-workstation-placa-e-mesa",
       "titulo": "Dois monitores numa workstation: o que a placa e a mesa precisam aguentar",
       "resumo": "Entenda o que placa de vídeo, saídas DisplayPort e HDMI, padrão VESA e a própria mesa precisam suportar ao montar uma workstation com dois monitores.",
@@ -2724,5 +2740,5 @@
       "minutos": 10
     }
   ],
-  "atualizadoEm": "2026-12-17T23:27:28.815Z"
+  "atualizadoEm": "2026-12-17T23:28:08.167Z"
 }

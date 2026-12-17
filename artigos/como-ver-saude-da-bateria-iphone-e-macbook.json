@@ -1,0 +1,158 @@
+{
+  "slug": "como-ver-saude-da-bateria-iphone-e-macbook",
+  "titulo": "Saúde da bateria do iPhone e do MacBook: como ver e quando trocar",
+  "resumo": "Veja onde conferir a capacidade máxima e os ciclos de carga no iPhone e no MacBook, e entenda quando o desgaste já pede troca da bateria.",
+  "categoria": "apple",
+  "etiquetas": [
+    "apple",
+    "bateria",
+    "iphone",
+    "macbook"
+  ],
+  "capa": null,
+  "publicadoEm": "2026-12-18T21:00:00.000Z",
+  "formato": "dica",
+  "roteiro": {
+    "fala": "A bateria do seu iPhone ou do seu MacBook anda acabando rápido demais? Antes de achar que o aparelho precisa ser trocado, confira a saúde da bateria nas próprias configurações. No iPhone, abra Ajustes, Bateria e Saúde da Bateria. No Mac, vá em Ajustes do Sistema e Bateria. Quando a capacidade máxima cai abaixo da faixa ideal ou aparece o aviso de manutenção, já vale avaliar a troca da bateria com um técnico.",
+    "titulo": "Saúde da bateria no iPhone e Mac",
+    "destaques": [
+      "Ajustes > Bateria no iPhone",
+      "Ajustes do Sistema no MacBook",
+      "Atenção abaixo de 80%",
+      "Aviso de manutenção pede troca"
+    ],
+    "legenda": "Sentiu que o iPhone ou o MacBook está pedindo tomada cedo demais? Veja onde conferir a capacidade máxima e os ciclos da bateria. A dica completa está no blog.",
+    "hashtags": [
+      "iphone",
+      "macbook",
+      "bateria",
+      "apple",
+      "dicas",
+      "campinas"
+    ]
+  },
+  "seo": {
+    "titulo": "Saúde da bateria no iPhone e MacBook: como ver"
+  },
+  "blocos": [
+    {
+      "tipo": "paragrafo",
+      "texto": "Para ver a **saúde da bateria do iPhone e do MacBook**, você não precisa instalar aplicativo nenhum: os dois sistemas mostram a capacidade máxima restante diretamente nas configurações. Quando esse número cai abaixo de 80% ou aparece o aviso de manutenção, a bateria já perdeu boa parte da autonomia original e pode começar a afetar o desempenho do aparelho."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O engano mais comum é trocar o aparelho inteiro achando que ele ficou lento por idade, quando muitas vezes a causa é apenas o desgaste químico natural da bateria de íon de lítio. Conferir a porcentagem e a contagem de ciclos ajuda a saber se ainda dá para usar normalmente ou se chegou a hora de substituir a peça."
+    },
+    {
+      "tipo": "resumo",
+      "itens": [
+        "No iPhone: Ajustes > Bateria > Saúde da Bateria e Carregamento mostra a Capacidade Máxima.",
+        "No MacBook: Ajustes do Sistema > Bateria (e Informações do Sistema > Alimentação) mostra condição e ciclos.",
+        "A referência oficial da Apple é reter até 80% da capacidade original ao atingir o limite de ciclos projetado.",
+        "Se houver inchaço na tampa ou na tela, pare de carregar na hora e leve à assistência."
+      ]
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Onde olhar no iPhone e no MacBook"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "No iPhone, abra **Ajustes**, toque em **Bateria** e depois em **Saúde da Bateria e Carregamento**. O campo *Capacidade Máxima* compara a carga atual com a de quando a bateria era nova; nos modelos mais recentes, a mesma área também exibe a contagem de ciclos. Já no MacBook, abra **Ajustes do Sistema**, entre em **Bateria** e clique no ícone de informação ao lado de *Saúde da Bateria* para ver a condição e a porcentagem."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Para conferir o número exato de ciclos no MacBook, segure a tecla Option, clique no menu da maçã, abra **Informações do Sistema** e selecione **Alimentação** na coluna esquerda. Segundo a documentação oficial da Apple, um ciclo completo equivale a usar 100% da capacidade da bateria, mesmo somando vários dias de recargas parciais."
+    },
+    {
+      "tipo": "tabela",
+      "colunas": [
+        "Aparelho",
+        "Ciclos projetados até 80%",
+        "Sinal de atenção"
+      ],
+      "linhas": [
+        [
+          "iPhone 14 e anteriores",
+          "500 ciclos completos",
+          "Capacidade abaixo de 80% ou desligamentos inesperados"
+        ],
+        [
+          "iPhone 15 e posteriores",
+          "1.000 ciclos completos",
+          "Capacidade abaixo de 80% ou aviso de manutenção"
+        ],
+        [
+          "MacBooks modernos",
+          "Até 1.000 ciclos completos",
+          "Condição marcada como Manutenção Recomendada"
+        ]
+      ],
+      "titulo": "Referência oficial da Apple para ciclos e capacidade da bateria",
+      "fonte": {
+        "nome": "Apple Support — iPhone battery and performance / Mac battery cycle count",
+        "url": "https://support.apple.com/en-us/101575"
+      },
+      "nota": "A porcentagem real varia conforme temperatura de uso e rotina de carregamento."
+    },
+    {
+      "tipo": "chamada",
+      "tema": "apple"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Quando a dica não vale e é hora de trocar"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Mesmo acima de 80%, a bateria pede avaliação técnica se o aparelho desligar de repente com carga aparente, esquentar demais ao carregar ou perder carga muito depressa em repouso. Mas o sinal que exige ação imediata é qualquer alteração física: tela levantando, tampa estufada ou trackpad duro de clicar indicam risco de bateria inchada — nesses casos, não carregue nem aperte o aparelho, seguindo os cuidados de [o que fazer com bateria de notebook estufada](/blog/bateria-de-notebook-estufada-o-que-fazer)."
+    },
+    {
+      "tipo": "destaque",
+      "tom": "atencao",
+      "texto": "Baterias de íon de lítio perfuradas ou dobradas podem entrar em curto e provocar incêndio. Se o seu iPhone ou MacBook apresentar inchaço ou aquecimento anormal, desligue o equipamento e leve para diagnóstico profissional.",
+      "titulo": "Nunca tente abrir a bateria em casa"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Quando a bateria realmente chega ao fim da vida útil, a equipe da **Balão da Informática Anchieta**, no Cambuí, em Campinas, realiza diagnóstico e troca em nossa [assistência para iPhone, iPad e Mac](/reparoapple) e na [assistência técnica](/manutencao) no mesmo endereço, com avaliação transparente antes de qualquer serviço."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Confira a capacidade máxima nas configurações hoje mesmo: acima de 80% sem avisos basta manter o uso normal; abaixo disso ou com alerta de manutenção, planeje a troca da bateria."
+    }
+  ],
+  "perguntas": [
+    {
+      "pergunta": "Posso continuar usando o iPhone ou MacBook com saúde abaixo de 80%?",
+      "resposta": "Pode, desde que a bateria não esteja estufada nem causando superaquecimento. Porém, a autonomia fica bem menor e o sistema pode reduzir picos de desempenho para evitar desligamentos inesperados."
+    },
+    {
+      "pergunta": "Cada vez que coloco o aparelho na tomada conta como um ciclo inteiro?",
+      "resposta": "Não. Segundo a Apple, um ciclo só se completa quando o total acumulado de descarga atinge 100% da capacidade da bateria — usar metade hoje, recarregar e usar metade amanhã conta como apenas um ciclo."
+    },
+    {
+      "pergunta": "Trocar a bateria apaga minhas fotos e arquivos?",
+      "resposta": "A substituição física da bateria não apaga os dados do armazenamento, mas fazer um backup antes de levar qualquer aparelho à assistência continua sendo a prática mais segura."
+    }
+  ],
+  "fontes": [
+    {
+      "nome": "Determine battery cycle count for Mac laptops — Apple Support",
+      "url": "https://support.apple.com/en-us/102888",
+      "data": "dezembro de 2026"
+    },
+    {
+      "nome": "iPhone battery and performance — Apple Support",
+      "url": "https://support.apple.com/en-us/101575",
+      "data": "dezembro de 2026"
+    },
+    {
+      "nome": "About the battery and performance of iPhone 11 and later — Apple Support",
+      "url": "https://support.apple.com/en-us/106348",
+      "data": "dezembro de 2026"
+    }
+  ]
+}
