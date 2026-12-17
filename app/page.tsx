@@ -5,7 +5,7 @@ import JsonLd, { generateHomeAiAndGoogleSchema } from "@/components/JsonLd";
 import QuickLeadSection from "@/components/QuickLeadSection";
 import HomeLocalStoreInfo from "@/components/HomeLocalStoreInfo";
 import HomeHeroFullWidth from "@/components/HomeHeroFullWidth";
-import HomePs5Gta6Destaque from "@/components/HomePs5Gta6Destaque";
+import HomePcGamerRyzen5Destaque from "@/components/HomePcGamerRyzen5Destaque";
 import HomePredatorHeliosDestaque from "@/components/HomePredatorHeliosDestaque";
 import HomeTrustPillars from "@/components/HomeTrustPillars";
 import HomeBlogSection from "@/components/HomeBlogSection";
@@ -236,9 +236,9 @@ export default async function Home(props: {
           <HomePredatorHeliosDestaque />
         )}
 
-        {/* 1.1 Destaque: PlayStation 5 + jogo GTA 6 (R$ 5.999 à vista ou 12x de R$ 599) */}
+        {/* 1.1 Destaque: PC Gamer Ryzen 5 5500 + RTX 2060 12 GB (R$ 2.999,00 à vista ou 12x de R$ 299) */}
         {!navegando && (
-          <HomePs5Gta6Destaque />
+          <HomePcGamerRyzen5Destaque />
         )}
 
         {/* 2. Trust Pillars (4 interactive cards) */}

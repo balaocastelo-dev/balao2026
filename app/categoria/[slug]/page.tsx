@@ -286,9 +286,6 @@ export default async function CategoriaPage({
                     ))}
                     {ps5.papel === "consoles" ? (
                       <p className="mt-2">
-                        A oferta também está no{" "}
-                        <Link href="/" className="font-semibold text-[#E60012] underline underline-offset-2">destaque da página inicial</Link>.
-                        {" "}
                         <a href={whatsPs5} className="font-semibold text-[#E60012] underline underline-offset-2">Chamar no WhatsApp sobre o PS5 + GTA 6</a>.
                       </p>
                     ) : null}

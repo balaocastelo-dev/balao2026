@@ -16,7 +16,7 @@ import {
 const RAIZ = path.resolve(__dirname, "../..");
 
 describe("PS5 em Campinas", () => {
-  it("a categoria de consoles é a canônica e traz a oferta já publicada na home", () => {
+  it("a categoria de consoles é a canônica e traz a oferta do kit PS5 + GTA 6", () => {
     const ajuste = ajusteDaCategoriaPs5(SLUG_PS5_CONSOLES);
     expect(ajuste?.titulo).toBe(TITULO_PS5_CONSOLES);
     expect(ajuste?.h1).toBe("PS5 em Campinas");
@@ -29,10 +29,6 @@ describe("PS5 em Campinas", () => {
     expect(MENSAGEM_PS5_GTA6).toContain(PRECO_PS5_GTA6_A_VISTA);
     expect(MENSAGEM_PS5_GTA6).toContain(PRECO_PS5_GTA6_PARCELAS);
 
-    const home = fs.readFileSync(path.join(RAIZ, "components/HomePs5Gta6Destaque.tsx"), "utf8");
-    expect(home).toContain(MENSAGEM_PS5_GTA6);
-    expect(home).toContain("R$ 5.999");
-    expect(home).toContain("12x de R$ 599");
   });
 
   it("jogos e controles não são duplicata: título próprio e link para a canônica, sem 301", () => {

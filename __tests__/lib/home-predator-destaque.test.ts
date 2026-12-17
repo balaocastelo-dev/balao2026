@@ -10,7 +10,7 @@ describe("destaque do Predator Helios 300 na home", () => {
   it("entra acima do PlayStation 5 e só na vitrine, sem busca", () => {
     const pagina = ler("app/page.tsx");
     const predator = pagina.indexOf("<HomePredatorHeliosDestaque />");
-    const ps5 = pagina.indexOf("<HomePs5Gta6Destaque />");
+    const ps5 = pagina.indexOf("<HomePcGamerRyzen5Destaque />");
     expect(predator).toBeGreaterThan(-1);
     expect(ps5).toBeGreaterThan(predator);
     expect(pagina).toContain(
