@@ -1,0 +1,155 @@
+{
+  "slug": "cabo-de-rede-cat5e-ou-cat6-qual-usar",
+  "titulo": "Cabo de rede Cat5e ou Cat6: qual usar em casa e no escritório?",
+  "resumo": "Cat5e e Cat6 entregam a mesma velocidade em redes de 1 Gbps, mas o Cat6 tem melhor proteção contra interferência e mais fôlego para redes novas. Saiba qual escolher.",
+  "categoria": "hardware",
+  "etiquetas": [
+    "rede",
+    "cabo de rede",
+    "internet",
+    "escritório",
+    "hardware"
+  ],
+  "capa": null,
+  "publicadoEm": "2026-12-19T21:00:00.000Z",
+  "formato": "dica",
+  "roteiro": {
+    "fala": "Se você já tem cabo de rede categoria cinco e funcionando bem em casa, não precisa sair trocando tudo. Ele já entrega um giga completo no computador. Agora, se você vai passar cabo novo na parede ou montar um escritório, eu recomendo ir direto no categoria seis. Ele aguenta melhor interferência perto de outros fios e já deixa a estrutura pronta para redes mais rápidas sem ter que quebrar parede de novo.",
+    "titulo": "Cabo Cat5e ou Cat6: qual usar?",
+    "destaques": [
+      "Cat5e já entrega 1 Gbps",
+      "Cat6 reduz interferência",
+      "Obra nova: vá direto de Cat6"
+    ],
+    "legenda": "Está passando cabo de rede para o PC ou para o escritório e ficou na dúvida entre Cat5e e Cat6? A resposta direta está no blog.",
+    "hashtags": [
+      "caboderede",
+      "internet",
+      "redes",
+      "escritorio",
+      "informatica",
+      "campinas"
+    ]
+  },
+  "seo": {
+    "titulo": "Cabo de rede Cat5e ou Cat6: qual escolher para seu PC"
+  },
+  "blocos": [
+    {
+      "tipo": "paragrafo",
+      "texto": "Se o seu computador já está ligado com um cabo **Cat5e** funcionando sem quedas em uma rede de até 1 Gbps, você não precisa trocar o cabo agora: nessa velocidade, o Cat5e e o **Cat6** entregam exatamente o mesmo desempenho. Já para uma instalação nova — especialmente quando o cabo vai passar por conduítes, paredes ou perto de outros fios no escritório — o **Cat6** é a escolha mais segura porque trabalha com margem maior contra interferência e suporta velocidades maiores no futuro."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Muita gente troca um cabo Cat5e curto entre o roteador e o PC achando que a internet vai ficar mais rápida na hora, quando na verdade o limite está na porta do roteador ou no plano contratado. Entender o que muda de fato entre os dois padrões definidos pela norma ANSI/TIA-568 evita gastar à toa em casa e evita passar cabo ultrapassado em uma reforma."
+    },
+    {
+      "tipo": "resumo",
+      "itens": [
+        "Em redes de 1 Gbps (1000BASE-T), tanto o Cat5e quanto o Cat6 alcançam os mesmos 100 metros máximos do padrão.",
+        "O Cat5e é especificado até 100 MHz e atende redes de 2,5 Gbps em até 100 metros; o Cat6 chega a 250 MHz e atende 5 Gbps em 100 metros.",
+        "Para redes de 10 Gbps (10GBASE-T), o Cat6 funciona apenas em trechos mais curtos (até 37 a 55 metros, conforme o ambiente); acima disso entra o Cat6A.",
+        "Em qualquer escolha, prefira cabo 100% cobre e evite modelos de alumínio acobreado (CCA), que quebram fácil e perdem sinal."
+      ]
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "O que muda na prática entre Cat5e e Cat6"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Os dois cabos usam o mesmo conector RJ45 na ponta e funcionam na mesma porta de rede de computadores, notebooks com adaptador, switches e roteadores. A diferença está por dentro: o Cat6 tem pares de fios trançados com mais precisão e, na maioria dos modelos, um separador plástico interno em cruz que afasta os pares entre si, reduzindo o ruído interno chamado diafonia (crosstalk)."
+    },
+    {
+      "tipo": "tabela",
+      "colunas": [
+        "Especificação",
+        "Cat5e",
+        "Cat6"
+      ],
+      "linhas": [
+        [
+          "Frequência testada (ANSI/TIA-568)",
+          "Até 100 MHz",
+          "Até 250 MHz"
+        ],
+        [
+          "Rede de 1 Gbps (1000BASE-T)",
+          "Até 100 metros",
+          "Até 100 metros"
+        ],
+        [
+          "Rede de 2,5 Gbps (IEEE 802.3bz)",
+          "Até 100 metros (alvo do padrão)",
+          "Até 100 metros"
+        ],
+        [
+          "Rede de 5 Gbps (IEEE 802.3bz)",
+          "Limitado em trechos longos",
+          "Até 100 metros (alvo do padrão)"
+        ],
+        [
+          "Rede de 10 Gbps (10GBASE-T)",
+          "Não especificado",
+          "Até 37 m a 55 m (conforme interferência)"
+        ]
+      ],
+      "titulo": "Comparação técnica entre cabo Cat5e e Cat6",
+      "fonte": {
+        "nome": "Normos — Cat 5e vs Cat 6",
+        "url": "https://normos.org/ethernet/cat5e-vs-cat6/"
+      },
+      "nota": "Para 10 Gbps em até 100 metros completos, o padrão indicado é o Cat6A (500 MHz)."
+    },
+    {
+      "tipo": "destaque",
+      "tom": "dica",
+      "texto": "Um cabo Cat6 barato feito de alumínio acobreado (CCA) costuma dar mais falha e oxidação do que um Cat5e de cobre puro. Antes de comprar, procure na embalagem a indicação de condutor 100% cobre.",
+      "titulo": "Confira se o cabo é 100% cobre"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Quando a troca não vale — e quando vale ir direto de Cat6"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Se o cabo Cat5e da sua casa já está passado na parede, entrega a velocidade contratada sem desconexões e você usa um roteador comum de 1 Gbps, não vale o trabalho de puxar cabo novo. Se o problema da casa for sinal fraco em outros cômodos, muitas vezes o ganho real está em posicionar melhor o roteador ou entender [quando vale trocar para um roteador Wi-Fi 6 ou Wi-Fi 7](/blog/roteador-wi-fi-6-ou-wi-fi-7-quando-vale-trocar)."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Por outro lado, se você está montando um escritório novo, passando cabo pelo conduíte pela primeira vez ou ligando [computadores](/categoria/computadores) que transferem arquivos grandes em rede local, ir direto de Cat6 (e conectores compatíveis bem crimpados) garante menos interferência e evita refazer o cabeamento quando você atualizar o switch ou o roteador. Se o seu PC estiver caindo no cabo mesmo trocando o fio, pode ser defeito na porta de rede ou no driver — a equipe da **Balão da Informática Anchieta**, no Cambuí em Campinas, faz esse diagnóstico na [assistência técnica](/manutencao)."
+    },
+    {
+      "tipo": "chamada",
+      "tema": "manutencao"
+    }
+  ],
+  "perguntas": [
+    {
+      "pergunta": "Cabo Cat6 funciona em um roteador ou computador mais antigo?",
+      "resposta": "Sim. O padrão Cat6 é totalmente compatível com equipamentos feitos para Cat5e e usa o mesmo conector RJ45. O cabo simplesmente vai trabalhar na velocidade máxima que a porta do seu roteador e do seu computador suportarem."
+    },
+    {
+      "pergunta": "Posso passar o cabo de rede no mesmo conduíte dos fios elétricos?",
+      "resposta": "Não é recomendado. Os cabos de energia geram interferência eletromagnética que degrada o sinal de rede, além de trazer risco elétrico em caso de dano no isolamento. Sempre que possível, use um conduíte separado para dados."
+    },
+    {
+      "pergunta": "Se o meu plano de internet é de 500 mega ou 1 giga, o Cat6 deixa o ping menor em jogos?",
+      "resposta": "Em condições normais e cabos bem feitos, não há diferença perceptível de latência entre Cat5e e Cat6 a 1 Gbps. O ganho do Cat6 aparece em ambientes com muita interferência, cabos novos de longa duração ou redes locais acima de 2,5 Gbps."
+    }
+  ],
+  "fontes": [
+    {
+      "nome": "Cat 5e vs Cat 6: When the Upgrade Changes Anything — Normos",
+      "url": "https://normos.org/ethernet/cat5e-vs-cat6/",
+      "data": "dezembro de 2026"
+    },
+    {
+      "nome": "Category 6 cable (ANSI/TIA-568) — Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Category_6_cable",
+      "data": "dezembro de 2026"
+    }
+  ]
+}
