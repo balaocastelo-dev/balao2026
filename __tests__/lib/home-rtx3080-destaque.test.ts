@@ -11,15 +11,17 @@ describe("destaque da ROG Strix RTX 3080 na home", () => {
     const bloco = ler("components/HomeRogStrixRtx3080Destaque.tsx");
     expect(bloco).toContain("SITE_CONFIG.whatsapp.number");
     expect(bloco).toContain(
-      "Olá! Quero a placa ASUS ROG Strix GeForce RTX 3080 OC Edition 12GB (ROG-STRIX-RTX3080-O12G-GAMING), peça única, por R$ 3.999 à vista ou 12x de R$ 399. Acompanha caixa, com 6 meses de garantia."
+      "Olá! Quero a placa ASUS ROG Strix GeForce RTX 3080 OC Edition 12GB (ROG-STRIX-RTX3080-O12G-GAMING), peça única, por R$ 4.999 à vista ou 12x de R$ 499. Acompanha caixa, com 6 meses de garantia."
     );
-    expect(bloco).toContain("R$ 3.999");
-    expect(bloco).toContain("ou 12x de R$ 399");
+    expect(bloco).toContain("R$ 4.999");
+    expect(bloco).toContain("ou 12x de R$ 499");
+    expect(bloco).not.toContain("3.999");
+    expect(bloco).not.toContain("3999.00");
     expect(bloco).toContain("Peça única");
     expect(bloco).toContain("Acompanha caixa");
     expect(bloco).toContain("6 meses de garantia");
     expect(bloco).toContain("Balão da Informática Anchieta");
-    expect(bloco).toContain('"3999.00"');
+    expect(bloco).toContain('"4999.00"');
     expect(bloco).toContain("https://schema.org/InStock");
     expect(bloco).not.toContain("itemCondition");
     expect(bloco).not.toMatch(/Castelo/i);
@@ -37,7 +39,9 @@ describe("destaque da ROG Strix RTX 3080 na home", () => {
   it("resume a mesma oferta no llms.txt", () => {
     const llms = ler("app/llms.txt/route.ts");
     expect(llms).toContain("Oferta destacada — ASUS ROG Strix GeForce RTX 3080 OC Edition 12GB");
-    expect(llms).toContain("3999.00 BRL");
+    expect(llms).toContain("R$ 4.999 à vista (4999.00 BRL) ou 12x de R$ 499");
+    expect(llms).not.toContain("3999.00");
+    expect(llms).not.toContain("3.999");
     expect(llms).toContain("Peça única");
     expect(llms).not.toMatch(/Castelo/i);
   });

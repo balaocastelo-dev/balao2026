@@ -12,8 +12,8 @@ import { SITE_CONFIG } from "@/lib/config";
  * Ryzen 5 5500 + RTX 2060). Não aponta para página de produto: a placa
  * não tem anúncio no catálogo. O botão abre o WhatsApp da loja.
  *
- * Texto comercial, só o que o Thiago passou: peça única, R$ 3.999 à vista
- * ou 12x de R$ 399, acompanha caixa, 6 meses de garantia. Sem estado do
+ * Texto comercial, só o que o Thiago passou: peça única, R$ 4.999 à vista
+ * ou 12x de R$ 499, acompanha caixa, 6 meses de garantia. Sem estado do
  * produto, sem entrega e sem cortesia além da caixa.
  *
  * Especificações: página oficial ASUS/ROG
@@ -27,13 +27,13 @@ import { SITE_CONFIG } from "@/lib/config";
  */
 
 const MENSAGEM =
-  "Olá! Quero a placa ASUS ROG Strix GeForce RTX 3080 OC Edition 12GB (ROG-STRIX-RTX3080-O12G-GAMING), peça única, por R$ 3.999 à vista ou 12x de R$ 399. Acompanha caixa, com 6 meses de garantia.";
+  "Olá! Quero a placa ASUS ROG Strix GeForce RTX 3080 OC Edition 12GB (ROG-STRIX-RTX3080-O12G-GAMING), peça única, por R$ 4.999 à vista ou 12x de R$ 499. Acompanha caixa, com 6 meses de garantia.";
 
 const WHATSAPP = `https://wa.me/${SITE_CONFIG.whatsapp.number}?text=${encodeURIComponent(MENSAGEM)}`;
 
 const FOTO = "/images/destaque-rtx3080/rog-strix-rtx3080-o12g.webp";
 const FUNDO = "/images/destaque-rtx3080/fundo-rog-strix-rtx3080.webp";
-const PRECO_A_VISTA = "3999.00";
+const PRECO_A_VISTA = "4999.00";
 const URL_DA_OFERTA = "https://www.balao.info/";
 
 const especificacoes = [
@@ -50,7 +50,7 @@ const schemaDaOferta = {
   name: "ASUS ROG Strix GeForce RTX 3080 OC Edition 12GB",
   sku: "ROG-STRIX-RTX3080-O12G-GAMING",
   description:
-    "Placa de vídeo ASUS ROG Strix GeForce RTX 3080 OC Edition 12GB GDDR6X LHR (ROG-STRIX-RTX3080-O12G-GAMING), peça única, na Balão da Informática Anchieta, em Campinas. R$ 3.999 à vista ou 12x de R$ 399. Acompanha caixa. 6 meses de garantia da loja.",
+    "Placa de vídeo ASUS ROG Strix GeForce RTX 3080 OC Edition 12GB GDDR6X LHR (ROG-STRIX-RTX3080-O12G-GAMING), peça única, na Balão da Informática Anchieta, em Campinas. R$ 4.999 à vista ou 12x de R$ 499. Acompanha caixa. 6 meses de garantia da loja.",
   image: `${URL_DA_OFERTA.replace(/\/$/, "")}${FOTO}`,
   brand: { "@type": "Brand", name: "ASUS" },
   category: "Placa de vídeo",
@@ -159,10 +159,10 @@ export default function HomeRogStrixRtx3080Destaque() {
               <div className="mt-5 border-t border-white/15 pt-5">
                 <p className={`${display.className} text-5xl font-extrabold italic leading-none tracking-tight text-white sm:text-6xl`}>
                   <span className="sr-only">Preço à vista </span>
-                  R$ 3.999
+                  R$ 4.999
                 </p>
                 <p className="mt-1 text-[11px] font-black uppercase tracking-widest text-white">à vista</p>
-                <p className="mt-1 text-lg font-bold text-[#F5C2C2] sm:text-xl">ou 12x de R$ 399</p>
+                <p className="mt-1 text-lg font-bold text-[#F5C2C2] sm:text-xl">ou 12x de R$ 499</p>
               </div>
 
               <div className="mt-5 flex flex-col items-center gap-2 border-t border-white/15 pt-5 text-center">
