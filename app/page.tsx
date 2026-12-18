@@ -231,7 +231,7 @@ export default async function Home(props: {
           <FaixaDeConsignados />
         )}
 
-        {/* 1.1 Destaque: ASUS ROG Strix RTX 3080 OC 12GB, peça única (R$ 3.999 à vista ou 12x de R$ 399) */}
+        {/* 1.1 Destaque: ASUS ROG Strix RTX 3080 OC 12GB, peça única (R$ 4.999 à vista ou 12x de R$ 499) */}
         {!navegando && (
           <HomeRogStrixRtx3080Destaque />
         )}
