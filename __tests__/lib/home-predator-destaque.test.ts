@@ -12,7 +12,6 @@ describe("notebook Predator Helios 300 vendido", () => {
     expect(pagina).not.toContain("HomePredatorHeliosDestaque");
     expect(pagina).not.toContain("Helios 300");
     expect(pagina).not.toContain("destaque-predator");
-    expect(pagina).toContain("<HomePcGamerRyzen5Destaque />");
     expect(fs.existsSync(path.join(RAIZ, "components/HomePredatorHeliosDestaque.tsx"))).toBe(false);
     expect(fs.existsSync(path.join(RAIZ, "public/images/destaque-predator"))).toBe(false);
   });

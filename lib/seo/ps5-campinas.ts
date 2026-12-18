@@ -4,8 +4,9 @@
  * ("PlayStation 5 em Campinas") era igual nas três, e o Google misturava.
  *
  * A canônica é a de consoles. É onde se compra o aparelho, e é nela que cabe
- * a oferta do kit PS5 + GTA 6 por R$ 5.999 ou 12x de R$ 599 (desde
- * 17/12/2026 o destaque da home é o PC Gamer Ryzen 5 5500).
+ * a oferta do kit PS5 + GTA 6 por R$ 5.999 ou 12x de R$ 599. Em 17/12/2026
+ * esse kit saiu da home. O PC Gamer Ryzen 5 5500 que entrou no lugar
+ * também foi vendido e saiu do destaque.
  *
  * Jogos e controles não são a mesma página: listam outros produtos. Não há
  * 301 nem canonical cruzado. O que muda é o título, o H1 e um link para a
