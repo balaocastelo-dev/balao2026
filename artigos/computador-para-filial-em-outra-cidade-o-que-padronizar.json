@@ -1,0 +1,234 @@
+{
+  "slug": "computador-para-filial-em-outra-cidade-o-que-padronizar",
+  "titulo": "Computador para uma filial em outra cidade: o que padronizar no pedido",
+  "resumo": "Montar estações de trabalho para uma filial em outra cidade pede padrão de peças, sistema e cabos. Veja o que definir no pedido à distância.",
+  "categoria": "guias",
+  "etiquetas": [
+    "empresas",
+    "compra à distância",
+    "escritório",
+    "windows",
+    "envio"
+  ],
+  "capa": null,
+  "publicadoEm": "2026-12-19T12:00:00.000Z",
+  "formato": "brasil",
+  "seo": {
+    "titulo": "Computador para filial em outra cidade: o que padronizar"
+  },
+  "blocos": [
+    {
+      "tipo": "paragrafo",
+      "texto": "Abrir ou equipar uma filial em outra cidade traz um desafio silencioso para qualquer empresa: quando cada computador é comprado de um jeito, em momentos diferentes e com peças distintas, o suporte à distância vira um quebra-cabeça. Basta um monitor não encaixar no cabo que chegou ou uma estação vir com edição diferente do Windows para travar o início da operação."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Muita gente foca apenas em processador e memória na hora de fechar o pedido à distância e deixa de lado detalhes que pesam justamente quando não há equipe de TI na unidade. Padronizar o conjunto antes do envio — do sistema operacional às portas de vídeo e ao inventário de números de série — reduz paradas, simplifica a troca de peças e facilita qualquer atendimento remoto."
+    },
+    {
+      "tipo": "resumo",
+      "itens": [
+        "Defina perfis claros de máquina (atendimento, administrativo e criação) em vez de comprar um modelo diferente para cada mesa.",
+        "Padronize a edição do sistema operacional — em rede corporativa, o Windows 11 Pro traz BitLocker, Área de Trabalho Remota e gestão via Entra ID.",
+        "Alinhe cabos de vídeo, tomadas, rede cabeada ou Wi-Fi e periféricos no mesmo pedido para a filial ligar tudo no primeiro dia.",
+        "Peça conferência de configuração e registro de números de série por nota antes do despacho para agilizar suporte e garantia à distância."
+      ]
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Por que padronizar pesa mais quando a equipe está longe"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Na matriz, quando um computador apresenta um comportamento estranho, alguém pode ir até a mesa, olhar o conector traseiro ou testar um carregador de outro colega. Em uma filial em outra cidade, quem recebe as caixas geralmente é o gerente da unidade ou a equipe comercial, não um técnico de informática."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Quando todas as estações de um mesmo setor usam a mesma placa-mãe, a mesma família de memória RAM, o mesmo padrão de fonte e a mesma edição do Windows, qualquer orientação por telefone ou acesso remoto funciona igual em todas as mesas. Além disso, manter um único equipamento reserva — ou peças sobressalentes como teclado, mouse e cabo de vídeo — atende qualquer posto da filial sem adaptação."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A padronização não significa comprar máquinas exageradas para todo mundo. O caminho prático é dividir a filial em dois ou no máximo três perfis: por exemplo, um perfil para recepção, caixa e atendimento; um perfil administrativo com mais memória para planilhas pesadas e múltiplas abas; e, se houver demanda, um perfil dedicado para projetos, edição ou software técnico."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Sistema operacional, criptografia e acesso remoto no pedido"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Um dos erros mais comuns ao comprar computadores para uma filial à distância é receber máquinas com Windows 11 Home quando a empresa usa domínio, gerenciamento centralizado ou precisa dar suporte remoto nativo. Segundo a tabela oficial de comparação da Microsoft, o Windows 11 Pro oferece recursos ausentes na edição Home que fazem diferença direta em unidades remotas."
+    },
+    {
+      "tipo": "tabela",
+      "colunas": [
+        "Recurso",
+        "Windows 11 Home",
+        "Windows 11 Pro",
+        "Por que importa na filial"
+      ],
+      "linhas": [
+        [
+          "Criptografia BitLocker",
+          "Não disponível",
+          "Disponível (requer TPM 2.0)",
+          "Protege dados da empresa em caso de furto ou envio para assistência"
+        ],
+        [
+          "Área de Trabalho Remota (host)",
+          "Não disponível",
+          "Disponível",
+          "Permite que a TI da matriz acesse a máquina da filial diretamente"
+        ],
+        [
+          "Gestão com Entra ID e Política de Grupo",
+          "Não disponível",
+          "Disponível",
+          "Padroniza permissões, senhas e regras de uso sem ir até o local"
+        ],
+        [
+          "Acesso Atribuído (modo quiosque)",
+          "Não disponível",
+          "Disponível",
+          "Útil em terminais de autoatendimento ou estações dedicadas"
+        ],
+        [
+          "Limite de memória RAM suportada",
+          "Até 128 GB",
+          "Até 2 TB",
+          "Garante margem em estações técnicas ou pequenos servidores locais"
+        ]
+      ],
+      "titulo": "Recursos do Windows 11 que pesam na gestão de filiais",
+      "fonte": {
+        "nome": "Microsoft — Compare Windows 11 Home vs Pro",
+        "url": "https://www.microsoft.com/en-us/windows/compare-windows-11-home-vs-pro-versions"
+      },
+      "nota": "O gerenciamento em nuvem via Microsoft Intune e Entra ID requer licenciamento próprio da empresa, conforme a documentação da Microsoft Learn."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Mesmo que a sua empresa ainda não utilize Microsoft Intune ou Entra ID hoje, definir a edição correta do sistema no momento da compra evita retrabalho com licenças depois que o computador já está em uso em outra cidade. Vale combinar também se as máquinas devem chegar prontas para a primeira configuração corporativa ou já com um perfil básico testado."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Hardware, portas e periféricos: o que fechar antes do despacho"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Além de processador, memória e SSD, a compatibilidade física costuma ser a maior fonte de atraso na inauguração de uma filial. Antes de aprovar o orçamento, confira se a quantidade de saídas de vídeo da placa-mãe ou da placa de vídeo bate com os monitores escolhidos — especialmente quando os operadores usam duas telas lado a lado."
+    },
+    {
+      "tipo": "lista",
+      "ordenada": true,
+      "itens": [
+        "Portas de vídeo e cabos: confirme se o monitor e o computador usam HDMI ou DisplayPort e inclua os cabos corretos no mesmo pedido, evitando adaptadores improvisados.",
+        "Rede da filial: verifique se cada mesa terá ponto de rede cabeada (Ethernet) ou se os desktops precisam sair já equipados com adaptador Wi-Fi e Bluetooth.",
+        "Energia elétrica: alinhe a voltagem das tomadas da filial, o padrão de plugue de três pinos e a necessidade de filtros de linha ou nobreaks para o caixa e o servidor.",
+        "Periféricos de entrada: padronize teclado ABNT2 (com tecla Ç) e mouse confortável, além de webcam e headset caso a filial faça reuniões por vídeo.",
+        "Espaço físico da mesa: se o balcão for estreito, confirme as medidas externas do gabinete ou avalie se um modelo mais compacto faz mais sentido para o ambiente."
+      ]
+    },
+    {
+      "tipo": "destaque",
+      "tom": "dica",
+      "texto": "Antes de aprovar o pedido de várias máquinas, peça a lista fechada de componentes de cada perfil e confirme os pontos essenciais da compra à distância — veja também [o que perguntar no WhatsApp antes de comprar um computador sem ir à loja](/blog/o-que-perguntar-no-whatsapp-antes-de-comprar-computador-sem-ir-a-loja).",
+      "titulo": "Alinhe a conferência antes de fechar a conversa"
+    },
+    {
+      "tipo": "chamada",
+      "tema": "empresas"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Desktop padronizado ou notebook para a equipe da filial"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Outra decisão que vale padronizar por função é escolher entre computador de mesa e notebook. Em postos fixos — como recepção, financeiro, estoque e atendimento no balcão — o desktop costuma simplificar a manutenção, oferece mais portas USB para leitores de código de barras e impressoras térmicas, e não sofre desgaste de bateria ligada na tomada o dia todo."
+    },
+    {
+      "tipo": "pros-contras",
+      "pros": [
+        "Desktop tem peças padronizadas, fácil troca de fonte, memória ou SSD e mais portas para periféricos de balcão",
+        "Notebook permite que gerentes e vendedores externos levem o equipamento em visitas ou continuem operando em quedas breves de energia",
+        "Desktops idênticos facilitam manter um conjunto reserva de teclado, mouse e monitor na própria unidade",
+        "Notebooks ocupam menos espaço em salas pequenas e reduzem a quantidade de cabos sobre a mesa"
+      ],
+      "contras": [
+        "Desktop exige monitor, teclado, mouse e nobreak separados para não desligar em oscilações de energia",
+        "Notebook tem maior exposição a quedas, derramamento de líquido e desgaste de dobradiça ou bateria",
+        "Em notebooks de modelos diferentes, carregadores e peças internas raramente são intercambiáveis",
+        "Trocar um notebook inteiro em outra cidade durante um reparo exige máquina reserva previamente configurada"
+      ],
+      "titulo": "Desktop de mesa versus notebook em uma filial distante"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Se a filial precisa de notebooks para a equipe externa e desktops para o administrativo, o ideal é manter apenas um modelo padrão de notebook (com o mesmo tipo de carregador) e um padrão de [PCs de mesa](/categoria/computadores-pc). Misturar quatro modelos de notebook diferentes na mesma unidade complica desde o empréstimo de carregador até a reposição de tela ou teclado."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Recebimento, inventário e suporte à distância"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Quando o pedido sai para outra cidade, o trabalho de padronização continua no dia da entrega. Oriente quem vai receber os volumes na filial a conferir a quantidade de caixas, fotografar qualquer sinal de avaria externa antes de abrir e guardar as embalagens originais durante os primeiros dias de teste — um roteiro completo está em [o que fotografar quando a caixa chega amassada](/blog/caixa-amassada-na-entrega-do-computador-o-que-fotografar)."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Assim que os equipamentos forem ligados, monte uma planilha simples de inventário com quatro colunas: número de patrimônio ou etiqueta na mesa, número de série do equipamento, setor responsável e data de entrada em operação. Com esse registro em mãos, qualquer pedido de suporte ou acionamento de garantia à distância fica objetivo, sem depender de alguém na filial desmontar o gabinete para procurar etiqueta."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Como fechar o pedido da sua filial com a Balão da Informática Anchieta"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Na **Balão da Informática Anchieta**, loja física no Cambuí em Campinas, atendemos empresas de todo o Brasil que precisam padronizar estações de trabalho para novas unidades ou renovar equipamentos de filiais. Você pode escolher entre [computadores](/categoria/computadores) prontos ou solicitar a [montagem sob medida](/montagempc) com o mesmo perfil de peças para todas as mesas, além de notebooks novos e seminovos."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O atendimento no WhatsApp é feito diretamente por pessoas da equipe, que conferem compatibilidade de portas, sistema e periféricos antes do envio e preparam os computadores com cuidado para a viagem até a sua cidade. Quando surgir necessidade de diagnóstico, upgrade ou [assistência técnica](/manutencao), o histórico do pedido padronizado torna o suporte muito mais ágil."
+    },
+    {
+      "tipo": "chamada",
+      "tema": "montagem"
+    }
+  ],
+  "perguntas": [
+    {
+      "pergunta": "Vale comprar todos os computadores da filial com a mesma configuração?",
+      "resposta": "O ideal é padronizar por perfil de uso — por exemplo, um padrão para atendimento e outro para administrativo pesado. Isso reduz custos desnecessários em postos simples, mas mantém as peças e o suporte organizados."
+    },
+    {
+      "pergunta": "Windows 11 Home serve para uma filial pequena?",
+      "resposta": "Em operações muito simples que usam apenas sistemas no navegador, ele pode atender. Porém, se a empresa precisa de BitLocker, Área de Trabalho Remota ou gerenciamento centralizado via Entra ID, o Windows 11 Pro evita limitações logo no início."
+    },
+    {
+      "pergunta": "É recomendável incluir uma máquina reserva no pedido da filial?",
+      "resposta": "Quando a filial fica longe da matriz e cada posto parado significa perda de atendimento ou venda, ter ao menos um equipamento reserva padronizado — ou periféricos extras como teclado, mouse e cabo de vídeo — evita que a operação pare enquanto um reparo acontece."
+    },
+    {
+      "pergunta": "Como organizar a conferência quando os computadores chegam na outra cidade?",
+      "resposta": "Peça para a equipe local conferir o estado das caixas antes de assinar, testar vídeo, rede e portas USB em cada estação e anotar os números de série em uma planilha compartilhada com a matriz."
+    }
+  ],
+  "fontes": [
+    {
+      "nome": "Compare Windows 11 Versions: Windows 11 Home & Pro — Microsoft",
+      "url": "https://www.microsoft.com/en-us/windows/compare-windows-11-home-vs-pro-versions",
+      "data": "dezembro de 2026"
+    },
+    {
+      "nome": "Understand endpoint management strategies and Microsoft Intune — Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/training/modules/explore-windows-editions/2-examine-client-editions-capabilities",
+      "data": "dezembro de 2026"
+    }
+  ]
+}

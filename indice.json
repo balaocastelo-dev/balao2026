@@ -2,6 +2,23 @@
   "versao": 1,
   "artigos": [
     {
+      "slug": "computador-para-filial-em-outra-cidade-o-que-padronizar",
+      "titulo": "Computador para uma filial em outra cidade: o que padronizar no pedido",
+      "resumo": "Montar estações de trabalho para uma filial em outra cidade pede padrão de peças, sistema e cabos. Veja o que definir no pedido à distância.",
+      "categoria": "guias",
+      "etiquetas": [
+        "empresas",
+        "compra à distância",
+        "escritório",
+        "windows",
+        "envio"
+      ],
+      "capa": null,
+      "publicadoEm": "2026-12-19T12:00:00.000Z",
+      "minutos": 9,
+      "formato": "brasil"
+    },
+    {
       "slug": "backup-em-casa-e-pequena-empresa-regra-3-2-1",
       "titulo": "Backup em casa e na pequena empresa: a regra 3-2-1 na prática",
       "resumo": "A regra 3-2-1 protege fotos, planilhas e notas fiscais contra defeito de disco, roubo e ransomware. Veja como montar em casa e na pequena empresa sem complicar.",
@@ -2756,5 +2773,5 @@
       "minutos": 10
     }
   ],
-  "atualizadoEm": "2026-12-18T23:21:46.274Z"
+  "atualizadoEm": "2026-12-18T23:21:51.428Z"
 }
