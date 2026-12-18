@@ -2,6 +2,22 @@
   "versao": 1,
   "artigos": [
     {
+      "slug": "backup-em-casa-e-pequena-empresa-regra-3-2-1",
+      "titulo": "Backup em casa e na pequena empresa: a regra 3-2-1 na prática",
+      "resumo": "A regra 3-2-1 protege fotos, planilhas e notas fiscais contra defeito de disco, roubo e ransomware. Veja como montar em casa e na pequena empresa sem complicar.",
+      "categoria": "guias",
+      "etiquetas": [
+        "backup",
+        "armazenamento",
+        "hd externo",
+        "nuvem",
+        "segurança"
+      ],
+      "capa": null,
+      "publicadoEm": "2026-12-19T09:00:00.000Z",
+      "minutos": 11
+    },
+    {
       "slug": "como-ver-saude-da-bateria-iphone-e-macbook",
       "titulo": "Saúde da bateria do iPhone e do MacBook: como ver e quando trocar",
       "resumo": "Veja onde conferir a capacidade máxima e os ciclos de carga no iPhone e no MacBook, e entenda quando o desgaste já pede troca da bateria.",
@@ -2740,5 +2756,5 @@
       "minutos": 10
     }
   ],
-  "atualizadoEm": "2026-12-17T23:28:08.167Z"
+  "atualizadoEm": "2026-12-18T23:21:46.274Z"
 }

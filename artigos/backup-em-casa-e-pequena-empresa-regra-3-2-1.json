@@ -1,0 +1,244 @@
+{
+  "slug": "backup-em-casa-e-pequena-empresa-regra-3-2-1",
+  "titulo": "Backup em casa e na pequena empresa: a regra 3-2-1 na prática",
+  "resumo": "A regra 3-2-1 protege fotos, planilhas e notas fiscais contra defeito de disco, roubo e ransomware. Veja como montar em casa e na pequena empresa sem complicar.",
+  "categoria": "guias",
+  "etiquetas": [
+    "backup",
+    "armazenamento",
+    "hd externo",
+    "nuvem",
+    "segurança"
+  ],
+  "capa": null,
+  "publicadoEm": "2026-12-19T09:00:00.000Z",
+  "blocos": [
+    {
+      "tipo": "paragrafo",
+      "texto": "Quem guarda fotos de família, documentos ou o movimento de uma pequena empresa em um único computador costuma descobrir a falta de backup no pior dia possível: quando o SSD para de responder, o notebook sofre uma queda ou um ataque de ransomware criptografa todas as pastas. A regra 3-2-1 existe justamente para evitar que um único imprevisto apague anos de trabalho."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Muita gente acredita que copiar os arquivos para um HD externo que fica ligado o tempo todo no computador já resolve o problema, ou que apenas sincronizar pastas na nuvem basta como backup completo. Na prática, nenhum dos dois sozinho cobre todos os cenários. A regra 3-2-1 combina três cópias, dois tipos de mídia e uma cópia fora do local, e funciona tanto em casa quanto no escritório."
+    },
+    {
+      "tipo": "resumo",
+      "itens": [
+        "3 cópias dos dados: o arquivo em uso no computador mais duas cópias separadas.",
+        "2 mídias diferentes: por exemplo, o SSD interno do PC e um HD externo ou servidor local (NAS).",
+        "1 cópia fora do local físico: nuvem com histórico de versões ou disco guardado em outro endereço.",
+        "Backup que nunca foi testado na restauração não garante recuperação na hora da emergência."
+      ]
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "O que significa a regra 3-2-1 e por que ela funciona"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A lógica da regra 3-2-1, adotada como referência em guias de continuidade como a documentação da Microsoft, parte de uma constatação simples: falhas acontecem em camadas diferentes. Um defeito físico atinge o disco do computador; um surto elétrico ou um furto atinge tudo o que estiver na mesma mesa; já um erro humano ou um vírus pode apagar ou corromper arquivos sincronizados em segundos."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Manter três cópias significa ter o arquivo original que você usa no dia a dia e duas cópias independentes. Se uma delas falhar durante a leitura, ainda restam duas intactas. Quando essas cópias ficam em duas mídias diferentes — por exemplo, o SSD do computador e um HD externo, ou um computador e um armazenamento em rede (NAS, sigla em inglês para armazenamento conectado à rede) — você reduz o risco de um mesmo defeito de fabricação ou desgaste derrubar tudo ao mesmo tempo."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O número um da regra é o que a maioria das pessoas pula: pelo menos uma cópia precisa ficar fora do imóvel onde o computador trabalha. Se houver incêndio, infiltração, furto do equipamento ou problema elétrico grave no escritório, um HD externo guardado na gaveta ao lado vai embora junto com o computador. Uma cópia na nuvem ou em um disco que dorme em outro endereço resolve essa lacuna."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Existe ainda uma evolução dessa prática chamada 3-2-1-1-0, descrita na documentação técnica da Microsoft: ela acrescenta uma cópia isolada ou imutável (desconectada da rede ou protegida contra alteração) e zero erros verificados em testes periódicos de restauração. Para uma pequena empresa que depende de banco de dados fiscal, cadastros e contratos, essa camada extra faz diferença real contra ataques de sequestro de dados."
+    },
+    {
+      "tipo": "tabela",
+      "colunas": [
+        "Camada",
+        "O que usar na prática",
+        "O que ela evita",
+        "O que ela não resolve sozinha"
+      ],
+      "linhas": [
+        [
+          "Cópia 1 (original)",
+          "SSD ou HD interno do computador ou notebook",
+          "Acesso rápido no trabalho diário",
+          "Defeito do disco, queda, furto ou vírus"
+        ],
+        [
+          "Cópia 2 (mídia local)",
+          "HD externo desconectado após o uso ou NAS local",
+          "Falha súbita do SSD do PC e queda de internet",
+          "Furto no local, incêndio ou enchente"
+        ],
+        [
+          "Cópia 3 (fora do local)",
+          "Serviço de nuvem com histórico ou disco em outro endereço",
+          "Perda física no imóvel e roubo do equipamento",
+          "Restauração lenta de muitos gigabytes se a internet cair"
+        ],
+        [
+          "Isolamento (extra)",
+          "HD externo guardado fora da tomada ou nuvem com versionamento",
+          "Ransomware que criptografa unidades montadas",
+          "Esquecimento, se depender só de cópia manual"
+        ]
+      ],
+      "titulo": "Como cada parte da regra 3-2-1 protege seus arquivos",
+      "fonte": {
+        "nome": "Microsoft Learn — Plan a 3-2-1-1-0 backup strategy",
+        "url": "https://learn.microsoft.com/en-us/azure/backup/azure-backup-3-2-1-1-0-strategy"
+      },
+      "nota": "Em pequenas empresas, o NAS local com envio automático para a nuvem reduz a chance de alguém esquecer de conectar o disco externo."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Sincronização na nuvem não é o mesmo que backup"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Um engano muito comum em casa e no escritório é achar que salvar tudo em uma pasta sincronizada com a nuvem já substitui o backup completo. Serviços de sincronização espelham o que acontece no seu computador: se alguém apaga uma pasta importante por engano ou se um malware criptografa os documentos, a alteração sobe para a nuvem quase imediatamente."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Ferramentas como o Windows Backup, documentado pelo suporte da Microsoft para Windows 10 e Windows 11, ajudam a salvar pastas do usuário, configurações e lista de aplicativos na conta conectada, o que facilita muito a troca de computador. Mas para funcionar como proteção contra erro humano ou ataque, o serviço de nuvem precisa manter histórico de versões anteriores por vários dias — permitindo voltar o arquivo ao estado anterior ao problema."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Mesmo com histórico de versões, depender apenas da nuvem tem um limite prático: se o disco do computador parar no meio do expediente e você tiver centenas de gigabytes de projetos, vídeos ou bancos de dados para baixar, a recuperação pode travar o escritório por horas. Por isso a cópia local em HD externo ou NAS continua valendo muito a pena, pois devolve os arquivos em minutos pela porta USB ou pela rede interna."
+    },
+    {
+      "tipo": "destaque",
+      "tom": "atencao",
+      "texto": "Um HD externo conectado permanentemente ao computador fica visível como mais uma letra de unidade no sistema. Se um ataque de ransomware atingir o PC, ele criptografa o disco externo junto com o disco interno. Conecte o HD apenas na janela de backup e desconecte com segurança ao terminar.",
+      "titulo": "Não deixe o HD externo plugado o dia inteiro"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Como montar a regra 3-2-1 em casa passo a passo"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Para uso doméstico, você não precisa de servidor dedicado nem de software complexo. O segredo é separar o que realmente é insubstituível — fotos, vídeos de família, documentos digitalizados, declarações e trabalhos de estudo — de arquivos que podem ser baixados novamente, como instaladores de programas e jogos."
+    },
+    {
+      "tipo": "lista",
+      "ordenada": true,
+      "itens": [
+        "Organize os arquivos importantes em poucas pastas claras dentro do computador, como Documentos, Fotos e Projetos, para não deixar nada espalhado na área de trabalho.",
+        "Configure uma cópia automática em nuvem com histórico de versões para essas pastas principais, garantindo que qualquer arquivo novo suba sem você precisar lembrar.",
+        "Reserve um HD externo exclusivo para backup — sem usá-lo para transportar filmes ou emprestar para terceiros — e faça cópias periódicas conforme o ritmo em que você cria arquivos novos.",
+        "Guarde o HD externo desconectado da energia e do cabo USB em um local seco e seguro; vale conferir também [os erros que mais danificam um HD externo](/blog/o-que-nunca-fazer-com-um-hd-externo).",
+        "Uma vez a cada poucos meses, abra alguns arquivos diretamente da nuvem e do HD externo em outra pasta para confirmar que não estão corrompidos."
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Esse modelo simples já cobre quase todos os acidentes domésticos. Mas atenção a um detalhe: se você usa o HD externo como único lugar para guardar fotos antigas e apaga essas fotos do computador para liberar espaço, o disco externo deixou de ser backup e virou a única cópia. Se ele cair no chão ou apresentar defeito mecânico, não haverá segunda chance sem serviço especializado."
+    },
+    {
+      "tipo": "chamada",
+      "tema": "dados"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "O que muda na pequena empresa e no escritório"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Quando mais de uma pessoa usa os mesmos arquivos — planilhas financeiras, notas fiscais, artes, projetos ou banco de dados de um sistema de gestão — o backup manual em HD externo costuma falhar por um motivo humano: na correria da semana, ninguém lembra de plugar o disco. Além disso, cada funcionário acaba salvando documentos importantes apenas na própria máquina."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Em escritórios pequenos, o caminho mais estável é centralizar os arquivos de trabalho em um servidor simples ou em um NAS ligado à rede local, com dois discos em espelhamento (RAID 1, quando um disco copia o outro em tempo real) apenas para evitar parada imediata caso um disco queime. Vale lembrar que espelhamento não é backup: se alguém apaga um arquivo no NAS, ele some dos dois discos ao mesmo tempo. Por isso o NAS ainda precisa enviar uma cópia versionada para a nuvem e, idealmente, gravar uma rotina em HD externo rotativo."
+    },
+    {
+      "tipo": "pros-contras",
+      "pros": [
+        "HD externo manual é simples de configurar e fica fisicamente desconectado da rede quando guardado",
+        "Rotina automatizada com NAS e nuvem não depende de alguém lembrar no fim do expediente",
+        "Centralizar arquivos no escritório evita dados críticos perdidos em notebooks individuais",
+        "Histórico de versões na nuvem permite recuperar pastas alteradas por engano ou por vírus"
+      ],
+      "contras": [
+        "Backup manual atrasa ou para completamente quando a pessoa responsável tira férias ou muda de função",
+        "NAS exige configuração inicial de permissões e nobreak para não desligar de forma brusca na falta de luz",
+        "Subir grandes volumes para a nuvem depende da velocidade de envio da internet do escritório",
+        "Qualquer solução falha silenciosamente se ninguém conferir os relatórios de erro e testar a restauração"
+      ],
+      "titulo": "HD externo manual versus rotina automatizada com NAS e nuvem"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Outro ponto frequentemente esquecido em empresas pequenas é o backup de sistemas locais, como programas de emissão fiscal ou bancos de dados instalados em um computador principal. Copiar a pasta do programa com o sistema aberto pode gerar arquivos corrompidos. O correto é usar a rotina de exportação do próprio sistema para gerar um arquivo de backup fechado e incluir essa pasta na cópia local e na nuvem."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Como testar se o backup realmente funciona"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Um backup só existe de verdade depois que você testa a restauração. Não são raros os casos em que a pessoa descobre, depois de o disco queimar, que o programa de cópia estava parado há meses por falta de espaço na nuvem, que a senha de criptografia foi esquecida ou que uma pasta importante ficou de fora da seleção."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O teste não precisa ser complicado: escolha duas ou três pastas diferentes, restaure os arquivos para uma pasta temporária nova e abra documentos recentes, planilhas e fotos para conferir se estão legíveis. Aproveite para anotar onde ficam as senhas de recuperação da conta na nuvem — de preferência fora do próprio computador que depende dela."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "E se o disco já deu sinais de falha antes de você montar essa rotina — travamentos constantes, barulho de estalo em HD mecânico ou arquivos que somem — pare de forçar cópias repetidas ou rodar programas de reparo no disco original. Nesses casos, vale entender [como agir com um HD com defeito sem piorar o problema](/blog/como-recuperar-dados-de-hd) e procurar o serviço de [recuperação de dados](/recuperacaodados) antes que o dano se torne irreversível."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "Quando vale pedir ajuda para estruturar a rotina na loja"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Se você precisa organizar o backup de um computador doméstico, trocar um disco antigo antes que ele pare ou estruturar uma rotina para os [computadores](/categoria/computadores) da sua pequena empresa, a **Balão da Informática Anchieta**, no Cambuí em Campinas, faz o diagnóstico do equipamento e ajuda a definir o armazenamento adequado para o seu volume de arquivos."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Na nossa [assistência técnica](/manutencao) no mesmo endereço, também fazemos a migração segura de dados para SSDs novos, a verificação de saúde dos discos atuais e o atendimento de [recuperação de dados](/recuperacaodados) quando o equipamento já apresentou falha. Se quiser conversar com a equipe pelo WhatsApp para entender o melhor caminho para casa ou escritório, o atendimento é feito diretamente por pessoas da loja."
+    },
+    {
+      "tipo": "chamada",
+      "tema": "manutencao"
+    }
+  ],
+  "perguntas": [
+    {
+      "pergunta": "Copiar os arquivos para o Google Drive ou OneDrive já conta como backup 3-2-1?",
+      "resposta": "Ajuda como cópia fora do local, mas sozinho não completa a regra 3-2-1. Para fechar o ciclo com segurança, você ainda precisa de uma segunda cópia local independente — como um HD externo desconectado — e verificar se o serviço de nuvem mantém histórico de versões."
+    },
+    {
+      "pergunta": "Pen drive serve como mídia para a regra 3-2-1?",
+      "resposta": "Para poucos documentos temporários, até quebra o galho, mas pen drive não é indicado como backup principal. Ele se perde com facilidade, tem desgaste rápido em gravações frequentes e costuma falhar sem aviso prévio. Um HD externo ou SSD externo dedicado é bem mais confiável."
+    },
+    {
+      "pergunta": "Com que frequência devo fazer a cópia para o HD externo?",
+      "resposta": "Depende do quanto de trabalho você aceitaria perder em um imprevisto. Em casa, uma cópia semanal ou quinzenal combinada com nuvem automática costuma atender bem; na pequena empresa, o ideal é backup diário automatizado no fim do expediente."
+    },
+    {
+      "pergunta": "RAID no servidor substitui o backup externo?",
+      "resposta": "Não. O RAID mantém o computador funcionando se um disco falhar fisicamente, mas qualquer arquivo apagado por engano, corrompido ou atingido por ransomware é replicado imediatamente para o outro disco. O backup externo e fora do local continua obrigatório."
+    }
+  ],
+  "fontes": [
+    {
+      "nome": "Plan a 3-2-1-1-0 backup strategy with Azure Backup — Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/azure/backup/azure-backup-3-2-1-1-0-strategy",
+      "data": "dezembro de 2026"
+    },
+    {
+      "nome": "Back up and restore with Windows Backup — Microsoft Support",
+      "url": "https://support.microsoft.com/en-us/windows/back-up-and-restore-with-windows-backup-87a81f8a-78fa-456e-b521-ac0560e32338",
+      "data": "dezembro de 2026"
+    }
+  ]
+}
