@@ -1037,8 +1037,6 @@ export const ARQUIVOS_PUBLICOS: readonly string[] = [
   "/images/landing/v3/reparoapple/reparoapple.webp",
   "/images/landing/v3/reparoapple/watch-card.webp",
   "/images/landing/v3/reparoapple/wendell-apple.webp",
-  "/images/pc-gamer-gta6/fundo-vice-city.webp",
-  "/images/pc-gamer-gta6/gabinete.webp",
   "/images/pcs/arquitetura.svg",
   "/images/pcs/custo-beneficio.svg",
   "/images/pcs/edicao.svg",
