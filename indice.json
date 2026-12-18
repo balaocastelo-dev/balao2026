@@ -2,6 +2,23 @@
   "versao": 1,
   "artigos": [
     {
+      "slug": "notebook-gamer-ou-desktop-gamer-longe-da-assistencia",
+      "titulo": "Notebook gamer ou desktop gamer para quem mora longe da assistência",
+      "resumo": "Quando a assistência técnica fica em outra cidade, a escolha entre notebook gamer e desktop gamer muda bastante. Compare manutenção, peças, resfriamento e upgrade.",
+      "categoria": "hardware",
+      "etiquetas": [
+        "pc gamer",
+        "notebook gamer",
+        "manutenção",
+        "hardware",
+        "compra à distância"
+      ],
+      "capa": null,
+      "publicadoEm": "2026-12-19T18:00:00.000Z",
+      "minutos": 8,
+      "formato": "highend"
+    },
+    {
       "slug": "intel-driver-beta-32-0-101-9263-arc-shader-model-6-10",
       "titulo": "Intel lança driver beta 32.0.101.9263 para placas Arc com Shader Model 6.10",
       "resumo": "A Intel liberou em 14 de dezembro de 2026 o driver beta 32.0.101.9263 para placas Arc e Core Ultra, com suporte ao DirectX Agility SDK 1.621 e Shader Model 6.10.",
@@ -2789,5 +2806,5 @@
       "minutos": 10
     }
   ],
-  "atualizadoEm": "2026-12-18T23:21:56.663Z"
+  "atualizadoEm": "2026-12-18T23:22:01.802Z"
 }
