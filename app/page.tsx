@@ -5,6 +5,7 @@ import JsonLd, { generateHomeAiAndGoogleSchema } from "@/components/JsonLd";
 import QuickLeadSection from "@/components/QuickLeadSection";
 import HomeLocalStoreInfo from "@/components/HomeLocalStoreInfo";
 import HomeHeroFullWidth from "@/components/HomeHeroFullWidth";
+import HomeRogStrixRtx3080Destaque from "@/components/HomeRogStrixRtx3080Destaque";
 import HomeTrustPillars from "@/components/HomeTrustPillars";
 import HomeBlogSection from "@/components/HomeBlogSection";
 import FaixaDoQuiz from "@/components/home/FaixaDoQuiz";
@@ -227,6 +228,11 @@ export default async function Home(props: {
         {/* 1.07 Consignados em destaque: usados da consignação, vindos do MEU BLING (some quando não há nenhum ou o MEU BLING não responde) */}
         {!navegando && (
           <FaixaDeConsignados />
+        )}
+
+        {/* 1.1 Destaque: ASUS ROG Strix RTX 3080 OC 12GB, peça única (R$ 3.999 à vista ou 12x de R$ 399) */}
+        {!navegando && (
+          <HomeRogStrixRtx3080Destaque />
         )}
 
         {/* 2. Trust Pillars (4 interactive cards) */}

@@ -22,4 +22,14 @@ describe("PC Gamer Ryzen 5 5500 + RTX 2060 vendido", () => {
     expect(llms).not.toContain("2999.00 BRL");
     expect(llms).toContain("## Notebooks seminovos");
   });
+
+  it("o lugar do destaque agora é a ROG Strix RTX 3080", () => {
+    const pagina = ler("app/page.tsx");
+    const card = pagina.indexOf("<HomeRogStrixRtx3080Destaque />");
+    const pilares = pagina.indexOf("<HomeTrustPillars />");
+    expect(card).toBeGreaterThan(-1);
+    expect(pilares).toBeGreaterThan(card);
+    expect(pagina.slice(card - 80, card)).toContain("!navegando");
+    expect(fs.existsSync(path.join(RAIZ, "components/HomeRogStrixRtx3080Destaque.tsx"))).toBe(true);
+  });
 });
