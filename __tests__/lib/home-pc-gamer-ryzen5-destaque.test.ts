@@ -23,13 +23,17 @@ describe("PC Gamer Ryzen 5 5500 + RTX 2060 vendido", () => {
     expect(llms).toContain("## Notebooks seminovos");
   });
 
-  it("o lugar do destaque agora é a ROG Strix RTX 3080", () => {
+  it("exige os dois destaques, a placa e o Desktop Gamer Supreme, antes dos pilares", () => {
     const pagina = ler("app/page.tsx");
-    const card = pagina.indexOf("<HomeRogStrixRtx3080Destaque />");
+    const placa = pagina.indexOf("<HomeRogStrixRtx3080Destaque />");
+    const desktop = pagina.indexOf("<HomeDesktopGamerSupremeDestaque />");
     const pilares = pagina.indexOf("<HomeTrustPillars />");
-    expect(card).toBeGreaterThan(-1);
-    expect(pilares).toBeGreaterThan(card);
-    expect(pagina.slice(card - 80, card)).toContain("!navegando");
+    expect(placa).toBeGreaterThan(-1);
+    expect(desktop).toBeGreaterThan(placa);
+    expect(pilares).toBeGreaterThan(desktop);
+    expect(pagina.slice(placa - 80, placa)).toContain("!navegando");
+    expect(pagina.slice(desktop - 80, desktop)).toContain("!navegando");
     expect(fs.existsSync(path.join(RAIZ, "components/HomeRogStrixRtx3080Destaque.tsx"))).toBe(true);
+    expect(fs.existsSync(path.join(RAIZ, "components/HomeDesktopGamerSupremeDestaque.tsx"))).toBe(true);
   });
 });

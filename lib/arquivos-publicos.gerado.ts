@@ -951,6 +951,8 @@ export const ARQUIVOS_PUBLICOS: readonly string[] = [
   "/images/cooling/water.svg",
   "/images/cpu/amd.svg",
   "/images/cpu/intel.svg",
+  "/images/destaque-desktop-supreme/fundo-aquario.webp",
+  "/images/destaque-desktop-supreme/gabinete-aquario.webp",
   "/images/destaque-rtx3080/fundo-rog-strix-rtx3080.webp",
   "/images/destaque-rtx3080/rog-strix-rtx3080-o12g.webp",
   "/images/gpu/amd.svg",

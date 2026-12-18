@@ -6,6 +6,7 @@ import QuickLeadSection from "@/components/QuickLeadSection";
 import HomeLocalStoreInfo from "@/components/HomeLocalStoreInfo";
 import HomeHeroFullWidth from "@/components/HomeHeroFullWidth";
 import HomeRogStrixRtx3080Destaque from "@/components/HomeRogStrixRtx3080Destaque";
+import HomeDesktopGamerSupremeDestaque from "@/components/HomeDesktopGamerSupremeDestaque";
 import HomeTrustPillars from "@/components/HomeTrustPillars";
 import HomeBlogSection from "@/components/HomeBlogSection";
 import FaixaDoQuiz from "@/components/home/FaixaDoQuiz";
@@ -233,6 +234,11 @@ export default async function Home(props: {
         {/* 1.1 Destaque: ASUS ROG Strix RTX 3080 OC 12GB, peça única (R$ 3.999 à vista ou 12x de R$ 399) */}
         {!navegando && (
           <HomeRogStrixRtx3080Destaque />
+        )}
+
+        {/* 1.2 Destaque: Desktop Gamer Supreme (R$ 4.999 à vista ou 12x de R$ 499 sem juros) */}
+        {!navegando && (
+          <HomeDesktopGamerSupremeDestaque />
         )}
 
         {/* 2. Trust Pillars (4 interactive cards) */}
