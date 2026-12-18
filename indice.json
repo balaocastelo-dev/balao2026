@@ -2,6 +2,22 @@
   "versao": 1,
   "artigos": [
     {
+      "slug": "intel-driver-beta-32-0-101-9263-arc-shader-model-6-10",
+      "titulo": "Intel lança driver beta 32.0.101.9263 para placas Arc com Shader Model 6.10",
+      "resumo": "A Intel liberou em 14 de dezembro de 2026 o driver beta 32.0.101.9263 para placas Arc e Core Ultra, com suporte ao DirectX Agility SDK 1.621 e Shader Model 6.10.",
+      "categoria": "noticias",
+      "etiquetas": [
+        "intel arc",
+        "drivers",
+        "placa de vídeo",
+        "directx",
+        "windows"
+      ],
+      "capa": null,
+      "publicadoEm": "2026-12-19T15:00:00.000Z",
+      "minutos": 2
+    },
+    {
       "slug": "computador-para-filial-em-outra-cidade-o-que-padronizar",
       "titulo": "Computador para uma filial em outra cidade: o que padronizar no pedido",
       "resumo": "Montar estações de trabalho para uma filial em outra cidade pede padrão de peças, sistema e cabos. Veja o que definir no pedido à distância.",
@@ -2773,5 +2789,5 @@
       "minutos": 10
     }
   ],
-  "atualizadoEm": "2026-12-18T23:21:51.428Z"
+  "atualizadoEm": "2026-12-18T23:21:56.663Z"
 }

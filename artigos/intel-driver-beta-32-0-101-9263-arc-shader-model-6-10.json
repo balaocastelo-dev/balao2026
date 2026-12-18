@@ -1,0 +1,80 @@
+{
+  "slug": "intel-driver-beta-32-0-101-9263-arc-shader-model-6-10",
+  "titulo": "Intel lança driver beta 32.0.101.9263 para placas Arc com Shader Model 6.10",
+  "resumo": "A Intel liberou em 14 de dezembro de 2026 o driver beta 32.0.101.9263 para placas Arc e Core Ultra, com suporte ao DirectX Agility SDK 1.621 e Shader Model 6.10.",
+  "categoria": "noticias",
+  "etiquetas": [
+    "intel arc",
+    "drivers",
+    "placa de vídeo",
+    "directx",
+    "windows"
+  ],
+  "capa": null,
+  "publicadoEm": "2026-12-19T15:00:00.000Z",
+  "seo": {
+    "titulo": "Intel lança driver beta 32.0.101.9263 para placas Arc"
+  },
+  "blocos": [
+    {
+      "tipo": "paragrafo",
+      "texto": "A Intel disponibilizou em 14 de dezembro de 2026 o **Intel Graphics Beta Feature Driver 32.0.101.9263** para Windows 10 (versão 22H2) e Windows 11. O pacote, identificado oficialmente pelo código 934191 na página de downloads da fabricante, tem 860,1 MB e atende placas de vídeo dedicadas Intel Arc das séries A e B, além de processadores Intel Core Ultra com gráficos Intel Arc integrados."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "O que traz o driver 32.0.101.9263"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Diferente dos pacotes mensais voltados a lançamentos de jogos, o 32.0.101.9263 é um driver beta de recursos (não certificado WHQL) focado exclusivamente em habilitar novidades da versão de varejo do **Microsoft DirectX Agility SDK 1.621**. Segundo as notas oficiais publicadas pela Intel, não há lista de otimizações para novos jogos nem correções de bugs de títulos específicos neste pacote."
+    },
+    {
+      "tipo": "lista",
+      "ordenada": false,
+      "itens": [
+        "**Shader Model 6.10 — LinAlg:** interface comum em HLSL voltada a cálculos matriciais acelerados por hardware, pensada para renderização neural, aprendizado de máquina e processamento de imagem.",
+        "**Triangle Object Positions, Cluster ID e flag ALLOW_CLUSTERS:** recursos voltados a shaders de ray tracing para leitura direta da posição dos triângulos atingidos.",
+        "**Group Wave Index e Variable GroupShared Memory:** controles adicionais do Shader Model 6.10 para organizar ondas de threads e memória compartilhada em grupos de trabalho na GPU.",
+        "**D3D12 UAVs of Depth:** suporte a acesso não ordenado de profundidade no Direct3D 12."
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "A própria página da Intel mantém disponível logo abaixo a versão anterior, **32.0.101.9261**, como referência para quem precisa de um pacote voltado a compatibilidade e estabilidade no uso cotidiano. Até o momento, a fabricante não divulgou uma data exata para incorporar os recursos do Agility SDK 1.621 em um driver certificado WHQL, nem há lista confirmada de jogos comerciais que já exijam o Shader Model 6.10 para rodar."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 2,
+      "texto": "O que isso muda para você"
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Para quem joga ou trabalha no dia a dia com uma placa Intel Arc ou um notebook com Intel Core Ultra, **não há motivo para instalar este beta agora**. Como o pacote não traz correções de jogos nem certificação WHQL, o mais prudente é permanecer na versão estável mais recente até que esses recursos sejam incorporados ao canal principal de drivers."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "O lançamento faz diferença direta para desenvolvedores de jogos, estudantes de computação gráfica e profissionais que testam recursos novos do DirectX 12 em bancada. Para quem está escolhendo [placas de vídeo](/categoria/hardware-placa-de-video-vga) ou planejando uma [montagem de PC sob medida](/montagempc), o sinal positivo é a atualização rápida de recursos modernos de API também nas linhas Arc A e B — sem pressa para trocar de hardware apenas por causa dessa novidade."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Se você instalou um driver beta em casa e notou instabilidade de vídeo ou travamentos em jogos, o caminho seguro é voltar para a versão estável anterior. Em caso de dúvida sobre compatibilidade de driver ou diagnóstico da máquina, a equipe da **Balão da Informática Anchieta**, no Cambuí em Campinas, atende na [assistência técnica](/manutencao) e também pelo WhatsApp."
+    },
+    {
+      "tipo": "chamada",
+      "tema": "placas-de-video"
+    }
+  ],
+  "fontes": [
+    {
+      "nome": "Intel Graphics Beta Feature Driver 32.0.101.9263 (ID #934191) — Intel",
+      "url": "https://www.intel.com/content/www/us/en/download/934191/Intel-Graphics-Beta-Feature-Driver.html",
+      "data": "14 de dezembro de 2026"
+    },
+    {
+      "nome": "Intel Arc Driver 101.9263 Beta: Shader Model 6.10 and DirectX Agility SDK 1.621 Support — iGameMag",
+      "url": "https://igamemag.com/intel-arc-driver-101-9263/",
+      "data": "18 de dezembro de 2026"
+    }
+  ]
+}
